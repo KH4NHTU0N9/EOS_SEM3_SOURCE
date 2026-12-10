@@ -7,8 +7,9 @@ Hệ thống ôn luyện thi trắc nghiệm học kỳ 3 (FPT University - EOS 
 - **NWC303**: Mạng máy tính (Computer Networking) - 268 câu
 - **DBI202**: Cơ sở dữ liệu (Introduction to Databases) - 375 câu
 - **IAO202**: Trí tuệ nhân tạo và Vận hành (AI Operations) - 314 câu
+- **CEA201**: Tổ chức & Kiến trúc Máy tính (Computer Organization and Architecture) - 444 câu (389 câu Slide + 55 câu Exercise 4 Ch.12–18)
 
-Tổng cộng: **1.400 câu hỏi** trích xuất từ slide bài giảng thực tế và đề thi chính thức, đã được chuẩn hóa song ngữ Anh - Việt và giải thích chi tiết 5 phần.
+Tổng cộng: **1.844 câu hỏi** trích xuất từ slide bài giảng thực tế, đề thi chính thức và Exercise 4, đã được chuẩn hóa song ngữ Anh - Việt và giải thích chi tiết 5 phần.
 
 ## Tính năng chính
 - Giao diện mô phỏng sát đề thi EOS của Đại học FPT
