@@ -6,7 +6,7 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>EOS Client — CSD203 • NWC303 • IAO202 • DBI202</title>
+  <title>EOS Client — CSD203 • NWC303 • IAO202 • DBI202 • CEA201</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; }
@@ -120,6 +120,9 @@
           <a href="/docs/NWC303_Exam_Summary_Guide.pdf" target="_blank" rel="noopener noreferrer" class="eos-btn px-2.5 py-1 rounded-sm text-xs text-red-800 inline-flex items-center gap-1 no-underline" title="Mở / Tải PDF Tổng Hợp &amp; Giải Thích Lý Thuyết NWC303 (16 Modules)">
             📄 PDF Lý thuyết NWC303
           </a>
+          <a href="/docs/CEA201_Theory_Song_Ngu.pdf" target="_blank" rel="noopener noreferrer" class="eos-btn px-2.5 py-1 rounded-sm text-xs text-blue-900 inline-flex items-center gap-1 no-underline" title="Mở / Tải PDF Lý Thuyết Song Ngữ CEA201 (Chapter 1–18)">
+            📄 PDF Lý thuyết CEA201
+          </a>
         </div>
       </div>
 
@@ -136,12 +139,13 @@
           </div>
           <div class="col-span-2 sm:col-span-1 flex items-center gap-1">
             <span>Exam Code:</span>
-            <!-- 4 Subject Buttons Styled as EOS Exam Code Switcher -->
-            <div class="inline-flex gap-1">
+            <!-- 5 Subject Buttons Styled as EOS Exam Code Switcher -->
+            <div class="inline-flex flex-wrap gap-1">
               <button onclick="switchSubject('CSD203')" id="subjTab_CSD203" class="px-1.5 py-0.5 rounded-sm text-[11px] font-bold border">CSD203</button>
               <button onclick="switchSubject('NWC303')" id="subjTab_NWC303" class="px-1.5 py-0.5 rounded-sm text-[11px] font-bold border">NWC303</button>
               <button onclick="switchSubject('IAO202')" id="subjTab_IAO202" class="px-1.5 py-0.5 rounded-sm text-[11px] font-bold border">IAO202</button>
               <button onclick="switchSubject('DBI202')" id="subjTab_DBI202" class="px-1.5 py-0.5 rounded-sm text-[11px] font-bold border">DBI202</button>
+              <button onclick="switchSubject('CEA201')" id="subjTab_CEA201" class="px-1.5 py-0.5 rounded-sm text-[11px] font-bold border">CEA201</button>
             </div>
           </div>
 
@@ -540,9 +544,11 @@
             <button onclick="switchTheorySubject('NWC303')" id="theoryTab_NWC303" class="eos-btn px-2 py-0.5 text-xs">NWC303</button>
             <button onclick="switchTheorySubject('IAO202')" id="theoryTab_IAO202" class="eos-btn px-2 py-0.5 text-xs">IAO202</button>
             <button onclick="switchTheorySubject('DBI202')" id="theoryTab_DBI202" class="eos-btn px-2 py-0.5 text-xs">DBI202</button>
+            <button onclick="switchTheorySubject('CEA201')" id="theoryTab_CEA201" class="eos-btn px-2 py-0.5 text-xs">CEA201</button>
           </div>
           <div class="flex items-center gap-1.5">
             <a href="/docs/NWC303_Exam_Summary_Guide.pdf" target="_blank" rel="noopener noreferrer" class="eos-btn px-2.5 py-0.5 text-xs text-red-800 no-underline" title="Mở bản PDF Tóm tắt &amp; Giải thích đầy đủ NWC303 (35 trang A4)">📄 Mở PDF NWC303</a>
+            <a href="/docs/CEA201_Theory_Song_Ngu.pdf" target="_blank" rel="noopener noreferrer" class="eos-btn px-2.5 py-0.5 text-xs text-blue-900 no-underline" title="Mở bản PDF Lý thuyết Song ngữ CEA201 (Chapter 1–18)">📄 Mở PDF CEA201</a>
             <button onclick="closeTheoryModal()" class="eos-btn px-2.5 py-0.5 text-xs">✕ Đóng</button>
           </div>
         </div>
@@ -605,15 +611,15 @@
   </div>
 
   <!-- DATA SCRIPTS (Works both inside semester3-quiz-hub/ and directly on Desktop/) -->
-  <script src="data/quiz_data.js?v=20261120_0235"></script>
-  <script src="data/theory_data.js?v=20261120_0235"></script>
+  <script src="data/quiz_data.js?v=20261210_0830"></script>
+  <script src="data/theory_data.js?v=20261210_0830"></script>
   <script>
     if (window.location.protocol === 'file:') {
       if (typeof window.QUIZ_DATA === 'undefined') {
-        document.write('<scr' + 'ipt src="semester3-quiz-hub/data/quiz_data.js?v=20261120_0235"></scr' + 'ipt>');
+        document.write('<scr' + 'ipt src="semester3-quiz-hub/data/quiz_data.js?v=20261210_0830"></scr' + 'ipt>');
       }
       if (typeof window.THEORY_DATA === 'undefined') {
-        document.write('<scr' + 'ipt src="semester3-quiz-hub/data/theory_data.js?v=20261120_0235"></scr' + 'ipt>');
+        document.write('<scr' + 'ipt src="semester3-quiz-hub/data/theory_data.js?v=20261210_0830"></scr' + 'ipt>');
       }
     }
   </script>
@@ -629,7 +635,7 @@
       }
       return imgPath;
     }
-    const ALL_SUBJECTS = ['CSD203', 'NWC303', 'IAO202', 'DBI202'];
+    const ALL_SUBJECTS = ['CSD203', 'NWC303', 'IAO202', 'DBI202', 'CEA201'];
     const STORAGE_KEY = 'FPT_SEM3_QUIZ_HUB_STATE';
 
     let appState = {
@@ -644,7 +650,8 @@
         CSD203: { currentIndex: 0, answered: {}, bookmarks: {}, seededBookmarks: {} },
         NWC303: { currentIndex: 0, answered: {}, bookmarks: {}, seededBookmarks: {} },
         IAO202: { currentIndex: 0, answered: {}, bookmarks: {}, seededBookmarks: {} },
-        DBI202: { currentIndex: 0, answered: {}, bookmarks: {}, seededBookmarks: {} }
+        DBI202: { currentIndex: 0, answered: {}, bookmarks: {}, seededBookmarks: {} },
+        CEA201: { currentIndex: 0, answered: {}, bookmarks: {}, seededBookmarks: {} }
       }
     };
 
@@ -1254,7 +1261,8 @@
       document.getElementById('eosQuestionHeader').textContent = `Multiple choices ${posStr}:`;
       document.getElementById('eosLeftProgress').textContent = posStr;
       document.getElementById('navMobileCount').textContent = posStr;
-      document.getElementById('badgeSlideNum').textContent = `(Slide #${q.slide_num} • ${q.section})`;
+      const slideLabel = String(q.slide_num || '').startsWith('Ex') ? `${q.slide_num}` : `Slide #${q.slide_num}`;
+      document.getElementById('badgeSlideNum').textContent = `(${slideLabel} • ${q.section})`;
 
       const isMulti = q.type === 'multi' || q.answers.length > 1;
       const badgeType = document.getElementById('badgeType');
