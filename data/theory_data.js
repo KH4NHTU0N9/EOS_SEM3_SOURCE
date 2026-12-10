@@ -41710,5 +41710,11443 @@ window.THEORY_DATA = {
         }
       ]
     }
+  ],
+  "CEA201": [
+    {
+      "id": "CEA201-M1",
+      "title": "Chapter 1. Introduction",
+      "start_line": 1,
+      "end_line": 65,
+      "items": [
+        {
+          "line": 1,
+          "text": "Chapter 1. Introduction:"
+        },
+        {
+          "line": 2,
+          "text": "1. Why Study COA?"
+        },
+        {
+          "line": 3,
+          "text": "- To understand how computers are organized and implemented."
+        },
+        {
+          "line": 4,
+          "text": "(Để hiểu cách máy tính được tổ chức và triển khai.)"
+        },
+        {
+          "line": 5,
+          "text": "- To learn how combinational circuits are built and how multiple programs can run concurrently."
+        },
+        {
+          "line": 6,
+          "text": "(Để tìm hiểu cách xây dựng mạch tổ hợp và cách nhiều chương trình có thể chạy đồng thời.)"
+        },
+        {
+          "line": 7,
+          "text": "- To gain insight into the principles behind computer performance and design."
+        },
+        {
+          "line": 8,
+          "text": "(Để có cái nhìn sâu hơn về các nguyên lý phía sau hiệu năng và thiết kế máy tính.)"
+        },
+        {
+          "line": 9,
+          "text": "- Provides essential knowledge for IT engineers to analyze, design, and optimize computer systems."
+        },
+        {
+          "line": 10,
+          "text": "(Cung cấp kiến thức thiết yếu cho kỹ sư CNTT trong việc phân tích, thiết kế và tối ưu hóa hệ thống máy tính.)"
+        },
+        {
+          "line": 11,
+          "text": "2. Computer Organization vs. Computer Architecture:"
+        },
+        {
+          "line": 12,
+          "text": "2.1. Computer Architecture: Attributes visible to the programmer — instruction set, data types, addressing modes, I/O mechanisms. What the computer does."
+        },
+        {
+          "line": 13,
+          "text": "(Kiến trúc máy tính: Các thuộc tính mà lập trình viên có thể thấy được — tập lệnh, kiểu dữ liệu, chế độ địa chỉ, cơ chế nhập/xuất. Tức là máy tính làm gì.)"
+        },
+        {
+          "line": 14,
+          "text": "2.2. Computer Organization: The operational units and interconnections that implement the architecture — control signals, interfaces, memory technology. How it is built."
+        },
+        {
+          "line": 15,
+          "text": "(Tổ chức máy tính: Các đơn vị vận hành và kết nối triển khai kiến trúc — tín hiệu điều khiển, giao diện, công nghệ bộ nhớ. Tức là máy tính được xây dựng như thế nào.)"
+        },
+        {
+          "line": 16,
+          "text": "2.3. Example: IBM System/370"
+        },
+        {
+          "line": 17,
+          "text": "- Introduced in 1970 with multiple models."
+        },
+        {
+          "line": 18,
+          "text": "(Ra mắt năm 1970 với nhiều mẫu khác nhau.)"
+        },
+        {
+          "line": 19,
+          "text": "- Allowed upgrading to faster models without changing existing software."
+        },
+        {
+          "line": 20,
+          "text": "(Cho phép nâng cấp sang các mẫu nhanh hơn mà không cần thay đổi phần mềm hiện có.)"
+        },
+        {
+          "line": 21,
+          "text": "- New models improved technology but preserved the same architecture, protecting software investment."
+        },
+        {
+          "line": 22,
+          "text": "(Các mẫu mới cải thiện công nghệ nhưng vẫn giữ nguyên kiến trúc, bảo vệ khoản đầu tư phần mềm.)"
+        },
+        {
+          "line": 23,
+          "text": "- The architecture continues to exist in IBM mainframes today."
+        },
+        {
+          "line": 24,
+          "text": "(Kiến trúc này vẫn còn tồn tại trong các máy tính lớn (mainframe) của IBM ngày nay.)"
+        },
+        {
+          "line": 25,
+          "text": "3. Structure and Function:"
+        },
+        {
+          "line": 26,
+          "text": "3.1. Hierarchical System:"
+        },
+        {
+          "line": 27,
+          "text": "- A computer is a system composed of interrelated subsystems."
+        },
+        {
+          "line": 28,
+          "text": "(Máy tính là một hệ thống được tạo thành từ các hệ thống con có liên kết với nhau.)"
+        },
+        {
+          "line": 29,
+          "text": "- Complex systems are best understood hierarchically, dealing with one level at a time."
+        },
+        {
+          "line": 30,
+          "text": "(Các hệ thống phức tạp được hiểu rõ nhất theo cách phân cấp, xử lý từng cấp độ một.)"
+        },
+        {
+          "line": 31,
+          "text": "- At each level we consider both:"
+        },
+        {
+          "line": 32,
+          "text": "(Ở mỗi cấp độ, chúng ta xem xét cả:)"
+        },
+        {
+          "line": 33,
+          "text": "+ Structure: How components relate to each other."
+        },
+        {
+          "line": 34,
+          "text": "(Cấu trúc: Các thành phần liên hệ với nhau như thế nào.)"
+        },
+        {
+          "line": 35,
+          "text": "+ Function: The operations performed by these components."
+        },
+        {
+          "line": 36,
+          "text": "(Chức năng: Các thao tác được thực hiện bởi các thành phần này.)"
+        },
+        {
+          "line": 37,
+          "text": "3.2. Four Basic Functions of a Computer:"
+        },
+        {
+          "line": 38,
+          "text": "- Data Processing – Perform computations and transformations on data."
+        },
+        {
+          "line": 39,
+          "text": "(Xử lý dữ liệu – Thực hiện tính toán và biến đổi dữ liệu.)"
+        },
+        {
+          "line": 40,
+          "text": "- Data Storage – Hold data either temporarily or permanently."
+        },
+        {
+          "line": 41,
+          "text": "(Lưu trữ dữ liệu – Giữ dữ liệu tạm thời hoặc vĩnh viễn.)"
+        },
+        {
+          "line": 42,
+          "text": "- Data Movement – Transfer data between computer and external environment, or within the system."
+        },
+        {
+          "line": 43,
+          "text": "(Di chuyển dữ liệu – Truyền dữ liệu giữa máy tính và môi trường bên ngoài, hoặc trong hệ thống.)"
+        },
+        {
+          "line": 44,
+          "text": "- Control – Direct and coordinate the operations of the system."
+        },
+        {
+          "line": 45,
+          "text": "(Điều khiển – Chỉ đạo và phối hợp các hoạt động của hệ thống.)"
+        },
+        {
+          "line": 46,
+          "text": "4. Main Structural Components:"
+        },
+        {
+          "line": 47,
+          "text": "4.1. At the System Level:"
+        },
+        {
+          "line": 48,
+          "text": "- CPU: Controls operations and executes data processing."
+        },
+        {
+          "line": 49,
+          "text": "(CPU: Kiểm soát hoạt động và thực hiện xử lý dữ liệu.)"
+        },
+        {
+          "line": 50,
+          "text": "- Main Memory: Stores data and programs."
+        },
+        {
+          "line": 51,
+          "text": "(Bộ nhớ chính: Lưu trữ dữ liệu và chương trình.)"
+        },
+        {
+          "line": 52,
+          "text": "- Input/Output (I/O): Transfers data between computer and external devices."
+        },
+        {
+          "line": 53,
+          "text": "(Nhập/Xuất (I/O): Truyền dữ liệu giữa máy tính và các thiết bị bên ngoài.)"
+        },
+        {
+          "line": 54,
+          "text": "- System Interconnection: The communication pathways linking CPU, memory, and I/O."
+        },
+        {
+          "line": 55,
+          "text": "(Liên kết hệ thống: Các đường truyền thông tin kết nối CPU, bộ nhớ và I/O.)"
+        },
+        {
+          "line": 56,
+          "text": "4.2. Inside the CPU:"
+        },
+        {
+          "line": 57,
+          "text": "- Control Unit (CU): Directs CPU operations and overall computer activity."
+        },
+        {
+          "line": 58,
+          "text": "(Đơn vị điều khiển (CU): Chỉ đạo hoạt động của CPU và toàn bộ máy tính.)"
+        },
+        {
+          "line": 59,
+          "text": "- Arithmetic and Logic Unit (ALU): Performs mathematical and logical operations."
+        },
+        {
+          "line": 60,
+          "text": "(Đơn vị số học và logic (ALU): Thực hiện các phép toán số học và logic.)"
+        },
+        {
+          "line": 61,
+          "text": "- Registers: Small, fast storage within the CPU."
+        },
+        {
+          "line": 62,
+          "text": "(Thanh ghi: Bộ nhớ nhỏ, tốc độ cao nằm trong CPU.)"
+        },
+        {
+          "line": 63,
+          "text": "- CPU Interconnection: Links CU, ALU, and registers to enable communication."
+        },
+        {
+          "line": 64,
+          "text": "(Liên kết CPU: Kết nối CU, ALU và các thanh ghi để cho phép trao đổi thông tin.)"
+        },
+        {
+          "line": 65,
+          "text": "Computer Evolution and Performance"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M2",
+      "title": "Chapter 2. Computer Evolution and Performance",
+      "start_line": 66,
+      "end_line": 202,
+      "items": [
+        {
+          "line": 66,
+          "text": "Chapter 2. Computer Evolution and Performance:"
+        },
+        {
+          "line": 67,
+          "text": "1. A Brief History of Computers:"
+        },
+        {
+          "line": 68,
+          "text": "1.1. First Generation (Vacuum Tubes):"
+        },
+        {
+          "line": 69,
+          "text": "- Technology: Vacuum tubes."
+        },
+        {
+          "line": 70,
+          "text": "(Công nghệ: Đèn chân không.)"
+        },
+        {
+          "line": 71,
+          "text": "- Examples: ENIAC, EDVAC, IAS computer."
+        },
+        {
+          "line": 72,
+          "text": "(Ví dụ: ENIAC, EDVAC, máy tính IAS.)"
+        },
+        {
+          "line": 73,
+          "text": "+ ENIAC (1943–46): First general-purpose electronic digital computer, used for military calculations, later for hydrogen bomb feasibility."
+        },
+        {
+          "line": 74,
+          "text": "(ENIAC (1943–46): Máy tính điện tử kỹ thuật số đa dụng đầu tiên, dùng cho tính toán quân sự, sau đó cho khả thi bom hydro.)"
+        },
+        {
+          "line": 75,
+          "text": "+ IAS Computer (1952, John von Neumann): Introduced the stored program concept (program + data stored in memory)."
+        },
+        {
+          "line": 76,
+          "text": "(Máy tính IAS (1952, John von Neumann): Giới thiệu khái niệm chương trình lưu trữ (chương trình + dữ liệu được lưu trong bộ nhớ).)"
+        },
+        {
+          "line": 77,
+          "text": "+ Commercial computers: UNIVAC I (first commercial success), IBM 701 (scientific), IBM 702 (business)."
+        },
+        {
+          "line": 78,
+          "text": "(Máy tính thương mại: UNIVAC I (thành công thương mại đầu tiên), IBM 701 (khoa học), IBM 702 (kinh doanh).)"
+        },
+        {
+          "line": 79,
+          "text": "1.2. Second Generation (Transistors):"
+        },
+        {
+          "line": 80,
+          "text": "- Technology: Transistors (Bell Labs, 1947)."
+        },
+        {
+          "line": 81,
+          "text": "(Công nghệ: Transistor (Bell Labs, 1947).)"
+        },
+        {
+          "line": 82,
+          "text": "- Smaller, cheaper, less heat, solid-state."
+        },
+        {
+          "line": 83,
+          "text": "(Nhỏ hơn, rẻ hơn, ít tỏa nhiệt, trạng thái rắn.)"
+        },
+        {
+          "line": 84,
+          "text": "- Features: Complex ALU and CU, support for high-level languages, system software."
+        },
+        {
+          "line": 85,
+          "text": "(Đặc điểm: ALU và CU phức tạp, hỗ trợ ngôn ngữ bậc cao, phần mềm hệ thống.)"
+        },
+        {
+          "line": 86,
+          "text": "- Examples: IBM 700/7000 series, DEC PDP-1 (1957, first minicomputer)."
+        },
+        {
+          "line": 87,
+          "text": "(Ví dụ: Dòng IBM 700/7000, DEC PDP-1 (1957, máy tính mini đầu tiên).)"
+        },
+        {
+          "line": 88,
+          "text": "1.3. Third Generation (Integrated Circuits):"
+        },
+        {
+          "line": 89,
+          "text": "- Technology: Integrated circuits (1958). Lower cost, more reliable."
+        },
+        {
+          "line": 90,
+          "text": "(Công nghệ: Mạch tích hợp (1958). Chi phí thấp hơn, đáng tin cậy hơn.)"
+        },
+        {
+          "line": 91,
+          "text": "- Key systems: IBM System/360 (family concept, backward compatibility), DEC PDP-8 (popular minicomputer)."
+        },
+        {
+          "line": 92,
+          "text": "(Hệ thống tiêu biểu: IBM System/360 (khái niệm gia đình, tương thích ngược), DEC PDP-8 (máy tính mini phổ biến).)"
+        },
+        {
+          "line": 93,
+          "text": "- Microelectronics (Vi điện tử):"
+        },
+        {
+          "line": 94,
+          "text": "+ Gates → data processing."
+        },
+        {
+          "line": 95,
+          "text": "(Cổng → xử lý dữ liệu.)"
+        },
+        {
+          "line": 96,
+          "text": "+ Memory cells → data storage."
+        },
+        {
+          "line": 97,
+          "text": "(Ô nhớ → lưu trữ dữ liệu.)"
+        },
+        {
+          "line": 98,
+          "text": "+ Interconnections → data movement and control."
+        },
+        {
+          "line": 99,
+          "text": "(Liên kết → di chuyển và điều khiển dữ liệu.)"
+        },
+        {
+          "line": 100,
+          "text": "- Moore’s Law: Transistor count doubles every 18–24 months."
+        },
+        {
+          "line": 101,
+          "text": "(Định luật Moore: Số lượng transistor tăng gấp đôi sau mỗi 18–24 tháng.)"
+        },
+        {
+          "line": 102,
+          "text": "1.4. Later Generations:"
+        },
+        {
+          "line": 103,
+          "text": "- LSI, VLSI, ULSI: Increasing transistor density."
+        },
+        {
+          "line": 104,
+          "text": "(LSI, VLSI, ULSI: Mật độ transistor tăng dần.)"
+        },
+        {
+          "line": 105,
+          "text": "- Semiconductor memory replaces magnetic core."
+        },
+        {
+          "line": 106,
+          "text": "(Bộ nhớ bán dẫn thay thế lõi từ tính.)"
+        },
+        {
+          "line": 107,
+          "text": "- Microprocessors (Vi xử lý):"
+        },
+        {
+          "line": 108,
+          "text": "+ Intel 4004 (1971): First CPU on a chip."
+        },
+        {
+          "line": 109,
+          "text": "(Intel 4004 (1971): CPU đầu tiên trên một chip.)"
+        },
+        {
+          "line": 110,
+          "text": "+ Intel 8008 (1972): First 8-bit microprocessor."
+        },
+        {
+          "line": 111,
+          "text": "(Intel 8008 (1972): Vi xử lý 8-bit đầu tiên.)"
+        },
+        {
+          "line": 112,
+          "text": "+ Intel 8080 (1974): First general-purpose microprocessor (faster, richer instruction set, larger address space)."
+        },
+        {
+          "line": 113,
+          "text": "(Intel 8080 (1974): Vi xử lý đa dụng đầu tiên (nhanh hơn, tập lệnh phong phú hơn, không gian địa chỉ lớn hơn).)"
+        },
+        {
+          "line": 114,
+          "text": "2. Designing for Performance:"
+        },
+        {
+          "line": 115,
+          "text": "2.1. Applications Requiring High Power:"
+        },
+        {
+          "line": 116,
+          "text": "- Image processing."
+        },
+        {
+          "line": 117,
+          "text": "(Xử lý ảnh.)"
+        },
+        {
+          "line": 118,
+          "text": "- Speech recognition."
+        },
+        {
+          "line": 119,
+          "text": "(Nhận dạng giọng nói.)"
+        },
+        {
+          "line": 120,
+          "text": "- Videoconferencing."
+        },
+        {
+          "line": 121,
+          "text": "(Họp trực tuyến bằng video.)"
+        },
+        {
+          "line": 122,
+          "text": "- Multimedia authoring."
+        },
+        {
+          "line": 123,
+          "text": "(Biên soạn đa phương tiện.)"
+        },
+        {
+          "line": 124,
+          "text": "- Voice and video annotation."
+        },
+        {
+          "line": 125,
+          "text": "(Chú thích giọng nói và video.)"
+        },
+        {
+          "line": 126,
+          "text": "- Simulation modeling."
+        },
+        {
+          "line": 127,
+          "text": "(Mô hình hóa mô phỏng.)"
+        },
+        {
+          "line": 128,
+          "text": "2.2. Techniques to Improve Performance:"
+        },
+        {
+          "line": 129,
+          "text": "- Shrinking gate size → higher clock rates."
+        },
+        {
+          "line": 130,
+          "text": "(Thu nhỏ kích thước cổng → tốc độ xung nhịp cao hơn.)"
+        },
+        {
+          "line": 131,
+          "text": "- Larger and faster on-chip caches."
+        },
+        {
+          "line": 132,
+          "text": "(Bộ nhớ đệm trên chip lớn hơn và nhanh hơn.)"
+        },
+        {
+          "line": 133,
+          "text": "- Instruction-level parallelism (multiple instructions executed concurrently)."
+        },
+        {
+          "line": 134,
+          "text": "(Song song ở mức lệnh (nhiều lệnh được thực thi đồng thời).)"
+        },
+        {
+          "line": 135,
+          "text": "- Balanced design among CPU, memory, and I/O."
+        },
+        {
+          "line": 136,
+          "text": "(Thiết kế cân bằng giữa CPU, bộ nhớ và I/O.)"
+        },
+        {
+          "line": 137,
+          "text": "2.3. Challenges:"
+        },
+        {
+          "line": 138,
+          "text": "- Power: Heat increases with density and clock speed."
+        },
+        {
+          "line": 139,
+          "text": "(Công suất: Nhiệt tăng theo mật độ và tốc độ xung nhịp.)"
+        },
+        {
+          "line": 140,
+          "text": "- RC Delay: Resistance and capacitance in wires limit signal propagation."
+        },
+        {
+          "line": 141,
+          "text": "(Độ trễ RC: Điện trở và điện dung trong dây dẫn giới hạn sự lan truyền tín hiệu.)"
+        },
+        {
+          "line": 142,
+          "text": "- Memory latency: Memory speed lags behind processor speed."
+        },
+        {
+          "line": 143,
+          "text": "(Độ trễ bộ nhớ: Tốc độ bộ nhớ chậm hơn tốc độ bộ xử lý.)"
+        },
+        {
+          "line": 144,
+          "text": "3. Multicore, MICs, and GPGPUs:"
+        },
+        {
+          "line": 145,
+          "text": "3.1. Multicore CPU: Multiple cores on one chip, running in parallel."
+        },
+        {
+          "line": 146,
+          "text": "(CPU đa lõi: Nhiều lõi trên một chip, chạy song song.)"
+        },
+        {
+          "line": 147,
+          "text": "3.2. MIC (Many Integrated Core): Homogeneous collection of many simple cores for massive parallelism."
+        },
+        {
+          "line": 148,
+          "text": "(CPU đa lõi: Nhiều lõi trên một chip, chạy song song.)"
+        },
+        {
+          "line": 149,
+          "text": "3.3. GPU (Graphics Processing Unit):"
+        },
+        {
+          "line": 150,
+          "text": "- Originally designed for graphics."
+        },
+        {
+          "line": 151,
+          "text": "(Ban đầu được thiết kế cho đồ họa.)"
+        },
+        {
+          "line": 152,
+          "text": "- Later adapted for general-purpose parallel tasks (GPGPU)."
+        },
+        {
+          "line": 153,
+          "text": "(Sau đó được mở rộng cho các tác vụ song song đa dụng (GPGPU).)"
+        },
+        {
+          "line": 154,
+          "text": "4. Intel x86, Embedded Systems, ARM:"
+        },
+        {
+          "line": 155,
+          "text": "4.1. CISC (Complex Instruction Set Computer): Large instruction set, complex operations."
+        },
+        {
+          "line": 156,
+          "text": "(CISC (Máy tính tập lệnh phức tạp): Tập lệnh lớn, thao tác phức tạp.)"
+        },
+        {
+          "line": 157,
+          "text": "4.2. RISC (Reduced Instruction Set Computer):"
+        },
+        {
+          "line": 158,
+          "text": "- Small, simple instruction set."
+        },
+        {
+          "line": 159,
+          "text": "(Tập lệnh nhỏ, đơn giản.)"
+        },
+        {
+          "line": 160,
+          "text": "- Faster execution, more efficiency."
+        },
+        {
+          "line": 161,
+          "text": "(Thực thi nhanh hơn, hiệu quả hơn.)"
+        },
+        {
+          "line": 162,
+          "text": "4.3. ARM (Advanced RISC Machine): Widely used in embedded and mobile systems."
+        },
+        {
+          "line": 163,
+          "text": "(ARM (Máy RISC tiên tiến): Được sử dụng rộng rãi trong hệ thống nhúng và di động.)"
+        },
+        {
+          "line": 164,
+          "text": "5. Performance Assessment:"
+        },
+        {
+          "line": 165,
+          "text": "5.1. System Clock:"
+        },
+        {
+          "line": 166,
+          "text": "- Generates pulses; clock rate measured in Hz."
+        },
+        {
+          "line": 167,
+          "text": "(Tạo ra xung; tốc độ xung nhịp được đo bằng Hz.)"
+        },
+        {
+          "line": 168,
+          "text": "- Cycle time = time between pulses."
+        },
+        {
+          "line": 169,
+          "text": "(Chu kỳ = khoảng thời gian giữa các xung.)"
+        },
+        {
+          "line": 170,
+          "text": "- Higher clock rate → higher performance."
+        },
+        {
+          "line": 171,
+          "text": "(Tốc độ xung nhịp cao hơn → hiệu năng cao hơn.)"
+        },
+        {
+          "line": 172,
+          "text": "5.2. Instruction Execution Rate:"
+        },
+        {
+          "line": 173,
+          "text": "- MIPS: Millions of Instructions per Second."
+        },
+        {
+          "line": 174,
+          "text": "(MIPS: Hàng triệu lệnh mỗi giây.)"
+        },
+        {
+          "line": 175,
+          "text": "- MFLOPs: Millions of Floating-Point Operations per Second."
+        },
+        {
+          "line": 176,
+          "text": "(MFLOPs: Hàng triệu phép toán dấu chấm động mỗi giây.)"
+        },
+        {
+          "line": 177,
+          "text": "5.3. Benchmarks:"
+        },
+        {
+          "line": 178,
+          "text": "- Programs used to measure performance."
+        },
+        {
+          "line": 179,
+          "text": "(Chương trình dùng để đo hiệu năng.)"
+        },
+        {
+          "line": 180,
+          "text": "- Good benchmarks: portable, representative, measurable, widely available."
+        },
+        {
+          "line": 181,
+          "text": "(Bộ đo chuẩn tốt: di động, tiêu biểu, đo lường được, phổ biến rộng rãi.)"
+        },
+        {
+          "line": 182,
+          "text": "- SPEC (System Performance Evaluation Corporation): Defines benchmark suites."
+        },
+        {
+          "line": 183,
+          "text": "(SPEC (Tổ chức Đánh giá Hiệu năng Hệ thống): Định nghĩa các bộ đo chuẩn.)"
+        },
+        {
+          "line": 184,
+          "text": "- SPEC CPU2006: Industry standard; 17 floating-point + 12 integer programs."
+        },
+        {
+          "line": 185,
+          "text": "(SPEC CPU2006: Chuẩn công nghiệp; 17 chương trình dấu chấm động + 12 chương trình số nguyên.)"
+        },
+        {
+          "line": 186,
+          "text": "5.4. Amdahl’s Law:"
+        },
+        {
+          "line": 187,
+          "text": "- Deals with the potential speedup of a program using multiple processors compared to a single processor"
+        },
+        {
+          "line": 188,
+          "text": "(Xem xét khả năng tăng tốc của một chương trình khi dùng nhiều bộ xử lý so với một bộ xử lý duy nhất.)"
+        },
+        {
+          "line": 189,
+          "text": "- Illustrates the problems facing the industry in the development of multi-core machines"
+        },
+        {
+          "line": 190,
+          "text": "(Minh họa các vấn đề mà ngành công nghiệp gặp phải trong phát triển máy đa lõi.)"
+        },
+        {
+          "line": 191,
+          "text": "- Software must be adapted to a highly parallel execution environment to exploit the power of parallel processing"
+        },
+        {
+          "line": 192,
+          "text": "(Phần mềm phải được thích nghi với môi trường thực thi song song cao để khai thác sức mạnh xử lý song song.)"
+        },
+        {
+          "line": 193,
+          "text": "- Can be generalized to evaluate and design technical improvements in a computer system"
+        },
+        {
+          "line": 194,
+          "text": "(Có thể khái quát hóa để đánh giá và thiết kế các cải tiến kỹ thuật trong hệ thống máy tính.)"
+        },
+        {
+          "line": 195,
+          "text": "5.4. Little’s Law:"
+        },
+        {
+          "line": 196,
+          "text": "- The general setup is that we have a steady state system to which items arrive at an average rate of λ items per unit time. The items stay in the system an average of W units of time. Finally, there is an average of L units in the system at any one time."
+        },
+        {
+          "line": 197,
+          "text": "(Thiết lập tổng quát: hệ thống ổn định với các mục đến với tốc độ trung bình λ mục trên một đơn vị thời gian. Các mục ở lại trong hệ thống trung bình W đơn vị thời gian. Cuối cùng, có trung bình L mục trong hệ thống tại bất kỳ thời điểm nào.)"
+        },
+        {
+          "line": 198,
+          "text": "- Fundamental and simple relation with broad applications."
+        },
+        {
+          "line": 199,
+          "text": "(Quan hệ cơ bản, đơn giản và có nhiều ứng dụng rộng rãi.)"
+        },
+        {
+          "line": 200,
+          "text": "- Can be applied to almost any system that is statistically in a steady state, and in which there is no leakage"
+        },
+        {
+          "line": 201,
+          "text": "(Có thể áp dụng cho hầu hết mọi hệ thống thống kê ở trạng thái ổn định, và không có rò rỉ.)"
+        },
+        {
+          "line": 202,
+          "text": "A Top-Level View of Computer"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M3",
+      "title": "Chapter 3. A Top-Level View of Computer Function and Interconnection",
+      "start_line": 203,
+      "end_line": 364,
+      "items": [
+        {
+          "line": 203,
+          "text": "Chapter 3. A Top-Level View of Computer Function and Interconnection:"
+        },
+        {
+          "line": 204,
+          "text": "1. Computer Components:"
+        },
+        {
+          "line": 205,
+          "text": "1.1. Hardwired Program vs. Stored Program:"
+        },
+        {
+          "line": 206,
+          "text": "- Hardwired Program:"
+        },
+        {
+          "line": 207,
+          "text": "+ Early computers required rewiring or switches to perform new tasks."
+        },
+        {
+          "line": 208,
+          "text": "(Máy tính đời đầu cần phải đi dây lại hoặc dùng công tắc để thực hiện tác vụ mới.)"
+        },
+        {
+          "line": 209,
+          "text": "+ Programs fixed in hardware, very inflexible."
+        },
+        {
+          "line": 210,
+          "text": "(Chương trình cố định trong phần cứng, rất kém linh hoạt.)"
+        },
+        {
+          "line": 211,
+          "text": "- Stored Program (Software):"
+        },
+        {
+          "line": 212,
+          "text": "+ Proposed by John von Neumann."
+        },
+        {
+          "line": 213,
+          "text": "(Được đề xuất bởi John von Neumann.)"
+        },
+        {
+          "line": 214,
+          "text": "+ Program instructions stored in memory alongside data."
+        },
+        {
+          "line": 215,
+          "text": "(Chỉ thị chương trình được lưu trong bộ nhớ cùng với dữ liệu.)"
+        },
+        {
+          "line": 216,
+          "text": "+ New tasks can be done by simply loading a new program."
+        },
+        {
+          "line": 217,
+          "text": "(Các tác vụ mới có thể thực hiện chỉ bằng cách nạp một chương trình mới.)"
+        },
+        {
+          "line": 218,
+          "text": "+ Basis of modern computer architecture."
+        },
+        {
+          "line": 219,
+          "text": "(Nền tảng của kiến trúc máy tính hiện đại.)"
+        },
+        {
+          "line": 220,
+          "text": "1.2. von Neumann Architecture:"
+        },
+        {
+          "line": 221,
+          "text": "- Data and instructions stored in the same read–write memory."
+        },
+        {
+          "line": 222,
+          "text": "(Dữ liệu và chỉ thị được lưu trong cùng một bộ nhớ đọc–ghi.)"
+        },
+        {
+          "line": 223,
+          "text": "- Memory is addressable by location, regardless of data type."
+        },
+        {
+          "line": 224,
+          "text": "(Bộ nhớ được đánh địa chỉ theo vị trí, không phụ thuộc loại dữ liệu.)"
+        },
+        {
+          "line": 225,
+          "text": "- Execution proceeds sequentially unless modified by a control instruction."
+        },
+        {
+          "line": 226,
+          "text": "(Thực thi tiến hành tuần tự, trừ khi được thay đổi bởi chỉ thị điều khiển.)"
+        },
+        {
+          "line": 227,
+          "text": "- First implemented in the IAS computer (1952, Princeton, von Neumann)."
+        },
+        {
+          "line": 228,
+          "text": "(Lần đầu được triển khai trên máy tính IAS (1952, Princeton, von Neumann).)"
+        },
+        {
+          "line": 229,
+          "text": "1.3. Major Components:"
+        },
+        {
+          "line": 230,
+          "text": "- CPU (Processor): Controls operations and executes instructions."
+        },
+        {
+          "line": 231,
+          "text": "(CPU (Bộ xử lý): Kiểm soát hoạt động và thực thi chỉ thị.)"
+        },
+        {
+          "line": 232,
+          "text": "- Main Memory: Stores both data and programs."
+        },
+        {
+          "line": 233,
+          "text": "(Bộ nhớ chính: Lưu trữ cả dữ liệu và chương trình.)"
+        },
+        {
+          "line": 234,
+          "text": "- I/O Modules: Handle input and output with external devices."
+        },
+        {
+          "line": 235,
+          "text": "(Mô-đun I/O: Xử lý nhập và xuất với thiết bị bên ngoài.)"
+        },
+        {
+          "line": 236,
+          "text": "- System Interconnection: Pathways that link CPU, memory, and I/O."
+        },
+        {
+          "line": 237,
+          "text": "(Liên kết hệ thống: Các đường kết nối CPU, bộ nhớ và I/O.)"
+        },
+        {
+          "line": 238,
+          "text": "2. Computer Function:"
+        },
+        {
+          "line": 239,
+          "text": "2.1. Basic Instruction Cycle:"
+        },
+        {
+          "line": 240,
+          "text": "- At the start of each cycle, the processor fetches an instruction from memory."
+        },
+        {
+          "line": 241,
+          "text": "(Đầu mỗi chu kỳ, bộ xử lý lấy một chỉ thị từ bộ nhớ.)"
+        },
+        {
+          "line": 242,
+          "text": "- Program Counter (PC): Holds the address of the next instruction."
+        },
+        {
+          "line": 243,
+          "text": "(Bộ đếm chương trình (PC): Giữ địa chỉ của chỉ thị kế tiếp.)"
+        },
+        {
+          "line": 244,
+          "text": "- After fetching, the PC is incremented to point to the following instruction."
+        },
+        {
+          "line": 245,
+          "text": "(Sau khi lấy lệnh, PC được tăng để trỏ đến chỉ thị tiếp theo.)"
+        },
+        {
+          "line": 246,
+          "text": "- The fetched instruction is loaded into the Instruction Register (IR)."
+        },
+        {
+          "line": 247,
+          "text": "(Chỉ thị vừa lấy được nạp vào thanh ghi chỉ thị (IR).)"
+        },
+        {
+          "line": 248,
+          "text": "- The processor decodes the instruction and executes the required action."
+        },
+        {
+          "line": 249,
+          "text": "(Bộ xử lý giải mã chỉ thị và thực hiện hành động yêu cầu.)"
+        },
+        {
+          "line": 250,
+          "text": "2.2. Example of Program Execution:"
+        },
+        {
+          "line": 251,
+          "text": "- Instructions structured with Opcode (4 bits → 16 actions) and address field."
+        },
+        {
+          "line": 252,
+          "text": "(Chỉ thị được cấu trúc với Opcode (4 bit → 16 hành động) và trường địa chỉ.)"
+        },
+        {
+          "line": 253,
+          "text": "- Example:"
+        },
+        {
+          "line": 254,
+          "text": "+ 0001 940h: Load AC from memory address 940h."
+        },
+        {
+          "line": 255,
+          "text": "(0001 940h: Nạp AC từ địa chỉ bộ nhớ 940h.)"
+        },
+        {
+          "line": 256,
+          "text": "+ 0101 941h: Add AC with contents of memory address 941h."
+        },
+        {
+          "line": 257,
+          "text": "(0101 941h: Cộng AC với nội dung tại địa chỉ bộ nhớ 941h.)"
+        },
+        {
+          "line": 258,
+          "text": "+ 0010 941h: Store AC back to memory address 941h."
+        },
+        {
+          "line": 259,
+          "text": "(0010 941h: Lưu AC trở lại địa chỉ bộ nhớ 941h.)"
+        },
+        {
+          "line": 260,
+          "text": "- Result: Adds two memory cells (940h + 941h), stores result at 941h."
+        },
+        {
+          "line": 261,
+          "text": "(Kết quả: Cộng hai ô nhớ (940h + 941h), lưu kết quả tại 941h.)"
+        },
+        {
+          "line": 262,
+          "text": "2.3. Instruction Cycle State Diagram:"
+        },
+        {
+          "line": 263,
+          "text": "- States: Fetch → Indirect → Execute → Interrupt."
+        },
+        {
+          "line": 264,
+          "text": "(Các trạng thái: Lấy lệnh → Gián tiếp → Thực thi → Ngắt.)"
+        },
+        {
+          "line": 265,
+          "text": "- The processor may go through these states depending on the instruction."
+        },
+        {
+          "line": 266,
+          "text": "(Bộ xử lý có thể đi qua các trạng thái này tùy theo chỉ thị.)"
+        },
+        {
+          "line": 267,
+          "text": "2.4. Classes of Interrupts:"
+        },
+        {
+          "line": 268,
+          "text": "- Mechanism allowing I/O or memory modules to interrupt CPU processing."
+        },
+        {
+          "line": 269,
+          "text": "(Cơ chế cho phép mô-đun I/O hoặc bộ nhớ ngắt quá trình xử lý của CPU.)"
+        },
+        {
+          "line": 270,
+          "text": "- Types:"
+        },
+        {
+          "line": 271,
+          "text": "+ Program: Errors like arithmetic overflow, invalid instruction, divide by zero."
+        },
+        {
+          "line": 272,
+          "text": "(Chương trình: Lỗi như tràn số học, lệnh không hợp lệ, chia cho 0.)"
+        },
+        {
+          "line": 273,
+          "text": "+ Timer: Generated by internal clock to control execution."
+        },
+        {
+          "line": 274,
+          "text": "(Bộ đếm thời gian: Sinh ra bởi đồng hồ nội để điều khiển thực thi.)"
+        },
+        {
+          "line": 275,
+          "text": "+ I/O: Signals from I/O controllers (e.g., device finished transfer)."
+        },
+        {
+          "line": 276,
+          "text": "(I/O: Tín hiệu từ bộ điều khiển I/O (ví dụ: thiết bị hoàn thành truyền dữ liệu).)"
+        },
+        {
+          "line": 277,
+          "text": "+ Hardware failure: Power failure, memory error, etc."
+        },
+        {
+          "line": 278,
+          "text": "(Hỏng hóc phần cứng: Mất điện, lỗi bộ nhớ, v.v.)"
+        },
+        {
+          "line": 279,
+          "text": "2.5. Transfer of Control via Interrupts:"
+        },
+        {
+          "line": 280,
+          "text": "- When interrupt occurs:"
+        },
+        {
+          "line": 281,
+          "text": "+ CPU suspends current execution, saves context (PC, registers)."
+        },
+        {
+          "line": 282,
+          "text": "(CPU tạm dừng thực thi hiện tại, lưu ngữ cảnh (PC, thanh ghi).)"
+        },
+        {
+          "line": 283,
+          "text": "+ Control transfers to an interrupt handler routine."
+        },
+        {
+          "line": 284,
+          "text": "(Điều khiển được chuyển đến trình xử lý ngắt.)"
+        },
+        {
+          "line": 285,
+          "text": "+ After servicing, CPU restores context and resumes program."
+        },
+        {
+          "line": 286,
+          "text": "(Sau khi xử lý xong, CPU khôi phục ngữ cảnh và tiếp tục chương trình.)"
+        },
+        {
+          "line": 287,
+          "text": "2.6. Instruction Cycle with Interrupts:"
+        },
+        {
+          "line": 288,
+          "text": "- Normal cycle is Fetch–Execute, but can be interrupted."
+        },
+        {
+          "line": 289,
+          "text": "(Chu kỳ bình thường là Lấy lệnh–Thực thi, nhưng có thể bị ngắt.)"
+        },
+        {
+          "line": 290,
+          "text": "- Short I/O wait: Interrupt service quickly, then return to program."
+        },
+        {
+          "line": 291,
+          "text": "(Chờ I/O ngắn: Xử lý ngắt nhanh rồi quay lại chương trình.)"
+        },
+        {
+          "line": 292,
+          "text": "- Long I/O wait: Without interrupts, CPU would remain idle → interrupts improve efficiency."
+        },
+        {
+          "line": 293,
+          "text": "(Chờ I/O dài: Nếu không có ngắt, CPU sẽ rảnh → ngắt giúp cải thiện hiệu suất.)"
+        },
+        {
+          "line": 294,
+          "text": "2.7. Multiple Interrupts:"
+        },
+        {
+          "line": 295,
+          "text": "- Approaches:"
+        },
+        {
+          "line": 296,
+          "text": "+ Disable interrupts: While handling one, ignore others."
+        },
+        {
+          "line": 297,
+          "text": "(Vô hiệu hóa ngắt: Khi xử lý một ngắt, bỏ qua các ngắt khác.)"
+        },
+        {
+          "line": 298,
+          "text": "+ Priority system: Higher-priority interrupts can be serviced immediately."
+        },
+        {
+          "line": 299,
+          "text": "(Hệ thống ưu tiên: Ngắt có độ ưu tiên cao hơn được xử lý ngay lập tức.)"
+        },
+        {
+          "line": 300,
+          "text": "2.8. I/O Function:"
+        },
+        {
+          "line": 301,
+          "text": "- CPU communicates with I/O modules using read/write commands."
+        },
+        {
+          "line": 302,
+          "text": "(CPU giao tiếp với mô-đun I/O bằng các lệnh đọc/ghi.)"
+        },
+        {
+          "line": 303,
+          "text": "- I/O module may manage multiple devices."
+        },
+        {
+          "line": 304,
+          "text": "(Mô-đun I/O có thể quản lý nhiều thiết bị.)"
+        },
+        {
+          "line": 305,
+          "text": "3. Interconnection Structures:"
+        },
+        {
+          "line": 306,
+          "text": "- Provide communication paths among major components of the computer system."
+        },
+        {
+          "line": 307,
+          "text": "(Cung cấp các đường truyền thông tin giữa các thành phần chính của hệ thống máy tính.)"
+        },
+        {
+          "line": 308,
+          "text": "- Must support three types of data transfer:"
+        },
+        {
+          "line": 309,
+          "text": "(Phải hỗ trợ ba loại truyền dữ liệu)"
+        },
+        {
+          "line": 310,
+          "text": "+ Processor ↔ Memory: Instruction fetch, data read/write."
+        },
+        {
+          "line": 311,
+          "text": "(Bộ xử lý ↔ Bộ nhớ: Lấy chỉ thị, đọc/ghi dữ liệu.)"
+        },
+        {
+          "line": 312,
+          "text": "+ Processor ↔ I/O: Input/output operations."
+        },
+        {
+          "line": 313,
+          "text": "(Bộ xử lý ↔ I/O: Các thao tác nhập/xuất.)"
+        },
+        {
+          "line": 314,
+          "text": "+ I/O ↔ Memory: Direct Memory Access (DMA) without processor involvement."
+        },
+        {
+          "line": 315,
+          "text": "(I/O ↔ Bộ nhớ: Truy cập bộ nhớ trực tiếp (DMA) không cần sự tham gia của bộ xử lý.)"
+        },
+        {
+          "line": 316,
+          "text": "4. Bus Interconnection:"
+        },
+        {
+          "line": 317,
+          "text": "4.1. Data Bus:"
+        },
+        {
+          "line": 318,
+          "text": "- Lines used to transfer data among system modules."
+        },
+        {
+          "line": 319,
+          "text": "(Các đường truyền dùng để chuyển dữ liệu giữa các mô-đun hệ thống.)"
+        },
+        {
+          "line": 320,
+          "text": "- Width (32, 64, 128+ bits) determines how many bits are moved at once."
+        },
+        {
+          "line": 321,
+          "text": "(Độ rộng (32, 64, 128+ bit) quyết định số bit được truyền cùng lúc.)"
+        },
+        {
+          "line": 322,
+          "text": "- Wider bus = higher overall system performance."
+        },
+        {
+          "line": 323,
+          "text": "(Bus rộng hơn = hiệu năng tổng thể cao hơn.)"
+        },
+        {
+          "line": 324,
+          "text": "4.2. Address Bus:"
+        },
+        {
+          "line": 325,
+          "text": "- Specifies the source or destination of data on the data bus."
+        },
+        {
+          "line": 326,
+          "text": "(Xác định nguồn hoặc đích của dữ liệu trên bus dữ liệu.)"
+        },
+        {
+          "line": 327,
+          "text": "- Determines maximum addressable memory capacity."
+        },
+        {
+          "line": 328,
+          "text": "(Quyết định dung lượng bộ nhớ có thể đánh địa chỉ tối đa.)"
+        },
+        {
+          "line": 329,
+          "text": "- Also used for I/O addressing: high-order bits select module, low-order bits select location/port."
+        },
+        {
+          "line": 330,
+          "text": "(Cũng được dùng để định địa chỉ I/O: bit cao chọn mô-đun, bit thấp chọn vị trí/cổng.)"
+        },
+        {
+          "line": 331,
+          "text": "4.3. Control Bus:"
+        },
+        {
+          "line": 332,
+          "text": "- Coordinates access and use of shared data/address lines."
+        },
+        {
+          "line": 333,
+          "text": "(Phối hợp việc truy cập và sử dụng các đường dữ liệu/địa chỉ dùng chung.)"
+        },
+        {
+          "line": 334,
+          "text": "- Carries command signals (read/write, I/O vs. memory) and timing signals (data validity, synchronization)."
+        },
+        {
+          "line": 335,
+          "text": "(Truyền tín hiệu lệnh (đọc/ghi, I/O hay bộ nhớ) và tín hiệu thời gian (tính hợp lệ dữ liệu, đồng bộ hóa).)"
+        },
+        {
+          "line": 336,
+          "text": "4.4. Bus Design Elements:"
+        },
+        {
+          "line": 337,
+          "text": "- Dedicated vs. Multiplexed Lines: Separate lines vs. shared lines for multiple functions."
+        },
+        {
+          "line": 338,
+          "text": "(Đường riêng biệt so với đường ghép kênh: Đường riêng cho từng chức năng hoặc chia sẻ cho nhiều chức năng.)"
+        },
+        {
+          "line": 339,
+          "text": "- Synchronous Bus: Single clock, only one device transmits at a time."
+        },
+        {
+          "line": 340,
+          "text": "(Bus đồng bộ: Một xung nhịp chung, chỉ một thiết bị truyền tại một thời điểm.)"
+        },
+        {
+          "line": 341,
+          "text": "- Asynchronous Bus: Devices coordinate via handshaking, multiple transfers can overlap."
+        },
+        {
+          "line": 342,
+          "text": "(Bus bất đồng bộ: Các thiết bị phối hợp qua tín hiệu bắt tay, nhiều truyền dữ liệu có thể chồng lấn.)"
+        },
+        {
+          "line": 343,
+          "text": "5. Point-to-Point Interconnect:"
+        },
+        {
+          "line": 344,
+          "text": "- Alternative to shared bus: direct links between components."
+        },
+        {
+          "line": 345,
+          "text": "(Thay thế cho bus chia sẻ: liên kết trực tiếp giữa các thành phần.)"
+        },
+        {
+          "line": 346,
+          "text": "- Advantages: Higher bandwidth, lower latency, no contention for a single bus."
+        },
+        {
+          "line": 347,
+          "text": "(Ưu điểm: Băng thông cao hơn, độ trễ thấp hơn, không tranh chấp trên một bus duy nhất.)"
+        },
+        {
+          "line": 348,
+          "text": "- Used in high-performance systems (e.g., processor-to-processor, processor-to-memory)."
+        },
+        {
+          "line": 349,
+          "text": "(Được dùng trong hệ thống hiệu năng cao (ví dụ: bộ xử lý ↔ bộ xử lý, bộ xử lý ↔ bộ nhớ).)"
+        },
+        {
+          "line": 350,
+          "text": "6. PCI Express (PCIe):"
+        },
+        {
+          "line": 351,
+          "text": "- High-speed serial point-to-point interconnect standard."
+        },
+        {
+          "line": 352,
+          "text": "(Chuẩn kết nối điểm-điểm nối tiếp tốc độ cao.)"
+        },
+        {
+          "line": 353,
+          "text": "- Replaces older parallel PCI bus."
+        },
+        {
+          "line": 354,
+          "text": "(Thay thế bus PCI song song cũ.)"
+        },
+        {
+          "line": 355,
+          "text": "- Features:"
+        },
+        {
+          "line": 356,
+          "text": "+ Lanes: Each lane = two pairs of wires (send/receive). Multiple lanes can be combined (x1, x4, x8, x16)."
+        },
+        {
+          "line": 357,
+          "text": "(Lanes: Mỗi lane = hai cặp dây (gửi/nhận). Nhiều lane có thể kết hợp (x1, x4, x8, x16).)"
+        },
+        {
+          "line": 358,
+          "text": "+ Scalable bandwidth: Add more lanes for higher throughput."
+        },
+        {
+          "line": 359,
+          "text": "(Băng thông mở rộng: Thêm nhiều lane để tăng tốc độ truyền.)"
+        },
+        {
+          "line": 360,
+          "text": "+ Switch-based architecture: Devices connect via a hierarchy of switches, not a single bus."
+        },
+        {
+          "line": 361,
+          "text": "(Kiến trúc dựa trên switch: Các thiết bị kết nối qua hệ thống phân cấp switch, không phải một bus duy nhất.)"
+        },
+        {
+          "line": 362,
+          "text": "- Widely used for graphics cards, SSDs, network adapters, and general expansion cards."
+        },
+        {
+          "line": 363,
+          "text": "(Được sử dụng rộng rãi cho card đồ họa, SSD, card mạng và các card mở rộng khác.)"
+        },
+        {
+          "line": 364,
+          "text": "Cache Memory"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M4",
+      "title": "Chapter 4. Cache Memory",
+      "start_line": 365,
+      "end_line": 502,
+      "items": [
+        {
+          "line": 365,
+          "text": "Chapter 4. Cache Memory:"
+        },
+        {
+          "line": 366,
+          "text": "1. Computer Memory System Overview:"
+        },
+        {
+          "line": 367,
+          "text": "1.1. Characteristics of Memory Systems:"
+        },
+        {
+          "line": 368,
+          "text": "- Location (Vị trí):"
+        },
+        {
+          "line": 369,
+          "text": "+ Internal (registers, cache, main memory)."
+        },
+        {
+          "line": 370,
+          "text": "(Nội bộ: thanh ghi, bộ nhớ đệm, bộ nhớ chính)."
+        },
+        {
+          "line": 371,
+          "text": "+ External (peripheral storage via I/O)."
+        },
+        {
+          "line": 372,
+          "text": "(Bên ngoài: lưu trữ ngoại vi thông qua I/O)."
+        },
+        {
+          "line": 373,
+          "text": "- Capacity: Measured in bytes."
+        },
+        {
+          "line": 374,
+          "text": "(Dung lượng: Được đo bằng byte)."
+        },
+        {
+          "line": 375,
+          "text": "- Unit of Transfer (Đơn vị truyền dữ liệu):"
+        },
+        {
+          "line": 376,
+          "text": "+ Internal: Word = width of data path."
+        },
+        {
+          "line": 377,
+          "text": "(Nội bộ: Từ = độ rộng của đường dữ liệu)."
+        },
+        {
+          "line": 378,
+          "text": "+ External: Larger blocks (e.g., sectors)."
+        },
+        {
+          "line": 379,
+          "text": "(Bên ngoài: khối lớn hơn, ví dụ: sector)."
+        },
+        {
+          "line": 380,
+          "text": "- Method of Access (Phương thức truy cập):"
+        },
+        {
+          "line": 381,
+          "text": "+ Sequential access (tapes)."
+        },
+        {
+          "line": 382,
+          "text": "(Truy cập tuần tự: băng từ)."
+        },
+        {
+          "line": 383,
+          "text": "+ Direct access (disks)."
+        },
+        {
+          "line": 384,
+          "text": "(Truy cập trực tiếp: đĩa)."
+        },
+        {
+          "line": 385,
+          "text": "+ Random access (RAM)."
+        },
+        {
+          "line": 386,
+          "text": "(Truy cập ngẫu nhiên: RAM)."
+        },
+        {
+          "line": 387,
+          "text": "+ Associative access (by content)."
+        },
+        {
+          "line": 388,
+          "text": "(Truy cập kết hợp: theo nội dung)."
+        },
+        {
+          "line": 389,
+          "text": "1.2. Physical Characteristics:"
+        },
+        {
+          "line": 390,
+          "text": "- Volatile: Loses data when power off (RAM)."
+        },
+        {
+          "line": 391,
+          "text": "(Bộ nhớ khả biến: mất dữ liệu khi tắt nguồn, ví dụ RAM)."
+        },
+        {
+          "line": 392,
+          "text": "- Nonvolatile: Retains data (magnetic, optical, flash)."
+        },
+        {
+          "line": 393,
+          "text": "(Bộ nhớ bất biến: giữ dữ liệu, ví dụ từ tính, quang học, flash)."
+        },
+        {
+          "line": 394,
+          "text": "- Nonerasable: Cannot be altered once written (ROM)."
+        },
+        {
+          "line": 395,
+          "text": "(Bộ nhớ không xóa được: không thể thay đổi sau khi ghi, ví dụ ROM)."
+        },
+        {
+          "line": 396,
+          "text": "1.3. Memory Hierarchy:"
+        },
+        {
+          "line": 397,
+          "text": "- Trade-offs (Sự đánh đổi):"
+        },
+        {
+          "line": 398,
+          "text": "+ Larger capacity → Slower, cheaper per bit."
+        },
+        {
+          "line": 399,
+          "text": "(Dung lượng lớn hơn → chậm hơn, rẻ hơn trên mỗi bit)."
+        },
+        {
+          "line": 400,
+          "text": "+ Faster access → Smaller, more expensive."
+        },
+        {
+          "line": 401,
+          "text": "(Truy cập nhanh hơn → dung lượng nhỏ hơn, đắt hơn)."
+        },
+        {
+          "line": 402,
+          "text": "- Solution: Hierarchy of memory"
+        },
+        {
+          "line": 403,
+          "text": "(Giải pháp: Hệ thống phân cấp bộ nhớ)"
+        },
+        {
+          "line": 404,
+          "text": "+ Small, fast, expensive memory close to CPU (registers, cache)."
+        },
+        {
+          "line": 405,
+          "text": "(Bộ nhớ nhỏ, nhanh, đắt, gần CPU: thanh ghi, cache)."
+        },
+        {
+          "line": 406,
+          "text": "+ Large, slow, cheap memory farther away (main memory, disk)."
+        },
+        {
+          "line": 407,
+          "text": "(Bộ nhớ lớn, chậm, rẻ, xa CPU hơn: bộ nhớ chính, ổ đĩa)."
+        },
+        {
+          "line": 408,
+          "text": "- Principle: Combine multiple technologies for balance of capacity, speed, cost."
+        },
+        {
+          "line": 409,
+          "text": "(Nguyên tắc: Kết hợp nhiều công nghệ để cân bằng giữa dung lượng, tốc độ và chi phí)."
+        },
+        {
+          "line": 410,
+          "text": "2. Cache Memory Principles:"
+        },
+        {
+          "line": 411,
+          "text": "2.1. What is Cache?"
+        },
+        {
+          "line": 412,
+          "text": "- Small, high-speed, expensive memory."
+        },
+        {
+          "line": 413,
+          "text": "(Bộ nhớ nhỏ, tốc độ cao, chi phí đắt)."
+        },
+        {
+          "line": 414,
+          "text": "- Located between CPU and main memory (RAM)."
+        },
+        {
+          "line": 415,
+          "text": "(Nằm giữa CPU và bộ nhớ chính (RAM))."
+        },
+        {
+          "line": 416,
+          "text": "- Improves access time by storing frequently used instructions/data."
+        },
+        {
+          "line": 417,
+          "text": "(Cải thiện thời gian truy cập bằng cách lưu trữ dữ liệu/lệnh được dùng thường xuyên)."
+        },
+        {
+          "line": 418,
+          "text": "- Levels: L0 (inside CPU), L1, L2, L3."
+        },
+        {
+          "line": 419,
+          "text": "(Các cấp độ: L0 (bên trong CPU), L1, L2, L3)."
+        },
+        {
+          "line": 420,
+          "text": "2.2. Cache and Main Memory Structure:"
+        },
+        {
+          "line": 421,
+          "text": "- Memory divided into fixed-size blocks (pages)."
+        },
+        {
+          "line": 422,
+          "text": "(Bộ nhớ được chia thành các khối có kích thước cố định (trang))."
+        },
+        {
+          "line": 423,
+          "text": "- Cache stores a subset of blocks."
+        },
+        {
+          "line": 424,
+          "text": "(Cache lưu trữ một tập con các khối)."
+        },
+        {
+          "line": 425,
+          "text": "- Each cache line includes a tag (identifies which memory block is stored)."
+        },
+        {
+          "line": 426,
+          "text": "(Mỗi dòng cache bao gồm một nhãn (xác định khối bộ nhớ nào đang được lưu))."
+        },
+        {
+          "line": 427,
+          "text": "- Requires mapping between main memory address and cache line."
+        },
+        {
+          "line": 428,
+          "text": "(Cần ánh xạ giữa địa chỉ bộ nhớ chính và dòng cache)."
+        },
+        {
+          "line": 429,
+          "text": "2.3. Addressing Concepts:"
+        },
+        {
+          "line": 430,
+          "text": "- Instruction length depends on CPU (e.g., 32-bit, 64-bit)."
+        },
+        {
+          "line": 431,
+          "text": "(Độ dài lệnh phụ thuộc vào CPU (ví dụ: 32-bit, 64-bit))."
+        },
+        {
+          "line": 432,
+          "text": "- Program Counter (PC) + base address → locate instruction."
+        },
+        {
+          "line": 433,
+          "text": "(Thanh ghi đếm chương trình (PC) + địa chỉ cơ sở → xác định lệnh)."
+        },
+        {
+          "line": 434,
+          "text": "- Instructions often include data addresses → memory access is frequent."
+        },
+        {
+          "line": 435,
+          "text": "(Các lệnh thường chứa địa chỉ dữ liệu → truy cập bộ nhớ diễn ra thường xuyên)."
+        },
+        {
+          "line": 436,
+          "text": "2.4. Virtual vs. Physical Addressing:"
+        },
+        {
+          "line": 437,
+          "text": "- Programs use virtual addresses: <page, offset>."
+        },
+        {
+          "line": 438,
+          "text": "(Chương trình sử dụng địa chỉ ảo: <trang, độ lệch>)."
+        },
+        {
+          "line": 439,
+          "text": "- OS + MMU (Memory Management Unit) translate to physical addresses."
+        },
+        {
+          "line": 440,
+          "text": "(Hệ điều hành + đơn vị quản lý bộ nhớ (MMU) dịch sang địa chỉ vật lý)."
+        },
+        {
+          "line": 441,
+          "text": "- Page tables manage mapping virtual → physical."
+        },
+        {
+          "line": 442,
+          "text": "(Bảng trang quản lý ánh xạ ảo → vật lý)."
+        },
+        {
+          "line": 443,
+          "text": "- Allows:"
+        },
+        {
+          "line": 444,
+          "text": "+ Multiple programs to run concurrently."
+        },
+        {
+          "line": 445,
+          "text": "(Nhiều chương trình chạy đồng thời)."
+        },
+        {
+          "line": 446,
+          "text": "+ Paging/segmentation: only needed pages loaded into memory."
+        },
+        {
+          "line": 447,
+          "text": "(Phân trang/phân đoạn: chỉ nạp vào bộ nhớ các trang cần thiết)."
+        },
+        {
+          "line": 448,
+          "text": "- Trade-off: paging improves concurrency but causes overhead (swap in/out)."
+        },
+        {
+          "line": 449,
+          "text": "(Đánh đổi: phân trang cải thiện tính đồng thời nhưng gây thêm chi phí (hoán đổi vào/ra))."
+        },
+        {
+          "line": 450,
+          "text": "2.5. Time-Sharing:"
+        },
+        {
+          "line": 451,
+          "text": "- OS enables concurrent execution of multiple programs."
+        },
+        {
+          "line": 452,
+          "text": "(Hệ điều hành cho phép nhiều chương trình chạy đồng thời)."
+        },
+        {
+          "line": 453,
+          "text": "- Uses paging + scheduling to maximize CPU utilization."
+        },
+        {
+          "line": 454,
+          "text": "(Sử dụng phân trang + lập lịch để tối ưu hóa mức sử dụng CPU)."
+        },
+        {
+          "line": 455,
+          "text": "3. Elements of Cache Design:"
+        },
+        {
+          "line": 456,
+          "text": "3.1. Cache Addressing:"
+        },
+        {
+          "line": 457,
+          "text": "- Virtual Addressing: Programs use logical addresses; MMU translates to physical addresses."
+        },
+        {
+          "line": 458,
+          "text": "(Địa chỉ ảo: Chương trình sử dụng các địa chỉ logic; Bộ quản lý bộ nhớ sẽ dịch chúng sang địa chỉ vật lý.)"
+        },
+        {
+          "line": 459,
+          "text": "- Cache Types:"
+        },
+        {
+          "line": 460,
+          "text": "+ Virtual Cache: Indexed by virtual addresses."
+        },
+        {
+          "line": 461,
+          "text": "(Cache ảo: được đánh chỉ số bằng địa chỉ ảo)."
+        },
+        {
+          "line": 462,
+          "text": "+ Physical Cache: Indexed by physical addresses."
+        },
+        {
+          "line": 463,
+          "text": "(Cache vật lý: được đánh chỉ số bằng địa chỉ vật lý)."
+        },
+        {
+          "line": 464,
+          "text": "3.2. Mapping Functions:"
+        },
+        {
+          "line": 465,
+          "text": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts)."
+        },
+        {
+          "line": 466,
+          "text": "(Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột))."
+        },
+        {
+          "line": 467,
+          "text": "- Associative Mapping: A block can go into any cache line (flexible, but costly)."
+        },
+        {
+          "line": 468,
+          "text": "(Ánh xạ kết hợp: một khối có thể đặt vào bất kỳ dòng cache nào (linh hoạt, nhưng tốn kém))."
+        },
+        {
+          "line": 469,
+          "text": "- Set-Associative Mapping: Compromise; cache is divided into sets, block maps to any line in a set."
+        },
+        {
+          "line": 470,
+          "text": "(Ánh xạ tập hợp kết hợp: giải pháp thỏa hiệp; cache được chia thành các tập hợp, khối có thể ánh xạ vào bất kỳ dòng nào trong một tập)."
+        },
+        {
+          "line": 471,
+          "text": "3.3. Replacement Algorithms:"
+        },
+        {
+          "line": 472,
+          "text": "- When cache is full, a block must be replaced:"
+        },
+        {
+          "line": 473,
+          "text": "(Khi cache đầy, một khối phải được thay thế)"
+        },
+        {
+          "line": 474,
+          "text": "+ LRU (Least Recently Used) – Most effective, common."
+        },
+        {
+          "line": 475,
+          "text": "(Ít được sử dụng gần đây nhất – hiệu quả nhất, thường dùng nhất)."
+        },
+        {
+          "line": 476,
+          "text": "+ FIFO (First-In First-Out) – Oldest block removed."
+        },
+        {
+          "line": 477,
+          "text": "(Vào trước ra trước – khối cũ nhất sẽ bị loại bỏ)."
+        },
+        {
+          "line": 478,
+          "text": "+ LFU (Least Frequently Used) – Removes least-used block."
+        },
+        {
+          "line": 479,
+          "text": "(Ít được sử dụng thường xuyên nhất – loại bỏ khối ít dùng nhất)."
+        },
+        {
+          "line": 480,
+          "text": "3.4. Write Policies:"
+        },
+        {
+          "line": 481,
+          "text": "- Write-Through: Update both cache and main memory (simple, more traffic)."
+        },
+        {
+          "line": 482,
+          "text": "(Ghi xuyên: Cập nhật đồng thời cache và bộ nhớ chính (đơn giản, nhưng gây nhiều lưu lượng))."
+        },
+        {
+          "line": 483,
+          "text": "- Write-Back: Update only cache; memory updated later (efficient, but complex)."
+        },
+        {
+          "line": 484,
+          "text": "(Ghi lùi: Chỉ cập nhật cache; bộ nhớ chính được cập nhật sau (hiệu quả, nhưng phức tạp))."
+        },
+        {
+          "line": 485,
+          "text": "3.5. Line Size:"
+        },
+        {
+          "line": 486,
+          "text": "- Larger line → higher hit rate, but may waste space and bandwidth."
+        },
+        {
+          "line": 487,
+          "text": "(Dòng lớn hơn → tỷ lệ trúng cao hơn, nhưng có thể lãng phí không gian và băng thông)."
+        },
+        {
+          "line": 488,
+          "text": "- Typical size: 64–128 bytes."
+        },
+        {
+          "line": 489,
+          "text": "(Kích thước điển hình: 64–128 byte)."
+        },
+        {
+          "line": 490,
+          "text": "3.6. Multilevel Caches:"
+        },
+        {
+          "line": 491,
+          "text": "- L1: Small, fast, inside CPU."
+        },
+        {
+          "line": 492,
+          "text": "(L1: nhỏ, nhanh, nằm trong CPU)."
+        },
+        {
+          "line": 493,
+          "text": "- L2/L3: Larger, slower, external."
+        },
+        {
+          "line": 494,
+          "text": "(L2/L3: lớn hơn, chậm hơn, nằm ngoài CPU)."
+        },
+        {
+          "line": 495,
+          "text": "- Improves performance, but complicates design (replacement, write policy, etc.)."
+        },
+        {
+          "line": 496,
+          "text": "Cải thiện hiệu năng, nhưng làm phức tạp thiết kế (thay thế, chính sách ghi, v.v.)."
+        },
+        {
+          "line": 497,
+          "text": "3.7. Unified vs Split Cache:"
+        },
+        {
+          "line": 498,
+          "text": "- Unified: Single cache for instructions + data (simpler, higher hit rate)."
+        },
+        {
+          "line": 499,
+          "text": "(Hợp nhất: Một cache duy nhất cho cả lệnh và dữ liệu (đơn giản hơn, tỷ lệ trúng cao hơn))."
+        },
+        {
+          "line": 500,
+          "text": "- Split: Separate caches (L1I, L1D) to avoid contention, important for pipelining."
+        },
+        {
+          "line": 501,
+          "text": "(Tách biệt: Cache riêng cho lệnh (L1I) và dữ liệu (L1D) để tránh xung đột, quan trọng đối với xử lý pipeline)."
+        },
+        {
+          "line": 502,
+          "text": "Internal Memory"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M5",
+      "title": "Chapter 5. Internal Memory",
+      "start_line": 503,
+      "end_line": 644,
+      "items": [
+        {
+          "line": 503,
+          "text": "Chapter 5. Internal Memory:"
+        },
+        {
+          "line": 504,
+          "text": "1. Semiconductor Main Memory:"
+        },
+        {
+          "line": 505,
+          "text": "1.1. Memory Cell Organization:"
+        },
+        {
+          "line": 506,
+          "text": "- Basic element: Memory cell with three properties:"
+        },
+        {
+          "line": 507,
+          "text": "(Phần tử cơ bản: Ô nhớ với ba đặc tính)"
+        },
+        {
+          "line": 508,
+          "text": "+ Two stable states → represent 0 and 1."
+        },
+        {
+          "line": 509,
+          "text": "(Hai trạng thái ổn định → biểu diễn 0 và 1)."
+        },
+        {
+          "line": 510,
+          "text": "+ Can be written (set state)."
+        },
+        {
+          "line": 511,
+          "text": "(Có thể ghi (thiết lập trạng thái))."
+        },
+        {
+          "line": 512,
+          "text": "+ Can be read (sense state)."
+        },
+        {
+          "line": 513,
+          "text": "(Có thể đọc (xác định trạng thái))."
+        },
+        {
+          "line": 514,
+          "text": "1.2. Semiconductor Memory Types:"
+        },
+        {
+          "line": 515,
+          "text": "- All are random-access (direct addressing by wiring)."
+        },
+        {
+          "line": 516,
+          "text": "(Tất cả đều là truy cập ngẫu nhiên (địa chỉ trực tiếp qua mạch dây))."
+        },
+        {
+          "line": 517,
+          "text": "- DRAM (Dynamic RAM):"
+        },
+        {
+          "line": 518,
+          "text": "+ Stores data as charge in capacitors."
+        },
+        {
+          "line": 519,
+          "text": "(Lưu dữ liệu dưới dạng điện tích trong tụ điện)."
+        },
+        {
+          "line": 520,
+          "text": "+ Charge leaks → requires refresh."
+        },
+        {
+          "line": 521,
+          "text": "(Điện tích bị rò rỉ → cần làm tươi)."
+        },
+        {
+          "line": 522,
+          "text": "+ Simple, small, dense, cheap → used for main memory."
+        },
+        {
+          "line": 523,
+          "text": "(Đơn giản, nhỏ gọn, mật độ cao, rẻ → dùng cho bộ nhớ chính)."
+        },
+        {
+          "line": 524,
+          "text": "- SRAM (Static RAM):"
+        },
+        {
+          "line": 525,
+          "text": "+ Uses flip-flops to store bits."
+        },
+        {
+          "line": 526,
+          "text": "(Dùng mạch chốt để lưu bit)."
+        },
+        {
+          "line": 527,
+          "text": "+ Holds data as long as power supplied."
+        },
+        {
+          "line": 528,
+          "text": "(Giữ dữ liệu miễn là còn nguồn điện)."
+        },
+        {
+          "line": 529,
+          "text": "+ Faster, no refresh needed, but larger and more expensive → used for cache."
+        },
+        {
+          "line": 530,
+          "text": "(Nhanh hơn, không cần refresh, nhưng lớn hơn và đắt → dùng cho cache)."
+        },
+        {
+          "line": 531,
+          "text": "- Both DRAM and SRAM are volatile (lose data without power)."
+        },
+        {
+          "line": 532,
+          "text": "(Cả DRAM và SRAM đều là bộ nhớ khả biến: mất dữ liệu khi mất điện)."
+        },
+        {
+          "line": 533,
+          "text": "1.3. ROM (Read-Only Memory) Types:"
+        },
+        {
+          "line": 534,
+          "text": "- ROM: Permanent data pattern, written during fabrication."
+        },
+        {
+          "line": 535,
+          "text": "(ROM: Dữ liệu cố định, được ghi trong quá trình sản xuất)."
+        },
+        {
+          "line": 536,
+          "text": "- PROM (Programmable ROM): One-time programmable electrically."
+        },
+        {
+          "line": 537,
+          "text": "(PROM: Có thể lập trình điện tử một lần duy nhất)."
+        },
+        {
+          "line": 538,
+          "text": "- EPROM/EEPROM/Flash (Read-Mostly Memory):"
+        },
+        {
+          "line": 539,
+          "text": "+ EPROM: Erasable by UV light, rewritable."
+        },
+        {
+          "line": 540,
+          "text": "(EPROM: Xóa bằng tia cực tím, ghi lại được)."
+        },
+        {
+          "line": 541,
+          "text": "+ EEPROM: Electrically erasable, rewritable."
+        },
+        {
+          "line": 542,
+          "text": "(EEPROM: Xóa bằng điện, ghi lại được)."
+        },
+        {
+          "line": 543,
+          "text": "+ Flash: More practical, widely used (e.g., USB, SSD)."
+        },
+        {
+          "line": 544,
+          "text": "(Flash: Thực tiễn hơn, được dùng rộng rãi, ví dụ USB, SSD)."
+        },
+        {
+          "line": 545,
+          "text": "- All are nonvolatile."
+        },
+        {
+          "line": 546,
+          "text": "(Tất cả đều là bộ nhớ bất biến – không mất dữ liệu khi tắt nguồn)."
+        },
+        {
+          "line": 547,
+          "text": "1.4. Chip Logic & Packaging:"
+        },
+        {
+          "line": 548,
+          "text": "- Address lines select row & column."
+        },
+        {
+          "line": 549,
+          "text": "(Các đường địa chỉ chọn hàng và cột)."
+        },
+        {
+          "line": 550,
+          "text": "- Data buffer handles input/output."
+        },
+        {
+          "line": 551,
+          "text": "(Bộ đệm dữ liệu xử lý vào/ra)."
+        },
+        {
+          "line": 552,
+          "text": "- Chip packaging groups memory cells into chips (e.g., 256KB chip)."
+        },
+        {
+          "line": 553,
+          "text": "(Đóng gói chip gom các ô nhớ thành chip (ví dụ chip 256KB))."
+        },
+        {
+          "line": 554,
+          "text": "1.5. Module Organization:"
+        },
+        {
+          "line": 555,
+          "text": "- Multiple chips combined into modules (e.g., 1MB module)."
+        },
+        {
+          "line": 556,
+          "text": "(Nhiều chip được kết hợp thành module (ví dụ module 1MB))."
+        },
+        {
+          "line": 557,
+          "text": "- Enable signal (E): activates the chip."
+        },
+        {
+          "line": 558,
+          "text": "(Tín hiệu kích hoạt (E): kích hoạt chip)."
+        },
+        {
+          "line": 559,
+          "text": "- Interleaved memory: Split memory into banks accessed in parallel → improves speed."
+        },
+        {
+          "line": 560,
+          "text": "(Bộ nhớ xen kẽ: chia bộ nhớ thành nhiều bank được truy cập song song → tăng tốc độ)."
+        },
+        {
+          "line": 561,
+          "text": "2. Error Correction:"
+        },
+        {
+          "line": 562,
+          "text": "2.1. Memory Errors:"
+        },
+        {
+          "line": 563,
+          "text": "- Hard Failure:"
+        },
+        {
+          "line": 564,
+          "text": "+ Permanent physical defect (cell stuck at 0/1, or unstable)."
+        },
+        {
+          "line": 565,
+          "text": "(Lỗi vật lý vĩnh viễn (ô nhớ kẹt ở 0/1 hoặc không ổn định))."
+        },
+        {
+          "line": 566,
+          "text": "+ Causes: manufacturing defects, wear, harsh environment."
+        },
+        {
+          "line": 567,
+          "text": "(Nguyên nhân: lỗi sản xuất, hao mòn, môi trường khắc nghiệt)."
+        },
+        {
+          "line": 568,
+          "text": "- Soft Error"
+        },
+        {
+          "line": 569,
+          "text": "+ Random, non-destructive, temporary bit flip."
+        },
+        {
+          "line": 570,
+          "text": "(Ngẫu nhiên, không phá hủy, lật bit tạm thời)."
+        },
+        {
+          "line": 571,
+          "text": "+ Causes: power supply problems, radiation (e.g., alpha particles)."
+        },
+        {
+          "line": 572,
+          "text": "(Nguyên nhân: sự cố nguồn điện, bức xạ (ví dụ hạt alpha))."
+        },
+        {
+          "line": 573,
+          "text": "+ No permanent damage but can corrupt data."
+        },
+        {
+          "line": 574,
+          "text": "(Không gây hỏng vĩnh viễn nhưng có thể làm hỏng dữ liệu)."
+        },
+        {
+          "line": 575,
+          "text": "2.2. Error Detecting and Correcting Code (ECC):"
+        },
+        {
+          "line": 576,
+          "text": "- Function:"
+        },
+        {
+          "line": 577,
+          "text": "+ Detects and corrects errors in memory words."
+        },
+        {
+          "line": 578,
+          "text": "(Phát hiện và sửa lỗi trong từ bộ nhớ)."
+        },
+        {
+          "line": 579,
+          "text": "+ Adds redundant check bits to each word."
+        },
+        {
+          "line": 580,
+          "text": "(Thêm bit kiểm tra dự phòng vào mỗi từ dữ liệu)."
+        },
+        {
+          "line": 581,
+          "text": "+ Three possible results when reading:"
+        },
+        {
+          "line": 582,
+          "text": "(Ba kết quả có thể khi đọc)"
+        },
+        {
+          "line": 583,
+          "text": "(x) No error → data delivered."
+        },
+        {
+          "line": 584,
+          "text": "(Không lỗi → dữ liệu được trả về)."
+        },
+        {
+          "line": 585,
+          "text": "(x) Error detected + corrected → correct data delivered."
+        },
+        {
+          "line": 586,
+          "text": "(Phát hiện lỗi và sửa → dữ liệu đúng được trả về)."
+        },
+        {
+          "line": 587,
+          "text": "(x) Error detected but uncorrectable → error reported."
+        },
+        {
+          "line": 588,
+          "text": "(Phát hiện lỗi nhưng không sửa được → báo lỗi)."
+        },
+        {
+          "line": 589,
+          "text": "2.3. Hamming Code:"
+        },
+        {
+          "line": 590,
+          "text": "- Developed by Richard Hamming (Bell Labs)."
+        },
+        {
+          "line": 591,
+          "text": "(Được phát triển bởi Richard Hamming (Bell Labs))."
+        },
+        {
+          "line": 592,
+          "text": "- Adds parity bits to data:"
+        },
+        {
+          "line": 593,
+          "text": "(Thêm các bit chẵn lẻ vào dữ liệu)"
+        },
+        {
+          "line": 594,
+          "text": "+ Parity bit = 1 if number of 1s is odd."
+        },
+        {
+          "line": 595,
+          "text": "(Bit chẵn lẻ = 1 nếu số lượng bit 1 là lẻ)."
+        },
+        {
+          "line": 596,
+          "text": "+ Can detect and correct single-bit errors."
+        },
+        {
+          "line": 597,
+          "text": "(Có thể phát hiện và sửa lỗi 1 bit)."
+        },
+        {
+          "line": 598,
+          "text": "- SEC-DED Code:"
+        },
+        {
+          "line": 599,
+          "text": "+ Single Error Correcting, Double Error Detecting."
+        },
+        {
+          "line": 600,
+          "text": "(Sửa một lỗi, phát hiện hai lỗi)."
+        },
+        {
+          "line": 601,
+          "text": "+ Adds an extra parity bit → detects two-bit errors, still corrects single-bit errors."
+        },
+        {
+          "line": 602,
+          "text": "(Thêm một bit chẵn lẻ bổ sung → phát hiện lỗi 2 bit, vẫn sửa được lỗi 1 bit)."
+        },
+        {
+          "line": 603,
+          "text": "2.4. Word Length Expansion:"
+        },
+        {
+          "line": 604,
+          "text": "- With ECC, data word length increases (data bits + check bits)."
+        },
+        {
+          "line": 605,
+          "text": "(Với ECC, độ dài từ dữ liệu tăng lên (bit dữ liệu + bit kiểm tra))."
+        },
+        {
+          "line": 606,
+          "text": "- Example: 8-bit data word needs additional check bits."
+        },
+        {
+          "line": 607,
+          "text": "(Ví dụ: Từ dữ liệu 8-bit cần thêm bit kiểm tra)."
+        },
+        {
+          "line": 608,
+          "text": "3. Advanced DRAM Organization:"
+        },
+        {
+          "line": 609,
+          "text": "3.1. Synchronous DRAM (SDRAM):"
+        },
+        {
+          "line": 610,
+          "text": "- DRAM synchronized with the system clock."
+        },
+        {
+          "line": 611,
+          "text": "(Đồng bộ với xung nhịp hệ thống)."
+        },
+        {
+          "line": 612,
+          "text": "- Supports pipelining and burst transfer for consecutive data."
+        },
+        {
+          "line": 613,
+          "text": "(Hỗ trợ pipeline và truyền dữ liệu theo chuỗi (burst) liên tiếp)."
+        },
+        {
+          "line": 614,
+          "text": "- Has dedicated control pins/signals (e.g., RAS, CAS, WE, CS)."
+        },
+        {
+          "line": 615,
+          "text": "(Có các chân/tín hiệu điều khiển chuyên biệt, ví dụ RAS, CAS, WE, CS)."
+        },
+        {
+          "line": 616,
+          "text": "- Read timing: data appear after CAS latency, then can be fetched in bursts."
+        },
+        {
+          "line": 617,
+          "text": "(Thời gian đọc: dữ liệu xuất hiện sau độ trễ CAS, sau đó có thể lấy theo từng chuỗi)."
+        },
+        {
+          "line": 618,
+          "text": "3.2. Rambus DRAM (RDRAM):"
+        },
+        {
+          "line": 619,
+          "text": "- Based on a high-speed channel architecture."
+        },
+        {
+          "line": 620,
+          "text": "(Dựa trên kiến trúc kênh tốc độ cao)."
+        },
+        {
+          "line": 621,
+          "text": "- Uses a narrow, fast serial interface to provide higher bandwidth than conventional DRAM."
+        },
+        {
+          "line": 622,
+          "text": "(Dùng giao diện nối tiếp hẹp, tốc độ cao để cung cấp băng thông lớn hơn DRAM truyền thống)."
+        },
+        {
+          "line": 623,
+          "text": "- Special internal organization with Rambus channel and banks."
+        },
+        {
+          "line": 624,
+          "text": "(Tổ chức nội bộ đặc biệt với kênh Rambus và các bank)."
+        },
+        {
+          "line": 625,
+          "text": "3.3. Double Data Rate SDRAM (DDR SDRAM):"
+        },
+        {
+          "line": 626,
+          "text": "- Extension of SDRAM."
+        },
+        {
+          "line": 627,
+          "text": "(Mở rộng của SDRAM)."
+        },
+        {
+          "line": 628,
+          "text": "- Transfers data on both rising and falling edges of the clock → doubles the transfer rate."
+        },
+        {
+          "line": 629,
+          "text": "(Truyền dữ liệu ở cả cạnh lên và cạnh xuống của xung nhịp → gấp đôi tốc độ truyền)."
+        },
+        {
+          "line": 630,
+          "text": "- Standardized by JEDEC."
+        },
+        {
+          "line": 631,
+          "text": "(Được chuẩn hóa bởi JEDEC)."
+        },
+        {
+          "line": 632,
+          "text": "- Has specific read timing where data are delivered twice per clock cycle."
+        },
+        {
+          "line": 633,
+          "text": "(Có thời gian đọc cụ thể, dữ liệu được trả về hai lần mỗi chu kỳ xung nhịp)."
+        },
+        {
+          "line": 634,
+          "text": "3.4. Cache DRAM (CDRAM):"
+        },
+        {
+          "line": 635,
+          "text": "- Developed by Mitsubishi."
+        },
+        {
+          "line": 636,
+          "text": "(Được phát triển bởi Mitsubishi)."
+        },
+        {
+          "line": 637,
+          "text": "- Integrates a small SRAM cache on a DRAM chip."
+        },
+        {
+          "line": 638,
+          "text": "(Tích hợp một cache SRAM nhỏ trên chip DRAM)."
+        },
+        {
+          "line": 639,
+          "text": "- Two operating modes:"
+        },
+        {
+          "line": 640,
+          "text": "+ Cache mode: SRAM acts as a true cache (several 64-bit lines)."
+        },
+        {
+          "line": 641,
+          "text": "(Chế độ cache: SRAM hoạt động như cache thực (nhiều dòng 64-bit))."
+        },
+        {
+          "line": 642,
+          "text": "+ Buffer mode: SRAM serves as a buffer for serial block transfers."
+        },
+        {
+          "line": 643,
+          "text": "(Chế độ đệm: SRAM làm bộ đệm cho truyền khối nối tiếp)."
+        },
+        {
+          "line": 644,
+          "text": "External Memory"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M6",
+      "title": "Chapter 6. External Memory",
+      "start_line": 645,
+      "end_line": 894,
+      "items": [
+        {
+          "line": 645,
+          "text": "Chapter 6. External Memory:"
+        },
+        {
+          "line": 646,
+          "text": "1. Magnetic Disk:"
+        },
+        {
+          "line": 647,
+          "text": "1.1. Structure:"
+        },
+        {
+          "line": 648,
+          "text": "- Disk = circular platter (substrate + magnetic coating)."
+        },
+        {
+          "line": 649,
+          "text": "(Đĩa = phiến tròn (đế + lớp phủ từ tính))."
+        },
+        {
+          "line": 650,
+          "text": "- Substrate materials (Vật liệu nền):"
+        },
+        {
+          "line": 651,
+          "text": "+ Aluminium alloy (traditional)."
+        },
+        {
+          "line": 652,
+          "text": "(Hợp kim nhôm – truyền thống)."
+        },
+        {
+          "line": 653,
+          "text": "+ Glass (modern) → smoother surface, fewer defects, lower fly heights, stronger, shock-resistant."
+        },
+        {
+          "line": 654,
+          "text": "(Kính – hiện đại → bề mặt mịn hơn, ít khuyết điểm hơn, cho phép đầu đọc bay thấp hơn, bền hơn, chống sốc tốt hơn)."
+        },
+        {
+          "line": 655,
+          "text": "1.2. Read/Write Mechanism:"
+        },
+        {
+          "line": 656,
+          "text": "- Inductive write: Uses magnetic field to store data."
+        },
+        {
+          "line": 657,
+          "text": "(Ghi cảm ứng: Dùng từ trường để lưu dữ liệu)."
+        },
+        {
+          "line": 658,
+          "text": "- Magnetoresistive read: Senses magnetic field to read data."
+        },
+        {
+          "line": 659,
+          "text": "(Đọc từ điện trở: Cảm nhận từ trường để đọc dữ liệu)."
+        },
+        {
+          "line": 660,
+          "text": "1.3. Data Organization:"
+        },
+        {
+          "line": 661,
+          "text": "- Tracks: Concentric circles on disk surface."
+        },
+        {
+          "line": 662,
+          "text": "(Rãnh: Các vòng tròn đồng tâm trên bề mặt đĩa)."
+        },
+        {
+          "line": 663,
+          "text": "- Sectors: Fixed-size arcs on tracks."
+        },
+        {
+          "line": 664,
+          "text": "(Sector: Các cung có kích thước cố định trên rãnh)."
+        },
+        {
+          "line": 665,
+          "text": "- Cylinders: Set of tracks aligned vertically across platters."
+        },
+        {
+          "line": 666,
+          "text": "(Xi lanh: Tập hợp các rãnh thẳng hàng theo chiều dọc giữa các phiến)."
+        },
+        {
+          "line": 667,
+          "text": "- Disk layout: Data stored sector by sector; formatting defines logical structure."
+        },
+        {
+          "line": 668,
+          "text": "(Bố cục đĩa: Dữ liệu được lưu theo từng sector; quá trình định dạng xác định cấu trúc logic)."
+        },
+        {
+          "line": 669,
+          "text": "1.4. Disk Characteristics & Classification:"
+        },
+        {
+          "line": 670,
+          "text": "- Head types (Loại đầu đọc/ghi):"
+        },
+        {
+          "line": 671,
+          "text": "+ Fixed-head: one per track."
+        },
+        {
+          "line": 672,
+          "text": "(Đầu cố định: mỗi rãnh một đầu)."
+        },
+        {
+          "line": 673,
+          "text": "+ Movable-head: single head moves across tracks."
+        },
+        {
+          "line": 674,
+          "text": "(Đầu di động: một đầu di chuyển giữa các rãnh)."
+        },
+        {
+          "line": 675,
+          "text": "- Disk type:"
+        },
+        {
+          "line": 676,
+          "text": "+ Non-removable (hard disk)."
+        },
+        {
+          "line": 677,
+          "text": "(Không tháo rời – ổ cứng HDD)."
+        },
+        {
+          "line": 678,
+          "text": "+ Removable (floppy, ZIP, etc.)."
+        },
+        {
+          "line": 679,
+          "text": "(Có thể tháo rời – đĩa mềm, ZIP, v.v.)."
+        },
+        {
+          "line": 680,
+          "text": "- Surfaces: Single-sided / double-sided."
+        },
+        {
+          "line": 681,
+          "text": "(Mặt ghi: Một mặt / Hai mặt)."
+        },
+        {
+          "line": 682,
+          "text": "- Platters: Multiple platters stacked for higher capacity."
+        },
+        {
+          "line": 683,
+          "text": "(Phiến: Nhiều phiến xếp chồng để tăng dung lượng)."
+        },
+        {
+          "line": 684,
+          "text": "- Head–disk interface (Giao diện đầu–đĩa):"
+        },
+        {
+          "line": 685,
+          "text": "+ Narrower head = narrower tracks = higher density."
+        },
+        {
+          "line": 686,
+          "text": "(Đầu nhỏ hơn = rãnh nhỏ hơn = mật độ cao hơn)."
+        },
+        {
+          "line": 687,
+          "text": "+ Closer head = risk of errors → needs sealed drive with Winchester heads."
+        },
+        {
+          "line": 688,
+          "text": "(Đầu gần hơn = rủi ro lỗi → cần ổ kín với đầu Winchester)."
+        },
+        {
+          "line": 689,
+          "text": "1.5. Performance Parameters:"
+        },
+        {
+          "line": 690,
+          "text": "- Seek time: Time to position head on track."
+        },
+        {
+          "line": 691,
+          "text": "(Thời gian tìm kiếm: Thời gian để đầu đọc định vị đến rãnh)."
+        },
+        {
+          "line": 692,
+          "text": "- Rotational delay (latency): Time waiting for sector to rotate under head."
+        },
+        {
+          "line": 693,
+          "text": "(Độ trễ quay: Thời gian chờ sector quay đến vị trí dưới đầu đọc)."
+        },
+        {
+          "line": 694,
+          "text": "- Access time = Seek time + Rotational delay."
+        },
+        {
+          "line": 695,
+          "text": "(Thời gian truy cập = Thời gian tìm kiếm + Độ trễ quay)."
+        },
+        {
+          "line": 696,
+          "text": "- Transfer time: Time to actually read/write once head is in place."
+        },
+        {
+          "line": 697,
+          "text": "(Thời gian truyền: Thời gian thực sự để đọc/ghi khi đầu đã đúng vị trí)."
+        },
+        {
+          "line": 698,
+          "text": "2. RAID (Redundant Array of Independent Disks):"
+        },
+        {
+          "line": 699,
+          "text": "2.1. Concept:"
+        },
+        {
+          "line": 700,
+          "text": "- RAID = Group of physical disks → appears as one logical drive."
+        },
+        {
+          "line": 701,
+          "text": "(RAID = Tập hợp nhiều đĩa vật lý → hiển thị như một ổ đĩa logic duy nhất)."
+        },
+        {
+          "line": 702,
+          "text": "- Key features:"
+        },
+        {
+          "line": 703,
+          "text": "+ Striping: Data split across multiple disks."
+        },
+        {
+          "line": 704,
+          "text": "(Dải hóa: Dữ liệu được chia nhỏ và phân bố trên nhiều đĩa)."
+        },
+        {
+          "line": 705,
+          "text": "+ Redundancy: Extra capacity used for parity → allows recovery from failures."
+        },
+        {
+          "line": 706,
+          "text": "(Dư thừa: Dùng dung lượng bổ sung để lưu parity → cho phép khôi phục khi lỗi xảy ra)."
+        },
+        {
+          "line": 707,
+          "text": "- Benefits:"
+        },
+        {
+          "line": 708,
+          "text": "+ Performance: Parallel disk access."
+        },
+        {
+          "line": 709,
+          "text": "(Hiệu năng: Truy cập đĩa song song)."
+        },
+        {
+          "line": 710,
+          "text": "+ Reliability: Fault tolerance with parity/mirroring."
+        },
+        {
+          "line": 711,
+          "text": "(Độ tin cậy: Chịu lỗi nhờ parity/nhân bản)."
+        },
+        {
+          "line": 712,
+          "text": "2.2. RAID Levels:"
+        },
+        {
+          "line": 713,
+          "text": "- RAID 0 (Striping, no redundancy)"
+        },
+        {
+          "line": 714,
+          "text": "(RAID 0 – Dải hóa, không dư thừa)"
+        },
+        {
+          "line": 715,
+          "text": "+ Data split across disks, no fault tolerance."
+        },
+        {
+          "line": 716,
+          "text": "(Dữ liệu được chia trên nhiều đĩa, không có khả năng chịu lỗi)."
+        },
+        {
+          "line": 717,
+          "text": "+ High performance (I/O rate, transfer rate)."
+        },
+        {
+          "line": 718,
+          "text": "(Hiệu năng cao – tốc độ I/O, tốc độ truyền)."
+        },
+        {
+          "line": 719,
+          "text": "+ Failure of one disk → data loss."
+        },
+        {
+          "line": 720,
+          "text": "(Hỏng một đĩa → mất dữ liệu)."
+        },
+        {
+          "line": 721,
+          "text": "- RAID 1 (Mirroring)"
+        },
+        {
+          "line": 722,
+          "text": "+ Each disk has a duplicate (mirror)."
+        },
+        {
+          "line": 723,
+          "text": "(Mỗi đĩa có một bản sao y hệt)."
+        },
+        {
+          "line": 724,
+          "text": "+ High reliability, simple recovery."
+        },
+        {
+          "line": 725,
+          "text": "(Độ tin cậy cao, khôi phục dễ dàng)."
+        },
+        {
+          "line": 726,
+          "text": "+ High cost (100% storage overhead)."
+        },
+        {
+          "line": 727,
+          "text": "(Chi phí cao – tốn gấp đôi dung lượng)."
+        },
+        {
+          "line": 728,
+          "text": "+ Reads faster (any disk), writes slower (to both)."
+        },
+        {
+          "line": 729,
+          "text": "(Đọc nhanh hơn (từ bất kỳ đĩa nào), ghi chậm hơn (vì ghi cả 2))."
+        },
+        {
+          "line": 730,
+          "text": "- RAID 2"
+        },
+        {
+          "line": 731,
+          "text": "+ Parallel access with synchronized spindles."
+        },
+        {
+          "line": 732,
+          "text": "(Truy cập song song với trục quay đồng bộ)."
+        },
+        {
+          "line": 733,
+          "text": "+ Uses Hamming code for error correction."
+        },
+        {
+          "line": 734,
+          "text": "(Dùng mã Hamming để sửa lỗi)."
+        },
+        {
+          "line": 735,
+          "text": "+ Requires many extra disks → rarely used."
+        },
+        {
+          "line": 736,
+          "text": "(Cần nhiều đĩa bổ sung → ít được dùng)."
+        },
+        {
+          "line": 737,
+          "text": "- RAID 3"
+        },
+        {
+          "line": 738,
+          "text": "+ Parallel access, small strip size."
+        },
+        {
+          "line": 739,
+          "text": "(Truy cập song song, dải nhỏ)."
+        },
+        {
+          "line": 740,
+          "text": "+ Single dedicated parity disk."
+        },
+        {
+          "line": 741,
+          "text": "(Một đĩa riêng để lưu parity)."
+        },
+        {
+          "line": 742,
+          "text": "+ High transfer rate (good for large sequential I/O)."
+        },
+        {
+          "line": 743,
+          "text": "(Tốc độ truyền cao – phù hợp I/O tuần tự lớn)."
+        },
+        {
+          "line": 744,
+          "text": "+ On failure: use parity to rebuild."
+        },
+        {
+          "line": 745,
+          "text": "(Khi lỗi: dùng parity để phục hồi)."
+        },
+        {
+          "line": 746,
+          "text": "- RAID 4"
+        },
+        {
+          "line": 747,
+          "text": "+ Independent access (disks work separately)."
+        },
+        {
+          "line": 748,
+          "text": "(Truy cập độc lập – các đĩa làm việc riêng)."
+        },
+        {
+          "line": 749,
+          "text": "+ Large strip size."
+        },
+        {
+          "line": 750,
+          "text": "(Dải lớn)."
+        },
+        {
+          "line": 751,
+          "text": "+ Single parity disk → bottleneck on writes."
+        },
+        {
+          "line": 752,
+          "text": "(Một đĩa parity → nghẽn khi ghi)."
+        },
+        {
+          "line": 753,
+          "text": "- RAID 5"
+        },
+        {
+          "line": 754,
+          "text": "+ Like RAID 4 but parity distributed across disks."
+        },
+        {
+          "line": 755,
+          "text": "(Như RAID 4 nhưng parity được phân tán trên nhiều đĩa)."
+        },
+        {
+          "line": 756,
+          "text": "+ No single parity bottleneck."
+        },
+        {
+          "line": 757,
+          "text": "(Không có điểm nghẽn ở một đĩa parity duy nhất)."
+        },
+        {
+          "line": 758,
+          "text": "+ Balanced performance and reliability."
+        },
+        {
+          "line": 759,
+          "text": "(Cân bằng giữa hiệu năng và độ tin cậy)."
+        },
+        {
+          "line": 760,
+          "text": "+ Most widely used in practice."
+        },
+        {
+          "line": 761,
+          "text": "(Được sử dụng rộng rãi nhất trên thực tế)."
+        },
+        {
+          "line": 762,
+          "text": "RAID 6"
+        },
+        {
+          "line": 763,
+          "text": "+ Like RAID 5 but with two parity blocks (double redundancy)."
+        },
+        {
+          "line": 764,
+          "text": "(Như RAID 5 nhưng có hai khối parity – dư thừa kép)."
+        },
+        {
+          "line": 765,
+          "text": "+ Can survive failure of up to 2 disks."
+        },
+        {
+          "line": 766,
+          "text": "(Chịu được hỏng tối đa 2 đĩa)."
+        },
+        {
+          "line": 767,
+          "text": "+ Higher reliability, but higher write overhead."
+        },
+        {
+          "line": 768,
+          "text": "(Độ tin cậy cao hơn, nhưng tốn kém khi ghi)."
+        },
+        {
+          "line": 769,
+          "text": "3. Solid State Drives (SSD):"
+        },
+        {
+          "line": 770,
+          "text": "3.1. Flash Memory Operation:"
+        },
+        {
+          "line": 771,
+          "text": "- Based on transistors with two gates:"
+        },
+        {
+          "line": 772,
+          "text": "(Dựa trên transistor có hai cổng)"
+        },
+        {
+          "line": 773,
+          "text": "+ Control gate (normal transistor control)."
+        },
+        {
+          "line": 774,
+          "text": "(Cổng điều khiển – điều khiển transistor như bình thường)."
+        },
+        {
+          "line": 775,
+          "text": "+ Floating gate (insulated, stores electrons)."
+        },
+        {
+          "line": 776,
+          "text": "(Cổng nổi – cách điện, dùng để lưu giữ electron)."
+        },
+        {
+          "line": 777,
+          "text": "- Writing: Large voltage → electrons tunnel into floating gate → stored as data (nonvolatile)."
+        },
+        {
+          "line": 778,
+          "text": "(Quá trình ghi: Áp điện áp lớn → electron chui qua lớp cách điện vào cổng nổi → được lưu dưới dạng dữ liệu (không mất khi mất điện))."
+        },
+        {
+          "line": 779,
+          "text": "- Data persists even without power."
+        },
+        {
+          "line": 780,
+          "text": "(Dữ liệu vẫn tồn tại ngay cả khi không có nguồn điện)."
+        },
+        {
+          "line": 781,
+          "text": "3.2. SSD vs HDD:"
+        },
+        {
+          "line": 782,
+          "text": "- Advantages:"
+        },
+        {
+          "line": 783,
+          "text": "+ Higher IOPS (input/output operations per second)."
+        },
+        {
+          "line": 784,
+          "text": "(IOPS cao hơn – số thao tác nhập/xuất mỗi giây nhiều hơn)."
+        },
+        {
+          "line": 785,
+          "text": "+ Faster access time & lower latency."
+        },
+        {
+          "line": 786,
+          "text": "(Thời gian truy cập nhanh hơn & độ trễ thấp hơn)."
+        },
+        {
+          "line": 787,
+          "text": "+ Durable, shock-resistant (no moving parts)."
+        },
+        {
+          "line": 788,
+          "text": "(Bền, chống sốc tốt (không có bộ phận cơ học chuyển động))."
+        },
+        {
+          "line": 789,
+          "text": "+ Lower power consumption, quieter, cooler."
+        },
+        {
+          "line": 790,
+          "text": "(Tiêu thụ ít điện hơn, hoạt động êm, mát hơn)."
+        },
+        {
+          "line": 791,
+          "text": "+ Longer lifespan (in terms of mechanical wear)."
+        },
+        {
+          "line": 792,
+          "text": "(Tuổi thọ cao hơn xét về hao mòn cơ học)."
+        },
+        {
+          "line": 793,
+          "text": "- Disadvantages:"
+        },
+        {
+          "line": 794,
+          "text": "+ Performance may slow down with heavy use."
+        },
+        {
+          "line": 795,
+          "text": "(Hiệu năng có thể giảm khi sử dụng nặng)."
+        },
+        {
+          "line": 796,
+          "text": "+ Limited write cycles (cells wear out over time)."
+        },
+        {
+          "line": 797,
+          "text": "(Chu kỳ ghi có giới hạn – ô nhớ bị hao mòn theo thời gian)."
+        },
+        {
+          "line": 798,
+          "text": "3.3. SSD Organization & Issues:"
+        },
+        {
+          "line": 799,
+          "text": "- Write process:"
+        },
+        {
+          "line": 800,
+          "text": "+ Entire block must be read into buffer → erased → rewritten."
+        },
+        {
+          "line": 801,
+          "text": "(Cả khối phải được đọc vào bộ đệm → xóa → ghi lại)."
+        },
+        {
+          "line": 802,
+          "text": "+ Slower writes compared to reads."
+        },
+        {
+          "line": 803,
+          "text": "(Tốc độ ghi chậm hơn tốc độ đọc)."
+        },
+        {
+          "line": 804,
+          "text": "- Wear-out problem: Flash memory becomes unusable after many writes."
+        },
+        {
+          "line": 805,
+          "text": "(Vấn đề hao mòn: Bộ nhớ Flash trở nên không dùng được sau nhiều lần ghi)."
+        },
+        {
+          "line": 806,
+          "text": "- Techniques to extend life (Kỹ thuật kéo dài tuổi thọ):"
+        },
+        {
+          "line": 807,
+          "text": "+ Cache in front (reduce frequent writes)."
+        },
+        {
+          "line": 808,
+          "text": "(Bộ nhớ đệm phía trước – giảm số lần ghi trực tiếp)."
+        },
+        {
+          "line": 809,
+          "text": "+ Wear-leveling (spread writes evenly across cells)."
+        },
+        {
+          "line": 810,
+          "text": "(Cân bằng hao mòn – phân tán ghi đều lên các ô nhớ)."
+        },
+        {
+          "line": 811,
+          "text": "+ Bad-block management."
+        },
+        {
+          "line": 812,
+          "text": "(Quản lý khối hỏng)."
+        },
+        {
+          "line": 813,
+          "text": "+ Lifetime estimation & failure prediction."
+        },
+        {
+          "line": 814,
+          "text": "(Ước lượng tuổi thọ & dự đoán hỏng hóc)."
+        },
+        {
+          "line": 815,
+          "text": "4. Optical Memory:"
+        },
+        {
+          "line": 816,
+          "text": "4.1. Technology Overview:"
+        },
+        {
+          "line": 817,
+          "text": "- Uses laser light to read/write."
+        },
+        {
+          "line": 818,
+          "text": "(Sử dụng tia laser để đọc/ghi dữ liệu)."
+        },
+        {
+          "line": 819,
+          "text": "- Data stored as microscopic pits on disk surface → differences in reflectivity represent bits."
+        },
+        {
+          "line": 820,
+          "text": "(Dữ liệu lưu dưới dạng các vết lõm siêu nhỏ trên bề mặt đĩa → sự khác biệt về độ phản xạ thể hiện các bit)."
+        },
+        {
+          "line": 821,
+          "text": "- Disk made of polycarbonate resin, coated with reflective metal (aluminum or gold), protected by acrylic layer."
+        },
+        {
+          "line": 822,
+          "text": "(Đĩa làm từ nhựa polycarbonate, phủ lớp kim loại phản xạ (nhôm hoặc vàng), bảo vệ bởi lớp acrylic)."
+        },
+        {
+          "line": 823,
+          "text": "- Advantages:"
+        },
+        {
+          "line": 824,
+          "text": "+ Mass replication at low cost."
+        },
+        {
+          "line": 825,
+          "text": "(Sao chép hàng loạt với chi phí thấp)."
+        },
+        {
+          "line": 826,
+          "text": "+ Removable, good for archival storage."
+        },
+        {
+          "line": 827,
+          "text": "(Có thể tháo rời, phù hợp cho lưu trữ lâu dài)."
+        },
+        {
+          "line": 828,
+          "text": "- Disadvantages:"
+        },
+        {
+          "line": 829,
+          "text": "+ Read-only (CD-ROM, DVD-ROM)."
+        },
+        {
+          "line": 830,
+          "text": "(Chỉ đọc – CD-ROM, DVD-ROM)."
+        },
+        {
+          "line": 831,
+          "text": "+ Slower access than magnetic disks."
+        },
+        {
+          "line": 832,
+          "text": "(Truy cập chậm hơn so với đĩa từ)."
+        },
+        {
+          "line": 833,
+          "text": "4.2. Optical Disk Types:"
+        },
+        {
+          "line": 834,
+          "text": "- CD-ROM:"
+        },
+        {
+          "line": 835,
+          "text": "+ Up to ~700 MB."
+        },
+        {
+          "line": 836,
+          "text": "(Dung lượng tối đa khoảng 700 MB)."
+        },
+        {
+          "line": 837,
+          "text": "+ Rugged, error correction included."
+        },
+        {
+          "line": 838,
+          "text": "(Bền, có tích hợp sửa lỗi)."
+        },
+        {
+          "line": 839,
+          "text": "+ Good for data distribution, not rewritable."
+        },
+        {
+          "line": 840,
+          "text": "(Phù hợp để phân phối dữ liệu, không thể ghi lại)."
+        },
+        {
+          "line": 841,
+          "text": "- CD-R (Recordable):"
+        },
+        {
+          "line": 842,
+          "text": "+ Write-once, read-many."
+        },
+        {
+          "line": 843,
+          "text": "(Ghi một lần, đọc nhiều lần)."
+        },
+        {
+          "line": 844,
+          "text": "+ Uses dye layer changed by laser."
+        },
+        {
+          "line": 845,
+          "text": "(Dùng lớp thuốc nhuộm thay đổi bằng tia laser)."
+        },
+        {
+          "line": 846,
+          "text": "+ Suitable for small runs or personal use."
+        },
+        {
+          "line": 847,
+          "text": "(Thích hợp cho sử dụng cá nhân hoặc số lượng nhỏ)."
+        },
+        {
+          "line": 848,
+          "text": "- CD-RW (Rewritable):"
+        },
+        {
+          "line": 849,
+          "text": "+ Uses phase-change material (Dùng vật liệu thay đổi pha):"
+        },
+        {
+          "line": 850,
+          "text": "(x) Amorphous state → low reflectivity."
+        },
+        {
+          "line": 851,
+          "text": "(Trạng thái vô định hình → độ phản xạ thấp)."
+        },
+        {
+          "line": 852,
+          "text": "(x) Crystalline state → high reflectivity."
+        },
+        {
+          "line": 853,
+          "text": "(Trạng thái tinh thể → độ phản xạ cao)."
+        },
+        {
+          "line": 854,
+          "text": "+ Can be rewritten multiple times, but limited durability."
+        },
+        {
+          "line": 855,
+          "text": "(Có thể ghi lại nhiều lần, nhưng độ bền giới hạn)."
+        },
+        {
+          "line": 856,
+          "text": "- DVD (Digital Versatile Disc):"
+        },
+        {
+          "line": 857,
+          "text": "+ Higher capacity (4.7 GB single layer/single side)."
+        },
+        {
+          "line": 858,
+          "text": "(Dung lượng cao hơn – 4.7 GB cho một lớp/một mặt)."
+        },
+        {
+          "line": 859,
+          "text": "+ Same laser principle, but smaller pits and tracks."
+        },
+        {
+          "line": 860,
+          "text": "(Cùng nguyên lý laser, nhưng vết lõm và rãnh nhỏ hơn)."
+        },
+        {
+          "line": 861,
+          "text": "- HD Optical Disks (HD-DVD, Blu-ray):"
+        },
+        {
+          "line": 862,
+          "text": "+ Use shorter wavelength lasers."
+        },
+        {
+          "line": 863,
+          "text": "(Dùng laser bước sóng ngắn hơn)."
+        },
+        {
+          "line": 864,
+          "text": "+ Much higher density (Blu-ray: 25 GB single layer)."
+        },
+        {
+          "line": 865,
+          "text": "(Mật độ cao hơn nhiều – Blu-ray: 25 GB mỗi lớp)."
+        },
+        {
+          "line": 866,
+          "text": "5. Magnetic Tape:"
+        },
+        {
+          "line": 867,
+          "text": "5.1. Structure & Recording:"
+        },
+        {
+          "line": 868,
+          "text": "- Medium: polyester tape coated with magnetizable material."
+        },
+        {
+          "line": 869,
+          "text": "(Vật liệu: băng polyester phủ lớp vật liệu có thể từ hóa)."
+        },
+        {
+          "line": 870,
+          "text": "- Coating: particles of pure metal in binders or vapor-plated films."
+        },
+        {
+          "line": 871,
+          "text": "(Lớp phủ: hạt kim loại tinh khiết trong chất kết dính hoặc phủ hơi kim loại)."
+        },
+        {
+          "line": 872,
+          "text": "- Data stored as parallel tracks running lengthwise."
+        },
+        {
+          "line": 873,
+          "text": "(Dữ liệu lưu dưới dạng các rãnh song song chạy dọc theo băng)."
+        },
+        {
+          "line": 874,
+          "text": "- Serial recording: bits recorded in sequence along each track."
+        },
+        {
+          "line": 875,
+          "text": "(Ghi tuần tự: bit được ghi liên tiếp dọc theo từng rãnh)."
+        },
+        {
+          "line": 876,
+          "text": "- Data organized in blocks → separated by inter-record gaps (IRGs)."
+        },
+        {
+          "line": 877,
+          "text": "(Dữ liệu được tổ chức thành khối → ngăn cách bởi khoảng trống giữa bản ghi (IRG))."
+        },
+        {
+          "line": 878,
+          "text": "5.2. Characteristics:"
+        },
+        {
+          "line": 879,
+          "text": "- High capacity & low cost → widely used for backup and archival."
+        },
+        {
+          "line": 880,
+          "text": "(Dung lượng lớn & chi phí thấp → được dùng rộng rãi để sao lưu và lưu trữ)."
+        },
+        {
+          "line": 881,
+          "text": "- Access: Sequential → slow compared to disk/SSD."
+        },
+        {
+          "line": 882,
+          "text": "(Truy cập: tuần tự → chậm hơn so với đĩa hoặc SSD)."
+        },
+        {
+          "line": 883,
+          "text": "- Durability: Suitable for long-term storage."
+        },
+        {
+          "line": 884,
+          "text": "(Độ bền: Phù hợp cho lưu trữ dài hạn)."
+        },
+        {
+          "line": 885,
+          "text": "- Performance: High transfer rates for bulk sequential data."
+        },
+        {
+          "line": 886,
+          "text": "(Hiệu năng: Tốc độ truyền cao cho dữ liệu tuần tự khối lớn)."
+        },
+        {
+          "line": 887,
+          "text": "5.3. Example – LTO (Linear Tape-Open):"
+        },
+        {
+          "line": 888,
+          "text": "- Standard format for modern tape drives."
+        },
+        {
+          "line": 889,
+          "text": "(Chuẩn định dạng cho ổ băng hiện đại)."
+        },
+        {
+          "line": 890,
+          "text": "- Provides large storage capacity (hundreds of GB to TB per cartridge)."
+        },
+        {
+          "line": 891,
+          "text": "(Cung cấp dung lượng lớn – từ hàng trăm GB đến TB mỗi cuộn)."
+        },
+        {
+          "line": 892,
+          "text": "- Reliability features for enterprise backup solutions."
+        },
+        {
+          "line": 893,
+          "text": "(Có tính năng độ tin cậy cao cho các giải pháp sao lưu doanh nghiệp)."
+        },
+        {
+          "line": 894,
+          "text": "Input/Output"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M7",
+      "title": "Chapter 7. Input/Output",
+      "start_line": 895,
+      "end_line": 1130,
+      "items": [
+        {
+          "line": 895,
+          "text": "Chapter 7. Input/Output:"
+        },
+        {
+          "line": 896,
+          "text": "1. External Devices:"
+        },
+        {
+          "line": 897,
+          "text": "1.1. Why peripherals are not directly on the system bus:"
+        },
+        {
+          "line": 898,
+          "text": "- Peripherals have different speeds (slower or faster than CPU/memory)."
+        },
+        {
+          "line": 899,
+          "text": "(Ngoại vi có tốc độ khác nhau (thường chậm hơn hoặc nhanh hơn CPU/bộ nhớ))."
+        },
+        {
+          "line": 900,
+          "text": "- They use different data formats and word lengths."
+        },
+        {
+          "line": 901,
+          "text": "(Chúng sử dụng định dạng dữ liệu và độ dài từ khác biệt.)"
+        },
+        {
+          "line": 902,
+          "text": "- Impractical to add all control logic into CPU."
+        },
+        {
+          "line": 903,
+          "text": "(Không khả thi nếu tích hợp toàn bộ logic điều khiển vào CPU)."
+        },
+        {
+          "line": 904,
+          "text": "⇒ Need I/O modules as intermediaries."
+        },
+        {
+          "line": 905,
+          "text": "(Cần các mô-đun I/O làm trung gian)."
+        },
+        {
+          "line": 906,
+          "text": "1.2. Functions of External Devices:"
+        },
+        {
+          "line": 907,
+          "text": "- Provide means of data exchange between computer and external environment."
+        },
+        {
+          "line": 908,
+          "text": "(Cung cấp phương tiện trao đổi dữ liệu giữa máy tính và môi trường bên ngoài)."
+        },
+        {
+          "line": 909,
+          "text": "- Connect to computer via I/O module link (control, status, data)."
+        },
+        {
+          "line": 910,
+          "text": "(Kết nối với máy tính qua liên kết mô-đun I/O (điều khiển, trạng thái, dữ liệu))."
+        },
+        {
+          "line": 911,
+          "text": "1.3. Categories of External Devices:"
+        },
+        {
+          "line": 912,
+          "text": "- Human-readable: interaction with users."
+        },
+        {
+          "line": 913,
+          "text": "(Hiển thị/nhập liệu cho con người – tương tác với người dùng)."
+        },
+        {
+          "line": 914,
+          "text": "+ Examples: keyboards, monitors, printers."
+        },
+        {
+          "line": 915,
+          "text": "(Ví dụ: bàn phím, màn hình, máy in)."
+        },
+        {
+          "line": 916,
+          "text": "- Machine-readable: communication with equipment."
+        },
+        {
+          "line": 917,
+          "text": "(Thiết bị đọc/ghi máy móc – giao tiếp với thiết bị khác)."
+        },
+        {
+          "line": 918,
+          "text": "+ Examples: disks, tapes, sensors, actuators."
+        },
+        {
+          "line": 919,
+          "text": "(Ví dụ: đĩa, băng từ, cảm biến, cơ cấu chấp hành)."
+        },
+        {
+          "line": 920,
+          "text": "- Communication devices: connect to remote devices/computers."
+        },
+        {
+          "line": 921,
+          "text": "(Thiết bị truyền thông – kết nối với thiết bị/máy tính từ xa)."
+        },
+        {
+          "line": 922,
+          "text": "+ Examples: network cards, modems."
+        },
+        {
+          "line": 923,
+          "text": "(Ví dụ: card mạng, modem)."
+        },
+        {
+          "line": 924,
+          "text": "1.4. Example – Keyboard/Monitor:"
+        },
+        {
+          "line": 925,
+          "text": "- Keyboard input (Nhập từ bàn phím):"
+        },
+        {
+          "line": 926,
+          "text": "+ Each key generates an electronic signal."
+        },
+        {
+          "line": 927,
+          "text": "(Mỗi phím nhấn sinh ra tín hiệu điện tử)."
+        },
+        {
+          "line": 928,
+          "text": "+ Transducer converts it to a binary code (IRA/ASCII)."
+        },
+        {
+          "line": 929,
+          "text": "(Bộ chuyển đổi đổi thành mã nhị phân (IRA/ASCII))."
+        },
+        {
+          "line": 930,
+          "text": "+ Sent to I/O module, then CPU."
+        },
+        {
+          "line": 931,
+          "text": "(Gửi đến mô-đun I/O, sau đó CPU)."
+        },
+        {
+          "line": 932,
+          "text": "- Monitor output (Xuất ra màn hình):"
+        },
+        {
+          "line": 933,
+          "text": "+ I/O module sends code to display."
+        },
+        {
+          "line": 934,
+          "text": "(Mô-đun I/O gửi mã lệnh đến bộ hiển thị)."
+        },
+        {
+          "line": 935,
+          "text": "+ Transducer interprets to show characters or control actions."
+        },
+        {
+          "line": 936,
+          "text": "(Bộ chuyển đổi giải mã để hiển thị ký tự hoặc thực hiện điều khiển)."
+        },
+        {
+          "line": 937,
+          "text": "- IRA (International Reference Alphabet):"
+        },
+        {
+          "line": 938,
+          "text": "(Bảng chữ cái tham chiếu quốc tế)"
+        },
+        {
+          "line": 939,
+          "text": "+ Standard 7-bit code, 128 characters."
+        },
+        {
+          "line": 940,
+          "text": "(Mã chuẩn 7 bit, gồm 128 ký tự)."
+        },
+        {
+          "line": 941,
+          "text": "+ Includes printable and control characters."
+        },
+        {
+          "line": 942,
+          "text": "(Bao gồm ký tự in được và ký tự điều khiển)."
+        },
+        {
+          "line": 943,
+          "text": "2. I/O Modules:"
+        },
+        {
+          "line": 944,
+          "text": "2.1. Role of I/O Modules:"
+        },
+        {
+          "line": 945,
+          "text": "- Act as interface between:"
+        },
+        {
+          "line": 946,
+          "text": "(Làm giao diện trung gian giữa)"
+        },
+        {
+          "line": 947,
+          "text": "+ Processor & memory (via system bus)."
+        },
+        {
+          "line": 948,
+          "text": "(Bộ xử lý & bộ nhớ – qua bus hệ thống)."
+        },
+        {
+          "line": 949,
+          "text": "+ Peripheral devices (via device-specific links)."
+        },
+        {
+          "line": 950,
+          "text": "(Thiết bị ngoại vi – qua liên kết riêng của thiết bị)."
+        },
+        {
+          "line": 951,
+          "text": "- Handle mismatches in speed, format, and control between CPU and devices."
+        },
+        {
+          "line": 952,
+          "text": "(Xử lý sự khác biệt về tốc độ, định dạng và điều khiển giữa CPU và thiết bị ngoại vi)."
+        },
+        {
+          "line": 953,
+          "text": "2.2. Functions of I/O Modules:"
+        },
+        {
+          "line": 954,
+          "text": "- Control & Timing: Coordinate data transfer (when and how)."
+        },
+        {
+          "line": 955,
+          "text": "(Điều khiển & định thời: Điều phối việc truyền dữ liệu (khi nào, như thế nào))."
+        },
+        {
+          "line": 956,
+          "text": "- Communication with CPU: Exchange of commands, status, data."
+        },
+        {
+          "line": 957,
+          "text": "(Giao tiếp với CPU: Trao đổi lệnh, trạng thái, dữ liệu)."
+        },
+        {
+          "line": 958,
+          "text": "- Communication with Devices: Device-specific operations (signals, handshakes)."
+        },
+        {
+          "line": 959,
+          "text": "(Giao tiếp với thiết bị: Thao tác đặc thù thiết bị (tín hiệu, bắt tay))."
+        },
+        {
+          "line": 960,
+          "text": "- Data Buffering: Match speed between fast CPU and slow devices."
+        },
+        {
+          "line": 961,
+          "text": "(Đệm dữ liệu: Cân bằng tốc độ giữa CPU nhanh và thiết bị chậm)."
+        },
+        {
+          "line": 962,
+          "text": "- Error Detection & Reporting: Detect errors in data transfer and notify CPU."
+        },
+        {
+          "line": 963,
+          "text": "(Phát hiện & báo cáo lỗi: Phát hiện lỗi truyền dữ liệu và thông báo cho CPU)."
+        },
+        {
+          "line": 964,
+          "text": "2.3. I/O Commands (issued by CPU):"
+        },
+        {
+          "line": 965,
+          "text": "- Control: Activate a device and tell it what to do."
+        },
+        {
+          "line": 966,
+          "text": "(Điều khiển: Kích hoạt thiết bị và chỉ định thao tác)."
+        },
+        {
+          "line": 967,
+          "text": "- Test: Check device status."
+        },
+        {
+          "line": 968,
+          "text": "(Kiểm tra: Xem trạng thái thiết bị)."
+        },
+        {
+          "line": 969,
+          "text": "- Read: Get data from peripheral → I/O module buffer → CPU."
+        },
+        {
+          "line": 970,
+          "text": "(Đọc: Lấy dữ liệu từ ngoại vi → đệm I/O → CPU)."
+        },
+        {
+          "line": 971,
+          "text": "- Write: Send data from CPU → I/O module buffer → peripheral."
+        },
+        {
+          "line": 972,
+          "text": "(Ghi: Gửi dữ liệu từ CPU → đệm I/O → ngoại vi)."
+        },
+        {
+          "line": 973,
+          "text": "2.4. I/O Addressing Techniques:"
+        },
+        {
+          "line": 974,
+          "text": "- Memory-Mapped I/O:"
+        },
+        {
+          "line": 975,
+          "text": "+ Devices share same address space as memory."
+        },
+        {
+          "line": 976,
+          "text": "(Thiết bị chia sẻ không gian địa chỉ với bộ nhớ)."
+        },
+        {
+          "line": 977,
+          "text": "+ I/O treated like memory reads/writes."
+        },
+        {
+          "line": 978,
+          "text": "(Hoạt động I/O xử lý như truy xuất bộ nhớ)."
+        },
+        {
+          "line": 979,
+          "text": "+ More flexible (uses normal memory instructions)."
+        },
+        {
+          "line": 980,
+          "text": "(Linh hoạt hơn – dùng lệnh bộ nhớ thông thường)."
+        },
+        {
+          "line": 981,
+          "text": "- Isolated I/O (Port-Mapped I/O):"
+        },
+        {
+          "line": 982,
+          "text": "+ Separate address space for I/O."
+        },
+        {
+          "line": 983,
+          "text": "(Có không gian địa chỉ riêng cho I/O)."
+        },
+        {
+          "line": 984,
+          "text": "+ Special I/O instructions required."
+        },
+        {
+          "line": 985,
+          "text": "(Cần lệnh I/O đặc biệt)."
+        },
+        {
+          "line": 986,
+          "text": "+ Simpler, but less flexible."
+        },
+        {
+          "line": 987,
+          "text": "(Đơn giản hơn, nhưng kém linh hoạt)."
+        },
+        {
+          "line": 988,
+          "text": "3. Programmed I/O:"
+        },
+        {
+          "line": 989,
+          "text": "3.1. Concept:"
+        },
+        {
+          "line": 990,
+          "text": "- Processor executes a program that directly controls I/O operations."
+        },
+        {
+          "line": 991,
+          "text": "(Bộ xử lý thực thi một chương trình điều khiển trực tiếp các thao tác I/O)."
+        },
+        {
+          "line": 992,
+          "text": "- Steps:"
+        },
+        {
+          "line": 993,
+          "text": "+ CPU issues I/O command."
+        },
+        {
+          "line": 994,
+          "text": "(CPU phát lệnh I/O)."
+        },
+        {
+          "line": 995,
+          "text": "+ CPU waits until I/O module completes the operation."
+        },
+        {
+          "line": 996,
+          "text": "(CPU chờ cho đến khi mô-đun I/O hoàn tất thao tác)."
+        },
+        {
+          "line": 997,
+          "text": "+ CPU transfers data word by word."
+        },
+        {
+          "line": 998,
+          "text": "(CPU truyền dữ liệu từng từ một)."
+        },
+        {
+          "line": 999,
+          "text": "3.2. Characteristics:"
+        },
+        {
+          "line": 1000,
+          "text": "- Simple: Direct CPU control."
+        },
+        {
+          "line": 1001,
+          "text": "(Đơn giản: CPU điều khiển trực tiếp)."
+        },
+        {
+          "line": 1002,
+          "text": "- Inefficient:"
+        },
+        {
+          "line": 1003,
+          "text": "+ CPU must continuously poll device status."
+        },
+        {
+          "line": 1004,
+          "text": "(CPU phải liên tục kiểm tra trạng thái thiết bị)."
+        },
+        {
+          "line": 1005,
+          "text": "+ Wastes CPU cycles if device is slower."
+        },
+        {
+          "line": 1006,
+          "text": "(Lãng phí chu kỳ CPU nếu thiết bị chậm)."
+        },
+        {
+          "line": 1007,
+          "text": "- Good for simple, low-speed devices."
+        },
+        {
+          "line": 1008,
+          "text": "(Phù hợp cho thiết bị đơn giản, tốc độ thấp)."
+        },
+        {
+          "line": 1009,
+          "text": "3.3. I/O Instructions:"
+        },
+        {
+          "line": 1010,
+          "text": "- Control instruction: Tells device to perform action."
+        },
+        {
+          "line": 1011,
+          "text": "(Lệnh điều khiển: Yêu cầu thiết bị thực hiện hành động)."
+        },
+        {
+          "line": 1012,
+          "text": "- Test instruction: Checks status of I/O device."
+        },
+        {
+          "line": 1013,
+          "text": "(Lệnh kiểm tra: Xem trạng thái của thiết bị I/O)."
+        },
+        {
+          "line": 1014,
+          "text": "- Read instruction: Transfers data from I/O device to CPU."
+        },
+        {
+          "line": 1015,
+          "text": "(Lệnh đọc: Chuyển dữ liệu từ thiết bị I/O vào CPU)."
+        },
+        {
+          "line": 1016,
+          "text": "- Write instruction: Transfers data from CPU to I/O device."
+        },
+        {
+          "line": 1017,
+          "text": "(Lệnh ghi: Chuyển dữ liệu từ CPU sang thiết bị I/O)."
+        },
+        {
+          "line": 1018,
+          "text": "3.4. Summary of Techniques for I/O:"
+        },
+        {
+          "line": 1019,
+          "text": "- Programmed I/O: CPU controls and waits (inefficient)."
+        },
+        {
+          "line": 1020,
+          "text": "(I/O lập trình: CPU điều khiển và chờ – không hiệu quả)."
+        },
+        {
+          "line": 1021,
+          "text": "- Interrupt-driven I/O: CPU issues command then continues; interrupted when device ready."
+        },
+        {
+          "line": 1022,
+          "text": "(I/O điều khiển ngắt: CPU ra lệnh rồi tiếp tục xử lý; bị ngắt khi thiết bị sẵn sàng)."
+        },
+        {
+          "line": 1023,
+          "text": "- DMA (Direct Memory Access): I/O module transfers data directly with memory (CPU bypassed)."
+        },
+        {
+          "line": 1024,
+          "text": "(DMA – Truy cập bộ nhớ trực tiếp: Mô-đun I/O truyền dữ liệu trực tiếp với bộ nhớ, không qua CPU)."
+        },
+        {
+          "line": 1025,
+          "text": "4. Interrupt-Driven I/O:"
+        },
+        {
+          "line": 1026,
+          "text": "4.1. Concept:"
+        },
+        {
+          "line": 1027,
+          "text": "- CPU issues I/O command → continues executing other instructions."
+        },
+        {
+          "line": 1028,
+          "text": "(CPU phát lệnh I/O → tiếp tục thực thi lệnh khác)."
+        },
+        {
+          "line": 1029,
+          "text": "- When device ready, I/O module sends interrupt signal to CPU."
+        },
+        {
+          "line": 1030,
+          "text": "(Khi thiết bị sẵn sàng, mô-đun I/O gửi tín hiệu ngắt đến CPU)."
+        },
+        {
+          "line": 1031,
+          "text": "- CPU suspends current task, services the interrupt, then resumes."
+        },
+        {
+          "line": 1032,
+          "text": "(CPU tạm dừng tác vụ hiện tại, xử lý ngắt, rồi tiếp tục công việc cũ)."
+        },
+        {
+          "line": 1033,
+          "text": "4.2. Advantages:"
+        },
+        {
+          "line": 1034,
+          "text": "- CPU not wasted on polling."
+        },
+        {
+          "line": 1035,
+          "text": "(CPU không bị lãng phí vào việc thăm dò)."
+        },
+        {
+          "line": 1036,
+          "text": "- More efficient than programmed I/O."
+        },
+        {
+          "line": 1037,
+          "text": "(Hiệu quả hơn so với I/O lập trình)."
+        },
+        {
+          "line": 1038,
+          "text": "- Suitable for moderate data transfer."
+        },
+        {
+          "line": 1039,
+          "text": "(Phù hợp cho truyền dữ liệu trung bình)."
+        },
+        {
+          "line": 1040,
+          "text": "4.3. Issues in Interrupt Handling:"
+        },
+        {
+          "line": 1041,
+          "text": "- Device Identification: How CPU knows which device caused interrupt."
+        },
+        {
+          "line": 1042,
+          "text": "(Xác định thiết bị: Làm sao CPU biết thiết bị nào gây ngắt)."
+        },
+        {
+          "line": 1043,
+          "text": "- Multiple Interrupts: Several devices may interrupt at once."
+        },
+        {
+          "line": 1044,
+          "text": "(Nhiều ngắt: Nhiều thiết bị có thể gây ngắt cùng lúc)."
+        },
+        {
+          "line": 1045,
+          "text": "- Solutions:"
+        },
+        {
+          "line": 1046,
+          "text": "+ Multiple interrupt lines (simple, costly)."
+        },
+        {
+          "line": 1047,
+          "text": "(Nhiều đường ngắt – đơn giản nhưng tốn kém)."
+        },
+        {
+          "line": 1048,
+          "text": "+ Software polling (CPU checks devices, slow)."
+        },
+        {
+          "line": 1049,
+          "text": "(Thăm dò bằng phần mềm – CPU kiểm tra thiết bị, chậm)."
+        },
+        {
+          "line": 1050,
+          "text": "+ Daisy chain (hardware poll): devices connected in chain, interrupt passed along."
+        },
+        {
+          "line": 1051,
+          "text": "(Chuỗi xâu (thăm dò phần cứng): thiết bị nối thành chuỗi, tín hiệu ngắt chuyền dọc)."
+        },
+        {
+          "line": 1052,
+          "text": "+ Vectored interrupt: device provides vector (address of service routine) → fast, efficient."
+        },
+        {
+          "line": 1053,
+          "text": "(Ngắt véc-tơ: thiết bị cung cấp địa chỉ trình phục vụ → nhanh, hiệu quả)."
+        },
+        {
+          "line": 1054,
+          "text": "+ Bus arbitration: device competes for bus, then supplies vector."
+        },
+        {
+          "line": 1055,
+          "text": "(Tranh chấp bus: thiết bị giành quyền bus, sau đó cung cấp địa chỉ vector)."
+        },
+        {
+          "line": 1056,
+          "text": "4.4. Drawbacks:"
+        },
+        {
+          "line": 1057,
+          "text": "- Still limited by CPU handling speed."
+        },
+        {
+          "line": 1058,
+          "text": "(Vẫn bị giới hạn bởi tốc độ xử lý của CPU)."
+        },
+        {
+          "line": 1059,
+          "text": "- CPU must execute multiple instructions for each I/O transfer."
+        },
+        {
+          "line": 1060,
+          "text": "(CPU phải thực thi nhiều lệnh cho mỗi lần truyền I/O)."
+        },
+        {
+          "line": 1061,
+          "text": "5. Direct Memory Access:"
+        },
+        {
+          "line": 1062,
+          "text": "5.1. Concept:"
+        },
+        {
+          "line": 1063,
+          "text": "- Allows I/O module ↔ Main memory data transfer without CPU involvement."
+        },
+        {
+          "line": 1064,
+          "text": "(Cho phép truyền dữ liệu giữa mô-đun I/O ↔ bộ nhớ chính mà không cần CPU can thiệp)."
+        },
+        {
+          "line": 1065,
+          "text": "- CPU only initializes transfer (set parameters) and is interrupted after completion."
+        },
+        {
+          "line": 1066,
+          "text": "(CPU chỉ khởi tạo truyền (thiết lập tham số) và được ngắt khi hoàn tất)."
+        },
+        {
+          "line": 1067,
+          "text": "- Suitable for large block data transfers (e.g., disk, network)."
+        },
+        {
+          "line": 1068,
+          "text": "(Phù hợp cho truyền dữ liệu khối lớn – ví dụ: đĩa, mạng)."
+        },
+        {
+          "line": 1069,
+          "text": "5.2. DMA Operation:"
+        },
+        {
+          "line": 1070,
+          "text": "- CPU issues command to DMA controller (source, destination, length)."
+        },
+        {
+          "line": 1071,
+          "text": "(CPU gửi lệnh cho bộ điều khiển DMA – gồm nguồn, đích, độ dài)."
+        },
+        {
+          "line": 1072,
+          "text": "- DMA controller takes control of system bus."
+        },
+        {
+          "line": 1073,
+          "text": "(Bộ điều khiển DMA giành quyền điều khiển bus hệ thống)."
+        },
+        {
+          "line": 1074,
+          "text": "- Data transferred directly between memory and device."
+        },
+        {
+          "line": 1075,
+          "text": "(Dữ liệu được truyền trực tiếp giữa bộ nhớ và thiết bị)."
+        },
+        {
+          "line": 1076,
+          "text": "- DMA signals CPU when transfer is complete."
+        },
+        {
+          "line": 1077,
+          "text": "(DMA báo cho CPU khi truyền xong)."
+        },
+        {
+          "line": 1078,
+          "text": "5.3. Advantages:"
+        },
+        {
+          "line": 1079,
+          "text": "- Frees CPU from handling each data word."
+        },
+        {
+          "line": 1080,
+          "text": "(Giải phóng CPU khỏi việc xử lý từng từ dữ liệu)."
+        },
+        {
+          "line": 1081,
+          "text": "- Much more efficient than programmed or interrupt-driven I/O."
+        },
+        {
+          "line": 1082,
+          "text": "(Hiệu quả hơn nhiều so với I/O lập trình hoặc I/O ngắt)."
+        },
+        {
+          "line": 1083,
+          "text": "- CPU only slowed slightly (paused during bus cycle)."
+        },
+        {
+          "line": 1084,
+          "text": "(CPU chỉ bị chậm nhẹ – tạm dừng trong chu kỳ bus)."
+        },
+        {
+          "line": 1085,
+          "text": "5.4. Configurations:"
+        },
+        {
+          "line": 1086,
+          "text": "- Single-bus, detached DMA: DMA competes with CPU for bus."
+        },
+        {
+          "line": 1087,
+          "text": "(Bus đơn, DMA tách biệt: DMA tranh chấp bus với CPU)."
+        },
+        {
+          "line": 1088,
+          "text": "- Single-bus, integrated DMA-I/O: DMA logic inside I/O module."
+        },
+        {
+          "line": 1089,
+          "text": "(Bus đơn, DMA tích hợp: logic DMA nằm trong mô-đun I/O)."
+        },
+        {
+          "line": 1090,
+          "text": "- Separate I/O bus: High-performance systems, avoids contention."
+        },
+        {
+          "line": 1091,
+          "text": "(Bus I/O riêng: Dành cho hệ thống hiệu năng cao, tránh tranh chấp bus)."
+        },
+        {
+          "line": 1092,
+          "text": "5.5. Example – Intel 8237A DMA Controller:"
+        },
+        {
+          "line": 1093,
+          "text": "- Typical DMA hardware."
+        },
+        {
+          "line": 1094,
+          "text": "(Phần cứng DMA điển hình)."
+        },
+        {
+          "line": 1095,
+          "text": "- Manages DMA channels, registers, and transfer control."
+        },
+        {
+          "line": 1096,
+          "text": "(Quản lý các kênh DMA, thanh ghi, và điều khiển truyền dữ liệu)."
+        },
+        {
+          "line": 1097,
+          "text": "6. I/O Channels and Processors:"
+        },
+        {
+          "line": 1098,
+          "text": "6.1. Evolution of the I/O Function:"
+        },
+        {
+          "line": 1099,
+          "text": "- CPU directly controls device (primitive)."
+        },
+        {
+          "line": 1100,
+          "text": "(CPU điều khiển trực tiếp thiết bị – sơ khai)."
+        },
+        {
+          "line": 1101,
+          "text": "- I/O controller/module added → handles device-specific details."
+        },
+        {
+          "line": 1102,
+          "text": "(Bổ sung bộ điều khiển/mô-đun I/O → xử lý chi tiết riêng của thiết bị)."
+        },
+        {
+          "line": 1103,
+          "text": "- Programmed I/O with interrupts → CPU not idle waiting."
+        },
+        {
+          "line": 1104,
+          "text": "(I/O lập trình kèm ngắt → CPU không phải rảnh chờ)."
+        },
+        {
+          "line": 1105,
+          "text": "- DMA → I/O module moves data directly to memory."
+        },
+        {
+          "line": 1106,
+          "text": "(DMA → mô-đun I/O truyền dữ liệu trực tiếp vào bộ nhớ)."
+        },
+        {
+          "line": 1107,
+          "text": "- I/O Processor/Channel → I/O module becomes processor-like, with its own instruction set & local memory."
+        },
+        {
+          "line": 1108,
+          "text": "(Bộ xử lý/Kênh I/O → mô-đun I/O trở thành dạng bộ xử lý, có tập lệnh và bộ nhớ cục bộ riêng)."
+        },
+        {
+          "line": 1109,
+          "text": "6.2. I/O Channel Architecture:"
+        },
+        {
+          "line": 1110,
+          "text": "- Specialized processor for managing I/O."
+        },
+        {
+          "line": 1111,
+          "text": "(Bộ xử lý chuyên biệt cho quản lý I/O)."
+        },
+        {
+          "line": 1112,
+          "text": "- Can handle multiple devices simultaneously."
+        },
+        {
+          "line": 1113,
+          "text": "(Có thể xử lý nhiều thiết bị đồng thời)."
+        },
+        {
+          "line": 1114,
+          "text": "- Reduces CPU load by offloading I/O management."
+        },
+        {
+          "line": 1115,
+          "text": "(Giảm tải cho CPU nhờ tách việc quản lý I/O)."
+        },
+        {
+          "line": 1116,
+          "text": "6.3. Interfaces:"
+        },
+        {
+          "line": 1117,
+          "text": "- Point-to-point: dedicated connection (fast, expensive)."
+        },
+        {
+          "line": 1118,
+          "text": "(Điểm-điểm: kết nối chuyên dụng – nhanh, đắt)."
+        },
+        {
+          "line": 1119,
+          "text": "- Multipoint (bus-based): shared communication path (cheaper, flexible)."
+        },
+        {
+          "line": 1120,
+          "text": "(Đa điểm (dựa trên bus): chia sẻ đường truyền – rẻ hơn, linh hoạt hơn)."
+        },
+        {
+          "line": 1121,
+          "text": "- Examples: Thunderbolt, InfiniBand (modern high-speed interfaces)."
+        },
+        {
+          "line": 1122,
+          "text": "(Ví dụ: Thunderbolt, InfiniBand – giao diện tốc độ cao hiện đại)."
+        },
+        {
+          "line": 1123,
+          "text": "6.4. Benefits:"
+        },
+        {
+          "line": 1124,
+          "text": "- CPU almost completely freed from I/O management."
+        },
+        {
+          "line": 1125,
+          "text": "(CPU gần như được giải phóng hoàn toàn khỏi quản lý I/O)."
+        },
+        {
+          "line": 1126,
+          "text": "- Better system throughput, especially with many I/O devices."
+        },
+        {
+          "line": 1127,
+          "text": "(Tăng thông lượng hệ thống, đặc biệt khi có nhiều thiết bị I/O)."
+        },
+        {
+          "line": 1128,
+          "text": "- Scalability for large systems (mainframes, servers)."
+        },
+        {
+          "line": 1129,
+          "text": "(Khả năng mở rộng cho hệ thống lớn – mainframe, server)."
+        },
+        {
+          "line": 1130,
+          "text": "Operating System Support"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M8",
+      "title": "Chapter 8. Operating System Support",
+      "start_line": 1131,
+      "end_line": 1323,
+      "items": [
+        {
+          "line": 1131,
+          "text": "Chapter 8. Operating System Support:"
+        },
+        {
+          "line": 1132,
+          "text": "1. Operating System Overview:"
+        },
+        {
+          "line": 1133,
+          "text": "1.1. OS as User/Computer Interface:"
+        },
+        {
+          "line": 1134,
+          "text": "- Hides hardware details → provides a convenient interface."
+        },
+        {
+          "line": 1135,
+          "text": "(Che giấu chi tiết phần cứng → cung cấp giao diện tiện lợi cho người dùng)."
+        },
+        {
+          "line": 1136,
+          "text": "- Key services (Các dịch vụ chính):"
+        },
+        {
+          "line": 1137,
+          "text": "+ Program creation & execution."
+        },
+        {
+          "line": 1138,
+          "text": "(Tạo và thực thi chương trình)."
+        },
+        {
+          "line": 1139,
+          "text": "+ Access to I/O devices."
+        },
+        {
+          "line": 1140,
+          "text": "(Truy cập thiết bị I/O)."
+        },
+        {
+          "line": 1141,
+          "text": "+ Controlled access to files."
+        },
+        {
+          "line": 1142,
+          "text": "(Kiểm soát truy cập vào tệp)."
+        },
+        {
+          "line": 1143,
+          "text": "+ System access (user authentication, protection)."
+        },
+        {
+          "line": 1144,
+          "text": "(Truy cập hệ thống – xác thực, bảo vệ người dùng)."
+        },
+        {
+          "line": 1145,
+          "text": "+ Error detection & response."
+        },
+        {
+          "line": 1146,
+          "text": "(Phát hiện và xử lý lỗi)."
+        },
+        {
+          "line": 1147,
+          "text": "+ Accounting (usage tracking)."
+        },
+        {
+          "line": 1148,
+          "text": "(Theo dõi và ghi nhận sử dụng tài nguyên)."
+        },
+        {
+          "line": 1149,
+          "text": "1.2. OS as Resource Manager:"
+        },
+        {
+          "line": 1150,
+          "text": "- A computer = set of resources (CPU, memory, I/O)."
+        },
+        {
+          "line": 1151,
+          "text": "(Máy tính = tập hợp các tài nguyên: CPU, bộ nhớ, I/O)."
+        },
+        {
+          "line": 1152,
+          "text": "- OS manages these resources efficiently."
+        },
+        {
+          "line": 1153,
+          "text": "(HĐH quản lý tài nguyên một cách hiệu quả)."
+        },
+        {
+          "line": 1154,
+          "text": "- Unique aspects (Đặc điểm đặc thù):"
+        },
+        {
+          "line": 1155,
+          "text": "+ OS itself is a program executed by CPU."
+        },
+        {
+          "line": 1156,
+          "text": "(HĐH bản thân là một chương trình chạy trên CPU)."
+        },
+        {
+          "line": 1157,
+          "text": "+ OS often relinquishes control, regains via interrupts."
+        },
+        {
+          "line": 1158,
+          "text": "(HĐH thường nhường quyền điều khiển, rồi lấy lại bằng ngắt)."
+        },
+        {
+          "line": 1159,
+          "text": "1.3. Types of Operating Systems:"
+        },
+        {
+          "line": 1160,
+          "text": "- Interactive systems (Hệ thống tương tác):"
+        },
+        {
+          "line": 1161,
+          "text": "+ User communicates directly with computer."
+        },
+        {
+          "line": 1162,
+          "text": "(Người dùng giao tiếp trực tiếp với máy tính)."
+        },
+        {
+          "line": 1163,
+          "text": "+ Examples: terminals, transaction systems."
+        },
+        {
+          "line": 1164,
+          "text": "(Ví dụ: thiết bị đầu cuối, hệ thống giao dịch)."
+        },
+        {
+          "line": 1165,
+          "text": "- Batch systems (Hệ thống xử lý theo lô):"
+        },
+        {
+          "line": 1166,
+          "text": "+ Programs grouped into batches, executed sequentially."
+        },
+        {
+          "line": 1167,
+          "text": "(Chương trình được gom thành lô và chạy tuần tự)."
+        },
+        {
+          "line": 1168,
+          "text": "+ Results delivered later, no interaction during execution."
+        },
+        {
+          "line": 1169,
+          "text": "(Kết quả trả về sau, không có tương tác trong lúc chạy)."
+        },
+        {
+          "line": 1170,
+          "text": "1.4. Evolution of Operating Systems:"
+        },
+        {
+          "line": 1171,
+          "text": "- Early systems (1940s–1950s) (Hệ thống sơ khai – thập niên 1940–1950):"
+        },
+        {
+          "line": 1172,
+          "text": "+ Programmer interacted directly with hardware."
+        },
+        {
+          "line": 1173,
+          "text": "(Lập trình viên tương tác trực tiếp với phần cứng)."
+        },
+        {
+          "line": 1174,
+          "text": "+ Problems: scheduling conflicts, idle CPU, setup delays."
+        },
+        {
+          "line": 1175,
+          "text": "(Vấn đề: xung đột lập lịch, CPU nhàn rỗi, trễ do thiết lập)."
+        },
+        {
+          "line": 1176,
+          "text": "- Simple Batch Systems (Hệ thống lô đơn giản):"
+        },
+        {
+          "line": 1177,
+          "text": "+ Resident monitor in memory → handles job scheduling & setup."
+        },
+        {
+          "line": 1178,
+          "text": "(Monitor thường trú trong bộ nhớ → quản lý lập lịch và thiết lập công việc)."
+        },
+        {
+          "line": 1179,
+          "text": "+ Jobs described by Job Control Language (JCL)."
+        },
+        {
+          "line": 1180,
+          "text": "(Công việc được mô tả bằng Ngôn ngữ Điều khiển Công việc – JCL)."
+        },
+        {
+          "line": 1181,
+          "text": "- Desirable hardware features (to support OS) (Các tính năng phần cứng hỗ trợ HĐH):"
+        },
+        {
+          "line": 1182,
+          "text": "+ Memory protection: prevent user altering OS area."
+        },
+        {
+          "line": 1183,
+          "text": "(Bảo vệ bộ nhớ: ngăn người dùng thay đổi vùng HĐH)."
+        },
+        {
+          "line": 1184,
+          "text": "+ Timer: avoid CPU monopolization."
+        },
+        {
+          "line": 1185,
+          "text": "(Bộ định thời: tránh việc CPU bị chiếm dụng toàn bộ)."
+        },
+        {
+          "line": 1186,
+          "text": "+ Privileged instructions: only OS executes them (e.g., I/O)."
+        },
+        {
+          "line": 1187,
+          "text": "(Lệnh đặc quyền: chỉ HĐH được phép thực thi, ví dụ: I/O)."
+        },
+        {
+          "line": 1188,
+          "text": "+ Interrupts: allow OS to regain control from user programs."
+        },
+        {
+          "line": 1189,
+          "text": "(Ngắt: cho phép HĐH giành lại quyền từ chương trình người dùng)."
+        },
+        {
+          "line": 1190,
+          "text": "1.5. Multiprogramming & Time Sharing:"
+        },
+        {
+          "line": 1191,
+          "text": "- Multiprogramming (Đa chương trình):"
+        },
+        {
+          "line": 1192,
+          "text": "+ Multiple jobs in memory; CPU switches between jobs to reduce idle time."
+        },
+        {
+          "line": 1193,
+          "text": "(Nhiều công việc trong bộ nhớ; CPU chuyển đổi giữa các công việc để giảm thời gian nhàn rỗi)."
+        },
+        {
+          "line": 1194,
+          "text": "- Time-sharing systems (Hệ thống chia sẻ thời gian):"
+        },
+        {
+          "line": 1195,
+          "text": "+ Users interact via terminals."
+        },
+        {
+          "line": 1196,
+          "text": "(Người dùng tương tác qua thiết bị đầu cuối)."
+        },
+        {
+          "line": 1197,
+          "text": "+ CPU time divided into quanta; multiple users share system simultaneously."
+        },
+        {
+          "line": 1198,
+          "text": "(Thời gian CPU được chia thành lát (quanta); nhiều người dùng chia sẻ hệ thống cùng lúc)."
+        },
+        {
+          "line": 1199,
+          "text": "2. Scheduling:"
+        },
+        {
+          "line": 1200,
+          "text": "2.1. Concept:"
+        },
+        {
+          "line": 1201,
+          "text": "- Program = executable file (on disk)."
+        },
+        {
+          "line": 1202,
+          "text": "(Chương trình = tệp thực thi trên đĩa)."
+        },
+        {
+          "line": 1203,
+          "text": "- Process = program in execution (in memory, managed by OS)."
+        },
+        {
+          "line": 1204,
+          "text": "(Tiến trình = chương trình đang thực thi trong bộ nhớ, được HĐH quản lý)."
+        },
+        {
+          "line": 1205,
+          "text": "- Scheduling decides which process runs and when → key to multiprogramming."
+        },
+        {
+          "line": 1206,
+          "text": "(Lập lịch quyết định tiến trình nào chạy và khi nào → then chốt của đa chương trình)."
+        },
+        {
+          "line": 1207,
+          "text": "2.2. Types of Scheduling:"
+        },
+        {
+          "line": 1208,
+          "text": "- Long-term scheduling (Lập lịch dài hạn):"
+        },
+        {
+          "line": 1209,
+          "text": "+ Controls degree of multiprogramming."
+        },
+        {
+          "line": 1210,
+          "text": "(Điều khiển mức độ đa chương trình)."
+        },
+        {
+          "line": 1211,
+          "text": "+ Decides which jobs are admitted from the job pool (external memory) into memory for execution."
+        },
+        {
+          "line": 1212,
+          "text": "(Quyết định công việc nào từ hàng đợi công việc (bộ nhớ ngoài) được đưa vào bộ nhớ để thực thi)."
+        },
+        {
+          "line": 1213,
+          "text": "+ Balance between I/O-bound and CPU-bound jobs."
+        },
+        {
+          "line": 1214,
+          "text": "(Cân bằng giữa công việc phụ thuộc I/O và công việc phụ thuộc CPU)."
+        },
+        {
+          "line": 1215,
+          "text": "- Medium-term scheduling (Lập lịch trung hạn):"
+        },
+        {
+          "line": 1216,
+          "text": "+ Part of swapping function."
+        },
+        {
+          "line": 1217,
+          "text": "(Một phần của chức năng hoán đổi – swapping)."
+        },
+        {
+          "line": 1218,
+          "text": "+ Temporarily removes (swap out) processes from memory to reduce load."
+        },
+        {
+          "line": 1219,
+          "text": "(Tạm thời đưa tiến trình ra khỏi bộ nhớ – swap out – để giảm tải)."
+        },
+        {
+          "line": 1220,
+          "text": "+ Later swaps them back in (swap in) when resources available."
+        },
+        {
+          "line": 1221,
+          "text": "(Sau đó đưa trở lại – swap in – khi có tài nguyên)."
+        },
+        {
+          "line": 1222,
+          "text": "+ Helps manage memory usage and system responsiveness."
+        },
+        {
+          "line": 1223,
+          "text": "(Giúp quản lý sử dụng bộ nhớ và cải thiện phản hồi hệ thống)."
+        },
+        {
+          "line": 1224,
+          "text": "- Short-term scheduling (CPU scheduling / dispatcher) (Lập lịch ngắn hạn – còn gọi là lập lịch CPU hoặc bộ phân phối):"
+        },
+        {
+          "line": 1225,
+          "text": "+ Runs most frequently."
+        },
+        {
+          "line": 1226,
+          "text": "(Được thực hiện thường xuyên nhất)."
+        },
+        {
+          "line": 1227,
+          "text": "+ Chooses which process in ready queue gets the CPU next."
+        },
+        {
+          "line": 1228,
+          "text": "(Chọn tiến trình nào trong hàng đợi sẵn sàng được cấp CPU tiếp theo)."
+        },
+        {
+          "line": 1229,
+          "text": "+ Must be fast (executed often, fine-grained decisions)."
+        },
+        {
+          "line": 1230,
+          "text": "(Phải nhanh vì được thực hiện liên tục và ở mức chi tiết)."
+        },
+        {
+          "line": 1231,
+          "text": "2.3. Process States:"
+        },
+        {
+          "line": 1232,
+          "text": "- Five-state model (Mô hình 5 trạng thái):"
+        },
+        {
+          "line": 1233,
+          "text": "+ New → Ready → Running → Blocked (Waiting) → Exit."
+        },
+        {
+          "line": 1234,
+          "text": "(Mới → Sẵn sàng → Đang chạy → Bị chặn (chờ) → Kết thúc)."
+        },
+        {
+          "line": 1235,
+          "text": "- Interrupts or I/O events can cause transitions."
+        },
+        {
+          "line": 1236,
+          "text": "(Ngắt hoặc sự kiện I/O có thể gây chuyển trạng thái)."
+        },
+        {
+          "line": 1237,
+          "text": "2.4. Process Control Block (PCB):"
+        },
+        {
+          "line": 1238,
+          "text": "- Data structure OS uses to manage processes."
+        },
+        {
+          "line": 1239,
+          "text": "(Cấu trúc dữ liệu HĐH dùng để quản lý tiến trình)."
+        },
+        {
+          "line": 1240,
+          "text": "- Contains (Bao gồm):"
+        },
+        {
+          "line": 1241,
+          "text": "+ Process state."
+        },
+        {
+          "line": 1242,
+          "text": "(Trạng thái tiến trình)."
+        },
+        {
+          "line": 1243,
+          "text": "+ Register values (saved when process blocked)."
+        },
+        {
+          "line": 1244,
+          "text": "(Giá trị thanh ghi – lưu lại khi tiến trình bị chặn)."
+        },
+        {
+          "line": 1245,
+          "text": "+ Program counter (next instruction to execute)."
+        },
+        {
+          "line": 1246,
+          "text": "(Bộ đếm lệnh – chỉ lệnh kế tiếp cần thực thi)."
+        },
+        {
+          "line": 1247,
+          "text": "+ Memory management info."
+        },
+        {
+          "line": 1248,
+          "text": "(Thông tin quản lý bộ nhớ)."
+        },
+        {
+          "line": 1249,
+          "text": "+ I/O status, accounting data."
+        },
+        {
+          "line": 1250,
+          "text": "(Trạng thái I/O, dữ liệu theo dõi tài nguyên)."
+        },
+        {
+          "line": 1251,
+          "text": "3. Memory Management:"
+        },
+        {
+          "line": 1252,
+          "text": "3.1. Why Memory Management?"
+        },
+        {
+          "line": 1253,
+          "text": "- Programs/processes demand more memory than available."
+        },
+        {
+          "line": 1254,
+          "text": "(Chương trình/tiến trình thường đòi hỏi nhiều bộ nhớ hơn lượng có sẵn)."
+        },
+        {
+          "line": 1255,
+          "text": "- Multiple processes must share memory."
+        },
+        {
+          "line": 1256,
+          "text": "(Nhiều tiến trình phải chia sẻ bộ nhớ)."
+        },
+        {
+          "line": 1257,
+          "text": "- OS decides: who gets memory, how much, and when."
+        },
+        {
+          "line": 1258,
+          "text": "(HĐH quyết định: tiến trình nào được cấp bộ nhớ, bao nhiêu và khi nào)."
+        },
+        {
+          "line": 1259,
+          "text": "- Sometimes a process must be swapped to disk to free memory."
+        },
+        {
+          "line": 1260,
+          "text": "(Đôi khi một tiến trình phải được hoán đổi ra đĩa để giải phóng bộ nhớ)."
+        },
+        {
+          "line": 1261,
+          "text": "3.2. Techniques:"
+        },
+        {
+          "line": 1262,
+          "text": "(a) Swapping:"
+        },
+        {
+          "line": 1263,
+          "text": "- Move process out of memory → disk (swap out)."
+        },
+        {
+          "line": 1264,
+          "text": "(Đưa tiến trình ra khỏi bộ nhớ → đĩa)."
+        },
+        {
+          "line": 1265,
+          "text": "- Bring back into memory later (swap in)."
+        },
+        {
+          "line": 1266,
+          "text": "(Đưa lại vào bộ nhớ sau này)."
+        },
+        {
+          "line": 1267,
+          "text": "- Allows more processes than physical memory alone."
+        },
+        {
+          "line": 1268,
+          "text": "(Cho phép nhiều tiến trình hơn bộ nhớ vật lý có thể chứa)."
+        },
+        {
+          "line": 1269,
+          "text": "(b) Partitioning:"
+        },
+        {
+          "line": 1270,
+          "text": "- Fixed partitions: memory divided into fixed-size blocks."
+        },
+        {
+          "line": 1271,
+          "text": "(Phân vùng cố định: bộ nhớ chia thành khối kích thước cố định)."
+        },
+        {
+          "line": 1272,
+          "text": "- Dynamic partitions: memory divided based on process size."
+        },
+        {
+          "line": 1273,
+          "text": "(Phân vùng động: bộ nhớ chia theo kích thước tiến trình)."
+        },
+        {
+          "line": 1274,
+          "text": "+ Better utilization, but can cause fragmentation."
+        },
+        {
+          "line": 1275,
+          "text": "(Tận dụng tốt hơn, nhưng có thể gây phân mảnh)."
+        },
+        {
+          "line": 1276,
+          "text": "- Logical vs Physical addresses (Địa chỉ logic vs vật lý):"
+        },
+        {
+          "line": 1277,
+          "text": "+ Logical (offset) = relative to program start."
+        },
+        {
+          "line": 1278,
+          "text": "(Logic = tính từ đầu chương trình)."
+        },
+        {
+          "line": 1279,
+          "text": "+ Physical = actual hardware address."
+        },
+        {
+          "line": 1280,
+          "text": "(Vật lý = địa chỉ thật trên phần cứng)."
+        },
+        {
+          "line": 1281,
+          "text": "+ Base register holds program start in memory."
+        },
+        {
+          "line": 1282,
+          "text": "(Thanh ghi cơ sở lưu vị trí bắt đầu chương trình trong bộ nhớ)."
+        },
+        {
+          "line": 1283,
+          "text": "(c) Paging:"
+        },
+        {
+          "line": 1284,
+          "text": "- Process divided into pages (fixed size, e.g., 4KB)."
+        },
+        {
+          "line": 1285,
+          "text": "(Tiến trình chia thành các trang cố định, ví dụ 4KB)."
+        },
+        {
+          "line": 1286,
+          "text": "- Memory divided into frames (same size)."
+        },
+        {
+          "line": 1287,
+          "text": "(Bộ nhớ chia thành khung cùng kích thước)."
+        },
+        {
+          "line": 1288,
+          "text": "- Pages loaded into any available frame."
+        },
+        {
+          "line": 1289,
+          "text": "(Trang có thể nạp vào bất kỳ khung trống nào)."
+        },
+        {
+          "line": 1290,
+          "text": "- Logical address = (page number, offset)."
+        },
+        {
+          "line": 1291,
+          "text": "(Địa chỉ logic = (số trang, độ dời))."
+        },
+        {
+          "line": 1292,
+          "text": "- OS maintains page table to map logical → physical addresses."
+        },
+        {
+          "line": 1293,
+          "text": "(HĐH quản lý bảng trang để ánh xạ địa chỉ logic → vật lý)."
+        },
+        {
+          "line": 1294,
+          "text": "(d) Virtual Memory (Demand Paging):"
+        },
+        {
+          "line": 1295,
+          "text": "- Only needed pages of a process are loaded."
+        },
+        {
+          "line": 1296,
+          "text": "(Chỉ nạp những trang cần thiết của tiến trình)."
+        },
+        {
+          "line": 1297,
+          "text": "- Page fault occurs if referenced page not in memory → OS loads it."
+        },
+        {
+          "line": 1298,
+          "text": "(Lỗi trang xảy ra nếu trang được tham chiếu chưa có trong bộ nhớ → HĐH sẽ nạp vào)."
+        },
+        {
+          "line": 1299,
+          "text": "- Principle of locality: processes use only small portions at a time."
+        },
+        {
+          "line": 1300,
+          "text": "(Nguyên lý địa phương: tiến trình thường chỉ dùng một phần nhỏ trong mỗi thời điểm)."
+        },
+        {
+          "line": 1301,
+          "text": "- Advantages: supports large programs, more processes in memory."
+        },
+        {
+          "line": 1302,
+          "text": "(Ưu điểm: hỗ trợ chương trình lớn, nhiều tiến trình cùng lúc hơn)."
+        },
+        {
+          "line": 1303,
+          "text": "- Disadvantages: page replacement overhead, thrashing risk."
+        },
+        {
+          "line": 1304,
+          "text": "(Nhược điểm: tốn chi phí thay trang, nguy cơ “thrashing”)."
+        },
+        {
+          "line": 1305,
+          "text": "(e) Translation Lookaside Buffer (TLB):"
+        },
+        {
+          "line": 1306,
+          "text": "- Hardware cache storing recent page table entries."
+        },
+        {
+          "line": 1307,
+          "text": "(Bộ nhớ đệm phần cứng lưu ánh xạ trang gần đây)."
+        },
+        {
+          "line": 1308,
+          "text": "- TLB hit → fast translation."
+        },
+        {
+          "line": 1309,
+          "text": "(TLB hit → dịch nhanh)."
+        },
+        {
+          "line": 1310,
+          "text": "- TLB miss → must access page table in memory."
+        },
+        {
+          "line": 1311,
+          "text": "(TLB miss → phải truy cập bảng trang trong bộ nhớ chính)."
+        },
+        {
+          "line": 1312,
+          "text": "(f) Segmentation:"
+        },
+        {
+          "line": 1313,
+          "text": "- Memory viewed as segments (code, data, stack, heap)."
+        },
+        {
+          "line": 1314,
+          "text": "(Bộ nhớ được chia theo đoạn: code, dữ liệu, stack, heap)."
+        },
+        {
+          "line": 1315,
+          "text": "- Segments can vary in size."
+        },
+        {
+          "line": 1316,
+          "text": "(Các đoạn có thể khác kích thước)."
+        },
+        {
+          "line": 1317,
+          "text": "- Advantages (Ưu điểm):"
+        },
+        {
+          "line": 1318,
+          "text": "+ Matches program structure. (Phù hợp cấu trúc chương trình)."
+        },
+        {
+          "line": 1319,
+          "text": "+ Easy sharing and protection. (Dễ chia sẻ và bảo vệ)."
+        },
+        {
+          "line": 1320,
+          "text": "+ Independent compilation of program modules. (Hỗ trợ biên dịch độc lập các module)."
+        },
+        {
+          "line": 1321,
+          "text": "- Often combined with paging (paged segmentation)."
+        },
+        {
+          "line": 1322,
+          "text": "(Thường kết hợp với phân trang → phân đoạn có phân trang)."
+        },
+        {
+          "line": 1323,
+          "text": "Assembly Language"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M9",
+      "title": "Chapter 9 & 10. Assembly Language (MASM32)",
+      "start_line": 1324,
+      "end_line": 1326,
+      "items": [
+        {
+          "line": 1324,
+          "text": "Chapter 9 & 10. Assembly Language (MASM32):"
+        },
+        {
+          "line": 1325,
+          "text": "OUT OF SCOPE"
+        },
+        {
+          "line": 1326,
+          "text": "Digital Logic"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M10",
+      "title": "Chapter 11. Digital Logic",
+      "start_line": 1327,
+      "end_line": 1476,
+      "items": [
+        {
+          "line": 1327,
+          "text": "Chapter 11. Digital Logic:"
+        },
+        {
+          "line": 1328,
+          "text": "1. Boolean Algebra:"
+        },
+        {
+          "line": 1329,
+          "text": "1.1. Overview:"
+        },
+        {
+          "line": 1330,
+          "text": "- Mathematical discipline used to design and analyze digital circuits."
+        },
+        {
+          "line": 1331,
+          "text": "(Ngành toán học dùng để thiết kế và phân tích mạch số)."
+        },
+        {
+          "line": 1332,
+          "text": "- Named after George Boole (1854)."
+        },
+        {
+          "line": 1333,
+          "text": "(Được đặt theo tên George Boole (1854))."
+        },
+        {
+          "line": 1334,
+          "text": "- Claude Shannon (1938) showed Boolean algebra can model relay-switching circuits."
+        },
+        {
+          "line": 1335,
+          "text": "(Claude Shannon (1938) đã chỉ ra rằng đại số Boole có thể mô hình hóa các mạch rơ-le công tắc)."
+        },
+        {
+          "line": 1336,
+          "text": "- Applications:"
+        },
+        {
+          "line": 1337,
+          "text": "+ Analysis: describe digital circuit behavior."
+        },
+        {
+          "line": 1338,
+          "text": "(Phân tích: mô tả hành vi của mạch số)."
+        },
+        {
+          "line": 1339,
+          "text": "+ Design: develop simplified implementations of logic functions."
+        },
+        {
+          "line": 1340,
+          "text": "(Thiết kế: phát triển các cách triển khai đơn giản hóa của hàm logic)."
+        },
+        {
+          "line": 1341,
+          "text": "1.2. Boolean Set & Operators:"
+        },
+        {
+          "line": 1342,
+          "text": "- Set: B = {0,1} = {False, True}."
+        },
+        {
+          "line": 1343,
+          "text": "(Tập: B = {0,1} = {Sai, Đúng})."
+        },
+        {
+          "line": 1344,
+          "text": "- Basic operators:"
+        },
+        {
+          "line": 1345,
+          "text": "+ AND (·): result = 1 only if both operands = 1."
+        },
+        {
+          "line": 1346,
+          "text": "(AND (·): kết quả = 1 chỉ khi cả hai toán hạng = 1)."
+        },
+        {
+          "line": 1347,
+          "text": "+ OR (+): result = 1 if either operand = 1."
+        },
+        {
+          "line": 1348,
+          "text": "(OR (+): kết quả = 1 nếu một trong hai toán hạng = 1)."
+        },
+        {
+          "line": 1349,
+          "text": "+ NOT (¬ or ’): inverts operand."
+        },
+        {
+          "line": 1350,
+          "text": "(NOT (¬ hoặc ’): đảo ngược giá trị toán hạng)."
+        },
+        {
+          "line": 1351,
+          "text": "- Other operators: NAND, NOR, XOR (exclusive OR)."
+        },
+        {
+          "line": 1352,
+          "text": "(Các toán tử khác: NAND, NOR, XOR (OR loại trừ))."
+        },
+        {
+          "line": 1353,
+          "text": "- Precedence: NOT > AND > OR (like algebra)."
+        },
+        {
+          "line": 1354,
+          "text": "(Thứ tự ưu tiên: NOT > AND > OR (giống trong đại số))."
+        },
+        {
+          "line": 1355,
+          "text": "- Concatenation rule: AND may be written without dot (e.g., AB = A·B)."
+        },
+        {
+          "line": 1356,
+          "text": "(Quy tắc nối: AND có thể viết không cần dấu chấm (ví dụ: AB = A·B))."
+        },
+        {
+          "line": 1357,
+          "text": "1.3. Boolean Variables:"
+        },
+        {
+          "line": 1358,
+          "text": "- Variables take value 0 or 1."
+        },
+        {
+          "line": 1359,
+          "text": "(Biến chỉ nhận giá trị 0 hoặc 1)."
+        },
+        {
+          "line": 1360,
+          "text": "- Used to express logical relationships in circuits."
+        },
+        {
+          "line": 1361,
+          "text": "(Dùng để biểu diễn các quan hệ logic trong mạch)."
+        },
+        {
+          "line": 1362,
+          "text": "- Boolean expressions → simplified for implementation."
+        },
+        {
+          "line": 1363,
+          "text": "(Biểu thức Boolean → được đơn giản hóa để triển khai)."
+        },
+        {
+          "line": 1364,
+          "text": "1.4. Identities of Boolean Algebra (basic rules):"
+        },
+        {
+          "line": 1365,
+          "text": "2. Basic Logic Gates:"
+        },
+        {
+          "line": 1366,
+          "text": "2.1. Concept:"
+        },
+        {
+          "line": 1367,
+          "text": "- Logic gate = physical device implementing a Boolean function."
+        },
+        {
+          "line": 1368,
+          "text": "(Cổng logic = thiết bị vật lý thực hiện một hàm Boolean)."
+        },
+        {
+          "line": 1369,
+          "text": "- Input and output values = binary (0 or 1)."
+        },
+        {
+          "line": 1370,
+          "text": "(Giá trị đầu vào và đầu ra = nhị phân (0 hoặc 1))."
+        },
+        {
+          "line": 1371,
+          "text": "- Built from electronic switches (transistors)."
+        },
+        {
+          "line": 1372,
+          "text": "(Được tạo từ các công tắc điện tử (transistor))."
+        },
+        {
+          "line": 1373,
+          "text": "- Represented by symbols + truth tables."
+        },
+        {
+          "line": 1374,
+          "text": "(Được biểu diễn bằng ký hiệu và bảng chân trị)."
+        },
+        {
+          "line": 1375,
+          "text": "2.2. Fundamental Gates:"
+        },
+        {
+          "line": 1376,
+          "text": "- NOT Gate (Inverter):"
+        },
+        {
+          "line": 1377,
+          "text": "+ Function: output = complement of input."
+        },
+        {
+          "line": 1378,
+          "text": "(Chức năng: đầu ra = phần bù của đầu vào)."
+        },
+        {
+          "line": 1379,
+          "text": "+ Boolean: Y = A′"
+        },
+        {
+          "line": 1380,
+          "text": "(Biểu thức Boolean: Y = A′)."
+        },
+        {
+          "line": 1381,
+          "text": "- AND Gate:"
+        },
+        {
+          "line": 1382,
+          "text": "+ Function: output = 1 only if all inputs = 1."
+        },
+        {
+          "line": 1383,
+          "text": "(Chức năng: đầu ra = 1 chỉ khi tất cả đầu vào = 1)."
+        },
+        {
+          "line": 1384,
+          "text": "+ Boolean: Y = A·B"
+        },
+        {
+          "line": 1385,
+          "text": "(Biểu thức Boolean: Y = A·B)."
+        },
+        {
+          "line": 1386,
+          "text": "- OR Gate:"
+        },
+        {
+          "line": 1387,
+          "text": "+ Function: output = 1 if any input = 1."
+        },
+        {
+          "line": 1388,
+          "text": "(Chức năng: đầu ra = 1 nếu có bất kỳ đầu vào nào = 1)."
+        },
+        {
+          "line": 1389,
+          "text": "+ Boolean: Y = A + B"
+        },
+        {
+          "line": 1390,
+          "text": "(Biểu thức Boolean: Y = A + B)."
+        },
+        {
+          "line": 1391,
+          "text": "2.3. Derived Gates:"
+        },
+        {
+          "line": 1392,
+          "text": "- NAND Gate (NOT-AND)"
+        },
+        {
+          "line": 1393,
+          "text": "+ Y = (A·B)′"
+        },
+        {
+          "line": 1394,
+          "text": "+ Truth table = inverse of AND."
+        },
+        {
+          "line": 1395,
+          "text": "(Bảng chân trị = đảo của AND)."
+        },
+        {
+          "line": 1396,
+          "text": "+ Universal gate: can build any Boolean function."
+        },
+        {
+          "line": 1397,
+          "text": "(Cổng phổ dụng: có thể xây dựng mọi hàm Boolean)."
+        },
+        {
+          "line": 1398,
+          "text": "- NOR Gate (NOT-OR)"
+        },
+        {
+          "line": 1399,
+          "text": "+ Y = (A + B)′"
+        },
+        {
+          "line": 1400,
+          "text": "+ Truth table = inverse of OR."
+        },
+        {
+          "line": 1401,
+          "text": "(Bảng chân trị = đảo của OR)."
+        },
+        {
+          "line": 1402,
+          "text": "+ Also a universal gate."
+        },
+        {
+          "line": 1403,
+          "text": "(Cũng là một cổng phổ dụng)."
+        },
+        {
+          "line": 1404,
+          "text": "- XOR Gate (Exclusive-OR)"
+        },
+        {
+          "line": 1405,
+          "text": "+ Y = A ⊕ B = A′·B + A·B′"
+        },
+        {
+          "line": 1406,
+          "text": "+ Output = 1 if inputs are different."
+        },
+        {
+          "line": 1407,
+          "text": "(Đầu ra = 1 nếu các đầu vào khác nhau)."
+        },
+        {
+          "line": 1408,
+          "text": "- XNOR Gate (Exclusive-NOR)"
+        },
+        {
+          "line": 1409,
+          "text": "+ Y = (A ⊕ B)′"
+        },
+        {
+          "line": 1410,
+          "text": "+ Output = 1 if inputs are the same."
+        },
+        {
+          "line": 1411,
+          "text": "(Đầu ra = 1 nếu các đầu vào giống nhau)."
+        },
+        {
+          "line": 1412,
+          "text": "3. Combinational Circuit:"
+        },
+        {
+          "line": 1413,
+          "text": "3.1. Concept:"
+        },
+        {
+          "line": 1414,
+          "text": "- Combinational circuit = output depends only on current inputs."
+        },
+        {
+          "line": 1415,
+          "text": "(Mạch tổ hợp = đầu ra chỉ phụ thuộc vào đầu vào hiện tại)."
+        },
+        {
+          "line": 1416,
+          "text": "- Boolean function → implemented as a network of logic gates."
+        },
+        {
+          "line": 1417,
+          "text": "(Hàm Boolean → được triển khai thành một mạng các cổng logic)."
+        },
+        {
+          "line": 1418,
+          "text": "- More complex function → more complex circuit → cần minimization để giảm số cổng."
+        },
+        {
+          "line": 1419,
+          "text": "(Hàm càng phức tạp → mạch càng phức tạp → cần tối thiểu hóa để giảm số lượng cổng)."
+        },
+        {
+          "line": 1420,
+          "text": "3.2. Representation of Boolean Functions:"
+        },
+        {
+          "line": 1421,
+          "text": "- Sum of Products (SOP): OR of multiple AND terms."
+        },
+        {
+          "line": 1422,
+          "text": "+ Example: F(A,B,C) = A′BC + AB′C + ABC."
+        },
+        {
+          "line": 1423,
+          "text": "(Ví dụ: F(A,B,C) = A′BC + AB′C + ABC)."
+        },
+        {
+          "line": 1424,
+          "text": "- Product of Sums (POS): AND of multiple OR terms."
+        },
+        {
+          "line": 1425,
+          "text": "+ Example: F(A,B,C) = (A + B + C′)(A′ + B + C)."
+        },
+        {
+          "line": 1426,
+          "text": "(Ví dụ: F(A,B,C) = (A + B + C′)(A′ + B + C))."
+        },
+        {
+          "line": 1427,
+          "text": "- Both forms can be derived from truth tables."
+        },
+        {
+          "line": 1428,
+          "text": "(Cả hai dạng có thể được suy ra từ bảng chân trị)."
+        },
+        {
+          "line": 1429,
+          "text": "3.3. Simplification Methods:"
+        },
+        {
+          "line": 1430,
+          "text": "(a) Algebraic Simplification:"
+        },
+        {
+          "line": 1431,
+          "text": "- Apply Boolean algebra laws (identity, null, idempotent, distributive, etc.)."
+        },
+        {
+          "line": 1432,
+          "text": "(Áp dụng các luật của đại số Boolean (đồng nhất, vô hiệu, lũy đẳng, phân phối, …))."
+        },
+        {
+          "line": 1433,
+          "text": "- Advantage: works for any number of variables."
+        },
+        {
+          "line": 1434,
+          "text": "(Ưu điểm: áp dụng được cho mọi số lượng biến)."
+        },
+        {
+          "line": 1435,
+          "text": "- Disadvantage: may not give minimal result."
+        },
+        {
+          "line": 1436,
+          "text": "(Nhược điểm: có thể không cho kết quả tối thiểu)."
+        },
+        {
+          "line": 1437,
+          "text": "(b) Karnaugh Map (K-map):"
+        },
+        {
+          "line": 1438,
+          "text": "- Graphical tool for simplifying Boolean functions."
+        },
+        {
+          "line": 1439,
+          "text": "(Công cụ đồ họa để đơn giản hóa các hàm Boolean)."
+        },
+        {
+          "line": 1440,
+          "text": "- Suitable for up to 4 variables (sometimes 5–6 with extensions)."
+        },
+        {
+          "line": 1441,
+          "text": "(Phù hợp cho đến 4 biến (đôi khi 5–6 với các mở rộng))."
+        },
+        {
+          "line": 1442,
+          "text": "- Procedure:"
+        },
+        {
+          "line": 1443,
+          "text": "+ Fill map with 1’s from truth table (minterms)."
+        },
+        {
+          "line": 1444,
+          "text": "(Điền 1 vào bản đồ từ bảng chân trị (minterm))."
+        },
+        {
+          "line": 1445,
+          "text": "+ Group adjacent 1’s in sizes of 2ⁿ (1, 2, 4, 8, …)."
+        },
+        {
+          "line": 1446,
+          "text": "(Nhóm các số 1 liền kề theo kích thước 2ⁿ (1, 2, 4, 8, …))."
+        },
+        {
+          "line": 1447,
+          "text": "+ Write simplified expression for each group."
+        },
+        {
+          "line": 1448,
+          "text": "(Viết biểu thức đơn giản hóa cho mỗi nhóm)."
+        },
+        {
+          "line": 1449,
+          "text": "- Overlapping groups allowed."
+        },
+        {
+          "line": 1450,
+          "text": "(Cho phép các nhóm chồng lấn)."
+        },
+        {
+          "line": 1451,
+          "text": "- Goal: minimize number of terms and literals."
+        },
+        {
+          "line": 1452,
+          "text": "(Mục tiêu: giảm thiểu số lượng hạng tử và biến)."
+        },
+        {
+          "line": 1453,
+          "text": "(c) Quine–McCluskey Method:"
+        },
+        {
+          "line": 1454,
+          "text": "- Tabular, algorithmic approach → can handle more variables."
+        },
+        {
+          "line": 1455,
+          "text": "(Phương pháp dạng bảng, thuật toán → có thể xử lý nhiều biến hơn)."
+        },
+        {
+          "line": 1456,
+          "text": "- Steps:"
+        },
+        {
+          "line": 1457,
+          "text": "+ List all minterms in binary form."
+        },
+        {
+          "line": 1458,
+          "text": "(Liệt kê tất cả minterm ở dạng nhị phân)."
+        },
+        {
+          "line": 1459,
+          "text": "+ Group by number of 1’s."
+        },
+        {
+          "line": 1460,
+          "text": "(Nhóm theo số lượng bit 1)."
+        },
+        {
+          "line": 1461,
+          "text": "+ Combine terms differing in one bit (produce implicants)."
+        },
+        {
+          "line": 1462,
+          "text": "(Kết hợp các hạng tử khác nhau ở 1 bit (tạo implicant))."
+        },
+        {
+          "line": 1463,
+          "text": "+ Repeat until no further combining possible → get prime implicants."
+        },
+        {
+          "line": 1464,
+          "text": "(Lặp lại cho đến khi không thể kết hợp thêm → thu được các implicant tối tiểu (prime implicant))."
+        },
+        {
+          "line": 1465,
+          "text": "+ Build prime implicant chart → select essential prime implicants."
+        },
+        {
+          "line": 1466,
+          "text": "(Xây dựng bảng prime implicant → chọn các prime implicant thiết yếu)."
+        },
+        {
+          "line": 1467,
+          "text": "- Advantage: systematic, programmable."
+        },
+        {
+          "line": 1468,
+          "text": "(Ưu điểm: có hệ thống, có thể lập trình được)."
+        },
+        {
+          "line": 1469,
+          "text": "- Disadvantage: computationally expensive for many variables."
+        },
+        {
+          "line": 1470,
+          "text": "(Nhược điểm: tốn kém tính toán khi có nhiều biến)."
+        },
+        {
+          "line": 1471,
+          "text": "3.4. Example Applications:"
+        },
+        {
+          "line": 1472,
+          "text": "- One-Digit Packed Decimal Incrementer: Truth table → Boolean functions → simplified using K-map/Quine–McCluskey."
+        },
+        {
+          "line": 1473,
+          "text": "(Bộ cộng một chữ số thập phân đóng gói: Bảng chân trị → hàm Boolean → đơn giản hóa bằng K-map/Quine–McCluskey)."
+        },
+        {
+          "line": 1474,
+          "text": "- Shows how simplification reduces required gates."
+        },
+        {
+          "line": 1475,
+          "text": "(Thể hiện cách việc đơn giản hóa giúp giảm số cổng cần thiết)."
+        },
+        {
+          "line": 1476,
+          "text": "Instruction Sets: Characteristics and Functions"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M11",
+      "title": "Chapter 12. Instruction Sets: Characteristics and Functions",
+      "start_line": 1477,
+      "end_line": 1625,
+      "items": [
+        {
+          "line": 1477,
+          "text": "Chapter 12. Instruction Sets: Characteristics and Functions:"
+        },
+        {
+          "line": 1478,
+          "text": "1. Machine Instruction Characteristics:"
+        },
+        {
+          "line": 1479,
+          "text": "1.1. Instruction Set & Machine Instruction:"
+        },
+        {
+          "line": 1480,
+          "text": "- Machine instruction: low-level command executed by processor."
+        },
+        {
+          "line": 1481,
+          "text": "(Lệnh máy: lệnh cấp thấp được bộ xử lý thực thi)."
+        },
+        {
+          "line": 1482,
+          "text": "- Instruction set: collection of all instructions processor can execute."
+        },
+        {
+          "line": 1483,
+          "text": "(Tập lệnh: tập hợp tất cả các lệnh mà bộ xử lý có thể thực hiện)."
+        },
+        {
+          "line": 1484,
+          "text": "- Each instruction must specify enough information for CPU to execute."
+        },
+        {
+          "line": 1485,
+          "text": "(Mỗi lệnh phải chỉ định đủ thông tin để CPU thực thi)."
+        },
+        {
+          "line": 1486,
+          "text": "1.2. Elements of a Machine Instruction:"
+        },
+        {
+          "line": 1487,
+          "text": "- Operation code (opcode): action to be performed (ADD, LOAD, JUMP…)."
+        },
+        {
+          "line": 1488,
+          "text": "(Mã thao tác (opcode): hành động cần thực hiện (ADD, LOAD, JUMP…))."
+        },
+        {
+          "line": 1489,
+          "text": "- Source operand reference(s): location of input data."
+        },
+        {
+          "line": 1490,
+          "text": "(Tham chiếu toán hạng nguồn: vị trí của dữ liệu đầu vào)."
+        },
+        {
+          "line": 1491,
+          "text": "- Result operand reference: where result is stored."
+        },
+        {
+          "line": 1492,
+          "text": "(Tham chiếu toán hạng kết quả: nơi lưu kết quả)."
+        },
+        {
+          "line": 1493,
+          "text": "- Next instruction reference: address of following instruction."
+        },
+        {
+          "line": 1494,
+          "text": "(Tham chiếu lệnh tiếp theo: địa chỉ của lệnh kế tiếp)."
+        },
+        {
+          "line": 1495,
+          "text": "1.3. Operand Locations:"
+        },
+        {
+          "line": 1496,
+          "text": "- Processor register: fast, small storage inside CPU."
+        },
+        {
+          "line": 1497,
+          "text": "(Thanh ghi xử lý: bộ nhớ nhỏ, tốc độ cao bên trong CPU)."
+        },
+        {
+          "line": 1498,
+          "text": "- Main/virtual memory: address provided in instruction."
+        },
+        {
+          "line": 1499,
+          "text": "(Bộ nhớ chính/ảo: địa chỉ được cung cấp trong lệnh)."
+        },
+        {
+          "line": 1500,
+          "text": "- Immediate: value embedded directly in instruction."
+        },
+        {
+          "line": 1501,
+          "text": "(Hằng số trực tiếp: giá trị được nhúng trực tiếp trong lệnh)."
+        },
+        {
+          "line": 1502,
+          "text": "- I/O device: instruction specifies device/module (via port or memory-mapped I/O)."
+        },
+        {
+          "line": 1503,
+          "text": "(Thiết bị I/O: lệnh chỉ định thiết bị/mô-đun (thông qua cổng hoặc I/O ánh xạ bộ nhớ))."
+        },
+        {
+          "line": 1504,
+          "text": "1.4. Instruction Representation:"
+        },
+        {
+          "line": 1505,
+          "text": "- Inside CPU: instructions are binary patterns."
+        },
+        {
+          "line": 1506,
+          "text": "(Trong CPU: các lệnh là các mẫu nhị phân)."
+        },
+        {
+          "line": 1507,
+          "text": "- Divided into fields → opcode, addressing, operands."
+        },
+        {
+          "line": 1508,
+          "text": "(Chia thành các trường → opcode, chế độ định địa chỉ, toán hạng)."
+        },
+        {
+          "line": 1509,
+          "text": "1.5. Instruction Types (based on number of addresses):"
+        },
+        {
+          "line": 1510,
+          "text": "- 3-address instruction: 2 source + 1 destination."
+        },
+        {
+          "line": 1511,
+          "text": "(Lệnh 3 địa chỉ: 2 nguồn + 1 đích)."
+        },
+        {
+          "line": 1512,
+          "text": "- 2-address instruction: one operand reused as result."
+        },
+        {
+          "line": 1513,
+          "text": "(Lệnh 2 địa chỉ: một toán hạng được tái sử dụng làm kết quả)."
+        },
+        {
+          "line": 1514,
+          "text": "- 1-address instruction: accumulator used for implicit operand."
+        },
+        {
+          "line": 1515,
+          "text": "(Lệnh 1 địa chỉ: bộ tích lũy được dùng làm toán hạng ngầm định)."
+        },
+        {
+          "line": 1516,
+          "text": "- 0-address instruction: stack-based (operands on top of stack)."
+        },
+        {
+          "line": 1517,
+          "text": "(Lệnh 0 địa chỉ: dựa trên ngăn xếp (toán hạng nằm ở đỉnh ngăn xếp))."
+        },
+        {
+          "line": 1518,
+          "text": "1.6. Instruction Set Design Issues:"
+        },
+        {
+          "line": 1519,
+          "text": "- Operation repertoire: which operations are supported."
+        },
+        {
+          "line": 1520,
+          "text": "(Tập thao tác: những thao tác nào được hỗ trợ)."
+        },
+        {
+          "line": 1521,
+          "text": "- Instruction format: length, number of addresses."
+        },
+        {
+          "line": 1522,
+          "text": "(Định dạng lệnh: độ dài, số địa chỉ)."
+        },
+        {
+          "line": 1523,
+          "text": "- Data types: numeric, character, logical."
+        },
+        {
+          "line": 1524,
+          "text": "(Kiểu dữ liệu: số học, ký tự, logic)."
+        },
+        {
+          "line": 1525,
+          "text": "- Addressing modes: how to specify operand location."
+        },
+        {
+          "line": 1526,
+          "text": "(Chế độ định địa chỉ: cách chỉ định vị trí toán hạng)."
+        },
+        {
+          "line": 1527,
+          "text": "- Registers: how many, how they’re used."
+        },
+        {
+          "line": 1528,
+          "text": "(Thanh ghi: số lượng và cách sử dụng)."
+        },
+        {
+          "line": 1529,
+          "text": "2. Types of Operands:"
+        },
+        {
+          "line": 1530,
+          "text": "2.1. Numbers:"
+        },
+        {
+          "line": 1531,
+          "text": "- Binary integer (fixed-point): standard whole numbers."
+        },
+        {
+          "line": 1532,
+          "text": "(Số nguyên nhị phân (số cố định): các số nguyên chuẩn)."
+        },
+        {
+          "line": 1533,
+          "text": "- Binary floating-point: real numbers with fraction + exponent, limited precision."
+        },
+        {
+          "line": 1534,
+          "text": "(Số thực dấu chấm động nhị phân: số thực gồm phần thập phân + số mũ, độ chính xác giới hạn)."
+        },
+        {
+          "line": 1535,
+          "text": "- Decimal (packed decimal): each decimal digit stored in 4 bits (two digits per byte)."
+        },
+        {
+          "line": 1536,
+          "text": "(Số thập phân (dạng đóng gói): mỗi chữ số thập phân lưu trong 4 bit (hai chữ số mỗi byte))."
+        },
+        {
+          "line": 1537,
+          "text": "+ Example: number 37 → 0011 0111."
+        },
+        {
+          "line": 1538,
+          "text": "(Ví dụ: số 37 → 0011 0111)."
+        },
+        {
+          "line": 1539,
+          "text": "2.2. Characters:"
+        },
+        {
+          "line": 1540,
+          "text": "- Text stored as character codes."
+        },
+        {
+          "line": 1541,
+          "text": "(Văn bản được lưu dưới dạng mã ký tự)."
+        },
+        {
+          "line": 1542,
+          "text": "- IRA (International Reference Alphabet): also known as ASCII in the U.S."
+        },
+        {
+          "line": 1543,
+          "text": "(IRA (Bảng chữ cái tham chiếu quốc tế): còn gọi là ASCII tại Hoa Kỳ)."
+        },
+        {
+          "line": 1544,
+          "text": "- EBCDIC (Extended Binary-Coded Decimal Interchange Code): used on IBM mainframes."
+        },
+        {
+          "line": 1545,
+          "text": "(EBCDIC (Mã trao đổi thập phân nhị phân mở rộng): được dùng trên hệ thống IBM mainframe)."
+        },
+        {
+          "line": 1546,
+          "text": "2.3. Logical Data:"
+        },
+        {
+          "line": 1547,
+          "text": "- n-bit unit (bit, byte, word…)."
+        },
+        {
+          "line": 1548,
+          "text": "(Đơn vị n-bit (bit, byte, word…))."
+        },
+        {
+          "line": 1549,
+          "text": "- Each bit = 0 or 1 → useful for arrays of Boolean values."
+        },
+        {
+          "line": 1550,
+          "text": "(Mỗi bit = 0 hoặc 1 → hữu ích cho mảng giá trị Boolean)."
+        },
+        {
+          "line": 1551,
+          "text": "- Benefits:"
+        },
+        {
+          "line": 1552,
+          "text": "+ Efficient memory usage for bit arrays."
+        },
+        {
+          "line": 1553,
+          "text": "(Sử dụng bộ nhớ hiệu quả cho mảng bit)."
+        },
+        {
+          "line": 1554,
+          "text": "+ Useful for bit manipulation (masking, shifting)."
+        },
+        {
+          "line": 1555,
+          "text": "(Hữu ích cho thao tác bit (che, dịch bit))."
+        },
+        {
+          "line": 1556,
+          "text": "- Example uses:"
+        },
+        {
+          "line": 1557,
+          "text": "+ Software floating-point implementation (bit shifts)."
+        },
+        {
+          "line": 1558,
+          "text": "(Cài đặt dấu chấm động bằng phần mềm (dịch bit))."
+        },
+        {
+          "line": 1559,
+          "text": "+ Converting from IRA → packed decimal (need to extract 4 bits)."
+        },
+        {
+          "line": 1560,
+          "text": "(Chuyển đổi từ IRA → số thập phân đóng gói (cần tách 4 bit))."
+        },
+        {
+          "line": 1561,
+          "text": "3. Types of Operations:"
+        },
+        {
+          "line": 1562,
+          "text": "3.1. Data Transfer:"
+        },
+        {
+          "line": 1563,
+          "text": "- Move data between memory, registers, I/O."
+        },
+        {
+          "line": 1564,
+          "text": "(Di chuyển dữ liệu giữa bộ nhớ, thanh ghi, I/O)."
+        },
+        {
+          "line": 1565,
+          "text": "- Examples: LOAD, STORE, MOVE, PUSH, POP."
+        },
+        {
+          "line": 1566,
+          "text": "(Ví dụ: LOAD, STORE, MOVE, PUSH, POP)."
+        },
+        {
+          "line": 1567,
+          "text": "- Special: set/reset, test, exchange, input/output."
+        },
+        {
+          "line": 1568,
+          "text": "(Đặc biệt: thiết lập/xóa, kiểm tra, trao đổi, nhập/xuất)."
+        },
+        {
+          "line": 1569,
+          "text": "3.2. Arithmetic:"
+        },
+        {
+          "line": 1570,
+          "text": "- Integer arithmetic: ADD, SUB, MUL, DIV."
+        },
+        {
+          "line": 1571,
+          "text": "(Số học nguyên: ADD, SUB, MUL, DIV)."
+        },
+        {
+          "line": 1572,
+          "text": "- Floating-point arithmetic (if hardware supported)."
+        },
+        {
+          "line": 1573,
+          "text": "(Số học dấu chấm động (nếu phần cứng hỗ trợ))."
+        },
+        {
+          "line": 1574,
+          "text": "- Packed decimal arithmetic (for business apps)."
+        },
+        {
+          "line": 1575,
+          "text": "(Số học thập phân đóng gói (cho ứng dụng thương mại))."
+        },
+        {
+          "line": 1576,
+          "text": "- Single-operand instructions:"
+        },
+        {
+          "line": 1577,
+          "text": "+ ABS (absolute value)"
+        },
+        {
+          "line": 1578,
+          "text": "(ABS (giá trị tuyệt đối))"
+        },
+        {
+          "line": 1579,
+          "text": "+ NEG (negation)"
+        },
+        {
+          "line": 1580,
+          "text": "(NEG (phủ định))"
+        },
+        {
+          "line": 1581,
+          "text": "+ INC (increment)"
+        },
+        {
+          "line": 1582,
+          "text": "(INC (tăng thêm))"
+        },
+        {
+          "line": 1583,
+          "text": "+ DEC (decrement)"
+        },
+        {
+          "line": 1584,
+          "text": "(DEC (giảm bớt))"
+        },
+        {
+          "line": 1585,
+          "text": "3.3. Logical:"
+        },
+        {
+          "line": 1586,
+          "text": "- Bitwise operations: AND, OR, XOR, NOT."
+        },
+        {
+          "line": 1587,
+          "text": "(Phép toán trên bit: AND, OR, XOR, NOT)."
+        },
+        {
+          "line": 1588,
+          "text": "- Shift operations: logical shift left/right."
+        },
+        {
+          "line": 1589,
+          "text": "(Phép dịch: dịch logic trái/phải)."
+        },
+        {
+          "line": 1590,
+          "text": "- Rotate operations: rotate bits around end-to-end."
+        },
+        {
+          "line": 1591,
+          "text": "(Phép xoay: xoay các bit từ đầu sang cuối)."
+        },
+        {
+          "line": 1592,
+          "text": "3.4. Conversion:"
+        },
+        {
+          "line": 1593,
+          "text": "- Convert data from one type to another."
+        },
+        {
+          "line": 1594,
+          "text": "(Chuyển đổi dữ liệu từ một kiểu sang kiểu khác)."
+        },
+        {
+          "line": 1595,
+          "text": "- Example: ASCII ↔ packed decimal."
+        },
+        {
+          "line": 1596,
+          "text": "(Ví dụ: ASCII ↔ số thập phân đóng gói)."
+        },
+        {
+          "line": 1597,
+          "text": "3.5. Input/Output:"
+        },
+        {
+          "line": 1598,
+          "text": "- Programmed I/O (isolated or memory-mapped)."
+        },
+        {
+          "line": 1599,
+          "text": "(I/O lập trình (cách ly hoặc ánh xạ bộ nhớ))."
+        },
+        {
+          "line": 1600,
+          "text": "- Interrupt-driven I/O."
+        },
+        {
+          "line": 1601,
+          "text": "(I/O điều khiển bằng ngắt)."
+        },
+        {
+          "line": 1602,
+          "text": "- DMA (Direct Memory Access)."
+        },
+        {
+          "line": 1603,
+          "text": "(DMA (truy cập bộ nhớ trực tiếp))."
+        },
+        {
+          "line": 1604,
+          "text": "- I/O processor for complex systems."
+        },
+        {
+          "line": 1605,
+          "text": "(Bộ xử lý I/O cho hệ thống phức tạp)."
+        },
+        {
+          "line": 1606,
+          "text": "3.6. System Control:"
+        },
+        {
+          "line": 1607,
+          "text": "- Privileged instructions for OS."
+        },
+        {
+          "line": 1608,
+          "text": "(Các lệnh đặc quyền cho hệ điều hành)."
+        },
+        {
+          "line": 1609,
+          "text": "- Examples: set mode, halt, interrupts, status control."
+        },
+        {
+          "line": 1610,
+          "text": "(Ví dụ: đặt chế độ, dừng, ngắt, điều khiển trạng thái)."
+        },
+        {
+          "line": 1611,
+          "text": "3.7. Transfer of Control:"
+        },
+        {
+          "line": 1612,
+          "text": "- Needed for repetition, decision-making, modularity."
+        },
+        {
+          "line": 1613,
+          "text": "(Cần thiết cho lặp lại, ra quyết định, và tính mô-đun)."
+        },
+        {
+          "line": 1614,
+          "text": "- Instructions:"
+        },
+        {
+          "line": 1615,
+          "text": "+ Branch: conditional/unconditional (BRP, BRN, BRZ, BRO, BRE)."
+        },
+        {
+          "line": 1616,
+          "text": "(Rẽ nhánh: có điều kiện/không điều kiện (BRP, BRN, BRZ, BRO, BRE))."
+        },
+        {
+          "line": 1617,
+          "text": "+ Skip: skip next instruction if condition true."
+        },
+        {
+          "line": 1618,
+          "text": "(Bỏ qua: bỏ qua lệnh tiếp theo nếu điều kiện đúng)."
+        },
+        {
+          "line": 1619,
+          "text": "+ Procedure call/return: modularize programs."
+        },
+        {
+          "line": 1620,
+          "text": "(Gọi/trả về thủ tục: giúp chương trình có tính mô-đun)."
+        },
+        {
+          "line": 1621,
+          "text": "(x) Uses stack frame: parameters, return address, local variables."
+        },
+        {
+          "line": 1622,
+          "text": "(Sử dụng khung ngăn xếp: tham số, địa chỉ trả về, biến cục bộ)."
+        },
+        {
+          "line": 1623,
+          "text": "(x) Supports nested procedures."
+        },
+        {
+          "line": 1624,
+          "text": "(Hỗ trợ các thủ tục lồng nhau)."
+        },
+        {
+          "line": 1625,
+          "text": "Instruction Sets: Addressing Modes and Formats"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M12",
+      "title": "Chapter 13. Instruction Sets: Addressing Modes and Formats",
+      "start_line": 1626,
+      "end_line": 1816,
+      "items": [
+        {
+          "line": 1626,
+          "text": "Chapter 13. Instruction Sets: Addressing Modes and Formats:"
+        },
+        {
+          "line": 1627,
+          "text": "1. Addressing Modes:"
+        },
+        {
+          "line": 1628,
+          "text": "1.1. Concepts & Notation:"
+        },
+        {
+          "line": 1629,
+          "text": "- Purpose: define how an instruction specifies the location of an operand."
+        },
+        {
+          "line": 1630,
+          "text": "(Mục đích: xác định cách một lệnh chỉ rõ vị trí của toán hạng)."
+        },
+        {
+          "line": 1631,
+          "text": "- Symbols:"
+        },
+        {
+          "line": 1632,
+          "text": "+ A = address field in instruction."
+        },
+        {
+          "line": 1633,
+          "text": "(A = trường địa chỉ trong lệnh)."
+        },
+        {
+          "line": 1634,
+          "text": "+ R = register contents referenced by instruction."
+        },
+        {
+          "line": 1635,
+          "text": "(R = nội dung thanh ghi được tham chiếu bởi lệnh)."
+        },
+        {
+          "line": 1636,
+          "text": "+ EA (Effective Address) = actual memory location of operand."
+        },
+        {
+          "line": 1637,
+          "text": "(EA (Địa chỉ hiệu dụng) = vị trí bộ nhớ thực của toán hạng)."
+        },
+        {
+          "line": 1638,
+          "text": "+ (X) = contents of memory location/register X."
+        },
+        {
+          "line": 1639,
+          "text": "((X) = nội dung của ô nhớ/thanh ghi X)."
+        },
+        {
+          "line": 1640,
+          "text": "1.2. Immediate Addressing:"
+        },
+        {
+          "line": 1641,
+          "text": "- Operand = value in instruction (A)."
+        },
+        {
+          "line": 1642,
+          "text": "(Toán hạng = giá trị trong lệnh (A))."
+        },
+        {
+          "line": 1643,
+          "text": "- Stored as two’s complement; sign bit on leftmost."
+        },
+        {
+          "line": 1644,
+          "text": "(Được lưu dưới dạng bù 2; bit dấu ở ngoài cùng bên trái)."
+        },
+        {
+          "line": 1645,
+          "text": "- Advantage: no extra memory reference → faster."
+        },
+        {
+          "line": 1646,
+          "text": "(Ưu điểm: không cần tham chiếu bộ nhớ bổ sung → nhanh hơn)."
+        },
+        {
+          "line": 1647,
+          "text": "- Disadvantage: operand size limited by instruction field."
+        },
+        {
+          "line": 1648,
+          "text": "(Nhược điểm: kích thước toán hạng bị giới hạn bởi trường lệnh)."
+        },
+        {
+          "line": 1649,
+          "text": "- Use: define constants, initialize variables."
+        },
+        {
+          "line": 1650,
+          "text": "(Ứng dụng: định nghĩa hằng số, khởi tạo biến)."
+        },
+        {
+          "line": 1651,
+          "text": "1.3. Direct Addressing:"
+        },
+        {
+          "line": 1652,
+          "text": "- Effective address (EA) = address field (A)"
+        },
+        {
+          "line": 1653,
+          "text": "(Địa chỉ hiệu dụng (EA) = trường địa chỉ (A))."
+        },
+        {
+          "line": 1654,
+          "text": "- Simple but limited by number of address bits available."
+        },
+        {
+          "line": 1655,
+          "text": "(Đơn giản nhưng bị giới hạn bởi số bit địa chỉ có sẵn)."
+        },
+        {
+          "line": 1656,
+          "text": "1.4. Indirect Addressing:"
+        },
+        {
+          "line": 1657,
+          "text": "- Instruction gives memory address containing full operand address."
+        },
+        {
+          "line": 1658,
+          "text": "(Lệnh cung cấp địa chỉ bộ nhớ chứa toàn bộ địa chỉ toán hạng)."
+        },
+        {
+          "line": 1659,
+          "text": "- EA = (A)."
+        },
+        {
+          "line": 1660,
+          "text": "- Advantage: address space expands to full word length."
+        },
+        {
+          "line": 1661,
+          "text": "(Ưu điểm: không gian địa chỉ được mở rộng đến độ dài của một từ)."
+        },
+        {
+          "line": 1662,
+          "text": "- Disadvantage: 2 memory references (address + operand)."
+        },
+        {
+          "line": 1663,
+          "text": "(Nhược điểm: cần 2 lần tham chiếu bộ nhớ (địa chỉ + toán hạng))."
+        },
+        {
+          "line": 1664,
+          "text": "- Variant: multilevel/cascaded indirect (EA = (...(A)...)) → may require 3+ references."
+        },
+        {
+          "line": 1665,
+          "text": "(Biến thể: gián tiếp đa cấp/chuỗi (EA = (...(A)...)) → có thể cần 3 hoặc nhiều tham chiếu hơn)."
+        },
+        {
+          "line": 1666,
+          "text": "1.5. Register Addressing:"
+        },
+        {
+          "line": 1667,
+          "text": "- Operand = contents of a register."
+        },
+        {
+          "line": 1668,
+          "text": "(Toán hạng = nội dung của một thanh ghi)."
+        },
+        {
+          "line": 1669,
+          "text": "- EA = R."
+        },
+        {
+          "line": 1670,
+          "text": "- Advantage: small address field, no memory access, very fast."
+        },
+        {
+          "line": 1671,
+          "text": "(Ưu điểm: trường địa chỉ nhỏ, không cần truy cập bộ nhớ, rất nhanh)."
+        },
+        {
+          "line": 1672,
+          "text": "- Disadvantage: limited register space."
+        },
+        {
+          "line": 1673,
+          "text": "(Nhược điểm: không gian thanh ghi hạn chế)."
+        },
+        {
+          "line": 1674,
+          "text": "1.6. Register Indirect Addressing:"
+        },
+        {
+          "line": 1675,
+          "text": "- Operand address stored in register."
+        },
+        {
+          "line": 1676,
+          "text": "(Địa chỉ toán hạng được lưu trong thanh ghi)."
+        },
+        {
+          "line": 1677,
+          "text": "- EA = (R)."
+        },
+        {
+          "line": 1678,
+          "text": "- Advantage: fewer memory references than indirect addressing."
+        },
+        {
+          "line": 1679,
+          "text": "(Ưu điểm: ít tham chiếu bộ nhớ hơn so với địa chỉ gián tiếp)."
+        },
+        {
+          "line": 1680,
+          "text": "- Removes instruction field size limitation (full word-length address in register)."
+        },
+        {
+          "line": 1681,
+          "text": "(Khắc phục giới hạn kích thước trường lệnh (địa chỉ dài một từ đầy đủ trong thanh ghi))."
+        },
+        {
+          "line": 1682,
+          "text": "1.7. Displacement Addressing:"
+        },
+        {
+          "line": 1683,
+          "text": "- Combines direct + register indirect."
+        },
+        {
+          "line": 1684,
+          "text": "(Kết hợp địa chỉ trực tiếp + gián tiếp qua thanh ghi)."
+        },
+        {
+          "line": 1685,
+          "text": "- EA = A + (R)."
+        },
+        {
+          "line": 1686,
+          "text": "- Needs two address fields (value + register)."
+        },
+        {
+          "line": 1687,
+          "text": "(Cần hai trường địa chỉ (giá trị + thanh ghi))."
+        },
+        {
+          "line": 1688,
+          "text": "- Uses: relative addressing, base-register addressing, indexing."
+        },
+        {
+          "line": 1689,
+          "text": "(Ứng dụng: địa chỉ tương đối, địa chỉ qua thanh ghi cơ sở, đánh chỉ số)."
+        },
+        {
+          "line": 1690,
+          "text": "1.8. Relative Addressing:"
+        },
+        {
+          "line": 1691,
+          "text": "- Implicit register: Program Counter (PC)."
+        },
+        {
+          "line": 1692,
+          "text": "(Thanh ghi ngầm định: Bộ đếm lệnh (PC))."
+        },
+        {
+          "line": 1693,
+          "text": "- EA = PC + displacement (A)."
+        },
+        {
+          "line": 1694,
+          "text": "- Displacement treated as two’s complement."
+        },
+        {
+          "line": 1695,
+          "text": "(Độ dời được xem như dạng bù 2)."
+        },
+        {
+          "line": 1696,
+          "text": "- Advantage: saves instruction bits, exploits locality."
+        },
+        {
+          "line": 1697,
+          "text": "(Ưu điểm: tiết kiệm bit lệnh, khai thác tính cục bộ)."
+        },
+        {
+          "line": 1698,
+          "text": "1.9. Base-Register Addressing:"
+        },
+        {
+          "line": 1699,
+          "text": "- Register holds base memory address; instruction adds displacement."
+        },
+        {
+          "line": 1700,
+          "text": "(Thanh ghi giữ địa chỉ cơ sở của bộ nhớ; lệnh cộng thêm độ dời)."
+        },
+        {
+          "line": 1701,
+          "text": "- EA = Base Register + Displacement."
+        },
+        {
+          "line": 1702,
+          "text": "- Uses: segmentation, memory locality."
+        },
+        {
+          "line": 1703,
+          "text": "(Ứng dụng: phân đoạn, tính cục bộ của bộ nhớ)."
+        },
+        {
+          "line": 1704,
+          "text": "- Register may be implicit (fixed) or explicit (programmer chosen)."
+        },
+        {
+          "line": 1705,
+          "text": "(Thanh ghi có thể ngầm định (cố định) hoặc tường minh (do lập trình viên chọn))."
+        },
+        {
+          "line": 1706,
+          "text": "1.10. Indexed Addressing:"
+        },
+        {
+          "line": 1707,
+          "text": "- Instruction provides base address A; register provides positive displacement from that address."
+        },
+        {
+          "line": 1708,
+          "text": "(Lệnh cung cấp địa chỉ cơ sở A; thanh ghi cung cấp độ dời dương từ địa chỉ đó)."
+        },
+        {
+          "line": 1709,
+          "text": "- Efficient for arrays and loops."
+        },
+        {
+          "line": 1710,
+          "text": "(Hiệu quả cho mảng và vòng lặp)."
+        },
+        {
+          "line": 1711,
+          "text": "- Autoindexing: register updated automatically: EA = A + (R) ; (R) ← (R) + 1."
+        },
+        {
+          "line": 1712,
+          "text": "(Đánh chỉ số tự động: thanh ghi được cập nhật tự động: EA = A + (R); (R) ← (R) + 1)."
+        },
+        {
+          "line": 1713,
+          "text": "- Post-indexing: Indexing is performed after the indirection: EA = (A) + (R)"
+        },
+        {
+          "line": 1714,
+          "text": "(Đánh chỉ số sau: việc đánh chỉ số được thực hiện sau gián tiếp: EA = (A) + (R))."
+        },
+        {
+          "line": 1715,
+          "text": "- Pre-indexing: Indexing is performed before the indirection: EA = (A + (R))"
+        },
+        {
+          "line": 1716,
+          "text": "(Đánh chỉ số trước: việc đánh chỉ số được thực hiện trước gián tiếp: EA = (A + (R)))."
+        },
+        {
+          "line": 1717,
+          "text": "1.11. Stack (Implied) Addressing:"
+        },
+        {
+          "line": 1718,
+          "text": "- Operand on stack top, pointer stored in register."
+        },
+        {
+          "line": 1719,
+          "text": "(Toán hạng ở đỉnh stack, con trỏ được lưu trong thanh ghi)."
+        },
+        {
+          "line": 1720,
+          "text": "- No explicit address in instruction."
+        },
+        {
+          "line": 1721,
+          "text": "(Không có địa chỉ tường minh trong lệnh)."
+        },
+        {
+          "line": 1722,
+          "text": "- Stack = LIFO structure (pushdown list)."
+        },
+        {
+          "line": 1723,
+          "text": "(Stack = cấu trúc LIFO (danh sách đẩy xuống))."
+        },
+        {
+          "line": 1724,
+          "text": "- References = register indirect via stack pointer."
+        },
+        {
+          "line": 1725,
+          "text": "(Tham chiếu = gián tiếp qua thanh ghi con trỏ stack)."
+        },
+        {
+          "line": 1726,
+          "text": "- Common for push/pop, expression evaluation."
+        },
+        {
+          "line": 1727,
+          "text": "(Thường dùng cho push/pop, đánh giá biểu thức)."
+        },
+        {
+          "line": 1728,
+          "text": "2. Addressing Formats:"
+        },
+        {
+          "line": 1729,
+          "text": "2.1. Instruction Length:"
+        },
+        {
+          "line": 1730,
+          "text": "- Basic design issue → impacts memory, bus, processor complexity & speed."
+        },
+        {
+          "line": 1731,
+          "text": "(Vấn đề thiết kế cơ bản → ảnh hưởng đến bộ nhớ, bus, độ phức tạp và tốc độ của bộ xử lý)."
+        },
+        {
+          "line": 1732,
+          "text": "- Should be:"
+        },
+        {
+          "line": 1733,
+          "text": "+ Equal to memory-transfer length, or a multiple of it."
+        },
+        {
+          "line": 1734,
+          "text": "(Bằng độ dài truyền bộ nhớ, hoặc bội số của nó)."
+        },
+        {
+          "line": 1735,
+          "text": "+ A multiple of character length (usually 8 bits)."
+        },
+        {
+          "line": 1736,
+          "text": "(Bội số của độ dài ký tự (thường là 8 bit))."
+        },
+        {
+          "line": 1737,
+          "text": "+ A multiple of fixed-point number length."
+        },
+        {
+          "line": 1738,
+          "text": "(Bội số của độ dài số cố định)."
+        },
+        {
+          "line": 1739,
+          "text": "2.2. Allocation of Bits:"
+        },
+        {
+          "line": 1740,
+          "text": "- Key factors influencing bit distribution:"
+        },
+        {
+          "line": 1741,
+          "text": "+ Number of addressing modes."
+        },
+        {
+          "line": 1742,
+          "text": "(Số lượng chế độ địa chỉ)."
+        },
+        {
+          "line": 1743,
+          "text": "+ Number of operands."
+        },
+        {
+          "line": 1744,
+          "text": "(Số lượng toán hạng)."
+        },
+        {
+          "line": 1745,
+          "text": "+ Register versus memory."
+        },
+        {
+          "line": 1746,
+          "text": "(Thanh ghi so với bộ nhớ)."
+        },
+        {
+          "line": 1747,
+          "text": "+ Number of register sets."
+        },
+        {
+          "line": 1748,
+          "text": "(Số lượng tập thanh ghi)."
+        },
+        {
+          "line": 1749,
+          "text": "+ Address range."
+        },
+        {
+          "line": 1750,
+          "text": "(Phạm vi địa chỉ)."
+        },
+        {
+          "line": 1751,
+          "text": "+ Address granularity."
+        },
+        {
+          "line": 1752,
+          "text": "(Độ phân giải địa chỉ)."
+        },
+        {
+          "line": 1753,
+          "text": "2.3. Fixed-Length vs Variable-Length Instructions:"
+        },
+        {
+          "line": 1754,
+          "text": "- Fixed-length: simpler, easy fetch/decoding, but may waste space."
+        },
+        {
+          "line": 1755,
+          "text": "(Độ dài cố định: đơn giản hơn, dễ lấy/gỡ lệnh, nhưng có thể lãng phí không gian)."
+        },
+        {
+          "line": 1756,
+          "text": "- Variable-length:"
+        },
+        {
+          "line": 1757,
+          "text": "+ Provides flexibility, efficient/compact encoding."
+        },
+        {
+          "line": 1758,
+          "text": "(Cung cấp tính linh hoạt, mã hóa hiệu quả/nén gọn)."
+        },
+        {
+          "line": 1759,
+          "text": "+ Increases processor complexity."
+        },
+        {
+          "line": 1760,
+          "text": "(Làm tăng độ phức tạp của bộ xử lý)."
+        },
+        {
+          "line": 1761,
+          "text": "+ Still desirable to keep lengths multiples of word size."
+        },
+        {
+          "line": 1762,
+          "text": "(Vẫn nên giữ độ dài là bội số của kích thước từ)."
+        },
+        {
+          "line": 1763,
+          "text": "+ Fetch strategy: processor may fetch enough bytes/words to cover the longest possible instruction, or multiple instructions at once."
+        },
+        {
+          "line": 1764,
+          "text": "(Chiến lược lấy lệnh: bộ xử lý có thể lấy đủ byte/từ để bao trùm lệnh dài nhất có thể, hoặc nhiều lệnh cùng lúc)."
+        },
+        {
+          "line": 1765,
+          "text": "2.4. Examples of Instruction Formats:"
+        },
+        {
+          "line": 1766,
+          "text": "- PDP-8: simple fixed format."
+        },
+        {
+          "line": 1767,
+          "text": "(PDP-8: định dạng cố định đơn giản)."
+        },
+        {
+          "line": 1768,
+          "text": "- PDP-10: different organization to handle larger address space."
+        },
+        {
+          "line": 1769,
+          "text": "(PDP-10: tổ chức khác để xử lý không gian địa chỉ lớn hơn)."
+        },
+        {
+          "line": 1770,
+          "text": "- PDP-11: supports multiple operand formats."
+        },
+        {
+          "line": 1771,
+          "text": "(PDP-11: hỗ trợ nhiều định dạng toán hạng)."
+        },
+        {
+          "line": 1772,
+          "text": "- VAX: rich, variable-length instruction set."
+        },
+        {
+          "line": 1773,
+          "text": "(VAX: tập lệnh phong phú, độ dài biến đổi)."
+        },
+        {
+          "line": 1774,
+          "text": "- x86: complex, variable length, widely used; supports multiple addressing modes."
+        },
+        {
+          "line": 1775,
+          "text": "(x86: phức tạp, độ dài biến đổi, được sử dụng rộng rãi; hỗ trợ nhiều chế độ địa chỉ)."
+        },
+        {
+          "line": 1776,
+          "text": "3. Assembly Language:"
+        },
+        {
+          "line": 1777,
+          "text": "3.1. Motivation:"
+        },
+        {
+          "line": 1778,
+          "text": "- Writing in machine code is tedious and error-prone."
+        },
+        {
+          "line": 1779,
+          "text": "(Viết bằng mã máy rất tẻ nhạt và dễ mắc lỗi)."
+        },
+        {
+          "line": 1780,
+          "text": "- Example (BASIC statement N = I + J + K):"
+        },
+        {
+          "line": 1781,
+          "text": "+ Machine code needs multiple load/add/store instructions, plus manual memory allocation."
+        },
+        {
+          "line": 1782,
+          "text": "(Mã máy cần nhiều lệnh load/add/store, cộng với cấp phát bộ nhớ thủ công)."
+        },
+        {
+          "line": 1783,
+          "text": "+ Very hard to write and maintain."
+        },
+        {
+          "line": 1784,
+          "text": "(Rất khó viết và bảo trì)."
+        },
+        {
+          "line": 1785,
+          "text": "3.2. Assembly Language Basics:"
+        },
+        {
+          "line": 1786,
+          "text": "- Low-level language closely tied to machine code."
+        },
+        {
+          "line": 1787,
+          "text": "(Ngôn ngữ cấp thấp gắn chặt với mã máy)."
+        },
+        {
+          "line": 1788,
+          "text": "- Provides mnemonics (text symbols) instead of binary codes."
+        },
+        {
+          "line": 1789,
+          "text": "(Cung cấp các từ gợi nhớ (ký hiệu văn bản) thay cho mã nhị phân)."
+        },
+        {
+          "line": 1790,
+          "text": "- One-to-one mapping between assembly instructions and machine instructions."
+        },
+        {
+          "line": 1791,
+          "text": "(Có ánh xạ 1-1 giữa lệnh assembly và lệnh máy)."
+        },
+        {
+          "line": 1792,
+          "text": "- Each assembly language is specific to an architecture (unlike high-level languages that are portable)."
+        },
+        {
+          "line": 1793,
+          "text": "(Mỗi ngôn ngữ assembly gắn liền với một kiến trúc (khác với ngôn ngữ bậc cao có tính di động))."
+        },
+        {
+          "line": 1794,
+          "text": "3.3. Assembler:"
+        },
+        {
+          "line": 1795,
+          "text": "- Assembler (compiler) translates assembly into executable machine code."
+        },
+        {
+          "line": 1796,
+          "text": "(Trình dịch assembly (assembler) biên dịch mã assembly thành mã máy thực thi)."
+        },
+        {
+          "line": 1797,
+          "text": "- Conversion process is called assembly."
+        },
+        {
+          "line": 1798,
+          "text": "(Quá trình chuyển đổi được gọi là “assembly”)."
+        },
+        {
+          "line": 1799,
+          "text": "- Makes programs more understandable and readable."
+        },
+        {
+          "line": 1800,
+          "text": "(Làm cho chương trình dễ hiểu và dễ đọc hơn)."
+        },
+        {
+          "line": 1801,
+          "text": "3.4. Features:"
+        },
+        {
+          "line": 1802,
+          "text": "- Use of labels, symbols, and expressions as operands → removes need for manual address calculation."
+        },
+        {
+          "line": 1803,
+          "text": "(Sử dụng nhãn, ký hiệu và biểu thức làm toán hạng → loại bỏ việc tính toán địa chỉ thủ công)."
+        },
+        {
+          "line": 1804,
+          "text": "- Macro assemblers:"
+        },
+        {
+          "line": 1805,
+          "text": "+ Support macro instructions (parameterized templates)."
+        },
+        {
+          "line": 1806,
+          "text": "(Hỗ trợ lệnh macro (khuôn mẫu có tham số))."
+        },
+        {
+          "line": 1807,
+          "text": "+ Allow reuse and expansion of code blocks."
+        },
+        {
+          "line": 1808,
+          "text": "(Cho phép tái sử dụng và mở rộng khối mã lệnh)."
+        },
+        {
+          "line": 1809,
+          "text": "- Assemblers often provide:"
+        },
+        {
+          "line": 1810,
+          "text": "+ Program development support."
+        },
+        {
+          "line": 1811,
+          "text": "(Hỗ trợ phát triển chương trình)."
+        },
+        {
+          "line": 1812,
+          "text": "+ Assembly control features."
+        },
+        {
+          "line": 1813,
+          "text": "(Các tính năng kiểm soát assembly)."
+        },
+        {
+          "line": 1814,
+          "text": "+ Debugging aids."
+        },
+        {
+          "line": 1815,
+          "text": "(Công cụ hỗ trợ gỡ lỗi)."
+        },
+        {
+          "line": 1816,
+          "text": "Processor Structure and Function"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M13",
+      "title": "Chapter 14. Processor Structure and Function",
+      "start_line": 1817,
+      "end_line": 1965,
+      "items": [
+        {
+          "line": 1817,
+          "text": "Chapter 14. Processor Structure and Function:"
+        },
+        {
+          "line": 1818,
+          "text": "1. Processor Organization:"
+        },
+        {
+          "line": 1819,
+          "text": "1.1. Basic Functions:"
+        },
+        {
+          "line": 1820,
+          "text": "- Fetch instruction: from memory (register, cache, or main memory)."
+        },
+        {
+          "line": 1821,
+          "text": "(Nạp lệnh: từ bộ nhớ (thanh ghi, cache hoặc bộ nhớ chính))."
+        },
+        {
+          "line": 1822,
+          "text": "- Interpret instruction: decode to identify required action."
+        },
+        {
+          "line": 1823,
+          "text": "(Giải mã lệnh: dịch để xác định hành động cần thực hiện)."
+        },
+        {
+          "line": 1824,
+          "text": "- Fetch data: from memory or I/O module if needed."
+        },
+        {
+          "line": 1825,
+          "text": "(Nạp dữ liệu: từ bộ nhớ hoặc mô-đun I/O nếu cần)."
+        },
+        {
+          "line": 1826,
+          "text": "- Process data: perform arithmetic/logic operations."
+        },
+        {
+          "line": 1827,
+          "text": "(Xử lý dữ liệu: thực hiện các phép toán số học/logic)."
+        },
+        {
+          "line": 1828,
+          "text": "- Write data: send results back to memory or I/O module."
+        },
+        {
+          "line": 1829,
+          "text": "(Ghi dữ liệu: gửi kết quả trở lại bộ nhớ hoặc mô-đun I/O)."
+        },
+        {
+          "line": 1830,
+          "text": "1.2. Requirement:"
+        },
+        {
+          "line": 1831,
+          "text": "- To perform above tasks, processor needs small internal memory to temporarily store data."
+        },
+        {
+          "line": 1832,
+          "text": "(Để thực hiện các tác vụ trên, bộ xử lý cần một bộ nhớ trong nhỏ để lưu trữ tạm thời dữ liệu)."
+        },
+        {
+          "line": 1833,
+          "text": "1.3. Structure:"
+        },
+        {
+          "line": 1834,
+          "text": "- CPU connected with system bus."
+        },
+        {
+          "line": 1835,
+          "text": "(CPU được kết nối với bus hệ thống)."
+        },
+        {
+          "line": 1836,
+          "text": "- Has an internal structure supporting data transfer, execution, and control flow."
+        },
+        {
+          "line": 1837,
+          "text": "(Có cấu trúc bên trong hỗ trợ truyền dữ liệu, thực thi và điều khiển luồng)."
+        },
+        {
+          "line": 1838,
+          "text": "2. Register Organization:"
+        },
+        {
+          "line": 1839,
+          "text": "2.1. Purpose of Registers:"
+        },
+        {
+          "line": 1840,
+          "text": "- Help programmers minimize main memory references."
+        },
+        {
+          "line": 1841,
+          "text": "(Giúp lập trình viên giảm thiểu số lần truy cập bộ nhớ chính)."
+        },
+        {
+          "line": 1842,
+          "text": "- Used by Control Unit (CU) to manage processor operation."
+        },
+        {
+          "line": 1843,
+          "text": "(Được Khối Điều khiển (CU) dùng để quản lý hoạt động của bộ xử lý)."
+        },
+        {
+          "line": 1844,
+          "text": "- Used by OS (privileged programs) to control execution."
+        },
+        {
+          "line": 1845,
+          "text": "(Được Hệ điều hành (các chương trình đặc quyền) dùng để điều khiển quá trình thực thi)."
+        },
+        {
+          "line": 1846,
+          "text": "- Registers act as fast memory above cache in hierarchy."
+        },
+        {
+          "line": 1847,
+          "text": "(Thanh ghi hoạt động như bộ nhớ tốc độ cao nằm trên cache trong hệ thống phân cấp bộ nhớ)."
+        },
+        {
+          "line": 1848,
+          "text": "- Two main roles: User-visible registers; Control & status registers."
+        },
+        {
+          "line": 1849,
+          "text": "(Hai vai trò chính: Thanh ghi hiển thị cho người dùng; Thanh ghi điều khiển & trạng thái)."
+        },
+        {
+          "line": 1850,
+          "text": "2.2. User-Visible Registers:"
+        },
+        {
+          "line": 1851,
+          "text": "- Accessible directly by machine/assembly programmers."
+        },
+        {
+          "line": 1852,
+          "text": "(Truy cập trực tiếp được bởi lập trình viên máy/assembly)."
+        },
+        {
+          "line": 1853,
+          "text": "- Used to hold data, addresses, and condition codes."
+        },
+        {
+          "line": 1854,
+          "text": "(Dùng để chứa dữ liệu, địa chỉ và mã điều kiện)."
+        },
+        {
+          "line": 1855,
+          "text": "- Condition Codes (Flags):"
+        },
+        {
+          "line": 1856,
+          "text": "+ Indicate results of operations (zero, negative, carry, overflow…)."
+        },
+        {
+          "line": 1857,
+          "text": "(Biểu thị kết quả của các phép toán (zero, âm, nhớ, tràn…))."
+        },
+        {
+          "line": 1858,
+          "text": "+ Used for decision making in branching."
+        },
+        {
+          "line": 1859,
+          "text": "(Được dùng để đưa ra quyết định trong lệnh rẽ nhánh)."
+        },
+        {
+          "line": 1860,
+          "text": "2.3. Control & Status Registers:"
+        },
+        {
+          "line": 1861,
+          "text": "- Used internally by CPU and OS for execution control."
+        },
+        {
+          "line": 1862,
+          "text": "(Được CPU và Hệ điều hành sử dụng nội bộ để điều khiển thực thi)."
+        },
+        {
+          "line": 1863,
+          "text": "- Essential registers:"
+        },
+        {
+          "line": 1864,
+          "text": "+ Program Counter (PC): address of next instruction."
+        },
+        {
+          "line": 1865,
+          "text": "(Bộ đếm chương trình (PC): địa chỉ của lệnh kế tiếp)."
+        },
+        {
+          "line": 1866,
+          "text": "+ Instruction Register (IR): most recently fetched instruction."
+        },
+        {
+          "line": 1867,
+          "text": "(Thanh ghi lệnh (IR): lệnh vừa được nạp gần nhất)."
+        },
+        {
+          "line": 1868,
+          "text": "+ Memory Address Register (MAR): memory location being accessed."
+        },
+        {
+          "line": 1869,
+          "text": "(Thanh ghi địa chỉ bộ nhớ (MAR): vị trí bộ nhớ đang được truy cập)."
+        },
+        {
+          "line": 1870,
+          "text": "+ Memory Buffer Register (MBR): word of data being read/written."
+        },
+        {
+          "line": 1871,
+          "text": "(Thanh ghi đệm bộ nhớ (MBR): từ dữ liệu đang được đọc/ghi)."
+        },
+        {
+          "line": 1872,
+          "text": "- Program Status Word (PSW):"
+        },
+        {
+          "line": 1873,
+          "text": "+ Holds status/control info (condition codes, interrupt enable, mode bits)."
+        },
+        {
+          "line": 1874,
+          "text": "(Giữ thông tin trạng thái/điều khiển (mã điều kiện, bật ngắt, bit chế độ))."
+        },
+        {
+          "line": 1875,
+          "text": "+ Guides branching and execution decisions."
+        },
+        {
+          "line": 1876,
+          "text": "(Hướng dẫn các quyết định rẽ nhánh và thực thi)."
+        },
+        {
+          "line": 1877,
+          "text": "2.4. Example Organizations:"
+        },
+        {
+          "line": 1878,
+          "text": "- Microprocessors may vary in number/type of registers."
+        },
+        {
+          "line": 1879,
+          "text": "(Vi xử lý có thể khác nhau về số lượng/loại thanh ghi)."
+        },
+        {
+          "line": 1880,
+          "text": "- Typically include user-visible + control/status sets."
+        },
+        {
+          "line": 1881,
+          "text": "(Thường bao gồm cả bộ thanh ghi hiển thị và bộ thanh ghi điều khiển/trạng thái)."
+        },
+        {
+          "line": 1882,
+          "text": "3. Instruction Cycle:"
+        },
+        {
+          "line": 1883,
+          "text": "Instruction execution is a cycle that may repeat due to extra memory access."
+        },
+        {
+          "line": 1884,
+          "text": "(Quá trình thực thi lệnh là một chu kỳ có thể lặp lại do cần truy cập thêm bộ nhớ)."
+        },
+        {
+          "line": 1885,
+          "text": "3.1. Instruction Cycle State Diagram:"
+        },
+        {
+          "line": 1886,
+          "text": "- Shows transition between: Fetch → Indirect → Execute → Interrupt."
+        },
+        {
+          "line": 1887,
+          "text": "(Biểu đồ trạng thái chu kỳ lệnh: thể hiện quá trình chuyển đổi giữa Nạp → Gián tiếp → Thực thi → Ngắt)."
+        },
+        {
+          "line": 1888,
+          "text": "3.2. Data Flow – Fetch Cycle:"
+        },
+        {
+          "line": 1889,
+          "text": "- PC: holds next instruction address."
+        },
+        {
+          "line": 1890,
+          "text": "(PC: giữ địa chỉ của lệnh tiếp theo)."
+        },
+        {
+          "line": 1891,
+          "text": "- MAR: gets address from PC."
+        },
+        {
+          "line": 1892,
+          "text": "(MAR: nhận địa chỉ từ PC)."
+        },
+        {
+          "line": 1893,
+          "text": "- MBR: receives instruction word from memory."
+        },
+        {
+          "line": 1894,
+          "text": "(MBR: nhận từ lệnh từ bộ nhớ)."
+        },
+        {
+          "line": 1895,
+          "text": "- IR: stores fetched instruction."
+        },
+        {
+          "line": 1896,
+          "text": "(IR: lưu trữ lệnh đã nạp)."
+        },
+        {
+          "line": 1897,
+          "text": "3.3. Data Flow – Indirect Cycle:"
+        },
+        {
+          "line": 1898,
+          "text": "- CU checks IR for indirect addressing."
+        },
+        {
+          "line": 1899,
+          "text": "(CU kiểm tra IR để xác định định địa chỉ gián tiếp)."
+        },
+        {
+          "line": 1900,
+          "text": "- If yes: MBR holds operand address → moved to MAR for access."
+        },
+        {
+          "line": 1901,
+          "text": "(Nếu có: MBR giữ địa chỉ toán hạng → chuyển vào MAR để truy cập)."
+        },
+        {
+          "line": 1902,
+          "text": "3.4. Data Flow – Interrupt Cycle:"
+        },
+        {
+          "line": 1903,
+          "text": "- Save PC (return point) + register states."
+        },
+        {
+          "line": 1904,
+          "text": "(Lưu PC (điểm quay lại) + trạng thái các thanh ghi)."
+        },
+        {
+          "line": 1905,
+          "text": "- Use Fetch cycle to load interrupt routine into PC."
+        },
+        {
+          "line": 1906,
+          "text": "(Dùng chu kỳ Nạp để nạp chương trình ngắt vào PC)."
+        },
+        {
+          "line": 1907,
+          "text": "4. Instruction Pipelining:"
+        },
+        {
+          "line": 1908,
+          "text": "4.1. Strategy:"
+        },
+        {
+          "line": 1909,
+          "text": "- Improve performance by executing in parallel."
+        },
+        {
+          "line": 1910,
+          "text": "(Cải thiện hiệu năng bằng cách thực thi song song)."
+        },
+        {
+          "line": 1911,
+          "text": "- Works like an assembly line: several operations run concurrently."
+        },
+        {
+          "line": 1912,
+          "text": "(Hoạt động giống dây chuyền lắp ráp: nhiều thao tác diễn ra đồng thời)."
+        },
+        {
+          "line": 1913,
+          "text": "4.2. Stages:"
+        },
+        {
+          "line": 1914,
+          "text": "- FI (Fetch Instruction): read next instruction into buffer."
+        },
+        {
+          "line": 1915,
+          "text": "(FI (Nạp lệnh): đọc lệnh tiếp theo vào bộ đệm)."
+        },
+        {
+          "line": 1916,
+          "text": "- DI (Decode Instruction): identify opcode & operand specifiers."
+        },
+        {
+          "line": 1917,
+          "text": "(DI (Giải mã lệnh): xác định mã lệnh và toán hạng)."
+        },
+        {
+          "line": 1918,
+          "text": "- CO (Calculate Operands): compute effective addresses (displacement, indirect, etc.)."
+        },
+        {
+          "line": 1919,
+          "text": "(CO (Tính toán toán hạng): tính toán địa chỉ hiệu dụng (dời, gián tiếp, …))."
+        },
+        {
+          "line": 1920,
+          "text": "- FO (Fetch Operands): get operands from memory (if not already in registers)."
+        },
+        {
+          "line": 1921,
+          "text": "(FO (Nạp toán hạng): lấy toán hạng từ bộ nhớ (nếu chưa có trong thanh ghi))."
+        },
+        {
+          "line": 1922,
+          "text": "- EI (Execute Instruction): perform operation, produce result."
+        },
+        {
+          "line": 1923,
+          "text": "(EI (Thực thi lệnh): thực hiện thao tác, tạo ra kết quả)."
+        },
+        {
+          "line": 1924,
+          "text": "- WO (Write Operand): store result into destination (register/memory)."
+        },
+        {
+          "line": 1925,
+          "text": "(WO (Ghi toán hạng): lưu kết quả vào đích (thanh ghi/bộ nhớ))."
+        },
+        {
+          "line": 1926,
+          "text": "4.3. Timing:"
+        },
+        {
+          "line": 1927,
+          "text": "- Pipeline overlaps operations of multiple instructions."
+        },
+        {
+          "line": 1928,
+          "text": "(Đường ống chồng lấn các thao tác của nhiều lệnh)."
+        },
+        {
+          "line": 1929,
+          "text": "- Conditional branches disrupt flow → need special handling."
+        },
+        {
+          "line": 1930,
+          "text": "(Các nhánh có điều kiện làm gián đoạn luồng → cần xử lý đặc biệt)."
+        },
+        {
+          "line": 1931,
+          "text": "4.4. Pipeline Hazards:"
+        },
+        {
+          "line": 1932,
+          "text": "- Resource Hazard (Structural): multiple instructions need same resource → must serialize."
+        },
+        {
+          "line": 1933,
+          "text": "(Xung đột tài nguyên (cấu trúc): nhiều lệnh cần cùng một tài nguyên → phải tuần tự hóa)."
+        },
+        {
+          "line": 1934,
+          "text": "- Data Hazards:"
+        },
+        {
+          "line": 1935,
+          "text": "+ RAW (Read After Write): true dependency, read occurs before write completes."
+        },
+        {
+          "line": 1936,
+          "text": "(RAW (Đọc Sau Ghi): phụ thuộc thật, đọc xảy ra trước khi ghi hoàn tất)."
+        },
+        {
+          "line": 1937,
+          "text": "+ WAR (Write After Read): antidependency, write occurs before read completes."
+        },
+        {
+          "line": 1938,
+          "text": "(WAR (Ghi Sau Đọc): phụ thuộc giả, ghi xảy ra trước khi đọc hoàn tất)."
+        },
+        {
+          "line": 1939,
+          "text": "+ WAW (Write After Write): output dependency, writes out of order."
+        },
+        {
+          "line": 1940,
+          "text": "(WAW (Ghi Sau Ghi): phụ thuộc kết quả, ghi sai thứ tự)."
+        },
+        {
+          "line": 1941,
+          "text": "+ Control Hazard (Branch Hazard): wrong branch prediction → fetched instructions discarded."
+        },
+        {
+          "line": 1942,
+          "text": "(Xung đột điều khiển (xung đột nhánh): dự đoán nhánh sai → các lệnh đã nạp bị loại bỏ)."
+        },
+        {
+          "line": 1943,
+          "text": "4.5. Dealing with Branches:"
+        },
+        {
+          "line": 1944,
+          "text": "- Multiple Streams: fetch both branch paths (expensive)."
+        },
+        {
+          "line": 1945,
+          "text": "(Luồng đa hướng: nạp cả hai nhánh (tốn kém))."
+        },
+        {
+          "line": 1946,
+          "text": "- Prefetch Branch Target: load branch target early."
+        },
+        {
+          "line": 1947,
+          "text": "(Nạp sớm nhánh đích)."
+        },
+        {
+          "line": 1948,
+          "text": "- Loop Buffer: small high-speed memory holding recent instructions in sequence."
+        },
+        {
+          "line": 1949,
+          "text": "(Bộ đệm vòng lặp: bộ nhớ tốc độ cao nhỏ lưu các lệnh gần đây theo chuỗi)."
+        },
+        {
+          "line": 1950,
+          "text": "- Branch Prediction: predict taken/not taken (static: never/always; dynamic: history-based)."
+        },
+        {
+          "line": 1951,
+          "text": "(Dự đoán nhánh: dự đoán rẽ hoặc không (tĩnh: không bao giờ/luôn luôn; động: dựa vào lịch sử))."
+        },
+        {
+          "line": 1952,
+          "text": "- Delayed Branch: rearrange instructions so branch effect is delayed."
+        },
+        {
+          "line": 1953,
+          "text": "(Nhánh trì hoãn: sắp xếp lại các lệnh để tác động của nhánh bị trì hoãn)."
+        },
+        {
+          "line": 1954,
+          "text": "4.6. Example – Intel 80486 Pipeline:"
+        },
+        {
+          "line": 1955,
+          "text": "- Fetch: keep prefetch buffers full."
+        },
+        {
+          "line": 1956,
+          "text": "(Nạp: giữ đầy bộ đệm nạp trước)."
+        },
+        {
+          "line": 1957,
+          "text": "- Decode 1: decode opcode & addressing-mode info."
+        },
+        {
+          "line": 1958,
+          "text": "(Giải mã 1: giải mã opcode và thông tin chế độ định địa chỉ)."
+        },
+        {
+          "line": 1959,
+          "text": "- Decode 2: expand opcode into control signals; compute complex addresses."
+        },
+        {
+          "line": 1960,
+          "text": "(Giải mã 2: mở rộng opcode thành tín hiệu điều khiển; tính toán các địa chỉ phức tạp)."
+        },
+        {
+          "line": 1961,
+          "text": "- Execute: ALU ops, cache access, register update."
+        },
+        {
+          "line": 1962,
+          "text": "(Thực thi: các phép toán ALU, truy cập cache, cập nhật thanh ghi)."
+        },
+        {
+          "line": 1963,
+          "text": "- Write Back: update registers and status flags."
+        },
+        {
+          "line": 1964,
+          "text": "(Ghi ngược: cập nhật các thanh ghi và cờ trạng thái)."
+        },
+        {
+          "line": 1965,
+          "text": "Reduced Instruction Set Computers (RISC)"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M14",
+      "title": "Chapter 15. Reduced Instruction Set Computers (RISC)",
+      "start_line": 1966,
+      "end_line": 2123,
+      "items": [
+        {
+          "line": 1966,
+          "text": "Chapter 15. Reduced Instruction Set Computers (RISC):"
+        },
+        {
+          "line": 1967,
+          "text": "1. Instruction Execution Characteristics:"
+        },
+        {
+          "line": 1968,
+          "text": "1.1. Request–Response:"
+        },
+        {
+          "line": 1969,
+          "text": "- Program issues requests; CPU responds through instruction execution."
+        },
+        {
+          "line": 1970,
+          "text": "(Chương trình đưa ra yêu cầu; CPU đáp ứng bằng cách thực thi lệnh)."
+        },
+        {
+          "line": 1971,
+          "text": "1.2. Operations & Operands (Statistics):"
+        },
+        {
+          "line": 1972,
+          "text": "- Typical operations and operand types are studied via execution statistics."
+        },
+        {
+          "line": 1973,
+          "text": "(Các phép toán và loại toán hạng điển hình được nghiên cứu qua thống kê thực thi)."
+        },
+        {
+          "line": 1974,
+          "text": "- Procedure calls use arguments and local scalar variables."
+        },
+        {
+          "line": 1975,
+          "text": "(Lời gọi thủ tục sử dụng tham số và biến vô hướng cục bộ)."
+        },
+        {
+          "line": 1976,
+          "text": "- Scalar variable: simple variable storing only one value."
+        },
+        {
+          "line": 1977,
+          "text": "(Biến vô hướng: biến đơn giản chỉ lưu một giá trị)."
+        },
+        {
+          "line": 1978,
+          "text": "1.3. Implications:"
+        },
+        {
+          "line": 1979,
+          "text": "- High-Level Languages (HLLs) benefit most if hardware is optimized for time-consuming features of programs."
+        },
+        {
+          "line": 1980,
+          "text": "(Ngôn ngữ bậc cao (HLL) hưởng lợi nhiều nhất nếu phần cứng được tối ưu cho các đặc điểm tốn thời gian của chương trình)."
+        },
+        {
+          "line": 1981,
+          "text": "1.4. Key Elements of RISC:"
+        },
+        {
+          "line": 1982,
+          "text": "- Use many registers or rely on compiler optimization for register usage."
+        },
+        {
+          "line": 1983,
+          "text": "(Sử dụng nhiều thanh ghi hoặc dựa vào tối ưu của trình biên dịch để quản lý thanh ghi)."
+        },
+        {
+          "line": 1984,
+          "text": "- Design instructions for efficient pipelining."
+        },
+        {
+          "line": 1985,
+          "text": "(Thiết kế lệnh để hỗ trợ pipeline hiệu quả)."
+        },
+        {
+          "line": 1986,
+          "text": "- Instructions must have predictable costs and align with high-performance implementation."
+        },
+        {
+          "line": 1987,
+          "text": "(Các lệnh phải có chi phí dự đoán được và phù hợp với triển khai hiệu năng cao)."
+        },
+        {
+          "line": 1988,
+          "text": "2. The Use of a Large Register File:"
+        },
+        {
+          "line": 1989,
+          "text": "2.1. Compiler Allocation:"
+        },
+        {
+          "line": 1990,
+          "text": "- Compiler assigns variables to registers → most-used variables kept in registers."
+        },
+        {
+          "line": 1991,
+          "text": "(Trình biên dịch gán biến vào thanh ghi → các biến được dùng nhiều được giữ trong thanh ghi)."
+        },
+        {
+          "line": 1992,
+          "text": "- Requires complex program analysis."
+        },
+        {
+          "line": 1993,
+          "text": "(Yêu cầu phân tích chương trình phức tạp)."
+        },
+        {
+          "line": 1994,
+          "text": "2.2. Advantage:"
+        },
+        {
+          "line": 1995,
+          "text": "- Registers faster than cache/memory → more registers = more variables stored in registers."
+        },
+        {
+          "line": 1996,
+          "text": "(Thanh ghi nhanh hơn cache/bộ nhớ → càng nhiều thanh ghi = càng nhiều biến được lưu trong thanh ghi)."
+        },
+        {
+          "line": 1997,
+          "text": "2.3. Solutions:"
+        },
+        {
+          "line": 1998,
+          "text": "- Software: Compiler optimization."
+        },
+        {
+          "line": 1999,
+          "text": "(Phần mềm: tối ưu của trình biên dịch)."
+        },
+        {
+          "line": 2000,
+          "text": "- Hardware: Increase physical register count."
+        },
+        {
+          "line": 2001,
+          "text": "(Phần cứng: tăng số lượng thanh ghi vật lý)."
+        },
+        {
+          "line": 2002,
+          "text": "2.4. Register Windows:"
+        },
+        {
+          "line": 2003,
+          "text": "- Technique to speed up procedure calls."
+        },
+        {
+          "line": 2004,
+          "text": "(Kỹ thuật tăng tốc lời gọi thủ tục)."
+        },
+        {
+          "line": 2005,
+          "text": "- Each window = set of registers for passing arguments/local variables."
+        },
+        {
+          "line": 2006,
+          "text": "(Mỗi cửa sổ = tập thanh ghi để truyền tham số/biến cục bộ)."
+        },
+        {
+          "line": 2007,
+          "text": "- Implemented in Berkeley RISC, SPARC, AMD Am29000, Intel i960."
+        },
+        {
+          "line": 2008,
+          "text": "(Được triển khai trong Berkeley RISC, SPARC, AMD Am29000, Intel i960)."
+        },
+        {
+          "line": 2009,
+          "text": "- Circular buffer organization allows overlapping windows."
+        },
+        {
+          "line": 2010,
+          "text": "(Tổ chức bộ đệm vòng cho phép các cửa sổ chồng lấn)."
+        },
+        {
+          "line": 2011,
+          "text": "2.5. Global Variables:"
+        },
+        {
+          "line": 2012,
+          "text": "- By default → stored in memory → inefficient for frequent use."
+        },
+        {
+          "line": 2013,
+          "text": "(Mặc định → lưu trong bộ nhớ → không hiệu quả khi sử dụng thường xuyên)."
+        },
+        {
+          "line": 2014,
+          "text": "- Alternative: global registers (fixed, shared by all procedures)."
+        },
+        {
+          "line": 2015,
+          "text": "(Thay thế: thanh ghi toàn cục (cố định, được chia sẻ bởi tất cả thủ tục))."
+        },
+        {
+          "line": 2016,
+          "text": "- Needs unified numbering for simplicity."
+        },
+        {
+          "line": 2017,
+          "text": "(Cần hệ thống đánh số thống nhất để đơn giản hóa)."
+        },
+        {
+          "line": 2018,
+          "text": "- Adds hardware burden + requires linker to decide which globals go into registers."
+        },
+        {
+          "line": 2019,
+          "text": "(Tăng gánh nặng phần cứng + yêu cầu linker quyết định biến toàn cục nào được đưa vào thanh ghi)."
+        },
+        {
+          "line": 2020,
+          "text": "2.6. Large Register File vs. Cache:"
+        },
+        {
+          "line": 2021,
+          "text": "- Scalar in registers: very fast."
+        },
+        {
+          "line": 2022,
+          "text": "(Biến vô hướng trong thanh ghi: rất nhanh)."
+        },
+        {
+          "line": 2023,
+          "text": "- Scalar in cache/memory: slower."
+        },
+        {
+          "line": 2024,
+          "text": "(Biến vô hướng trong cache/bộ nhớ: chậm hơn)."
+        },
+        {
+          "line": 2025,
+          "text": "3. Compiler-Based Register Optimization:"
+        },
+        {
+          "line": 2026,
+          "text": "3.1. Goal:"
+        },
+        {
+          "line": 2027,
+          "text": "- Use compiler to minimize memory access by keeping variables in registers as much as possible."
+        },
+        {
+          "line": 2028,
+          "text": "(Sử dụng trình biên dịch để giảm thiểu truy cập bộ nhớ bằng cách giữ biến trong thanh ghi nhiều nhất có thể)."
+        },
+        {
+          "line": 2029,
+          "text": "3.2. Approach:"
+        },
+        {
+          "line": 2030,
+          "text": "- Compiler performs program analysis to identify frequently used variables."
+        },
+        {
+          "line": 2031,
+          "text": "(Trình biên dịch phân tích chương trình để xác định các biến được sử dụng thường xuyên)."
+        },
+        {
+          "line": 2032,
+          "text": "- Allocate these variables to registers instead of memory."
+        },
+        {
+          "line": 2033,
+          "text": "(Gán các biến này vào thanh ghi thay vì bộ nhớ)."
+        },
+        {
+          "line": 2034,
+          "text": "3.3. Benefits:"
+        },
+        {
+          "line": 2035,
+          "text": "- Reduces memory traffic (fewer loads/stores)."
+        },
+        {
+          "line": 2036,
+          "text": "(Giảm lưu lượng truy cập bộ nhớ (ít load/store hơn))."
+        },
+        {
+          "line": 2037,
+          "text": "- Improves pipeline performance since operands are readily available."
+        },
+        {
+          "line": 2038,
+          "text": "(Cải thiện hiệu năng pipeline vì toán hạng có sẵn ngay trong thanh ghi)."
+        },
+        {
+          "line": 2039,
+          "text": "- Helps exploit RISC design with large register sets."
+        },
+        {
+          "line": 2040,
+          "text": "(Giúp khai thác thiết kế RISC với nhiều thanh ghi)."
+        },
+        {
+          "line": 2041,
+          "text": "4. Reduced Instruction Set Architecture:"
+        },
+        {
+          "line": 2042,
+          "text": "4.1. Basic Idea:"
+        },
+        {
+          "line": 2043,
+          "text": "- Complex instructions = combinations of simpler instructions."
+        },
+        {
+          "line": 2044,
+          "text": "(Lệnh phức tạp = tổ hợp của nhiều lệnh đơn giản)."
+        },
+        {
+          "line": 2045,
+          "text": "- Only a small, optimized instruction set is needed."
+        },
+        {
+          "line": 2046,
+          "text": "(Chỉ cần một tập lệnh nhỏ và được tối ưu)."
+        },
+        {
+          "line": 2047,
+          "text": "4.2. Characteristics:"
+        },
+        {
+          "line": 2048,
+          "text": "- Simple instructions, executed in one cycle."
+        },
+        {
+          "line": 2049,
+          "text": "(Lệnh đơn giản, thực thi trong một chu kỳ)."
+        },
+        {
+          "line": 2050,
+          "text": "- Load/Store architecture: only load & store access memory; other ops use registers."
+        },
+        {
+          "line": 2051,
+          "text": "(Kiến trúc Load/Store: chỉ lệnh load & store truy cập bộ nhớ; các phép khác dùng thanh ghi)."
+        },
+        {
+          "line": 2052,
+          "text": "- Large register set: supports frequent operand use without memory."
+        },
+        {
+          "line": 2053,
+          "text": "(Tập thanh ghi lớn: hỗ trợ sử dụng toán hạng thường xuyên mà không cần bộ nhớ)."
+        },
+        {
+          "line": 2054,
+          "text": "- Fixed instruction format: uniform length, simplifies decoding."
+        },
+        {
+          "line": 2055,
+          "text": "(Định dạng lệnh cố định: độ dài đồng nhất, đơn giản hóa việc giải mã)."
+        },
+        {
+          "line": 2056,
+          "text": "- Simple addressing modes: fewer, faster to execute."
+        },
+        {
+          "line": 2057,
+          "text": "(Chế độ định địa chỉ đơn giản: ít hơn, thực thi nhanh hơn)."
+        },
+        {
+          "line": 2058,
+          "text": "4.3. Pipeline Implications:"
+        },
+        {
+          "line": 2059,
+          "text": "- Simpler instructions → efficient pipelining."
+        },
+        {
+          "line": 2060,
+          "text": "(Lệnh đơn giản hơn → pipeline hiệu quả hơn)."
+        },
+        {
+          "line": 2061,
+          "text": "- Predictable execution time → better performance."
+        },
+        {
+          "line": 2062,
+          "text": "(Thời gian thực thi dự đoán được → hiệu năng tốt hơn)."
+        },
+        {
+          "line": 2063,
+          "text": "5. RISC Pipelining:"
+        },
+        {
+          "line": 2064,
+          "text": "5.1. General:"
+        },
+        {
+          "line": 2065,
+          "text": "- Instruction pipelining = key for RISC performance."
+        },
+        {
+          "line": 2066,
+          "text": "(Pipeline lệnh = yếu tố then chốt cho hiệu năng của RISC)."
+        },
+        {
+          "line": 2067,
+          "text": "- Most RISC instructions are register-to-register."
+        },
+        {
+          "line": 2068,
+          "text": "(Hầu hết lệnh RISC là thanh ghi–thanh ghi)."
+        },
+        {
+          "line": 2069,
+          "text": "5.2. Instruction Cycle (RISC):"
+        },
+        {
+          "line": 2070,
+          "text": "- Two-stage cycle (register ops):"
+        },
+        {
+          "line": 2071,
+          "text": "+ I (Instruction Fetch)"
+        },
+        {
+          "line": 2072,
+          "text": "(I (Nạp lệnh))."
+        },
+        {
+          "line": 2073,
+          "text": "+ E (Execute – ALU op)"
+        },
+        {
+          "line": 2074,
+          "text": "(E (Thực thi – phép toán ALU))."
+        },
+        {
+          "line": 2075,
+          "text": "- Three-stage cycle (load/store):"
+        },
+        {
+          "line": 2076,
+          "text": "+ I (Fetch)"
+        },
+        {
+          "line": 2077,
+          "text": "(I (Nạp lệnh))."
+        },
+        {
+          "line": 2078,
+          "text": "+ E (Execute – calc memory address)"
+        },
+        {
+          "line": 2079,
+          "text": "(E (Thực thi – tính địa chỉ bộ nhớ))."
+        },
+        {
+          "line": 2080,
+          "text": "+ D (Data – access memory, transfer reg ↔ mem)"
+        },
+        {
+          "line": 2081,
+          "text": "(D (Dữ liệu – truy cập bộ nhớ, truyền giữa thanh ghi ↔ bộ nhớ))."
+        },
+        {
+          "line": 2082,
+          "text": "5.3. Effects of Pipelining:"
+        },
+        {
+          "line": 2083,
+          "text": "- Overlaps instruction stages → higher throughput."
+        },
+        {
+          "line": 2084,
+          "text": "(Chồng chéo các giai đoạn lệnh → thông lượng cao hơn)."
+        },
+        {
+          "line": 2085,
+          "text": "- Branches and memory ops may disrupt pipeline flow."
+        },
+        {
+          "line": 2086,
+          "text": "(Rẽ nhánh và phép toán bộ nhớ có thể làm gián đoạn pipeline)."
+        },
+        {
+          "line": 2087,
+          "text": "5.4. Pipeline Optimization Techniques:"
+        },
+        {
+          "line": 2088,
+          "text": "- Delayed Branch:"
+        },
+        {
+          "line": 2089,
+          "text": "+ Branch takes effect after next instruction (delay slot)."
+        },
+        {
+          "line": 2090,
+          "text": "(Lệnh rẽ nhánh có hiệu lực sau lệnh tiếp theo (ô trễ))."
+        },
+        {
+          "line": 2091,
+          "text": "+ Compiler inserts useful instruction or NOOP."
+        },
+        {
+          "line": 2092,
+          "text": "(Trình biên dịch chèn một lệnh hữu ích hoặc NOOP)."
+        },
+        {
+          "line": 2093,
+          "text": "- Delayed Load:"
+        },
+        {
+          "line": 2094,
+          "text": "+ Load target register locked until data arrives."
+        },
+        {
+          "line": 2095,
+          "text": "(Thanh ghi đích của lệnh load bị khóa cho đến khi dữ liệu đến)."
+        },
+        {
+          "line": 2096,
+          "text": "+ Continue execution until value is needed; rearrange instructions for efficiency."
+        },
+        {
+          "line": 2097,
+          "text": "(Tiếp tục thực thi cho đến khi cần giá trị; sắp xếp lại lệnh để tăng hiệu quả)."
+        },
+        {
+          "line": 2098,
+          "text": "- Loop Unrolling:"
+        },
+        {
+          "line": 2099,
+          "text": "+ Expand loop body multiple times."
+        },
+        {
+          "line": 2100,
+          "text": "(Mở rộng thân vòng lặp nhiều lần)."
+        },
+        {
+          "line": 2101,
+          "text": "+ Reduces loop overhead, increases parallelism, improves cache/TLB locality."
+        },
+        {
+          "line": 2102,
+          "text": "(Giảm chi phí vòng lặp, tăng song song, cải thiện tính cục bộ của cache/TLB)."
+        },
+        {
+          "line": 2103,
+          "text": "6. RISC vs. CISC Controversy:"
+        },
+        {
+          "line": 2104,
+          "text": "6.1. Comparison Approaches:"
+        },
+        {
+          "line": 2105,
+          "text": "- Quantitative: compare program size & execution speed on RISC vs. CISC."
+        },
+        {
+          "line": 2106,
+          "text": "(Định lượng: so sánh kích thước chương trình & tốc độ thực thi giữa RISC và CISC)."
+        },
+        {
+          "line": 2107,
+          "text": "- Qualitative: compare HLL support, VLSI usage, design trade-offs."
+        },
+        {
+          "line": 2108,
+          "text": "(Định tính: so sánh hỗ trợ HLL, sử dụng VLSI, và đánh đổi trong thiết kế)."
+        },
+        {
+          "line": 2109,
+          "text": "6.2. Problems with Comparisons:"
+        },
+        {
+          "line": 2110,
+          "text": "- No true equivalent pairs (cost, technology, compiler, OS support differ)."
+        },
+        {
+          "line": 2111,
+          "text": "(Không có cặp tương đương thực sự (chi phí, công nghệ, trình biên dịch, hỗ trợ HĐH khác nhau))."
+        },
+        {
+          "line": 2112,
+          "text": "- No standard benchmark set."
+        },
+        {
+          "line": 2113,
+          "text": "(Không có bộ chuẩn đo lường thống nhất)."
+        },
+        {
+          "line": 2114,
+          "text": "- Hard to separate hardware effects from compiler effects."
+        },
+        {
+          "line": 2115,
+          "text": "(Khó tách biệt ảnh hưởng phần cứng với ảnh hưởng trình biên dịch)."
+        },
+        {
+          "line": 2116,
+          "text": "- Many studies based on toy prototypes, not commercial systems."
+        },
+        {
+          "line": 2117,
+          "text": "(Nhiều nghiên cứu dựa trên nguyên mẫu thử nghiệm, không phải hệ thống thương mại)."
+        },
+        {
+          "line": 2118,
+          "text": "- Most commercial “RISC” CPUs mix RISC + CISC features."
+        },
+        {
+          "line": 2119,
+          "text": "(Hầu hết CPU “RISC” thương mại đều pha trộn đặc điểm của RISC và CISC)."
+        },
+        {
+          "line": 2120,
+          "text": "6.3. Status:"
+        },
+        {
+          "line": 2121,
+          "text": "- Debate remains unresolved → “the battle has no end.”"
+        },
+        {
+          "line": 2122,
+          "text": "(Tranh luận vẫn chưa ngã ngũ → “chưa biết mèo nào cắn mèo nào.”)"
+        },
+        {
+          "line": 2123,
+          "text": "Instruction-Level Parallel and SupescalarProcessor"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M15",
+      "title": "Chapter 16. Instruction-Level Parallelism and Superscalar Processors",
+      "start_line": 2124,
+      "end_line": 2245,
+      "items": [
+        {
+          "line": 2124,
+          "text": "Chapter 16. Instruction-Level Parallelism and Superscalar Processors:"
+        },
+        {
+          "line": 2125,
+          "text": "1. Superscalar:"
+        },
+        {
+          "line": 2126,
+          "text": "1.1. Concept:"
+        },
+        {
+          "line": 2127,
+          "text": "- Superscalar: multiple instructions issued & executed in parallel."
+        },
+        {
+          "line": 2128,
+          "text": "(Superscalar: nhiều lệnh được phát hành và thực thi song song)."
+        },
+        {
+          "line": 2129,
+          "text": "- Compared with Superpipelined (deeper pipeline but single instruction per stage)."
+        },
+        {
+          "line": 2130,
+          "text": "(So với Superpipelined (pipeline sâu hơn nhưng mỗi giai đoạn chỉ có một lệnh))."
+        },
+        {
+          "line": 2131,
+          "text": "- Goal: maximize parallel execution → high performance."
+        },
+        {
+          "line": 2132,
+          "text": "(Mục tiêu: tối đa hóa thực thi song song → hiệu năng cao)."
+        },
+        {
+          "line": 2133,
+          "text": "1.2. Instruction-Level Parallelism (ILP):"
+        },
+        {
+          "line": 2134,
+          "text": "- Degree to which program instructions can run in parallel."
+        },
+        {
+          "line": 2135,
+          "text": "(Mức độ mà các lệnh chương trình có thể chạy song song)."
+        },
+        {
+          "line": 2136,
+          "text": "- Achieved via compiler optimizations + hardware techniques."
+        },
+        {
+          "line": 2137,
+          "text": "(Đạt được nhờ tối ưu hóa của trình biên dịch + kỹ thuật phần cứng)."
+        },
+        {
+          "line": 2138,
+          "text": "- Limited by:"
+        },
+        {
+          "line": 2139,
+          "text": "+ True data dependency (RAW): next instruction needs result of previous."
+        },
+        {
+          "line": 2140,
+          "text": "(Phụ thuộc dữ liệu thật (RAW): lệnh kế tiếp cần kết quả của lệnh trước)."
+        },
+        {
+          "line": 2141,
+          "text": "+ Procedural dependency: branch/control dependency."
+        },
+        {
+          "line": 2142,
+          "text": "(Phụ thuộc thủ tục: phụ thuộc vào rẽ nhánh/điều khiển)."
+        },
+        {
+          "line": 2143,
+          "text": "+ Resource conflict: two instructions need same hardware."
+        },
+        {
+          "line": 2144,
+          "text": "(Xung đột tài nguyên: hai lệnh cần cùng một phần cứng)."
+        },
+        {
+          "line": 2145,
+          "text": "+ Output dependency (WAW): two instructions write to same destination."
+        },
+        {
+          "line": 2146,
+          "text": "(Phụ thuộc đầu ra (WAW): hai lệnh ghi vào cùng một đích)."
+        },
+        {
+          "line": 2147,
+          "text": "+ Antidependency (WAR): write occurs before prior read."
+        },
+        {
+          "line": 2148,
+          "text": "(Phụ thuộc ngược (WAR): ghi xảy ra trước khi đọc trước đó)."
+        },
+        {
+          "line": 2149,
+          "text": "1.3. Examples of Constraints:"
+        },
+        {
+          "line": 2150,
+          "text": "- B = 3; A = B + 1; B = 7 → WAR & WAW."
+        },
+        {
+          "line": 2151,
+          "text": "- A = 3; B = A; C = B → RAW dependency."
+        },
+        {
+          "line": 2152,
+          "text": "- Assembly MOV EAX, eff; MOV EBX, EAX → RAW."
+        },
+        {
+          "line": 2153,
+          "text": "(Lệnh Assembly MOV EAX, eff; MOV EBX, EAX → RAW)."
+        },
+        {
+          "line": 2154,
+          "text": "1.4. Effect of Dependencies:"
+        },
+        {
+          "line": 2155,
+          "text": "- Dependent instruction must wait for operand from previous instruction, branch resolution, or busy resources."
+        },
+        {
+          "line": 2156,
+          "text": "(Lệnh phụ thuộc phải chờ toán hạng từ lệnh trước, kết quả rẽ nhánh, hoặc khi tài nguyên còn bận)."
+        },
+        {
+          "line": 2157,
+          "text": "2. Design Issues:"
+        },
+        {
+          "line": 2158,
+          "text": "2.1. Instruction-Level Parallelism (ILP):"
+        },
+        {
+          "line": 2159,
+          "text": "- Independent instructions in sequence → can overlap execution."
+        },
+        {
+          "line": 2160,
+          "text": "(Các lệnh độc lập trong chuỗi → có thể chồng lấn thực thi)."
+        },
+        {
+          "line": 2161,
+          "text": "- Governed by data & procedural dependencies."
+        },
+        {
+          "line": 2162,
+          "text": "(Được chi phối bởi phụ thuộc dữ liệu & thủ tục)."
+        },
+        {
+          "line": 2163,
+          "text": "2.2. Machine Parallelism:"
+        },
+        {
+          "line": 2164,
+          "text": "- Ability of hardware to exploit ILP."
+        },
+        {
+          "line": 2165,
+          "text": "(Khả năng của phần cứng trong việc khai thác ILP)."
+        },
+        {
+          "line": 2166,
+          "text": "- Governed by number of parallel pipelines/units available."
+        },
+        {
+          "line": 2167,
+          "text": "(Được quyết định bởi số lượng pipeline/đơn vị song song có sẵn)."
+        },
+        {
+          "line": 2168,
+          "text": "2.3. Instruction Issue Policy:"
+        },
+        {
+          "line": 2169,
+          "text": "- Instruction issue: move instruction from decode → execution stage."
+        },
+        {
+          "line": 2170,
+          "text": "(Phát hành lệnh: di chuyển lệnh từ giai đoạn giải mã → giai đoạn thực thi)."
+        },
+        {
+          "line": 2171,
+          "text": "- Policy = rules for fetch, execution, completion order."
+        },
+        {
+          "line": 2172,
+          "text": "(Chính sách = các quy tắc về thứ tự nạp, thực thi, hoàn thành)."
+        },
+        {
+          "line": 2173,
+          "text": "- Types:"
+        },
+        {
+          "line": 2174,
+          "text": "+ In-order issue + in-order completion"
+        },
+        {
+          "line": 2175,
+          "text": "(Phát hành theo thứ tự + hoàn thành theo thứ tự)."
+        },
+        {
+          "line": 2176,
+          "text": "+ In-order issue + out-of-order completion"
+        },
+        {
+          "line": 2177,
+          "text": "(Phát hành theo thứ tự + hoàn thành ngoài thứ tự)."
+        },
+        {
+          "line": 2178,
+          "text": "+ Out-of-order issue + out-of-order completion"
+        },
+        {
+          "line": 2179,
+          "text": "(Phát hành ngoài thứ tự + hoàn thành ngoài thứ tự)."
+        },
+        {
+          "line": 2180,
+          "text": "2.4. Out-of-Order Execution:"
+        },
+        {
+          "line": 2181,
+          "text": "- Uses instruction window/buffer for ready instructions."
+        },
+        {
+          "line": 2182,
+          "text": "(Sử dụng cửa sổ/buffer lệnh cho các lệnh sẵn sàng)."
+        },
+        {
+          "line": 2183,
+          "text": "- Instructions issued when:"
+        },
+        {
+          "line": 2184,
+          "text": "+ Required functional unit is free."
+        },
+        {
+          "line": 2185,
+          "text": "(Khi đơn vị chức năng cần thiết còn trống)."
+        },
+        {
+          "line": 2186,
+          "text": "+ No dependency/conflict."
+        },
+        {
+          "line": 2187,
+          "text": "(Khi không có phụ thuộc/xung đột)."
+        },
+        {
+          "line": 2188,
+          "text": "- Reorder buffer ensures results commit in correct program order."
+        },
+        {
+          "line": 2189,
+          "text": "(Bộ đệm sắp xếp lại đảm bảo kết quả được ghi theo đúng thứ tự chương trình)."
+        },
+        {
+          "line": 2190,
+          "text": "2.5. Register Renaming:"
+        },
+        {
+          "line": 2191,
+          "text": "- Compiler optimizations increase register pressure → conflicts in parallel exec."
+        },
+        {
+          "line": 2192,
+          "text": "(Tối ưu hóa của trình biên dịch làm tăng áp lực lên thanh ghi → gây xung đột trong thực thi song song)."
+        },
+        {
+          "line": 2193,
+          "text": "- Hardware adds extra registers & assigns dynamically."
+        },
+        {
+          "line": 2194,
+          "text": "(Phần cứng thêm các thanh ghi phụ và gán động)."
+        },
+        {
+          "line": 2195,
+          "text": "- Avoids WAR and WAW hazards."
+        },
+        {
+          "line": 2196,
+          "text": "(Tránh được các hazard WAR và WAW)."
+        },
+        {
+          "line": 2197,
+          "text": "- Each logical register can map to multiple hardware registers."
+        },
+        {
+          "line": 2198,
+          "text": "(Mỗi thanh ghi logic có thể ánh xạ tới nhiều thanh ghi vật lý)."
+        },
+        {
+          "line": 2199,
+          "text": "2.6. Machine Parallelism Techniques:"
+        },
+        {
+          "line": 2200,
+          "text": "- Duplication of resources (ALU, load/store)."
+        },
+        {
+          "line": 2201,
+          "text": "(Nhân bản tài nguyên (ALU, đơn vị nạp/lưu))."
+        },
+        {
+          "line": 2202,
+          "text": "- Out-of-order issue."
+        },
+        {
+          "line": 2203,
+          "text": "(Phát hành ngoài thứ tự)."
+        },
+        {
+          "line": 2204,
+          "text": "- Register renaming."
+        },
+        {
+          "line": 2205,
+          "text": "(Đổi tên thanh ghi)."
+        },
+        {
+          "line": 2206,
+          "text": "- Example results: more duplication → greater speedup vs. scalar baseline."
+        },
+        {
+          "line": 2207,
+          "text": "(Kết quả ví dụ: càng nhân bản nhiều → tăng tốc độ cao hơn so với kiến trúc scalar cơ bản)."
+        },
+        {
+          "line": 2208,
+          "text": "2.7. Branch Handling:"
+        },
+        {
+          "line": 2209,
+          "text": "- Branch prediction essential for high-performance pipelines."
+        },
+        {
+          "line": 2210,
+          "text": "(Dự đoán nhánh là thiết yếu cho pipeline hiệu năng cao)."
+        },
+        {
+          "line": 2211,
+          "text": "- RISC machines: delayed branch (execute 1 instruction after branch)."
+        },
+        {
+          "line": 2212,
+          "text": "(Máy RISC: dùng delayed branch (thực thi 1 lệnh sau nhánh))."
+        },
+        {
+          "line": 2213,
+          "text": "- Superscalar machines: prefer branch prediction over delay slot (multiple instructions affected)."
+        },
+        {
+          "line": 2214,
+          "text": "(Máy Superscalar: ưu tiên dự đoán nhánh hơn delay slot (ảnh hưởng đến nhiều lệnh))."
+        },
+        {
+          "line": 2215,
+          "text": "- Intel 80486: fetch both next sequential + branch target instructions."
+        },
+        {
+          "line": 2216,
+          "text": "(Intel 80486: nạp cả lệnh kế tiếp tuần tự và lệnh tại địa chỉ nhánh)."
+        },
+        {
+          "line": 2217,
+          "text": "3. Superscalar Execution & Implementation:"
+        },
+        {
+          "line": 2218,
+          "text": "3.1. Superscalar Execution – Key Elements:"
+        },
+        {
+          "line": 2219,
+          "text": "- Instruction fetch: get multiple instructions at once."
+        },
+        {
+          "line": 2220,
+          "text": "(Nạp lệnh: lấy nhiều lệnh cùng lúc)."
+        },
+        {
+          "line": 2221,
+          "text": "- Dependency logic: detect true data dependencies."
+        },
+        {
+          "line": 2222,
+          "text": "(Logic phụ thuộc: phát hiện các phụ thuộc dữ liệu thật)."
+        },
+        {
+          "line": 2223,
+          "text": "- Communication mechanisms: forward values to where needed."
+        },
+        {
+          "line": 2224,
+          "text": "(Cơ chế truyền dữ liệu: chuyển giá trị đến nơi cần)."
+        },
+        {
+          "line": 2225,
+          "text": "- Instruction issue: start multiple instructions in parallel."
+        },
+        {
+          "line": 2226,
+          "text": "(Phát hành lệnh: bắt đầu nhiều lệnh song song)."
+        },
+        {
+          "line": 2227,
+          "text": "- Parallel resources: multiple pipelined functional units, memory hierarchies for simultaneous accesses."
+        },
+        {
+          "line": 2228,
+          "text": "(Tài nguyên song song: nhiều đơn vị chức năng pipeline, hệ thống bộ nhớ phân cấp cho các truy cập đồng thời)."
+        },
+        {
+          "line": 2229,
+          "text": "- Commit stage: ensure results update in correct program order."
+        },
+        {
+          "line": 2230,
+          "text": "(Giai đoạn commit: đảm bảo kết quả được cập nhật theo đúng thứ tự chương trình)."
+        },
+        {
+          "line": 2231,
+          "text": "3.2. Implementation:"
+        },
+        {
+          "line": 2232,
+          "text": "- Superscalar processors integrate:"
+        },
+        {
+          "line": 2233,
+          "text": "+ Multiple instruction fetch strategies."
+        },
+        {
+          "line": 2234,
+          "text": "(Nhiều chiến lược nạp lệnh)."
+        },
+        {
+          "line": 2235,
+          "text": "+ Out-of-order execution + dynamic scheduling."
+        },
+        {
+          "line": 2236,
+          "text": "(Thực thi ngoài thứ tự + lập lịch động)."
+        },
+        {
+          "line": 2237,
+          "text": "+ Register renaming to remove WAR/WAW hazards."
+        },
+        {
+          "line": 2238,
+          "text": "(Đổi tên thanh ghi để loại bỏ hazard WAR/WAW)."
+        },
+        {
+          "line": 2239,
+          "text": "+ Branch prediction to minimize stalls."
+        },
+        {
+          "line": 2240,
+          "text": "(Dự đoán nhánh để giảm thiểu dừng pipeline)."
+        },
+        {
+          "line": 2241,
+          "text": "+ Resource duplication (ALU, load/store units)."
+        },
+        {
+          "line": 2242,
+          "text": "(Nhân bản tài nguyên (ALU, đơn vị nạp/lưu))."
+        },
+        {
+          "line": 2243,
+          "text": "- Together, these achieve higher instruction throughput than scalar or simple pipelined machines."
+        },
+        {
+          "line": 2244,
+          "text": "(Kết hợp lại, chúng đạt được thông lượng lệnh cao hơn so với máy scalar hoặc máy pipeline đơn giản)."
+        },
+        {
+          "line": 2245,
+          "text": "Parallel Processing"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M16",
+      "title": "Chapter 17. Parallel Processing",
+      "start_line": 2246,
+      "end_line": 2424,
+      "items": [
+        {
+          "line": 2246,
+          "text": "Chapter 17. Parallel Processing:"
+        },
+        {
+          "line": 2247,
+          "text": "1. Multiple Processor Organizations:"
+        },
+        {
+          "line": 2248,
+          "text": "1.1. SISD (Single Instruction, Single Data):"
+        },
+        {
+          "line": 2249,
+          "text": "- One processor executes single instruction stream on single data memory."
+        },
+        {
+          "line": 2250,
+          "text": "(Một bộ xử lý thực hiện một luồng lệnh trên một bộ nhớ dữ liệu)."
+        },
+        {
+          "line": 2251,
+          "text": "- Classic uniprocessor model."
+        },
+        {
+          "line": 2252,
+          "text": "(Mô hình đơn xử lý cổ điển)."
+        },
+        {
+          "line": 2253,
+          "text": "1.2. SIMD (Single Instruction, Multiple Data):"
+        },
+        {
+          "line": 2254,
+          "text": "- One instruction controls multiple processing elements in lockstep."
+        },
+        {
+          "line": 2255,
+          "text": "(Một lệnh điều khiển nhiều phần tử xử lý đồng bộ cùng lúc)."
+        },
+        {
+          "line": 2256,
+          "text": "- Used in vector processors & array processors."
+        },
+        {
+          "line": 2257,
+          "text": "(Được sử dụng trong bộ xử lý vector và bộ xử lý mảng)."
+        },
+        {
+          "line": 2258,
+          "text": "1.3. MISD (Multiple Instruction, Single Data):"
+        },
+        {
+          "line": 2259,
+          "text": "- Same data stream sent to multiple processors, each runs different instructions."
+        },
+        {
+          "line": 2260,
+          "text": "(Cùng một luồng dữ liệu được gửi đến nhiều bộ xử lý, mỗi bộ chạy các lệnh khác nhau)."
+        },
+        {
+          "line": 2261,
+          "text": "- Not commercially implemented."
+        },
+        {
+          "line": 2262,
+          "text": "(Chưa từng được triển khai thương mại)."
+        },
+        {
+          "line": 2263,
+          "text": "1.4. MIMD (Multiple Instruction, Multiple Data):"
+        },
+        {
+          "line": 2264,
+          "text": "- Multiple processors execute different instructions on different data simultaneously."
+        },
+        {
+          "line": 2265,
+          "text": "(Nhiều bộ xử lý thực hiện các lệnh khác nhau trên các dữ liệu khác nhau cùng lúc)."
+        },
+        {
+          "line": 2266,
+          "text": "- Examples: SMPs, clusters, NUMA systems."
+        },
+        {
+          "line": 2267,
+          "text": "(Ví dụ: SMP, cụm máy (clusters), hệ thống NUMA)."
+        },
+        {
+          "line": 2268,
+          "text": "2. Symmetric Multiprocessor (SMP):"
+        },
+        {
+          "line": 2269,
+          "text": "2.1. Multiprogramming vs. Multiprocessing:"
+        },
+        {
+          "line": 2270,
+          "text": "- OS schedules processes/threads across all processors."
+        },
+        {
+          "line": 2271,
+          "text": "(Hệ điều hành lập lịch tiến trình/luồng trên tất cả bộ xử lý)."
+        },
+        {
+          "line": 2272,
+          "text": "- Advantages vs. uniprocessor: higher performance, availability, incremental growth, scalability."
+        },
+        {
+          "line": 2273,
+          "text": "(Ưu điểm so với đơn xử lý: hiệu năng cao hơn, khả năng sẵn sàng, tăng trưởng dần dần, khả năng mở rộng)."
+        },
+        {
+          "line": 2274,
+          "text": "2.2. Organization – Tightly Coupled:"
+        },
+        {
+          "line": 2275,
+          "text": "- Each processor: CU, registers, cache."
+        },
+        {
+          "line": 2276,
+          "text": "(Mỗi bộ xử lý: khối điều khiển, thanh ghi, bộ nhớ đệm)."
+        },
+        {
+          "line": 2277,
+          "text": "- Shared main memory + I/O via interconnection."
+        },
+        {
+          "line": 2278,
+          "text": "(Chia sẻ bộ nhớ chính và I/O thông qua mạng kết nối)."
+        },
+        {
+          "line": 2279,
+          "text": "- Processors communicate via memory or direct signals."
+        },
+        {
+          "line": 2280,
+          "text": "(Các bộ xử lý giao tiếp thông qua bộ nhớ hoặc tín hiệu trực tiếp)."
+        },
+        {
+          "line": 2281,
+          "text": "- Memory may allow simultaneous multi-access."
+        },
+        {
+          "line": 2282,
+          "text": "(Bộ nhớ có thể cho phép truy cập đồng thời nhiều bộ xử lý)."
+        },
+        {
+          "line": 2283,
+          "text": "- Some systems: mix of shared + private memory/I/O."
+        },
+        {
+          "line": 2284,
+          "text": "(Một số hệ thống: kết hợp bộ nhớ/I/O chia sẻ và riêng)."
+        },
+        {
+          "line": 2285,
+          "text": "2.3. Organization – Bus-based SMP:"
+        },
+        {
+          "line": 2286,
+          "text": "- Time-shared bus = simplest SMP structure."
+        },
+        {
+          "line": 2287,
+          "text": "(Bus chia sẻ theo thời gian = cấu trúc SMP đơn giản nhất)."
+        },
+        {
+          "line": 2288,
+          "text": "- Similar to single-CPU bus system (control, address, data lines)."
+        },
+        {
+          "line": 2289,
+          "text": "(Tương tự hệ thống bus một CPU (điều khiển, địa chỉ, dữ liệu))."
+        },
+        {
+          "line": 2290,
+          "text": "- DMA: supports direct transfers (source → destination), arbitration, time-sharing."
+        },
+        {
+          "line": 2291,
+          "text": "(DMA: hỗ trợ truyền trực tiếp (nguồn → đích), phân xử, chia sẻ thời gian)."
+        },
+        {
+          "line": 2292,
+          "text": "- Advantages: simple, flexible (easy expansion), reliable (failure of device ≠ system failure)."
+        },
+        {
+          "line": 2293,
+          "text": "(Ưu điểm: đơn giản, linh hoạt (dễ mở rộng), đáng tin cậy (một thiết bị hỏng ≠ hệ thống hỏng))."
+        },
+        {
+          "line": 2294,
+          "text": "- Drawbacks:"
+        },
+        {
+          "line": 2295,
+          "text": "+ All memory access via common bus → performance bottleneck."
+        },
+        {
+          "line": 2296,
+          "text": "(Mọi truy cập bộ nhớ đều qua bus chung → nghẽn hiệu năng)."
+        },
+        {
+          "line": 2297,
+          "text": "+ Needs cache per processor to reduce bus load."
+        },
+        {
+          "line": 2298,
+          "text": "(Cần bộ nhớ đệm riêng cho mỗi bộ xử lý để giảm tải bus)."
+        },
+        {
+          "line": 2299,
+          "text": "+ Leads to cache coherence problem."
+        },
+        {
+          "line": 2300,
+          "text": "(Dẫn đến vấn đề nhất quán bộ nhớ đệm)."
+        },
+        {
+          "line": 2301,
+          "text": "2.4. Multiprocessor OS Design Issues:"
+        },
+        {
+          "line": 2302,
+          "text": "- Concurrency: OS routines must be reentrant (allow multiple CPUs to execute same code safely)."
+        },
+        {
+          "line": 2303,
+          "text": "(Tính đồng thời: các thủ tục của HĐH phải có thể tái nhập (cho phép nhiều CPU chạy cùng mã an toàn))."
+        },
+        {
+          "line": 2304,
+          "text": "- Scheduling: any CPU can schedule tasks → must avoid conflicts; assign ready processes properly."
+        },
+        {
+          "line": 2305,
+          "text": "(Lập lịch: bất kỳ CPU nào cũng có thể lập lịch → phải tránh xung đột; gán tiến trình sẵn sàng hợp lý)."
+        },
+        {
+          "line": 2306,
+          "text": "- Synchronization: enforce mutual exclusion & event ordering for shared resources."
+        },
+        {
+          "line": 2307,
+          "text": "(Đồng bộ: đảm bảo loại trừ lẫn nhau và thứ tự sự kiện cho tài nguyên chia sẻ)."
+        },
+        {
+          "line": 2308,
+          "text": "- Memory Management: coordinate paging across CPUs; maintain consistency for shared pages."
+        },
+        {
+          "line": 2309,
+          "text": "(Quản lý bộ nhớ: phối hợp phân trang giữa các CPU; duy trì nhất quán cho các trang chia sẻ)."
+        },
+        {
+          "line": 2310,
+          "text": "- Reliability: OS should provide graceful degradation on CPU failure; reschedule tasks accordingly."
+        },
+        {
+          "line": 2311,
+          "text": "(Độ tin cậy: HĐH nên cung cấp suy giảm dần khi CPU hỏng; lập lịch lại tiến trình tương ứng)."
+        },
+        {
+          "line": 2312,
+          "text": "3. Cache Coherence and the MESI Protocol:"
+        },
+        {
+          "line": 2313,
+          "text": "3.1. Write Policies & Problem:"
+        },
+        {
+          "line": 2314,
+          "text": "- Write-back: update cache first, memory only when line is flushed → may cause inconsistency."
+        },
+        {
+          "line": 2315,
+          "text": "(Ghi lại (write-back): cập nhật bộ nhớ đệm trước, bộ nhớ chính chỉ được cập nhật khi dòng bị đẩy ra → có thể gây không nhất quán)."
+        },
+        {
+          "line": 2316,
+          "text": "- Write-through: update both cache & memory → main memory always valid, but still inconsistent across caches."
+        },
+        {
+          "line": 2317,
+          "text": "(Ghi thẳng (write-through): cập nhật cả bộ nhớ đệm và bộ nhớ chính → bộ nhớ chính luôn hợp lệ, nhưng vẫn có thể không nhất quán giữa các cache)."
+        },
+        {
+          "line": 2318,
+          "text": "- Need: a protocol to maintain coherence → MESI."
+        },
+        {
+          "line": 2319,
+          "text": "(Cần: một giao thức để duy trì tính nhất quán → MESI)."
+        },
+        {
+          "line": 2320,
+          "text": "3.2. Software Solutions:"
+        },
+        {
+          "line": 2321,
+          "text": "- Compiler/OS handles consistency."
+        },
+        {
+          "line": 2322,
+          "text": "(Trình biên dịch/HĐH xử lý tính nhất quán)."
+        },
+        {
+          "line": 2323,
+          "text": "- Pros: no extra hardware."
+        },
+        {
+          "line": 2324,
+          "text": "(Ưu điểm: không cần phần cứng bổ sung)."
+        },
+        {
+          "line": 2325,
+          "text": "- Cons: conservative decisions → inefficient cache use."
+        },
+        {
+          "line": 2326,
+          "text": "(Nhược điểm: quyết định bảo thủ → sử dụng cache kém hiệu quả)."
+        },
+        {
+          "line": 2327,
+          "text": "3.3. Hardware Solutions (Protocols):"
+        },
+        {
+          "line": 2328,
+          "text": "- Handle consistency dynamically at runtime."
+        },
+        {
+          "line": 2329,
+          "text": "(Xử lý tính nhất quán động khi chạy)."
+        },
+        {
+          "line": 2330,
+          "text": "- Transparent to programmer."
+        },
+        {
+          "line": 2331,
+          "text": "(Trong suốt đối với lập trình viên)."
+        },
+        {
+          "line": 2332,
+          "text": "- Two main types:"
+        },
+        {
+          "line": 2333,
+          "text": "+ Directory protocols: centralized controller tracks cache states."
+        },
+        {
+          "line": 2334,
+          "text": "(Giao thức thư mục: bộ điều khiển tập trung theo dõi trạng thái cache)."
+        },
+        {
+          "line": 2335,
+          "text": "+ Snoopy protocols: each cache monitors bus traffic & broadcasts updates."
+        },
+        {
+          "line": 2336,
+          "text": "(Giao thức snoopy: mỗi cache theo dõi lưu lượng bus và phát sóng cập nhật)."
+        },
+        {
+          "line": 2337,
+          "text": "3.4. Snoopy Protocols:"
+        },
+        {
+          "line": 2338,
+          "text": "- Caches detect when lines are shared."
+        },
+        {
+          "line": 2339,
+          "text": "(Cache phát hiện khi dòng được chia sẻ)."
+        },
+        {
+          "line": 2340,
+          "text": "- On update, notify others via bus broadcast."
+        },
+        {
+          "line": 2341,
+          "text": "(Khi cập nhật, thông báo các cache khác qua phát sóng bus)."
+        },
+        {
+          "line": 2342,
+          "text": "- Write-invalidate:"
+        },
+        {
+          "line": 2343,
+          "text": "+ Many readers, one writer."
+        },
+        {
+          "line": 2344,
+          "text": "(Nhiều bộ đọc, một bộ ghi)."
+        },
+        {
+          "line": 2345,
+          "text": "+ Writer invalidates other copies → then has exclusive access."
+        },
+        {
+          "line": 2346,
+          "text": "(Bộ ghi vô hiệu hóa các bản sao khác → sau đó có quyền truy cập độc quyền)."
+        },
+        {
+          "line": 2347,
+          "text": "+ Most common in practice."
+        },
+        {
+          "line": 2348,
+          "text": "(Phổ biến nhất trong thực tế)."
+        },
+        {
+          "line": 2349,
+          "text": "+ Implemented with MESI states:"
+        },
+        {
+          "line": 2350,
+          "text": "(x) M (Modified): valid only here, differs from memory."
+        },
+        {
+          "line": 2351,
+          "text": "(M (Modified): chỉ hợp lệ ở đây, khác với bộ nhớ)."
+        },
+        {
+          "line": 2352,
+          "text": "(x) E (Exclusive): valid here only, same as memory."
+        },
+        {
+          "line": 2353,
+          "text": "(E (Exclusive): chỉ hợp lệ ở đây, giống bộ nhớ)."
+        },
+        {
+          "line": 2354,
+          "text": "(x) S (Shared): valid, same as memory, may exist in others."
+        },
+        {
+          "line": 2355,
+          "text": "(S (Shared): hợp lệ, giống bộ nhớ, có thể tồn tại ở các cache khác)."
+        },
+        {
+          "line": 2356,
+          "text": "(x) I (Invalid): not valid."
+        },
+        {
+          "line": 2357,
+          "text": "(I (Invalid): không hợp lệ)."
+        },
+        {
+          "line": 2358,
+          "text": "- Write-update:"
+        },
+        {
+          "line": 2359,
+          "text": "+ Multiple readers/writers."
+        },
+        {
+          "line": 2360,
+          "text": "(Nhiều bộ đọc/bộ ghi)."
+        },
+        {
+          "line": 2361,
+          "text": "+ Writer broadcasts new data to all caches."
+        },
+        {
+          "line": 2362,
+          "text": "(Bộ ghi phát sóng dữ liệu mới đến tất cả các cache)."
+        },
+        {
+          "line": 2363,
+          "text": "+ Sometimes combined with write-invalidate adaptively."
+        },
+        {
+          "line": 2364,
+          "text": "(Đôi khi kết hợp với write-invalidate một cách thích ứng)."
+        },
+        {
+          "line": 2365,
+          "text": "3.5. MESI Protocol:"
+        },
+        {
+          "line": 2366,
+          "text": "- Ensures consistency in SMP systems."
+        },
+        {
+          "line": 2367,
+          "text": "(Đảm bảo tính nhất quán trong hệ thống SMP)."
+        },
+        {
+          "line": 2368,
+          "text": "- Uses state transitions between M, E, S, I for each cache line."
+        },
+        {
+          "line": 2369,
+          "text": "(Sử dụng chuyển đổi trạng thái giữa M, E, S, I cho mỗi dòng cache)."
+        },
+        {
+          "line": 2370,
+          "text": "- Efficient balance of performance + correctness."
+        },
+        {
+          "line": 2371,
+          "text": "(Cân bằng hiệu quả giữa hiệu năng và tính đúng đắn)."
+        },
+        {
+          "line": 2372,
+          "text": "4. Multithreading and Chip Multiprocessors:"
+        },
+        {
+          "line": 2373,
+          "text": "4.1. Processor Performance:"
+        },
+        {
+          "line": 2374,
+          "text": "- MIPS rate = f * IPC"
+        },
+        {
+          "line": 2375,
+          "text": "+ f = processor clock frequency (MHz)"
+        },
+        {
+          "line": 2376,
+          "text": "(f = tần số xung nhịp bộ xử lý (MHz))"
+        },
+        {
+          "line": 2377,
+          "text": "+ IPC = average Instructions Per Cycle"
+        },
+        {
+          "line": 2378,
+          "text": "(IPC = số lệnh trung bình mỗi chu kỳ)"
+        },
+        {
+          "line": 2379,
+          "text": "- Increase performance by increasing clock frequency and increasing instructions that complete during cycle."
+        },
+        {
+          "line": 2380,
+          "text": "(Tăng hiệu năng bằng cách tăng tần số xung nhịp và tăng số lệnh hoàn thành trong một chu kỳ)."
+        },
+        {
+          "line": 2381,
+          "text": "4.2. Multithreading:"
+        },
+        {
+          "line": 2382,
+          "text": "- Allows for a high degree of instruction-level parallelism without increasing circuit complexity or power consumption to increase IPC."
+        },
+        {
+          "line": 2383,
+          "text": "(Cho phép song song hóa ở mức lệnh cao mà không cần tăng độ phức tạp mạch hoặc tiêu thụ điện để tăng IPC)."
+        },
+        {
+          "line": 2384,
+          "text": "- Instruction stream is divided into several smaller streams, known as threads, that can be executed in parallel."
+        },
+        {
+          "line": 2385,
+          "text": "(Luồng lệnh được chia thành nhiều luồng nhỏ hơn, gọi là thread, có thể được thực thi song song)."
+        },
+        {
+          "line": 2386,
+          "text": "4.3. Threads and Processes:"
+        },
+        {
+          "line": 2387,
+          "text": "- Process = full execution context (memory, state, resources)."
+        },
+        {
+          "line": 2388,
+          "text": "(Tiến trình = ngữ cảnh thực thi đầy đủ (bộ nhớ, trạng thái, tài nguyên))."
+        },
+        {
+          "line": 2389,
+          "text": "- Thread = lightweight instruction stream inside process."
+        },
+        {
+          "line": 2390,
+          "text": "(Luồng = luồng lệnh nhẹ bên trong tiến trình)."
+        },
+        {
+          "line": 2391,
+          "text": "- One process can include multiple threads sharing resources."
+        },
+        {
+          "line": 2392,
+          "text": "(Một tiến trình có thể chứa nhiều luồng chia sẻ tài nguyên)."
+        },
+        {
+          "line": 2393,
+          "text": "4.4. Implicit and Explicit Multithreading:"
+        },
+        {
+          "line": 2394,
+          "text": "- Explicit multithreading:"
+        },
+        {
+          "line": 2395,
+          "text": "+ Used in almost all commercial and experimental processors."
+        },
+        {
+          "line": 2396,
+          "text": "(Được dùng trong hầu hết bộ xử lý thương mại và nghiên cứu)."
+        },
+        {
+          "line": 2397,
+          "text": "+ Execute instructions from different explicit threads at the same time."
+        },
+        {
+          "line": 2398,
+          "text": "(Thực thi lệnh từ các luồng rõ ràng khác nhau cùng lúc)."
+        },
+        {
+          "line": 2399,
+          "text": "+ Instructions interleaved on shared pipelines or executed in parallel pipelines."
+        },
+        {
+          "line": 2400,
+          "text": "(Các lệnh được xen kẽ trên pipeline chia sẻ hoặc thực thi trên các pipeline song song)."
+        },
+        {
+          "line": 2401,
+          "text": "- Implicit multithreading:"
+        },
+        {
+          "line": 2402,
+          "text": "+ Concurrent execution of multiple threads taken from one sequential program."
+        },
+        {
+          "line": 2403,
+          "text": "(Thực thi đồng thời nhiều luồng lấy từ một chương trình tuần tự)."
+        },
+        {
+          "line": 2404,
+          "text": "+ Threads are defined by compiler (static) or hardware (dynamic)."
+        },
+        {
+          "line": 2405,
+          "text": "(Các luồng được xác định bởi trình biên dịch (tĩnh) hoặc phần cứng (động))."
+        },
+        {
+          "line": 2406,
+          "text": "4.5. Approaches to Explicit Multithreading:"
+        },
+        {
+          "line": 2407,
+          "text": "- Interleaved (fine-grained): processor handles ≥2 thread contexts; switch each cycle; skip if thread is blocked."
+        },
+        {
+          "line": 2408,
+          "text": "(Đan xen (hạt mịn): bộ xử lý xử lý ≥2 ngữ cảnh luồng; chuyển mỗi chu kỳ; bỏ qua nếu luồng bị chặn)."
+        },
+        {
+          "line": 2409,
+          "text": "- Blocked (coarse-grained): run one thread until event (I/O) causes delay. Effective on in-order processors; avoids stalls."
+        },
+        {
+          "line": 2410,
+          "text": "(Chặn (hạt thô): chạy một luồng cho đến khi sự kiện (I/O) gây trễ. Hiệu quả trên bộ xử lý tuần tự; tránh tắc nghẽn)."
+        },
+        {
+          "line": 2411,
+          "text": "- Simultaneous Multithreading (SMT): issue instructions from several threads at once to superscalar execution units."
+        },
+        {
+          "line": 2412,
+          "text": "(SMT: phát lệnh từ nhiều luồng cùng lúc tới các đơn vị thực thi siêu vô hướng)."
+        },
+        {
+          "line": 2413,
+          "text": "- Chip Multiprocessing (CMP): replicate processors on a single chip; each runs separate threads. Uses chip logic area efficiently."
+        },
+        {
+          "line": 2414,
+          "text": "(CMP: nhân bản bộ xử lý trên một chip; mỗi bộ xử lý chạy luồng riêng. Sử dụng hiệu quả diện tích logic trên chip)."
+        },
+        {
+          "line": 2415,
+          "text": "4.6. Example Systems:"
+        },
+        {
+          "line": 2416,
+          "text": "- Pentium 4: newer models use SMT (Hyper-threading). One processor supports two threads. The multithreaded CPU looks like two logical processors."
+        },
+        {
+          "line": 2417,
+          "text": "(Pentium 4: các mẫu mới dùng SMT (Hyper-threading). Một bộ xử lý hỗ trợ hai luồng. CPU đa luồng nhìn giống như hai bộ xử lý logic)."
+        },
+        {
+          "line": 2418,
+          "text": "- IBM Power5: combines CMP with SMT. Two processors, each multithreaded, each supports two threads using SMT."
+        },
+        {
+          "line": 2419,
+          "text": "(IBM Power5: kết hợp CMP với SMT. Hai bộ xử lý, mỗi bộ xử lý đa luồng, mỗi bộ hỗ trợ hai luồng bằng SMT)."
+        },
+        {
+          "line": 2420,
+          "text": "- Total four threads on one chip."
+        },
+        {
+          "line": 2421,
+          "text": "(Tổng cộng bốn luồng trên một chip)."
+        },
+        {
+          "line": 2422,
+          "text": "- Two two-way SMT processors on a chip perform better than one four-way SMT processor."
+        },
+        {
+          "line": 2423,
+          "text": "(Hai bộ xử lý SMT hai chiều trên một chip hoạt động tốt hơn một bộ xử lý SMT bốn chiều)."
+        },
+        {
+          "line": 2424,
+          "text": "Multicore Computers"
+        }
+      ]
+    },
+    {
+      "id": "CEA201-M17",
+      "title": "Chapter 18. Multicore Computers",
+      "start_line": 2425,
+      "end_line": 2527,
+      "items": [
+        {
+          "line": 2425,
+          "text": "Chapter 18. Multicore Computers:"
+        },
+        {
+          "line": 2426,
+          "text": "1. Hardware Performance Issues:"
+        },
+        {
+          "line": 2427,
+          "text": "1.1. Pipelining:"
+        },
+        {
+          "line": 2428,
+          "text": "- Instructions go through multiple pipeline stages."
+        },
+        {
+          "line": 2429,
+          "text": "(Lệnh đi qua nhiều giai đoạn của đường ống lệnh)."
+        },
+        {
+          "line": 2430,
+          "text": "- While one instruction is in one stage, another runs in a different stage."
+        },
+        {
+          "line": 2431,
+          "text": "(Khi một lệnh đang ở một giai đoạn, lệnh khác chạy ở giai đoạn khác)."
+        },
+        {
+          "line": 2432,
+          "text": "1.2. Superscalar:"
+        },
+        {
+          "line": 2433,
+          "text": "- Multiple pipelines built by duplicating execution resources."
+        },
+        {
+          "line": 2434,
+          "text": "(Nhiều đường ống được xây dựng bằng cách nhân đôi tài nguyên thực thi)."
+        },
+        {
+          "line": 2435,
+          "text": "- Enables several instructions to run in parallel pipelines if no hazard occurs."
+        },
+        {
+          "line": 2436,
+          "text": "(Cho phép nhiều lệnh chạy song song trong các đường ống nếu không có xung đột xảy ra)."
+        },
+        {
+          "line": 2437,
+          "text": "1.3. Simultaneous Multithreading (SMT): Replicate register banks so multiple threads share pipeline resources."
+        },
+        {
+          "line": 2438,
+          "text": "(Đa luồng đồng thời (SMT): nhân bản các tập thanh ghi để nhiều luồng chia sẻ tài nguyên đường ống)."
+        },
+        {
+          "line": 2439,
+          "text": "1.4. Increasing Parallelism and Complexity:"
+        },
+        {
+          "line": 2440,
+          "text": "- Designers tried to boost performance by adding complexity."
+        },
+        {
+          "line": 2441,
+          "text": "(Các nhà thiết kế đã cố gắng tăng hiệu năng bằng cách bổ sung độ phức tạp)."
+        },
+        {
+          "line": 2442,
+          "text": "- More stages require more logic, interconnections, and control signals."
+        },
+        {
+          "line": 2443,
+          "text": "(Nhiều giai đoạn hơn đòi hỏi nhiều mạch logic, kết nối và tín hiệu điều khiển hơn)."
+        },
+        {
+          "line": 2444,
+          "text": "- There is a practical limit to this trend."
+        },
+        {
+          "line": 2445,
+          "text": "(Xu hướng này có một giới hạn thực tế)."
+        },
+        {
+          "line": 2446,
+          "text": "1.5. Intel Hardware Trends: Around 2000, performance curve flattened → limits of instruction-level parallelism reached."
+        },
+        {
+          "line": 2447,
+          "text": "(Xu hướng phần cứng Intel: khoảng năm 2000, đường cong hiệu năng dần phẳng → đã chạm đến giới hạn của song song ở mức lệnh)."
+        },
+        {
+          "line": 2448,
+          "text": "1.6. Power and Memory Issues:"
+        },
+        {
+          "line": 2449,
+          "text": "- By 2015: ~100 billion transistors on 300 mm² die."
+        },
+        {
+          "line": 2450,
+          "text": "(Đến năm 2015: khoảng 100 tỷ transistor trên một khuôn 300 mm²)."
+        },
+        {
+          "line": 2451,
+          "text": "- 50–60% chip area for memory → about 100 MB cache."
+        },
+        {
+          "line": 2452,
+          "text": "(50–60% diện tích chip dành cho bộ nhớ → khoảng 100 MB cache)."
+        },
+        {
+          "line": 2453,
+          "text": "- Over 1 billion transistors left for logic → main design challenge is how to use them."
+        },
+        {
+          "line": 2454,
+          "text": "(Hơn 1 tỷ transistor còn lại cho mạch logic → thách thức chính của thiết kế là làm sao sử dụng chúng hiệu quả)."
+        },
+        {
+          "line": 2455,
+          "text": "1.7. Pollack’s Rule:"
+        },
+        {
+          "line": 2456,
+          "text": "- Performance gain ≈ square root of complexity increase."
+        },
+        {
+          "line": 2457,
+          "text": "(Quy tắc Pollack: mức tăng hiệu năng ≈ căn bậc hai của mức tăng độ phức tạp)."
+        },
+        {
+          "line": 2458,
+          "text": "2. Software Performance Issues:"
+        },
+        {
+          "line": 2459,
+          "text": "2.1. Effect of Multiple Cores:"
+        },
+        {
+          "line": 2460,
+          "text": "- Performance depends on how software uses many cores."
+        },
+        {
+          "line": 2461,
+          "text": "(Hiệu năng phụ thuộc vào cách phần mềm sử dụng nhiều lõi)."
+        },
+        {
+          "line": 2462,
+          "text": "- Amdahl’s Law: speedup limited by fraction of program that is sequential."
+        },
+        {
+          "line": 2463,
+          "text": "(Định luật Amdahl: tốc độ tăng bị giới hạn bởi phần tuần tự của chương trình)."
+        },
+        {
+          "line": 2464,
+          "text": "- Adding more CPUs only helps parallel parts; sequential part becomes bottleneck."
+        },
+        {
+          "line": 2465,
+          "text": "(Thêm nhiều CPU chỉ giúp phần song song; phần tuần tự trở thành nút thắt)."
+        },
+        {
+          "line": 2466,
+          "text": "2.2. Scaling of Database Workloads:"
+        },
+        {
+          "line": 2467,
+          "text": "- Database systems and applications scale well on multicore."
+        },
+        {
+          "line": 2468,
+          "text": "(Hệ thống và ứng dụng cơ sở dữ liệu mở rộng tốt trên đa lõi)."
+        },
+        {
+          "line": 2469,
+          "text": "- Many servers also benefit because they handle many independent transactions in parallel."
+        },
+        {
+          "line": 2470,
+          "text": "(Nhiều máy chủ cũng được lợi vì xử lý nhiều giao dịch độc lập song song)."
+        },
+        {
+          "line": 2471,
+          "text": "2.3. Effective Applications for Multicore Processors:"
+        },
+        {
+          "line": 2472,
+          "text": "- Multithreaded native applications: few but highly threaded processes."
+        },
+        {
+          "line": 2473,
+          "text": "+ Examples: Lotus Domino, Siebel CRM."
+        },
+        {
+          "line": 2474,
+          "text": "(Ví dụ: Lotus Domino, Siebel CRM)."
+        },
+        {
+          "line": 2475,
+          "text": "- Multi-process applications: many single-threaded processes."
+        },
+        {
+          "line": 2476,
+          "text": "+ Examples: Oracle, SAP, PeopleSoft."
+        },
+        {
+          "line": 2477,
+          "text": "(Ví dụ: Oracle, SAP, PeopleSoft)."
+        },
+        {
+          "line": 2478,
+          "text": "- Java applications: JVM is multithreaded, manages scheduling and memory."
+        },
+        {
+          "line": 2479,
+          "text": "+ Examples: Sun’s Java Application Server, BEA Weblogic, IBM Websphere, Tomcat."
+        },
+        {
+          "line": 2480,
+          "text": "(Ví dụ: Sun’s Java Application Server, BEA Weblogic, IBM Websphere, Tomcat)."
+        },
+        {
+          "line": 2481,
+          "text": "- Multi-instance applications: same application runs multiple times."
+        },
+        {
+          "line": 2482,
+          "text": "+ If isolation needed, virtualization provides secure environments."
+        },
+        {
+          "line": 2483,
+          "text": "(Ứng dụng đa phiên bản: cùng một ứng dụng chạy nhiều lần. Nếu cần tách biệt, ảo hóa cung cấp môi trường an toàn)."
+        },
+        {
+          "line": 2484,
+          "text": "3. Multicore Organization:"
+        },
+        {
+          "line": 2485,
+          "text": "3.1. Main Variables:"
+        },
+        {
+          "line": 2486,
+          "text": "- Number of processor cores on chip."
+        },
+        {
+          "line": 2487,
+          "text": "(Số lượng lõi xử lý trên chip)."
+        },
+        {
+          "line": 2488,
+          "text": "- Number of cache levels."
+        },
+        {
+          "line": 2489,
+          "text": "(Số tầng cache)."
+        },
+        {
+          "line": 2490,
+          "text": "- Amount of cache shared between cores."
+        },
+        {
+          "line": 2491,
+          "text": "(Dung lượng cache được chia sẻ giữa các lõi)."
+        },
+        {
+          "line": 2492,
+          "text": "3.2. Example: Intel Core Duo:"
+        },
+        {
+          "line": 2493,
+          "text": "- Two cores on a single die."
+        },
+        {
+          "line": 2494,
+          "text": "(Hai lõi trên một khuôn chip)."
+        },
+        {
+          "line": 2495,
+          "text": "- Each core: L1 instruction cache + L1 data cache."
+        },
+        {
+          "line": 2496,
+          "text": "(Mỗi lõi: cache lệnh L1 + cache dữ liệu L1)."
+        },
+        {
+          "line": 2497,
+          "text": "- Both share L2 cache."
+        },
+        {
+          "line": 2498,
+          "text": "(Cả hai chia sẻ cache L2)."
+        },
+        {
+          "line": 2499,
+          "text": "3.3. Example: Intel Core i7:"
+        },
+        {
+          "line": 2500,
+          "text": "- Multiple cores on one die."
+        },
+        {
+          "line": 2501,
+          "text": "(Nhiều lõi trên một khuôn chip)."
+        },
+        {
+          "line": 2502,
+          "text": "- Each core: private L1 data cache and L1 instruction cache, private L2 cache."
+        },
+        {
+          "line": 2503,
+          "text": "(Mỗi lõi: cache dữ liệu L1 riêng, cache lệnh L1 riêng, cache L2 riêng)."
+        },
+        {
+          "line": 2504,
+          "text": "- All cores share large L3 cache."
+        },
+        {
+          "line": 2505,
+          "text": "(Tất cả các lõi chia sẻ cache L3 lớn)."
+        },
+        {
+          "line": 2506,
+          "text": "4. Intel x86 Multicore Organization:"
+        },
+        {
+          "line": 2507,
+          "text": "4.1. Common Components:"
+        },
+        {
+          "line": 2508,
+          "text": "- APIC (Advanced Programmable Interrupt Controller)."
+        },
+        {
+          "line": 2509,
+          "text": "(APIC – Bộ điều khiển ngắt lập trình tiên tiến)."
+        },
+        {
+          "line": 2510,
+          "text": "- Thermal Control and power management logic."
+        },
+        {
+          "line": 2511,
+          "text": "(Mạch điều khiển nhiệt và quản lý năng lượng)."
+        },
+        {
+          "line": 2512,
+          "text": "- Other supporting architecture components."
+        },
+        {
+          "line": 2513,
+          "text": "(Các thành phần kiến trúc hỗ trợ khác)."
+        },
+        {
+          "line": 2514,
+          "text": "4.2. Intel Core Duo:"
+        },
+        {
+          "line": 2515,
+          "text": "- Two cores on one chip."
+        },
+        {
+          "line": 2516,
+          "text": "(Hai lõi trên một chip)."
+        },
+        {
+          "line": 2517,
+          "text": "- Each core: L1 instruction cache + L1 data cache."
+        },
+        {
+          "line": 2518,
+          "text": "(Mỗi lõi: cache lệnh L1 + cache dữ liệu L1)."
+        },
+        {
+          "line": 2519,
+          "text": "- Both cores share unified L2 cache."
+        },
+        {
+          "line": 2520,
+          "text": "(Cả hai lõi chia sẻ cache L2 hợp nhất)."
+        },
+        {
+          "line": 2521,
+          "text": "4.3. Intel Core i7-990X:"
+        },
+        {
+          "line": 2522,
+          "text": "- Six cores on one chip."
+        },
+        {
+          "line": 2523,
+          "text": "(Sáu lõi trên một chip)."
+        },
+        {
+          "line": 2524,
+          "text": "- Each core: private L1 instruction cache, L1 data cache, and L2 cache."
+        },
+        {
+          "line": 2525,
+          "text": "(Mỗi lõi: cache lệnh L1 riêng, cache dữ liệu L1 riêng, và cache L2 riêng)."
+        },
+        {
+          "line": 2526,
+          "text": "- All cores share large L3 cache."
+        },
+        {
+          "line": 2527,
+          "text": "(Tất cả các lõi chia sẻ cache L3 lớn)."
+        }
+      ]
+    },
+    {
+      "id": "CEA201-EX4-CH12",
+      "title": "Exercise 4 — Chapter 12: Instruction Sets: Characteristics & Functions (Review Q&A)",
+      "start_line": 2528,
+      "end_line": 2581,
+      "items": [
+        {
+          "line": 2528,
+          "text": "Chapter 12 - Exercises"
+        },
+        {
+          "line": 2529,
+          "text": "12.1 What are the typical elements of a machine instruction?"
+        },
+        {
+          "line": 2530,
+          "text": "12.2 What types of locations can hold source and destination operands?"
+        },
+        {
+          "line": 2531,
+          "text": "12.3 If an instruction contains four addresses, what might be the purpose of each address?"
+        },
+        {
+          "line": 2532,
+          "text": "12.4 List and briefly explain five important instruction set design issues."
+        },
+        {
+          "line": 2533,
+          "text": "12.5 What types of operands are typical in machine instruction sets?"
+        },
+        {
+          "line": 2534,
+          "text": "12.6 What is the relationship between the IRA character code and the packed decimal representation?"
+        },
+        {
+          "line": 2535,
+          "text": "12.7 What is the difference between an arithmetic shift and a logical shift?"
+        },
+        {
+          "line": 2536,
+          "text": "12.8 Why are transfer of control instructions needed?"
+        },
+        {
+          "line": 2537,
+          "text": "12.9 List and briefly explain two common ways of generating the condition to be tested in a conditional branch instruction."
+        },
+        {
+          "line": 2538,
+          "text": "12.10 What is meant by the term nesting of procedures?"
+        },
+        {
+          "line": 2539,
+          "text": "12.11 List three possible places for storing the return address for a procedure return."
+        },
+        {
+          "line": 2540,
+          "text": "Answers to Questions"
+        },
+        {
+          "line": 2541,
+          "text": "12.1 A machine instruction typically contains:"
+        },
+        {
+          "line": 2542,
+          "text": "Operation code (opcode): specifies the operation to be performed (ADD, I/O, etc.)."
+        },
+        {
+          "line": 2543,
+          "text": "Source operand reference(s): the operand(s) the operation uses as input."
+        },
+        {
+          "line": 2544,
+          "text": "Result operand reference: where the result of the operation is to be placed."
+        },
+        {
+          "line": 2545,
+          "text": "Next instruction reference: tells the processor where to fetch the next instruction after the current one completes (implicit in most cases: the next instruction in sequence, or given by a branch)."
+        },
+        {
+          "line": 2546,
+          "text": "12.2 Source and destination operands can be located in:"
+        },
+        {
+          "line": 2547,
+          "text": "Main (or virtual) memory;"
+        },
+        {
+          "line": 2548,
+          "text": "Processor registers;"
+        },
+        {
+          "line": 2549,
+          "text": "The instruction itself (immediate operand) – source operand only;"
+        },
+        {
+          "line": 2550,
+          "text": "An I/O device."
+        },
+        {
+          "line": 2551,
+          "text": "12.3 In a four-address instruction, the four addresses are:"
+        },
+        {
+          "line": 2552,
+          "text": "Address 1: first source operand."
+        },
+        {
+          "line": 2553,
+          "text": "Address 2: second source operand."
+        },
+        {
+          "line": 2554,
+          "text": "Address 3: destination (the result of the operation)."
+        },
+        {
+          "line": 2555,
+          "text": "Address 4: address of the next instruction to be executed."
+        },
+        {
+          "line": 2556,
+          "text": "12.4 Five important instruction set design issues:"
+        },
+        {
+          "line": 2557,
+          "text": "Operation repertoire: how many and which operations to provide, and how complex they should be."
+        },
+        {
+          "line": 2558,
+          "text": "Data types: the various types of data upon which operations are performed."
+        },
+        {
+          "line": 2559,
+          "text": "Instruction format: instruction length (in bits), the number of addresses, and the size and layout of the various fields."
+        },
+        {
+          "line": 2560,
+          "text": "Registers: the number of processor registers that can be referenced by instructions and their use."
+        },
+        {
+          "line": 2561,
+          "text": "Addressing: the mode or modes by which the address of an operand is specified."
+        },
+        {
+          "line": 2562,
+          "text": "12.5 Typical operand types are:"
+        },
+        {
+          "line": 2563,
+          "text": "Addresses (an address is an unsigned integer treated as a data item for computing the effective address);"
+        },
+        {
+          "line": 2564,
+          "text": "Numbers: integer or fixed-point, floating-point, and decimal (packed decimal);"
+        },
+        {
+          "line": 2565,
+          "text": "Characters: e.g. ASCII/IRA text;"
+        },
+        {
+          "line": 2566,
+          "text": "Logical data: an n-bit unit treated as n individual 1-bit items (Boolean values, bit manipulation)."
+        },
+        {
+          "line": 2567,
+          "text": "12.6 In the IRA (International Reference Alphabet, i.e. ASCII) code, the decimal digits 0–9 are represented by 011 0000 through 011 1001: the three high-order bits are always 011 and the four low-order bits are the binary value of the digit. In packed decimal each decimal digit is represented by only its 4-bit binary code, and two digits are packed into one byte. Hence packed decimal is obtained from IRA digits by dropping the 011 prefix and keeping the low-order 4 bits (and conversely IRA is obtained by adding the prefix 011). Example: IRA for “5” = 0110101 → packed decimal 0101."
+        },
+        {
+          "line": 2568,
+          "text": "12.7 Logical shift: the word is treated as a bit pattern; bits are shifted left or right and the vacated end positions are filled with 0s (the bit shifted out is lost or goes to the carry flag). The sign bit gets no special treatment."
+        },
+        {
+          "line": 2569,
+          "text": "– Arithmetic shift: the data are treated as a signed integer, so the sign bit is preserved. In a right arithmetic shift, the sign bit is replicated into the vacated positions; in a left arithmetic shift, bits move left with 0s filling the right end while the sign bit is left unchanged (overflow occurs if the sign would change). It is equivalent to multiplying/dividing by a power of 2."
+        },
+        {
+          "line": 2570,
+          "text": "12.8 Transfer-of-control (branch, skip, call) instructions are needed because:"
+        },
+        {
+          "line": 2571,
+          "text": "1. Repetition: a program must be able to execute the same instructions many times (loops) without having to write them out repeatedly."
+        },
+        {
+          "line": 2572,
+          "text": "2. Decision making: almost all programs must select different actions depending on data or results (conditional branches)."
+        },
+        {
+          "line": 2573,
+          "text": "3. Procedures: they allow a large task to be broken into smaller pieces (subroutines) which can be called from several places, saving programming effort and memory."
+        },
+        {
+          "line": 2574,
+          "text": "12.9 Two common ways of generating the condition to be tested:"
+        },
+        {
+          "line": 2575,
+          "text": "Condition codes (flags): the processor sets one or more bits (zero, sign, carry, overflow, ...) as a result of an earlier arithmetic/logic or compare instruction; the conditional branch then tests these bits (e.g. branch if zero / if positive)."
+        },
+        {
+          "line": 2576,
+          "text": "Comparison inside the branch instruction: the branch instruction itself includes the test and the branch, e.g. “branch to X if R1 = R2” or “branch if register = 0”; no separate condition bits are needed."
+        },
+        {
+          "line": 2577,
+          "text": "12.10 Nesting of procedures means that a procedure may call another procedure, which may in turn call another, and so on (procedure A calls B, B calls C, ...). Each call must remember its own return address, and returns occur in reverse order of calls (last-called, first-returned), so the return addresses are best kept on a stack."
+        },
+        {
+          "line": 2578,
+          "text": "12.11 Three possible places for storing the return address:"
+        },
+        {
+          "line": 2579,
+          "text": "A register;"
+        },
+        {
+          "line": 2580,
+          "text": "The start of the called procedure (memory location);"
+        },
+        {
+          "line": 2581,
+          "text": "The top of the stack."
+        }
+      ]
+    },
+    {
+      "id": "CEA201-EX4-CH13",
+      "title": "Exercise 4 — Chapter 13: Addressing Modes & Formats (Review Q&A)",
+      "start_line": 2582,
+      "end_line": 2615,
+      "items": [
+        {
+          "line": 2582,
+          "text": "Chapter 13 - Exercises"
+        },
+        {
+          "line": 2583,
+          "text": "13.1 Briefly define immediate addressing."
+        },
+        {
+          "line": 2584,
+          "text": "13.2 Briefly define direct addressing."
+        },
+        {
+          "line": 2585,
+          "text": "13.3 Briefly define indirect addressing."
+        },
+        {
+          "line": 2586,
+          "text": "13.4 Briefly define register addressing."
+        },
+        {
+          "line": 2587,
+          "text": "13.5 Briefly define register indirect addressing."
+        },
+        {
+          "line": 2588,
+          "text": "13.6 Briefly define displacement addressing."
+        },
+        {
+          "line": 2589,
+          "text": "13.7 Briefly define relative addressing."
+        },
+        {
+          "line": 2590,
+          "text": "13.8 What is the advantage of autoindexing?"
+        },
+        {
+          "line": 2591,
+          "text": "13.9 What is the difference between postindexing and preindexing?"
+        },
+        {
+          "line": 2592,
+          "text": "13.10 What facts go into determining the use of the addressing bits of an instruction?"
+        },
+        {
+          "line": 2593,
+          "text": "13.11 What are the advantages and disadvantages of using a variable-length instruction format?"
+        },
+        {
+          "line": 2594,
+          "text": "Answers to Questions"
+        },
+        {
+          "line": 2595,
+          "text": "13.1 Immediate addressing: the operand value is contained in the instruction itself (Operand = A). No memory reference is needed to fetch the operand; the drawback is that the operand size is limited by the address-field size."
+        },
+        {
+          "line": 2596,
+          "text": "13.2 Direct addressing: the address field contains the effective address of the operand in memory (EA = A). Only one memory reference is required, but the address space is limited by the size of the field."
+        },
+        {
+          "line": 2597,
+          "text": "13.3 Indirect addressing: the address field refers to a memory word which in turn contains the full-length address of the operand (EA = (A)). It needs two memory references but allows a large address space (2^n, n = word length)."
+        },
+        {
+          "line": 2598,
+          "text": "13.4 Register addressing: the address field refers to a register that holds the operand (EA = R). No memory reference is needed and access is very fast, but the number of registers is small."
+        },
+        {
+          "line": 2599,
+          "text": "13.5 Register indirect addressing: the address field refers to a register that contains the memory address of the operand (EA = (R)). It needs one memory reference and offers a large address space."
+        },
+        {
+          "line": 2600,
+          "text": "13.6 Displacement addressing: combines direct and register indirect addressing. The instruction has two address fields, at least one of which is explicit: value A and a register R. EA = A + (R). Its common forms are relative, base-register and indexed addressing."
+        },
+        {
+          "line": 2601,
+          "text": "13.7 Relative addressing: a form of displacement addressing in which the implicitly referenced register is the program counter (PC): EA = A + (PC). The operand address is given relative to the current instruction, which exploits locality and makes code relocatable."
+        },
+        {
+          "line": 2602,
+          "text": "13.8 Autoindexing automatically increments (or decrements) the index register after (or before) each use. This makes it efficient to step through arrays/tables in loops, because no separate instruction is needed to update the index, so the program is shorter and faster."
+        },
+        {
+          "line": 2603,
+          "text": "13.9 Both combine indirect and indexed addressing, but in a different order:"
+        },
+        {
+          "line": 2604,
+          "text": "Preindexing: indexing is performed before the indirection: EA = (A + (R)) – the index is added to the address field, and the sum points to the word containing the operand address."
+        },
+        {
+          "line": 2605,
+          "text": "Postindexing: indexing is performed after the indirection: EA = (A) + (R) – the address field points to a memory word holding an address, and the index is added to that address."
+        },
+        {
+          "line": 2606,
+          "text": "13.10 The use of the addressing bits is determined by:"
+        },
+        {
+          "line": 2607,
+          "text": "Number of addressing modes: whether the mode is implicit in the opcode or needs explicit mode bits."
+        },
+        {
+          "line": 2608,
+          "text": "Number of operands: how many addresses the instruction has."
+        },
+        {
+          "line": 2609,
+          "text": "Register versus memory: how many operands may be in registers (fewer bits to name them)."
+        },
+        {
+          "line": 2610,
+          "text": "Number of register sets: e.g. separate data and address registers."
+        },
+        {
+          "line": 2611,
+          "text": "Address range: the range of addresses that can be referenced, related to the number of address bits (and to displacement field size)."
+        },
+        {
+          "line": 2612,
+          "text": "Address granularity: whether an address refers to a byte or a word."
+        },
+        {
+          "line": 2613,
+          "text": "13.11"
+        },
+        {
+          "line": 2614,
+          "text": "Advantages: it is easy to provide a large repertoire of opcodes with different opcode lengths; addressing can be more flexible, with various combinations of registers, memory references and addressing modes; and it gives better code density (shorter programs, since simple instructions can be short)."
+        },
+        {
+          "line": 2615,
+          "text": "Disadvantages: the instruction-fetch and decode logic is more complex, because the length is unknown until the instruction is (partly) decoded; instructions may cross word/cache-line/page boundaries; and pipelining is harder."
+        }
+      ]
+    },
+    {
+      "id": "CEA201-EX4-CH14",
+      "title": "Exercise 4 — Chapter 14: Processor Structure & Function (Review Q&A)",
+      "start_line": 2616,
+      "end_line": 2680,
+      "items": [
+        {
+          "line": 2616,
+          "text": "Chapter 14 - Exercises"
+        },
+        {
+          "line": 2617,
+          "text": "14.1. What general roles are performed by processor registers?"
+        },
+        {
+          "line": 2618,
+          "text": "14.2. What categories of data are commonly supported by user-visible registers?"
+        },
+        {
+          "line": 2619,
+          "text": "14.3. What is the function of condition codes?"
+        },
+        {
+          "line": 2620,
+          "text": "14.4. What is a program status word?"
+        },
+        {
+          "line": 2621,
+          "text": "14.5. Why is a two-stage instruction pipeline unlikely to cut the instruction cycle time in half, compared with the use of no pipeline?"
+        },
+        {
+          "line": 2622,
+          "text": "14.6. List and briefly explain various ways in which an instruction pipeline can deal with conditional branch instructions."
+        },
+        {
+          "line": 2623,
+          "text": "14.7. How are history bits used for branch prediction?"
+        },
+        {
+          "line": 2624,
+          "text": "14.8. What would be the value of the following flags: Carry, Zero, Overflow, Sign, Even Parity , Half-Carry ?"
+        },
+        {
+          "line": 2625,
+          "text": "(a) If the last operation performed on a computer with an 8-bit word was an addition in which the two operands were 00000010 and 00000011."
+        },
+        {
+          "line": 2626,
+          "text": "(b) Repeat for the addition of -1 (twos complement) and +1."
+        },
+        {
+          "line": 2627,
+          "text": "(c) A - B, where A contains 11110000 and B contains 0010100."
+        },
+        {
+          "line": 2628,
+          "text": "Answers to Questions"
+        },
+        {
+          "line": 2629,
+          "text": "14.1 Processor registers perform two general roles:"
+        },
+        {
+          "line": 2630,
+          "text": "User-visible registers: enable the machine- or assembly-language programmer to minimize main-memory references by optimizing register use."
+        },
+        {
+          "line": 2631,
+          "text": "Control and status registers: used by the control unit to control the operation of the processor, and by privileged operating-system programs to control the execution of programs."
+        },
+        {
+          "line": 2632,
+          "text": "14.2 User-visible registers commonly support these categories of data: general-purpose registers, data registers, address registers (e.g. segment pointers, index registers, stack pointer) and condition codes (flags)."
+        },
+        {
+          "line": 2633,
+          "text": "14.3 Condition codes are bits set by the processor hardware as the result of operations (e.g. sign, zero, carry, equal, overflow). Their function is to be tested by conditional branch instructions, which use them as the basis for decision making; they can generally be read (implicitly tested) by programs but not directly altered."
+        },
+        {
+          "line": 2634,
+          "text": "14.4 The program status word (PSW) is a register or set of registers that contains status information: the condition codes plus other status bits such as the interrupt enable/disable bit, the supervisor/user mode bit, and so on."
+        },
+        {
+          "line": 2635,
+          "text": "14.5 A two-stage pipeline (fetch, execute) will not halve the instruction cycle time because:"
+        },
+        {
+          "line": 2636,
+          "text": "1. the execution stage is generally longer than the fetch stage (executing involves reading/storing operands and performing the operation), so the fetch stage must wait for the execute stage – the stages are not of equal duration;"
+        },
+        {
+          "line": 2637,
+          "text": "2. a conditional branch makes the address of the next instruction unknown until the execute stage finishes, so the instruction fetched in advance may be wasted (or fetch must wait), which reduces the benefit."
+        },
+        {
+          "line": 2638,
+          "text": "14.6 Ways a pipeline can deal with conditional branches:"
+        },
+        {
+          "line": 2639,
+          "text": "Multiple streams: replicate the initial pipeline stages and fetch both possible instructions (the sequential one and the branch target). Problems: contention for registers and memory, and further branches may enter the pipeline before the first is resolved."
+        },
+        {
+          "line": 2640,
+          "text": "Prefetch branch target: when a conditional branch is recognized, the target instruction is prefetched along with the instruction following the branch; the target is saved until the branch is executed."
+        },
+        {
+          "line": 2641,
+          "text": "Loop buffer: a small, very fast memory in the fetch stage holding the n most recently fetched instructions in sequence; if a branch is to be taken, the hardware first checks whether the target is already in the buffer. Very good for loops."
+        },
+        {
+          "line": 2642,
+          "text": "Branch prediction: guess the outcome. Static: predict never taken, predict always taken, predict by opcode. Dynamic: taken/not-taken switch (history bits), branch history table."
+        },
+        {
+          "line": 2643,
+          "text": "Delayed branch: rearrange the instructions so that the branch takes effect later than it appears in the program; useful instructions (or NOPs) are executed while the branch is being resolved."
+        },
+        {
+          "line": 2644,
+          "text": "14.7 History bits are one or more bits associated with a branch instruction (kept in the cache or a branch history table) that record whether the branch was taken or not taken the last time(s) it was executed. When the branch is fetched again, the processor uses them to predict the outcome and fetches accordingly; after execution the bits are updated. With one history bit, the prediction is “same as last time”. With two bits, the prediction changes only after two consecutive wrong predictions, so a single anomalous outcome (e.g. loop exit) does not flip the prediction. In a branch history table the entry also holds the branch address and target information."
+        },
+        {
+          "line": 2645,
+          "text": "14.8 Flags: C = Carry, Z = Zero, V = Overflow, S = Sign, P = Even parity (1 if the number of 1s in the result is even), H = Half-carry (carry from bit 3 to bit 4)."
+        },
+        {
+          "line": 2646,
+          "text": "(a) 00000010 + 00000011 = 00000101 (2 + 3 = 5)."
+        },
+        {
+          "line": 2647,
+          "text": "(b) 11111111 (–1) + 00000001 (+1) = 1 00000000: 8-bit result 00000000, with a carry out of bit 7."
+        },
+        {
+          "line": 2648,
+          "text": "(c) B is written with only 7 bits (0010100); taken as 8 bits it is 00010100 (= 20). A – B = 11110000 – 00010100 = 11011100 (–16 – 20 = –36). Done as A + (two’s complement of B) = 11110000 + 11101100 = 1 11011100."
+        },
+        {
+          "line": 2649,
+          "text": "Flag values:"
+        },
+        {
+          "line": 2650,
+          "text": "Flag"
+        },
+        {
+          "line": 2651,
+          "text": "(a) 2 + 3"
+        },
+        {
+          "line": 2652,
+          "text": "(b) –1 + 1"
+        },
+        {
+          "line": 2653,
+          "text": "(c) A – B"
+        },
+        {
+          "line": 2654,
+          "text": "Carry (C)"
+        },
+        {
+          "line": 2655,
+          "text": "0"
+        },
+        {
+          "line": 2656,
+          "text": "1"
+        },
+        {
+          "line": 2657,
+          "text": "0 (no borrow)*"
+        },
+        {
+          "line": 2658,
+          "text": "Zero (Z)"
+        },
+        {
+          "line": 2659,
+          "text": "0"
+        },
+        {
+          "line": 2660,
+          "text": "1"
+        },
+        {
+          "line": 2661,
+          "text": "0"
+        },
+        {
+          "line": 2662,
+          "text": "Overflow (V)"
+        },
+        {
+          "line": 2663,
+          "text": "0"
+        },
+        {
+          "line": 2664,
+          "text": "0"
+        },
+        {
+          "line": 2665,
+          "text": "0"
+        },
+        {
+          "line": 2666,
+          "text": "Sign (S)"
+        },
+        {
+          "line": 2667,
+          "text": "0"
+        },
+        {
+          "line": 2668,
+          "text": "0"
+        },
+        {
+          "line": 2669,
+          "text": "1"
+        },
+        {
+          "line": 2670,
+          "text": "Even parity (P)"
+        },
+        {
+          "line": 2671,
+          "text": "1 (two 1s)"
+        },
+        {
+          "line": 2672,
+          "text": "1 (zero 1s)"
+        },
+        {
+          "line": 2673,
+          "text": "0 (five 1s)"
+        },
+        {
+          "line": 2674,
+          "text": "Half-carry (H)"
+        },
+        {
+          "line": 2675,
+          "text": "0"
+        },
+        {
+          "line": 2676,
+          "text": "1"
+        },
+        {
+          "line": 2677,
+          "text": "1 (borrow from bit 4)*"
+        },
+        {
+          "line": 2678,
+          "text": "Results: (a) 00000101; (b) 00000000; (c) 11011100."
+        },
+        {
+          "line": 2679,
+          "text": "Notes: (a) no carry out of bit 3 or bit 7; no overflow (both operands positive, result positive). (b) 1111 + 0001 carries out of bit 3, so H = 1; the carry out of bit 7 gives C = 1; the result is zero so Z = 1 and P = 1; overflow = 0 because the operands have different signs. (c) the result is negative (S = 1); –16 – 20 = –36 fits in 8 bits, so V = 0; 11011100 has five 1s, so P = 0; the low nibble 0000 – 0100 needs a borrow, so H = 1, while the full subtraction 240 – 20 needs no borrow, so C = 0."
+        },
+        {
+          "line": 2680,
+          "text": "* For a subtraction the carry/half-carry flags are shown with the “borrow” convention (flag = 1 when a borrow occurs), as on the x86/Z80. If the convention “flag = carry out of the two’s-complement adder” is used instead, the values are inverted: C = 1 and H = 0 for (c)."
+        }
+      ]
+    },
+    {
+      "id": "CEA201-EX4-CH15",
+      "title": "Exercise 4 — Chapter 15: RISC Architecture (Review Q&A)",
+      "start_line": 2681,
+      "end_line": 2706,
+      "items": [
+        {
+          "line": 2681,
+          "text": "Chapter 15 - Exercises"
+        },
+        {
+          "line": 2682,
+          "text": "15.1. What are some typical distinguishing characteristics of RISC organization?"
+        },
+        {
+          "line": 2683,
+          "text": "15.2. Briefly explain the two basic approaches used to minimize register-memory operations on RISC machines."
+        },
+        {
+          "line": 2684,
+          "text": "15.3. If a circular register buffer is used to handle local variables for nested procedures, describe two approaches for handling global variables."
+        },
+        {
+          "line": 2685,
+          "text": "15.4. What are some typical characteristics of a RISC instruction set architecture?"
+        },
+        {
+          "line": 2686,
+          "text": "15.5. What is a delayed branch?"
+        },
+        {
+          "line": 2687,
+          "text": "Answers to Questions"
+        },
+        {
+          "line": 2688,
+          "text": "15.1 Typical distinguishing characteristics of RISC organization:"
+        },
+        {
+          "line": 2689,
+          "text": "– One instruction per cycle (most instructions complete in one machine cycle)."
+        },
+        {
+          "line": 2690,
+          "text": "– Register-to-register operations: only simple LOAD and STORE instructions access memory (load/store architecture)."
+        },
+        {
+          "line": 2691,
+          "text": "– Simple addressing modes (mostly register and simple displacement)."
+        },
+        {
+          "line": 2692,
+          "text": "– Simple instruction formats: fixed length and aligned, easy to decode, with few formats."
+        },
+        {
+          "line": 2693,
+          "text": "– A limited, simple instruction set; hardwired control; a large register file and/or compiler optimization of register use; emphasis on optimizing the instruction pipeline."
+        },
+        {
+          "line": 2694,
+          "text": "15.2 Two approaches to minimize register-memory operations:"
+        },
+        {
+          "line": 2695,
+          "text": "Software approach: compiler-based register optimization – a relatively small number of registers (16–32) is assumed, and the compiler allocates registers to the variables that will be used most in a given period (e.g. graph coloring)."
+        },
+        {
+          "line": 2696,
+          "text": "Hardware approach: provide many more registers, organized as overlapping register windows so that local variables and parameters of procedure calls are held in registers and parameters are passed without moving data; more variables thus reside in registers."
+        },
+        {
+          "line": 2697,
+          "text": "15.3 With a circular register buffer (register windows), global variables can be handled in two ways:"
+        },
+        {
+          "line": 2698,
+          "text": "1. The compiler assigns global variables to memory locations, and all instructions referencing them use ordinary memory-reference operands. Simple, but inefficient for frequently accessed globals."
+        },
+        {
+          "line": 2699,
+          "text": "2. Incorporate a set of global registers in the processor: a fixed number of registers (e.g. the first n) are accessible to all procedures, in addition to the windowed registers. This needs extra hardware to distinguish global from window register references, and the compiler decides which globals to keep in these registers."
+        },
+        {
+          "line": 2700,
+          "text": "15.4 Typical characteristics of a RISC instruction set architecture:"
+        },
+        {
+          "line": 2701,
+          "text": "– A limited and simple instruction set with few instructions and few addressing modes;"
+        },
+        {
+          "line": 2702,
+          "text": "– Load/store architecture: only LOAD and STORE access memory, all other operations are register-to-register;"
+        },
+        {
+          "line": 2703,
+          "text": "– Fixed-length, simple, aligned instruction formats (e.g. 32 bits) with few formats and easily decoded fields;"
+        },
+        {
+          "line": 2704,
+          "text": "– A large number of general-purpose registers (or compiler technology to optimize register use);"
+        },
+        {
+          "line": 2705,
+          "text": "– Emphasis on optimizing the instruction pipeline (e.g. delayed branch, one instruction per cycle)."
+        },
+        {
+          "line": 2706,
+          "text": "15.5 A delayed branch is a technique to improve pipeline efficiency in which the branch does not take effect until after the instruction that follows it has been executed (the delay slot). The compiler/assembler reorders the code so that a useful instruction, independent of the branch, is placed in the slot (or a NOP if none can be found). The pipeline thus does not stall or discard work while the branch target is being determined."
+        }
+      ]
+    },
+    {
+      "id": "CEA201-EX4-CH16",
+      "title": "Exercise 4 — Chapter 16: Superscalar Processors & ILP (Review Q&A)",
+      "start_line": 2707,
+      "end_line": 2739,
+      "items": [
+        {
+          "line": 2707,
+          "text": "Chapter 16 - Exercises"
+        },
+        {
+          "line": 2708,
+          "text": "16.1. What is the essential characteristic of the superscalar approach to processor design?"
+        },
+        {
+          "line": 2709,
+          "text": "16.2. What is the difference between the superscalar and super pipelined approaches?"
+        },
+        {
+          "line": 2710,
+          "text": "16.3. What is instruction-level parallelism?"
+        },
+        {
+          "line": 2711,
+          "text": "16.4. Briefly define the following terms: • True data dependency • Procedural dependency • Resource conflicts • Output dependency • Antidependency"
+        },
+        {
+          "line": 2712,
+          "text": "16.5. What is the distinction between instruction-level parallelism and machine parallelism?"
+        },
+        {
+          "line": 2713,
+          "text": "16.6. List and briefly define three types of superscalar instruction issue policies."
+        },
+        {
+          "line": 2714,
+          "text": "16.7. What is the purpose of an instruction window?"
+        },
+        {
+          "line": 2715,
+          "text": "16.8. What is register renaming and what is its purpose?"
+        },
+        {
+          "line": 2716,
+          "text": "16.9. What are the key elements of a superscalar processor organization?"
+        },
+        {
+          "line": 2717,
+          "text": "Answers to Questions"
+        },
+        {
+          "line": 2718,
+          "text": "16.1 The essential characteristic of the superscalar approach is the ability to execute instructions independently and concurrently in different pipelines: the processor has multiple parallel instruction pipelines and can issue and complete more than one instruction per clock cycle (CPI < 1)."
+        },
+        {
+          "line": 2719,
+          "text": "16.2 Superscalar: replicates the pipelines (multiple pipelines/functional units) so that several instructions are issued and executed in the same clock cycle. Superpipelined: uses a deeper pipeline with many finer-grained stages, each doing less work (often less than half a clock cycle), so that the clock rate can be higher (e.g. two pipeline stages per external clock cycle); still at most one instruction is issued per (internal) cycle."
+        },
+        {
+          "line": 2720,
+          "text": "16.3 Instruction-level parallelism (ILP) is the degree to which, on average, the instructions of a program can be executed in parallel. It is a property of the program, limited by the dependencies between instructions."
+        },
+        {
+          "line": 2721,
+          "text": "16.4"
+        },
+        {
+          "line": 2722,
+          "text": "True data dependency (flow dependency, read-after-write): a second instruction needs a value produced by a first instruction, so it must wait until the first has produced it."
+        },
+        {
+          "line": 2723,
+          "text": "Procedural dependency: the instructions following a branch (taken or not taken) depend on the branch and cannot be executed until the branch is executed (variable-length instructions also cause such a dependency)."
+        },
+        {
+          "line": 2724,
+          "text": "Resource conflict: two or more instructions need the same resource at the same time (e.g. memory, caches, buses, register-file ports, functional units such as the ALU)."
+        },
+        {
+          "line": 2725,
+          "text": "Output dependency (write-after-write): two instructions write to the same register or memory location; the final value must be the one from the later instruction in program order."
+        },
+        {
+          "line": 2726,
+          "text": "Antidependency (write-after-read): a second instruction writes a register/memory location that a preceding instruction reads; it must not do so before the first instruction has read the old value."
+        },
+        {
+          "line": 2727,
+          "text": "16.5 Instruction-level parallelism is a property of the program: the degree to which its instructions can be executed in parallel (limited by dependencies). Machine parallelism is a property of the processor: its ability to take advantage of ILP, determined by the number of instructions that can be fetched and executed at the same time (number of parallel pipelines) and by the sophistication of the mechanisms used to find independent instructions. Both are needed for good performance."
+        },
+        {
+          "line": 2728,
+          "text": "16.6 Three types of superscalar instruction issue policies:"
+        },
+        {
+          "line": 2729,
+          "text": "In-order issue with in-order completion: instructions are issued in program order and complete in program order; simple, but a delayed instruction stalls all following ones."
+        },
+        {
+          "line": 2730,
+          "text": "In-order issue with out-of-order completion: instructions are issued in program order but may complete in any order (e.g. a short instruction finishing before a long one); needs care with output dependencies and precise interrupts."
+        },
+        {
+          "line": 2731,
+          "text": "Out-of-order issue with out-of-order completion: the decode stage is decoupled from the execute stage by an instruction window; any instruction in the window may be issued as soon as it has no conflict or dependency, regardless of program order."
+        },
+        {
+          "line": 2732,
+          "text": "16.7 The instruction window is a buffer between the decode and execute stages that holds decoded instructions waiting to be issued. It decouples decoding from execution, so the processor can look ahead, and instructions can be issued from the window out of order whenever their dependencies and resource needs are satisfied. This lets the processor find more independent instructions (more ILP) and not stall when one instruction is blocked."
+        },
+        {
+          "line": 2733,
+          "text": "16.8 Register renaming is a technique in which registers are allocated dynamically by the hardware: each time a register is written, a new (physical) register is assigned, and later references to that value are redirected to it. Its purpose is to eliminate output dependencies and antidependencies (storage conflicts caused by reusing the same register names), so that instructions can be executed in parallel or out of order; only true data dependencies remain."
+        },
+        {
+          "line": 2734,
+          "text": "16.9 Key elements of a superscalar processor organization:"
+        },
+        {
+          "line": 2735,
+          "text": "– Instruction fetch strategies that simultaneously fetch multiple instructions, often by predicting the outcomes of, and fetching beyond, conditional branch instructions (this requires multiple fetch and decode stages and branch prediction logic);"
+        },
+        {
+          "line": 2736,
+          "text": "– Logic for determining true dependencies involving register values, and mechanisms for communicating these values to where they are needed during execution;"
+        },
+        {
+          "line": 2737,
+          "text": "– Mechanisms for initiating, or issuing, multiple instructions in parallel;"
+        },
+        {
+          "line": 2738,
+          "text": "– Resources for parallel execution of multiple instructions, including multiple pipelined functional units and memory hierarchies able to service multiple memory references simultaneously;"
+        },
+        {
+          "line": 2739,
+          "text": "– Mechanisms for committing the process state in the correct order."
+        }
+      ]
+    },
+    {
+      "id": "CEA201-EX4-CH17",
+      "title": "Exercise 4 — Chapter 17: Parallel Processing & SMP/MESI (Review Q&A)",
+      "start_line": 2740,
+      "end_line": 2777,
+      "items": [
+        {
+          "line": 2740,
+          "text": "Chapter 17 - Exercises"
+        },
+        {
+          "line": 2741,
+          "text": "17.1 List and briefly define three types of computer system organization."
+        },
+        {
+          "line": 2742,
+          "text": "17.2 What are the chief characteristics of an SMP (symmetric multiprocessor)?"
+        },
+        {
+          "line": 2743,
+          "text": "17.3 What are some of the potential advantages of an SMP compared with a uniprocessor?"
+        },
+        {
+          "line": 2744,
+          "text": "17.4 What are some of the key OS design issues for an SMP?"
+        },
+        {
+          "line": 2745,
+          "text": "17.5 What is the difference between software and hardware cache coherent schemes?"
+        },
+        {
+          "line": 2746,
+          "text": "17.6 What is the meaning of each of the four states in the MESI protocol?"
+        },
+        {
+          "line": 2747,
+          "text": "Answers to Questions"
+        },
+        {
+          "line": 2748,
+          "text": "17.1 Three (the main) types of computer system organization, following Flynn’s classification:"
+        },
+        {
+          "line": 2749,
+          "text": "SISD (single instruction, single data stream): a single processor executes a single instruction stream on data stored in a single memory (uniprocessor)."
+        },
+        {
+          "line": 2750,
+          "text": "SIMD (single instruction, multiple data streams): one instruction is executed simultaneously on multiple sets of data by several processing elements (vector and array processors)."
+        },
+        {
+          "line": 2751,
+          "text": "MIMD (multiple instruction, multiple data streams): a set of processors simultaneously executes different instruction sequences on different data sets (SMPs, clusters, NUMA systems)."
+        },
+        {
+          "line": 2752,
+          "text": "– (A fourth category, MISD – multiple instruction, single data stream – has never been implemented commercially.)"
+        },
+        {
+          "line": 2753,
+          "text": "17.2 Chief characteristics of an SMP:"
+        },
+        {
+          "line": 2754,
+          "text": "– There are two or more similar processors of comparable capability."
+        },
+        {
+          "line": 2755,
+          "text": "– The processors share the same main memory and I/O facilities and are interconnected by a bus or other internal connection, so that memory access time is approximately the same for each processor."
+        },
+        {
+          "line": 2756,
+          "text": "– All processors share access to I/O devices, either through the same channels or through different channels giving paths to the same devices."
+        },
+        {
+          "line": 2757,
+          "text": "– All processors can perform the same functions (hence “symmetric”)."
+        },
+        {
+          "line": 2758,
+          "text": "– The system is controlled by an integrated operating system that provides interaction between processors and their programs at the job, task, file and data-element levels."
+        },
+        {
+          "line": 2759,
+          "text": "17.3 Potential advantages of an SMP over a uniprocessor:"
+        },
+        {
+          "line": 2760,
+          "text": "Performance: if work can be done in parallel, a system with multiple processors yields better performance than one with a single processor of the same type."
+        },
+        {
+          "line": 2761,
+          "text": "Availability: since all processors can perform the same functions, a failure of one processor does not halt the machine; the system continues at reduced performance."
+        },
+        {
+          "line": 2762,
+          "text": "Incremental growth: a user can enhance performance by adding processors."
+        },
+        {
+          "line": 2763,
+          "text": "Scaling: vendors can offer a range of products with different price and performance by varying the number of processors."
+        },
+        {
+          "line": 2764,
+          "text": "17.4 Key OS design issues for an SMP:"
+        },
+        {
+          "line": 2765,
+          "text": "Simultaneous concurrent processes: OS routines must be reentrant so several processors can execute the same code simultaneously; shared tables must be managed to avoid deadlock and invalid operations."
+        },
+        {
+          "line": 2766,
+          "text": "Scheduling: any processor may perform scheduling, so conflicts must be avoided; scheduling must also exploit the multiple processors."
+        },
+        {
+          "line": 2767,
+          "text": "Synchronization: mutual exclusion and event ordering are needed for access to shared memory and I/O resources."
+        },
+        {
+          "line": 2768,
+          "text": "Memory management: must deal with all the issues of a uniprocessor and exploit the hardware parallelism (e.g. coordinating paging, keeping TLBs consistent)."
+        },
+        {
+          "line": 2769,
+          "text": "Reliability and fault tolerance: the OS should provide graceful degradation when a processor fails, restructuring management tables accordingly."
+        },
+        {
+          "line": 2770,
+          "text": "17.5"
+        },
+        {
+          "line": 2771,
+          "text": "Software cache coherence schemes: avoid extra hardware by relying on the compiler and operating system. The compiler analyzes the code to determine which data items may be unsafe to cache and marks them; the OS or hardware then prevents them from being cached. This moves the overhead from run time to compile time and design complexity from hardware to software, but compile-time analysis must be conservative, which leads to inefficient cache utilization."
+        },
+        {
+          "line": 2772,
+          "text": "Hardware cache coherence schemes: (cache coherence protocols) detect potential inconsistencies dynamically at run time, so the solution is transparent to the programmer and compiler, and cache use is more efficient. The two categories are directory protocols and snoopy protocols."
+        },
+        {
+          "line": 2773,
+          "text": "17.6 The four states of the MESI protocol:"
+        },
+        {
+          "line": 2774,
+          "text": "Modified: the line in this cache has been modified (differs from main memory) and is available only in this cache."
+        },
+        {
+          "line": 2775,
+          "text": "Exclusive: the line in this cache is the same as main memory and is not present in any other cache."
+        },
+        {
+          "line": 2776,
+          "text": "Shared: the line in this cache is the same as main memory and may be present in another cache."
+        },
+        {
+          "line": 2777,
+          "text": "Invalid: the line in the cache does not contain valid data."
+        }
+      ]
+    },
+    {
+      "id": "CEA201-EX4-CH18",
+      "title": "Exercise 4 — Chapter 18: Multicore Computers (Review Q&A)",
+      "start_line": 2778,
+      "end_line": 2811,
+      "items": [
+        {
+          "line": 2778,
+          "text": "Chapter 18 - Exercises"
+        },
+        {
+          "line": 2779,
+          "text": "18.1 Summarize the differences among simple instruction pipelining, superscalar, and simultaneous multithreading."
+        },
+        {
+          "line": 2780,
+          "text": "18.2 Give several reasons for the choice by designers to move to a multicore organization rather than increase parallelism within a single processor."
+        },
+        {
+          "line": 2781,
+          "text": "18.3 Why is there a trend toward giving an increasing fraction of chip area to cache memory?"
+        },
+        {
+          "line": 2782,
+          "text": "18.5 At a top level, what are the main design variables in a multicore organization?"
+        },
+        {
+          "line": 2783,
+          "text": "18.6 List some advantages of a shared L2 cache among cores compared to separate dedicated L2 caches for each core."
+        },
+        {
+          "line": 2784,
+          "text": "Answers to Questions"
+        },
+        {
+          "line": 2785,
+          "text": "18.1"
+        },
+        {
+          "line": 2786,
+          "text": "Simple (scalar) instruction pipelining: the instruction cycle is divided into stages that overlap, but there is a single pipeline and at most one instruction is issued per clock cycle (throughput ≤ 1 instruction per cycle)."
+        },
+        {
+          "line": 2787,
+          "text": "Superscalar: has multiple parallel pipelines/execution units, so multiple instructions from a single thread are issued in the same cycle, exploiting instruction-level parallelism; limited by dependencies and branches, which leave issue slots unused."
+        },
+        {
+          "line": 2788,
+          "text": "Simultaneous multithreading (SMT): a superscalar processor with multiple hardware thread contexts (separate registers and program counters) that issues instructions from several threads in the same cycle, sharing the execution units and caches; it exploits thread-level parallelism to fill otherwise idle issue slots and hide latency."
+        },
+        {
+          "line": 2789,
+          "text": "18.2 Reasons for moving to multicore rather than more parallelism within a single processor:"
+        },
+        {
+          "line": 2790,
+          "text": "– Diminishing returns on ILP: programs have limited instruction-level parallelism (dependencies, branches), so wider and deeper superscalar designs yield smaller and smaller gains."
+        },
+        {
+          "line": 2791,
+          "text": "– Growing complexity: the logic for dependency checking, scheduling, instruction windows and branch prediction grows much faster than performance, making designs hard to build and verify."
+        },
+        {
+          "line": 2792,
+          "text": "– Power consumption and heat: more complex logic and higher clock speeds raise power density rapidly; several simpler cores give more performance per watt."
+        },
+        {
+          "line": 2793,
+          "text": "– Efficient use of the growing transistor budget (Moore’s law): replicating a core is easier than designing an ever larger one, and large amounts of cache can be added at low power."
+        },
+        {
+          "line": 2794,
+          "text": "– Software has abundant thread/process-level parallelism (servers, multitasking, multithreaded applications) that multiple cores can exploit."
+        },
+        {
+          "line": 2795,
+          "text": "18.3 Reasons for devoting an increasing fraction of chip area to cache:"
+        },
+        {
+          "line": 2796,
+          "text": "– Processor speed grows faster than memory speed (the memory wall), so larger on-chip caches are needed to reduce average memory latency and off-chip traffic."
+        },
+        {
+          "line": 2797,
+          "text": "– With more cores (and threads) the demand on memory bandwidth grows, and caches cut the number of off-chip accesses."
+        },
+        {
+          "line": 2798,
+          "text": "– Cache is much more power-efficient than logic (lower power density), so extra transistors can be spent on cache without exceeding power limits."
+        },
+        {
+          "line": 2799,
+          "text": "– Cache is regular and easy to design and gives a predictable gain in hit rate, whereas more complex logic gives only diminishing returns (Pollack’s rule)."
+        },
+        {
+          "line": 2800,
+          "text": "18.5 The main design variables in a multicore organization are:"
+        },
+        {
+          "line": 2801,
+          "text": "– The number of core processors on the chip;"
+        },
+        {
+          "line": 2802,
+          "text": "– The number of levels of cache memory (L1, L2, L3, ...);"
+        },
+        {
+          "line": 2803,
+          "text": "– The amount of cache memory that is shared (which levels are private and which shared among cores);"
+        },
+        {
+          "line": 2804,
+          "text": "– Whether simultaneous multithreading (SMT) is employed;"
+        },
+        {
+          "line": 2805,
+          "text": "– The types of cores (e.g. superscalar or SMT cores; homogeneous or heterogeneous)."
+        },
+        {
+          "line": 2806,
+          "text": "18.6 Advantages of a shared L2 cache compared with dedicated per-core L2 caches:"
+        },
+        {
+          "line": 2807,
+          "text": "– Constructive interference can reduce the overall miss rate: data fetched by one core may be used by another core."
+        },
+        {
+          "line": 2808,
+          "text": "– Shared data are not replicated, so cache space is used more efficiently."
+        },
+        {
+          "line": 2809,
+          "text": "– The amount of cache allocated to each core is dynamic: a core with poor locality or a heavy workload can use more of it."
+        },
+        {
+          "line": 2810,
+          "text": "– Inter-core communication through shared locations in the L2 cache is easy and fast."
+        },
+        {
+          "line": 2811,
+          "text": "– Cache coherence is confined to the L1 level (private caches), so the L2 level needs no coherence protocol; less off-chip traffic."
+        }
+      ]
+    }
   ]
 };
