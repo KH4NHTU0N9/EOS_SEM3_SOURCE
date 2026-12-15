@@ -7544,8 +7544,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: I/O scheduling)\n\n📝 Dịch đề:\nViệc quyết định yêu cầu I/O đang chờ của tiến trình nào sẽ được một thiết bị I/O đang rảnh xử lý được gọi là ___.\n\n📋 Dịch đáp án:\n- A: Lập lịch trung hạn (Medium-term scheduling)\n- B: Lập lịch ngắn hạn (Short-term scheduling)\n- C: Lập lịch I/O (I/O scheduling)\n- D: Lập lịch dài hạn (Long-term scheduling)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Hệ điều hành có 4 loại lập lịch chính: Long-term (nhận tiến trình mới), Medium-term (swapping), Short-term (chọn tiến trình cấp CPU), và I/O scheduling.\n2. I/O scheduling (lập lịch vào/ra) là việc quyết định yêu cầu I/O nào đang nằm trong hàng đợi của thiết bị sẽ được thiết bị I/O rảnh phục vụ tiếp theo (ví dụ lập lịch đĩa FCFS, SSTF, SCAN...) → Chọn C.\n3. Các phương án A, B, D quản lý hàng đợi tiến trình trên CPU/RAM chứ không phải hàng đợi yêu cầu của thiết bị I/O.\n\n💡 Mẹo nhớ:\nPending I/O request + available I/O device = I/O scheduling (đúng từ khóa đề bài).",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "I/O scheduling determines which process's pending I/O request in a device queue will be serviced next by an available I/O device. (Lập lịch I/O quyết định yêu cầu I/O đang chờ nào sẽ được thiết bị I/O phục vụ kế tiếp.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1246–L1253)",
+    "theory_excerpt": "+ I/O status, accounting data. (Trạng thái I/O, dữ liệu theo dõi tài nguyên).",
     "slide_comment": "Quyết định xem yêu cầu I/O đang chờ của tiến trình nào sẽ được thiết bị I/O xử lý.\nLập lịch I/O\nI/O scheduler chọn yêu cầu I/O phù hợp để tối ưu hiệu suất."
   },
   {
@@ -7581,8 +7581,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Cylinder)\n\n📝 Dịch đề:\nTrong bố cục dữ liệu của đĩa cứng (hard disk), tập hợp tất cả các track nằm ở cùng vị trí tương đối trên các mặt đĩa (platter) được gọi là gì?\n\n📋 Dịch đáp án:\n- A: Cylinder (Trụ từ)\n- B: Tracks (Rãnh từ)\n- C: Inter-track gap (Khoảng trống giữa các track)\n- D: Sector (Cung từ)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong ổ đĩa cứng (HDD), mỗi mặt đĩa (surface) của các platter được chia thành nhiều vòng tròn đồng tâm gọi là track.\n2. Tập hợp tất cả các track có cùng bán kính (cùng vị trí tương đối) xếp chồng theo chiều dọc qua tất cả các mặt đĩa tạo thành một hình trụ ảo gọi là **Cylinder**.\n3. Tại sao các đáp án khác sai:\n   - **B (Tracks):** Chỉ từng vòng tròn đồng tâm riêng lẻ trên một mặt đĩa.\n   - **C (Inter-track gap):** Là khoảng trống ngăn cách giữa hai track liền kề để tránh nhiễu từ.\n   - **D (Sector):** Là một đoạn nhỏ trên một track, thường là đơn vị đọc/ghi nhỏ nhất trên đĩa.\n\n💡 Mẹo nhớ:\nNhớ hình học: nhiều Track xếp chồng ở cùng vị trí trên các mặt đĩa tạo thành hình trụ -> Cylinder.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "A cylinder is the set of all tracks in the same relative position across all platters of a hard disk. / Cylinder là tập hợp tất cả các track ở cùng vị trí tương đối trên các đĩa từ, giúp đầu đọc-ghi truy cập mà không cần di chuyển cần cơ học.",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0660–L0667)",
+    "theory_excerpt": "- Disk layout: Data stored sector by sector; formatting defines logical structure. (Bố cục đĩa: Dữ liệu được lưu theo từng sector; quá trình định dạng xác định cấu trúc logic).",
     "slide_comment": "Trong bố trí dữ liệu ổ đĩa cứng, tập hợp tất cả các track cùng vị trí tương ứng trên các mặt đĩa được gọi là _____.\nCylinder được tạo bởi các track đồng vị trí trên nhiều platter."
   },
   {
@@ -7618,7 +7618,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: disk)\n\n📝 Dịch đề:\nHàng đợi dài hạn (long-term queue) chứa các yêu cầu tiến trình thường được lưu trữ ở đâu?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chính (main memory)\n- B: Đĩa (disk)\n- C: Bộ nhớ đệm (cache memory)\n- D: Các thanh ghi (registers)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong lập lịch hệ điều hành (Operating System scheduling), bộ lập lịch dài hạn (long-term scheduler) quyết định chương trình nào được nạp vào hệ thống để xử lý.\n2. Các yêu cầu tiến trình (process requests / batch jobs) chưa được nạp vào bộ nhớ chính sẽ nằm chờ trong hàng đợi dài hạn (long-term queue) đặt trên **đĩa (secondary storage / disk)**.\n3. Tại sao các đáp án khác sai:\n   - **A (main memory):** Dùng cho hàng đợi ngắn hạn (short-term / ready queue) gồm các tiến trình đã sẵn sàng chạy.\n   - **C (cache memory) & D (registers):** Là bộ nhớ tốc độ cao dung lượng nhỏ nằm trong/gần CPU để phục vụ lệnh đang thực thi, không dùng lưu hàng đợi tiến trình dài hạn.\n\n💡 Mẹo nhớ:\nLong-term queue = chờ nạp vào RAM nên nằm trên Disk; Short-term (ready) queue = đã vào RAM.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1201–L1208)",
     "theory_excerpt": "The long-term queue holds batch jobs or process requests waiting on disk before admission to main memory. / Hàng đợi dài hạn lưu các yêu cầu tiến trình trên bộ nhớ phụ (disk) trước khi bộ lập lịch dài hạn đưa chúng vào bộ nhớ chính.",
     "slide_comment": "Chúng ta có hàng đợi dài hạn của các yêu cầu tiến trình, thường được lưu trữ trên ________.\nLong-term queue lưu trên secondary storage."
   },
