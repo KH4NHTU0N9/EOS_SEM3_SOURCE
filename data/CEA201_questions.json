@@ -14575,13 +14575,13 @@
       },
       {
         "key": "D",
-        "text": "F = ABD + A'C'D + ABD"
+        "text": "F = A'B'D + A'C'D + ABD"
       }
     ],
     "answers": [
       "C"
     ],
-    "explanation": "🎯 Đáp án đúng: C (C: F = A'B'D + AC'D' + ABD)\n\n📝 Dịch đề:\nViết biểu thức Boolean tương ứng cho mạch logic trong hình.\n\n📋 Dịch đáp án:\n- A: F = A'B'D' + AC'D + ABD\n- B: F = A'B'D + AC'D + ABD\n- C: F = A'B'D + AC'D' + ABD\n- D: F = ABD + A'C'D + ABD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Truy vết từng cổng logic từ trái sang phải trên hình vẽ:\n   - Cổng AND trên-trái nhận A và D -> ngõ ra = AD.\n   - Cổng AND trên-phải nhận AD và B -> ngõ ra = ABD.\n   - Cổng AND giữa nhận AD và ngõ ra cổng NOT của C (tức C') -> ngõ ra = AC'D.\n   - Cổng OR thứ nhất gộp hai nhánh trên: ABD + AC'D.\n   - Cổng AND dưới-trái nhận ngõ ra NOT của A (A') và ngõ ra NOT của D (D') -> ngõ ra = A'D'.\n   - Cổng AND dưới-phải nhận A'D' và ngõ ra NOT của B (B') -> ngõ ra = A'B'D'.\n   - Cổng OR cuối cùng gộp tất cả: F = A'B'D' + AC'D + ABD.\n2. Lưu ý sai sót của đáp án gốc: Hình vẽ cho kết quả chính xác là phương án A (A'B'D' + AC'D + ABD), trong khi key của slide lại đánh dấu C (A'B'D + AC'D' + ABD — bị đặt nhầm dấu bù ở D của số hạng 1 và 2).\n\n💡 Mẹo nhớ:\nKhi đọc mạch logic, đánh dấu rõ từng dây sau mỗi cổng NOT trước khi gộp qua các cổng AND/OR để tránh nhầm dấu bù.",
+    "explanation": "🎯 Đáp án đúng: C (C: F = A'B'D + AC'D' + ABD)\n\n📝 Dịch đề:\nViết biểu thức Boolean tương ứng cho mạch logic trong hình.\n\n📋 Dịch đáp án:\n- A: F = A'B'D' + AC'D + ABD\n- B: F = A'B'D + AC'D + ABD\n- C: F = A'B'D + AC'D' + ABD\n- D: F = A'B'D + A'C'D + ABD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Truy vết từng cổng logic từ trái sang phải trên hình vẽ:\n   - Cổng AND trên-trái nhận A và D -> ngõ ra = AD.\n   - Cổng AND trên-phải nhận AD và B -> ngõ ra = ABD.\n   - Cổng AND giữa nhận AD và ngõ ra cổng NOT của C (tức C') -> ngõ ra = AC'D.\n   - Cổng OR thứ nhất gộp hai nhánh trên: ABD + AC'D.\n   - Cổng AND dưới-trái nhận ngõ ra NOT của A (A') và ngõ ra NOT của D (D') -> ngõ ra = A'D'.\n   - Cổng AND dưới-phải nhận A'D' và ngõ ra NOT của B (B') -> ngõ ra = A'B'D'.\n   - Cổng OR cuối cùng gộp tất cả: F = A'B'D' + AC'D + ABD.\n2. Lưu ý sai sót của đáp án gốc: Hình vẽ cho kết quả chính xác là phương án A (A'B'D' + AC'D + ABD), trong khi key của slide lại đánh dấu C (A'B'D + AC'D' + ABD — bị đặt nhầm dấu bù ở D của số hạng 1 và 2).\n\n💡 Mẹo nhớ:\nKhi đọc mạch logic, đánh dấu rõ từng dây sau mỗi cổng NOT trước khi gộp qua các cổng AND/OR để tránh nhầm dấu bù.",
     "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
     "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
     "slide_comment": "Cách giải xem trong docs ở trên nha",
