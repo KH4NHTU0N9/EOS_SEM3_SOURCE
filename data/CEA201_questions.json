@@ -5628,8 +5628,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Associative)\n\n📝 Dịch đề:\nPhương pháp truy xuất đơn vị dữ liệu nào được sử dụng khi sao chép một khối từ bộ nhớ chính vào bộ nhớ đệm (cache)?\n\n📋 Dịch đáp án:\n- A: Truy cập trực tiếp (Direct access)\n- B: Truy cập ngẫu nhiên (Random access)\n- C: Truy cập tuần tự (Sequential access)\n- D: Truy cập kết hợp (Associative)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong phân loại phương pháp truy xuất bộ nhớ (Chapter 4): **Associative access** (truy cập kết hợp theo nội dung/tag) so sánh đồng thời các tag để tìm và nạp/tra cứu dữ liệu theo nội dung, là cơ chế đặc trưng của bộ nhớ đệm **Cache**.\n2. A (Direct access) dùng cho ổ đĩa cứng (di chuyển đầu đọc đến vùng lân cận rồi tìm tuần tự); B (Random access) dùng cho RAM (truy cập trực tiếp theo địa chỉ vật lý); C (Sequential access) dùng cho băng từ.\n\n💡 Mẹo nhớ:\n4 kiểu truy xuất chuẩn: Sequential = Tape, Direct = Disk, Random = RAM, **Associative = Cache**.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Memory systems use four access methods: sequential (tape), direct (disk), random (main memory), and associative (access by content/tag comparison, used in cache memory). (Bộ nhớ có 4 kiểu truy cập: tuần tự cho băng từ, trực tiếp cho đĩa, ngẫu nhiên cho RAM và kết hợp theo nội dung/tag cho cache.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0465–L0472)",
+    "theory_excerpt": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts). (Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột)).",
     "slide_comment": "Phương pháp truy xuất nào dùng để sao chép một khối từ bộ nhớ chính vào bộ nhớ đệm?\nTruy cập kết hợp (Associative)\nCache xác định khối theo nội dung thay vì địa chỉ tuyệt đối."
   },
   {
@@ -5665,8 +5665,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Segmentation)\n\n📝 Dịch đề:\nPhương pháp nào cho phép lập trình viên xem bộ nhớ như gồm nhiều không gian địa chỉ và được dùng để ánh xạ các địa chỉ logic có độ dài thay đổi sang bộ nhớ vật lý?\n\n📋 Dịch đáp án:\n- A: Phân trang (Paging)\n- B: Phủ chồng (Overlays)\n- C: Phân đoạn (Segmentation)\n- D: Phân trang kết hợp phân đoạn (Paging with segmentation)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Segmentation (Phân đoạn)** chia chương trình thành các đoạn logic có **độ dài thay đổi (variable length)** (như đoạn mã, đoạn dữ liệu, stack), giúp lập trình viên nhìn bộ nhớ thành **nhiều không gian địa chỉ** độc lập.\n2. A (**Paging**) chia bộ nhớ thành các trang có kích thước *cố định* (trong suốt với lập trình viên); B (**Overlays**) là kỹ thuật cũ do lập trình viên tự nạp đè từng phần chương trình; D kết hợp cả hai cơ chế.\n\n💡 Mẹo nhớ:\n**Paging** = kích thước *cố định*; **Segmentation** = *độ dài biến đổi (variable length)* + nhiều không gian địa chỉ cho lập trình viên.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "Segmentation presents memory to the programmer as multiple variable-length address spaces (segments) that are mapped onto physical memory, unlike fixed-size paging. (Phân đoạn cho phép nhìn bộ nhớ như nhiều không gian địa chỉ có độ dài thay đổi để ánh xạ sang bộ nhớ vật lý, khác với phân trang kích thước cố định.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1290–L1297)",
+    "theory_excerpt": "- OS maintains page table to map logical → physical addresses. (HĐH quản lý bảng trang để ánh xạ địa chỉ logic → vật lý).",
     "slide_comment": "Phương pháp nào cho phép lập trình viên nhìn bộ nhớ thành nhiều không gian địa chỉ và ánh xạ địa chỉ logic có độ dài biến đổi sang địa chỉ vật lý?\nPhân đoạn (Segmentation)\nSegmentation chia bộ nhớ theo logic chương trình và module."
   },
   {
@@ -5702,7 +5702,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Read/Write Head)\n\n📝 Dịch đề:\nThành phần nào bên trong ổ đĩa cứng (HDD) chịu trách nhiệm đọc và ghi dữ liệu?\n\n📋 Dịch đáp án:\n- A: Đĩa từ (The platter)\n- B: Động cơ trục quay (The spindle motor)\n- C: Đầu đọc/ghi (Read/Write Head)\n- D: Bộ nguồn (The power supply)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bên trong ổ cứng HDD, **Read/Write Head (đầu đọc/ghi)** lướt sát bề mặt đĩa từ để cảm nhận và thay đổi từ trường nhằm thực hiện thao tác đọc/ghi dữ liệu.\n2. A (Platter) là bề mặt đĩa lưu trữ từ tính; B (Spindle motor) làm quay các đĩa từ; D (Power supply) cấp nguồn điện.\n\n💡 Mẹo nhớ:\nThao tác **reading and writing** trên HDD do **Read/Write Head** đảm nhiệm.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0774–L0781)",
     "theory_excerpt": "On a magnetic hard disk drive (HDD), the read/write head hovers over the rotating platter to sense or alter magnetic fields for reading and writing data. (Trên ổ đĩa cứng HDD, đầu đọc/ghi lướt phía trên mặt đĩa đang quay để đọc và ghi dữ liệu từ tính.)",
     "slide_comment": ""
   },
