@@ -5406,7 +5406,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Write through)\n\n📝 Dịch đề:\nKỹ thuật ghi nào mà mọi thao tác ghi đều được thực hiện vào cả bộ nhớ chính lẫn bộ nhớ đệm (cache), đảm bảo bộ nhớ chính luôn hợp lệ?\n\n📋 Dịch đáp án:\n- A: Ghi xuyên (Write through)\n- B: Ghi trễ / Ghi lại (Write back)\n- C: Ghi vòng qua cache (Write around)\n- D: Không cấp phát khi ghi (No write allocate)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Write-through** cập nhật dữ liệu đồng thời vào **cả cache và bộ nhớ chính** ở mọi thao tác ghi, giúp RAM luôn đồng bộ và hợp lệ (nhưng tạo nhiều lưu lượng bus).\n2. B (**Write-back**) chỉ ghi vào cache trước và đánh dấu bit `dirty`, chỉ ghi xuống RAM khi line bị thay thế; C (**Write-around**) ghi thẳng xuống RAM bỏ qua cache khi miss; D (**No-write allocate**) là chính sách khi write miss không nạp block vào cache.\n\n💡 Mẹo nhớ:\n**Write through** = ghi *xuyên suốt* qua cache xuống thẳng RAM ngay lập tức.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
     "theory_excerpt": "In the write-through cache policy, every write operation updates both the cache and main memory immediately, keeping main memory always valid at the cost of higher bus traffic. (Với chính sách write-through, mọi thao tác ghi đều cập nhật cả cache lẫn bộ nhớ chính ngay lập tức giúp RAM luôn hợp lệ.)",
     "slide_comment": "Kỹ thuật ghi nào thực hiện ghi dữ liệu vào cả bộ nhớ chính và cache để đảm bảo tính nhất quán?\nGhi xuyên (Write through)\nDữ liệu luôn được cập nhật xuống RAM ngay lập tức."
   },
@@ -5443,7 +5443,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Data movement)\n\n📝 Dịch đề:\nChức năng nào trong bốn chức năng cơ bản của máy tính mô tả phát biểu sau?\n\"Các đường dẫn giữa các thành phần được dùng để di chuyển dữ liệu từ bộ nhớ này sang bộ nhớ khác và từ bộ nhớ qua các cổng logic rồi về bộ nhớ\".\n\n📋 Dịch đáp án:\n- A: Lưu trữ dữ liệu (Data storage)\n- B: Xử lý dữ liệu (Data processing)\n- C: Di chuyển dữ liệu (Data movement)\n- D: Điều khiển (Control)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Máy tính có 4 chức năng cơ bản: **Data processing**, **Data storage**, **Data movement** và **Control**.\n2. Phát biểu nhấn mạnh vào các đường truyền để **di chuyển dữ liệu (move data)** giữa các thành phần nhớ và qua các cổng → tương ứng trực tiếp với chức năng **Data movement**.\n3. A là giữ/lưu trữ dữ liệu; B là biến đổi dữ liệu; D là điều phối tài nguyên và kiểm soát luồng hoạt động.\n\n💡 Mẹo nhớ:\n4 chức năng cơ bản: Storage (lưu), Processing (xử lý), **Movement (di chuyển dữ liệu)**, Control (điều khiển). Thấy \"paths... move data\" → **Data movement**.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0035–L0042)",
     "theory_excerpt": "A computer performs four basic functions: data processing, data storage, data movement (transferring data along paths between components or peripherals), and control. (Máy tính thực hiện 4 chức năng cơ bản: xử lý dữ liệu, lưu trữ dữ liệu, di chuyển dữ liệu qua các đường truyền và điều khiển.)",
     "slide_comment": "Chức năng nào trong bốn chức năng cơ bản của máy tính mô tả việc di chuyển dữ liệu giữa các thành phần?\nDi chuyển dữ liệu (Data movement)\nDữ liệu được truyền giữa các bộ nhớ và các cổng xử lý."
   },
@@ -5480,7 +5480,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: General purpose registers)\n\n📝 Dịch đề:\nLoại thanh ghi nào có thể được lập trình viên gán cho nhiều chức năng khác nhau?\n\n📋 Dịch đáp án:\n- A: Thanh ghi dữ liệu (Data registers)\n- B: Thanh ghi đa dụng (General purpose registers)\n- C: Thanh ghi địa chỉ (Address registers)\n- D: Thanh ghi mã điều kiện / cờ (Condition codes / flags)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong nhóm thanh ghi người dùng nhìn thấy được (User-visible registers - Chapter 14), **General purpose registers (GPR)** có thể được lập trình viên dùng linh hoạt cho nhiều mục đích khác nhau (chứa toán hạng dữ liệu hoặc tính địa chỉ).\n2. Ngược lại, A (Data registers) chỉ chứa dữ liệu, C (Address registers) chuyên giữ địa chỉ/con trỏ, và D (Condition codes/Flags) lưu các bit trạng thái kết quả phép toán (Zero, Carry, Overflow...).\n\n💡 Mẹo nhớ:\nTừ khóa **\"variety of functions\"** (nhiều chức năng khác nhau) = **General purpose** (đa dụng).",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1839–L1846)",
     "theory_excerpt": "User-visible registers include general-purpose registers, which programmers can assign to a variety of functions, alongside dedicated data, address, and condition-code registers. (Thanh ghi khả kiến với người dùng gồm thanh ghi đa dụng cho phép lập trình viên dùng vào nhiều chức năng, bên cạnh thanh ghi dữ liệu, địa chỉ và cờ.)",
     "slide_comment": "Loại thanh ghi nào có thể được lập trình viên sử dụng cho nhiều mục đích khác nhau?\nThanh ghi đa dụng (General purpose registers)\nGPR dùng để lưu dữ liệu tạm, địa chỉ hoặc phép tính linh hoạt."
   },
