@@ -8099,7 +8099,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Shared)\n\n📝 Dịch đề:\nTrong giao thức MESI dùng cho các hệ thống đa bộ xử lý, trạng thái nào sau đây chỉ ra rằng cache line giống với dữ liệu trong bộ nhớ chính và cũng đang có mặt trong một cache khác?\n\n📋 Dịch đáp án:\n- A: Exclusive (Độc quyền)\n- B: Shared (Chia sẻ)\n- C: Invalid (Không hợp lệ)\n- D: Modified (Đã sửa đổi)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bốn trạng thái của giao thức nhất quán cache **MESI**:\n   - **Modified (M):** Đã bị sửa đổi, khác với main memory, chỉ có trong cache hiện tại.\n   - **Exclusive (E):** Giống main memory (clean) và **chỉ có duy nhất** trong cache hiện tại.\n   - **Shared (S):** Giống main memory (clean) và **có thể đang nằm ở cả các cache khác**.\n   - **Invalid (I):** Dữ liệu trong cache line không hợp lệ.\n2. Đề bài mô tả: giống main memory VÀ có trong cache khác -> **B (Shared)**.\n\n💡 Mẹo nhớ:\nMESI: M = sửa (khác RAM, độc quyền); E = sạch + độc quyền (1 cache); S = sạch + chia sẻ (nhiều cache); I = hỏng.",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2312–L2319)",
     "theory_excerpt": "In the MESI protocol, the Shared (S) state indicates a clean cache line that matches main memory and may also be present in other caches. / Trong MESI, trạng thái Shared nghĩa là cache line sạch (khớp bộ nhớ chính) và có thể đồng thời tồn tại ở cache khác.",
     "slide_comment": "Trong giao thức MESI được sử dụng trong hệ thống đa bộ xử lý, trạng thái nào cho biết cache line giống với dữ liệu trong main memory và cũng tồn tại trong một cache khác?\n\nB. Shared — Trạng thái Shared.\n\nỞ trạng thái Shared (S), cache line là bản sao sạch, giống dữ liệu trong main memory và có thể đồng thời tồn tại trong cache của nhiều processor."
   },
@@ -8136,8 +8136,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: All of the mentioned)\n\n📝 Dịch đề:\nCác chức năng hoặc yêu cầu chính đối với một mô-đun vào/ra (I/O module) là gì?\n\n📋 Dịch đáp án:\n- A: Điều khiển và định thời (Control and timing)\n- B: Đệm dữ liệu (Data buffering)\n- C: Giao tiếp với bộ xử lý (Processor communication)\n- D: Tất cả các phương án trên (All of the mentioned)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Một I/O module cần thực hiện 5 nhóm chức năng chính: (1) Control and timing, (2) Processor communication, (3) Device communication, (4) Data buffering, (5) Error detection.\n2. Cả ba phương án A, B, C đều là các chức năng chính của I/O module.\n3. Do đó chọn **D (All of the mentioned)**.\n\n💡 Mẹo nhớ:\nKhi cả 3 phương án A, B, C đều nằm trong 5 chức năng chuẩn của I/O module -> chọn All of the mentioned.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "Major I/O module functions include control and timing, processor communication, device communication, data buffering, and error detection. / Các chức năng chính của I/O module bao gồm điều khiển định thời, giao tiếp CPU, giao tiếp thiết bị, đệm dữ liệu và phát hiện lỗi.",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1101–L1108)",
+    "theory_excerpt": "- DMA → I/O module moves data directly to memory. (DMA → mô-đun I/O truyền dữ liệu trực tiếp vào bộ nhớ).",
     "slide_comment": "Các chức năng hoặc yêu cầu chính của một I/O module (mô-đun vào/ra) là gì?\n\nD. All of the mentioned\n→ Tất cả các chức năng đã đề cập.\n\nI/O module thực hiện nhiều chức năng như control and timing (điều khiển và định thời), data buffering (đệm dữ liệu), và processor communication (giao tiếp với bộ xử lý)."
   },
   {
@@ -8173,8 +8173,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: ALU)\n\n📝 Dịch đề:\nThành phần nào thực hiện các phép toán số học và logic trong một máy tính số?\n\n📋 Dịch đáp án:\n- A: Đơn vị điều khiển (Control Unit)\n- B: Đơn vị số học và logic (ALU)\n- C: Đơn vị bộ nhớ (Memory Unit)\n- D: Giao diện bus (Bus Interface)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong cấu trúc CPU gồm 4 thành phần chính:\n   - **ALU (Arithmetic and Logic Unit):** Thực hiện các phép toán số học (cộng, trừ...) và logic (AND, OR, XOR, dịch bit...).\n   - **Control Unit (CU):** Điều khiển hoạt động của CPU và phát tín hiệu điều khiển.\n   - **Registers:** Lưu trữ tạm thời dữ liệu bên trong CPU.\n   - **CPU Interconnection:** Kết nối giữa ALU, CU và Registers.\n2. Tại sao các đáp án khác sai: A điều phối điều khiển, C lưu trữ chương trình/dữ liệu, D giao tiếp truyền dữ liệu trên bus.\n\n💡 Mẹo nhớ:\nArithmetic and logic operations -> ALU (Arithmetic Logic Unit).",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The Arithmetic and Logic Unit (ALU) is the CPU component responsible for performing data processing (arithmetic and logic operations). / ALU là thành phần trong CPU chuyên thực hiện các phép toán xử lý dữ liệu số học và logic.",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0057–L0064)",
+    "theory_excerpt": "- Arithmetic and Logic Unit (ALU): Performs mathematical and logical operations. (Đơn vị số học và logic (ALU): Thực hiện các phép toán số học và logic.)",
     "slide_comment": "Thành phần nào thực hiện các phép toán số học và logic trong máy tính số?\n\nB. ALU\n→ Đơn vị số học và logic (Arithmetic Logic Unit).\n\nALU chịu trách nhiệm thực hiện các phép toán số học như cộng, trừ và các phép logic như AND, OR, NOT, XOR, cũng như các phép so sánh."
   },
   {
