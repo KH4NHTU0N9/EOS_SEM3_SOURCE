@@ -6072,8 +6072,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Memory management.)\n\n📝 Dịch đề:\nĐiều nào sau đây KHÔNG phải là một yêu cầu/chức năng điển hình của mô-đun vào/ra (I/O module)?\n\n📋 Dịch đáp án:\n- A: Giao tiếp với thiết bị (Device communication)\n- B: Phát hiện lỗi (Error detection)\n- C: Giao tiếp với bộ xử lý (Processor communication)\n- D: Quản lý bộ nhớ (Memory management)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo Chapter 7, 5 yêu cầu/chức năng chính của một mô-đun I/O gồm:\n   - Control & timing (Điều khiển & định thời)\n   - **Processor communication** (Giao tiếp với CPU)\n   - **Device communication** (Giao tiếp với thiết bị ngoại vi)\n   - Data buffering (Đệm dữ liệu)\n   - **Error detection** (Phát hiện và báo cáo lỗi)\n2. **Memory management (Quản lý bộ nhớ)** là nhiệm vụ của Hệ điều hành và MMU (Memory Management Unit), không phải của mô-đun I/O.\n\n💡 Mẹo nhớ:\n5 chức năng của I/O module: Control/Timing, CPU comm, Device comm, Buffering, Error detection → **Memory management** là của OS/MMU.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "An I/O module has five major functions: control and timing, processor communication, device communication, data buffering, and error detection; memory management belongs to the OS/MMU. (Mô-đun I/O có 5 chức năng chính: điều khiển & định thời, giao tiếp CPU, giao tiếp thiết bị, đệm dữ liệu và phát hiện lỗi; quản lý bộ nhớ thuộc về HĐH/MMU.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1101–L1108)",
+    "theory_excerpt": "- DMA → I/O module moves data directly to memory. (DMA → mô-đun I/O truyền dữ liệu trực tiếp vào bộ nhớ).",
     "slide_comment": ""
   },
   {
@@ -6109,8 +6109,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: First-Come, First-Served (FCFS))\n\n📝 Dịch đề:\nThuật toán lập lịch nào kém hiệu quả nhất trong hệ thống yêu cầu thực thi tác vụ thời gian thực (real-time) với các hạn chót (deadline) nghiêm ngặt?\n\n📋 Dịch đáp án:\n- A: Đến trước, phục vụ trước (FCFS)\n- B: Hạn chót sớm nhất trước (EDF)\n- C: Lập lịch đơn điệu theo tần suất (RMS)\n- D: Lập lịch xoay vòng (Round-Robin - RR)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Yêu cầu của hệ thống real-time là các tác vụ phải hoàn thành đúng hạn chót (deadline), thường cần cơ chế ưu tiên (priority) và ngắt quãng (preemption).\n2. FCFS (First-Come, First-Served) xử lý tiến trình thuần túy theo thứ tự đến, không xét đến độ ưu tiên hay deadline, dễ gây hiệu ứng đoàn xe (convoy effect) khiến tác vụ khẩn cấp bị trễ hạn → Chọn A.\n3. Các phương án khác: EDF (Earliest Deadline First) và RMS (Rate Monotonic Scheduling) là các thuật toán lập lịch chuẩn cho hệ thời gian thực; RR (Round-Robin) chia lát thời gian (time quantum) giúp đảm bảo độ phản hồi tốt hơn nhiều so với FCFS.\n\n💡 Mẹo nhớ:\nThấy cụm 'real-time' + 'least effective' → chọn ngay FCFS vì nó không có độ ưu tiên và không thể ngắt tác vụ dài.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "OS scheduling algorithms manage CPU allocation among processes; real-time systems require priority/deadline-aware scheduling (such as EDF or RMS) rather than non-preemptive FCFS. (Các thuật toán lập lịch hệ điều hành phân phối CPU; hệ thời gian thực cần lập lịch theo độ ưu tiên/deadline thay vì FCFS không trưng dụng.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1201–L1208)",
+    "theory_excerpt": "- Scheduling decides which process runs and when → key to multiprogramming. (Lập lịch quyết định tiến trình nào chạy và khi nào → then chốt của đa chương trình).",
     "slide_comment": ""
   },
   {
@@ -6146,8 +6146,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Bus)\n\n📝 Dịch đề:\nThành phần nào kết nối CPU, bộ nhớ và các thiết bị I/O trong một hệ thống máy tính?\n\n📋 Dịch đáp án:\n- A: Khối điều khiển (Control Unit)\n- B: Bộ số học và logic (ALU)\n- C: Bus hệ thống (Bus)\n- D: Tập thanh ghi (Register File)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kiến trúc máy tính, hệ thống kết nối (System Interconnection) thường được hiện thực bằng Bus (gồm Data Bus, Address Bus, Control Bus) để truyền dữ liệu, địa chỉ và tín hiệu điều khiển giữa CPU, bộ nhớ chính và các mô-đun I/O → Chọn C.\n2. Các phương án khác: Control Unit, ALU và Register File đều là các thành phần nằm bên trong CPU, không phải đường truyền kết nối liên thông toàn hệ thống.\n\n💡 Mẹo nhớ:\nCứ hỏi thành phần 'connects CPU, memory, and I/O' → đó là Bus (hoặc System Interconnection).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "A bus is a communication pathway connecting two or more devices (CPU, main memory, and I/O modules) as a shared transmission medium. (Bus là đường truyền thông tin dùng chung để kết nối CPU, bộ nhớ chính và các mô-đun I/O.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0230–L0237)",
+    "theory_excerpt": "- System Interconnection: Pathways that link CPU, memory, and I/O. (Liên kết hệ thống: Các đường kết nối CPU, bộ nhớ và I/O.)",
     "slide_comment": ""
   },
   {
