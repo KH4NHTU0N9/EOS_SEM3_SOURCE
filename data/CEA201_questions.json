@@ -10861,8 +10861,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: It may increase latency due to the added overhead of the pipelining process itself)\n\n📝 Dịch đề:\nNhược điểm của kỹ thuật đường ống lệnh (Instruction Pipelining) là gì?\n\n📋 Dịch đáp án:\n- A: Nó làm tăng thông lượng lệnh (throughput).\n- B: Nó cho phép thông lượng CPU cao hơn máy tính đa chu kỳ ở cùng một tốc độ xung nhịp.\n- C: Nó có thể làm tăng độ trễ (latency) do chi phí phụ trội phát sinh từ chính quá trình đường ống.\n- D: Nó làm giảm độ phức tạp của hệ thống máy tính.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đề bài hỏi nhược điểm (drawback) của Instruction Pipelining.\n2. Dù pipelining giúp tăng thông lượng (throughput - số lệnh hoàn thành mỗi giây), mỗi tầng pipeline cần thêm thanh ghi chốt (pipeline latches), logic điều khiển và cân bằng độ trễ theo tầng chậm nhất, nên độ trễ của từng lệnh đơn lẻ (latency) và chi phí mạch có thể tăng lên (chưa kể các xung đột hazard).\n3. Loại trừ các đáp án sai:\n   - A và B là ưu điểm của pipelining, không phải nhược điểm.\n   - D sai vì pipelining làm tăng, chứ không giảm, độ phức tạp phần cứng.\n\n💡 Mẹo nhớ:\nPipelining tăng throughput (tổng lượng lệnh) nhưng tăng độ phức tạp, nguy cơ hazard và có thể tăng latency từng lệnh.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "Instruction pipelining increases instruction throughput by overlapping stages, but introduces latch overhead, potential latency increase per instruction, and structural/data/control hazards. (Đường ống lệnh tăng thông lượng nhờ gối đầu các giai đoạn, nhưng phát sinh chi phí chốt tầng, có thể tăng độ trễ mỗi lệnh và gây các xung đột hazard.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1882–L1889)",
+    "theory_excerpt": "Instruction execution is a cycle that may repeat due to extra memory access. (Quá trình thực thi lệnh là một chu kỳ có thể lặp lại do cần truy cập thêm bộ nhớ).",
     "slide_comment": "Nhược điểm của kỹ thuật đường ống lệnh (Instruction Pipelining) là gì?\nNó có thể làm tăng độ trễ do chi phí thêm từ quá trình pipeline\nPipelining tăng throughput nhưng có thể tăng latency và gặp hazard."
   },
   {
@@ -10898,8 +10898,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Slower execution due to complex instructions)\n\n📝 Dịch đề:\nNhược điểm chính của kiến trúc CISC (Complex Instruction Set Computer) là gì?\n\n📋 Dịch đáp án:\n- A: Tăng độ phức tạp khi triển khai phần cứng.\n- B: Tập lệnh bị giới hạn.\n- C: Thực thi chậm hơn do các lệnh phức tạp.\n- D: Tiêu thụ năng lượng cao hơn.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong CISC, các lệnh có độ dài thay đổi và thực hiện nhiều thao tác phức tạp (truy cập bộ nhớ trực tiếp, nhiều chế độ địa chỉ, thường giải mã qua vi chương trình microcode).\n2. Việc giải mã và thực thi các lệnh phức tạp mất nhiều chu kỳ xung nhịp và khó thiết kế pipeline đồng nhất, dẫn đến tốc độ thực thi từng lệnh chậm hơn so với triết lý lệnh đơn giản thực thi trong 1 chu kỳ của RISC (đáp án C theo bộ đề).\n3. Loại trừ:\n   - B sai hoàn toàn vì CISC có tập lệnh rất lớn và phong phú, không bị giới hạn.\n   - A và D có liên quan phần cứng nhưng trọng tâm đề thi CEA201 chọn C (chậm do lệnh phức tạp).\n\n💡 Mẹo nhớ:\nCISC = Complex Instruction Set = lệnh phức tạp, nhiều chu kỳ, giải mã lâu hơn RISC.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
-    "theory_excerpt": "CISC architectures feature complex, variable-length instructions and multiple addressing modes, which often require multi-cycle microcode execution and hinder uniform pipelining compared to RISC. (Kiến trúc CISC có lệnh phức tạp, độ dài thay đổi và nhiều chế độ định địa chỉ, thường cần nhiều chu kỳ thực thi và khó tối ưu pipeline như RISC.)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2099–L2106)",
+    "theory_excerpt": "- Quantitative: compare program size & execution speed on RISC vs. CISC. (Định lượng: so sánh kích thước chương trình & tốc độ thực thi giữa RISC và CISC).",
     "slide_comment": ""
   },
   {
@@ -10935,8 +10935,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: An instruction in which all operands must be single values.)\n\n📝 Dịch đề:\nLệnh vô hướng (scalar instruction) là gì?\n\n📋 Dịch đáp án:\n- A: Lệnh mà trong đó tất cả các toán hạng phải là các giá trị đơn lẻ.\n- B: Lệnh mà trong đó tất cả các toán hạng phải là các nhóm như mảng (array).\n- C: Lệnh mà trong đó tất cả các toán hạng có thể là giá trị đơn lẻ hoặc nhóm.\n- D: Lệnh không có toán hạng nào.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kiến trúc máy tính, xử lý vô hướng (scalar) đối lập với xử lý vector/SIMD.\n2. Một lệnh vô hướng (scalar instruction) chỉ thao tác trên các toán hạng là giá trị đơn lẻ (single values), mỗi lần xử lý một cặp dữ liệu đơn thay vì cả mảng hay vector phần tử.\n3. Loại trừ các đáp án sai:\n   - B mô tả lệnh vector/SIMD.\n   - C và D không đúng định nghĩa lệnh scalar.\n\n💡 Mẹo nhớ:\nScalar = giá trị đơn lẻ (single value); Vector/SIMD = mảng/tập dữ liệu.",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
-    "theory_excerpt": "A scalar instruction operates on individual single-value operands, serving as the baseline for measuring speedup in superscalar and vector/parallel processors. (Lệnh vô hướng thao tác trên các toán hạng giá trị đơn lẻ, làm mốc cơ sở để đánh giá tăng tốc ở bộ xử lý superscalar và vector.)",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2204–L2211)",
+    "theory_excerpt": "- Example results: more duplication → greater speedup vs. scalar baseline. (Kết quả ví dụ: càng nhân bản nhiều → tăng tốc độ cao hơn so với kiến trúc scalar cơ bản).",
     "slide_comment": "Lệnh vô hướng (scalar instruction) là gì?\nLà lệnh mà tất cả các toán hạng phải là giá trị đơn lẻ\nScalar không xử lý tập dữ liệu như SIMD."
   },
   {
