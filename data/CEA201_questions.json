@@ -7429,8 +7429,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: All of the mentioned)\n\n📝 Dịch đề:\nĐể nâng cao hiệu năng trong bộ xử lý siêu vô hướng (superscalar processor), chúng ta nên áp dụng (các) phương pháp nào?\n\n📋 Dịch đáp án:\n- A: Nhân bản tài nguyên thực thi (Duplication of resources)\n- B: Phát hành lệnh ngoài thứ tự (Out-of-order issue)\n- C: Đổi tên thanh ghi (Renaming registers)\n- D: Tất cả các phương án trên (All of the mentioned)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ xử lý Superscalar phát hành và thực thi đồng thời nhiều lệnh trong một chu kỳ xung nhịp (ILP - Instruction-Level Parallelism).\n2. Để đạt hiệu năng cao, superscalar kết hợp cả 3 kỹ thuật:\n   - Duplication of resources (A): có nhiều ALU/FPU/đường ống song song.\n   - Out-of-order issue (B): cho phép các lệnh không phụ thuộc vượt lên thực thi trước khi lệnh trước bị kẹt.\n   - Renaming registers (C): loại bỏ phụ thuộc dữ liệu giả (WAR, WAW antidependency/output dependency).\n3. Do cả A, B, C đều đúng → Chọn D (All of the mentioned).\n\n💡 Mẹo nhớ:\nSuperscalar hiệu năng cao nhờ bộ 3: Nhiều ALU (duplication) + Chạy vượt rào (out-of-order) + Đổi tên thanh ghi (register renaming).",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
-    "theory_excerpt": "Superscalar processors exploit instruction-level parallelism using duplicated functional units, out-of-order issue/execution, and register renaming to eliminate false dependencies. (Bộ xử lý superscalar tăng hiệu năng bằng nhân bản tài nguyên, thực thi ngoài thứ tự và đổi tên thanh ghi.)",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2131)",
+    "theory_excerpt": "Chapter 16. Instruction-Level Parallelism and Superscalar Processors:",
     "slide_comment": "Để tăng hiệu năng trong bộ xử lý superscalar, phương pháp nào cần áp dụng?\nSuperscalar cần nhiều tài nguyên, xử lý OOO và đổi tên thanh ghi."
   },
   {
@@ -7466,8 +7466,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: interrupt)\n\n📝 Dịch đề:\nCơ chế phần cứng cho phép một thiết bị gửi thông báo tới CPU được gọi là ___.\n\n📋 Dịch đáp án:\n- A: thăm dò (polling)\n- B: ngắt (interrupt)\n- C: trình điều khiển (driver)\n- D: điều khiển (controlling)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Interrupt (ngắt) là cơ chế phần cứng cho phép thiết bị I/O chủ động gửi tín hiệu điện tới chân ngắt của CPU để thông báo khi có sự kiện hoặc dữ liệu sẵn sàng, giúp CPU tạm dừng công việc hiện tại để xử lý → Chọn B.\n2. Các phương án khác: Polling (A) là việc CPU chủ động đi hỏi từng thiết bị bằng phần mềm; Driver (C) là phần mềm hệ điều hành điều khiển phần cứng; Controlling (D) là khái niệm chung.\n\n💡 Mẹo nhớ:\nThiết bị chủ động báo CPU (phần cứng) = Interrupt; CPU chủ động hỏi thiết bị = Polling.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Interrupts provide a hardware mechanism by which I/O modules and other components can signal the CPU to temporarily suspend normal processing and service an event. (Ngắt là cơ chế phần cứng cho phép các thiết bị thông báo cho CPU khi có sự kiện cần xử lý.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0279–L0286)",
+    "theory_excerpt": "+ CPU suspends current execution, saves context (PC, registers). (CPU tạm dừng thực thi hiện tại, lưu ngữ cảnh (PC, thanh ghi).)",
     "slide_comment": "Cơ chế phần cứng cho phép thiết bị thông báo cho CPU được gọi là _______.\nNgắt (Interrupt)\nInterrupt giúp CPU không phải polling liên tục."
   },
   {
@@ -7507,8 +7507,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Paging)\n\n📝 Dịch đề:\nCơ chế mà các phần bằng nhau của chương trình gọi là trang (pages) có thể được gán vào các khối trống tương ứng của bộ nhớ chính gọi là khung trang (frames) được gọi là ___.\n\n📋 Dịch đáp án:\n- A: Hoán đổi (Swapping)\n- B: Phân vùng (Partitioning)\n- C: Phân trang (Paging)\n- D: Bộ nhớ ảo (Virtual Memory)\n- E: Phân đoạn (Segmentation)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kỹ thuật Paging (phân trang), bộ nhớ vật lý được chia thành các khối cố định bằng nhau gọi là frame (khung trang), còn chương trình logic được chia thành các khối cùng kích thước gọi là page (trang).\n2. Hệ điều hành ánh xạ các page vào bất kỳ frame trống nào thông qua bảng trang (Page Table), giúp loại bỏ phân mảnh ngoài → Chọn C (Paging).\n3. Các phương án khác: Swapping (A) đẩy cả tiến trình ra đĩa; Partitioning (B) chia RAM thành các vùng lớn cố định/động; Virtual Memory (D) là khái niệm rộng hơn dùng đĩa làm phần mở rộng RAM; Segmentation (E) chia chương trình thành các đoạn có kích thước thay đổi theo ngữ nghĩa logic.\n\n💡 Mẹo nhớ:\nCứ thấy cặp từ 'pages' (của chương trình) + 'frames' (của RAM) → chọn ngay Paging.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "Paging partitions main memory into fixed-size frames and programs into equal-size pages, allowing pages to be loaded into any available frames via a page table. (Phân trang chia RAM thành các frame cố định và chương trình thành các page cùng kích thước để ánh xạ linh hoạt.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1281–L1288)",
+    "theory_excerpt": "- Pages loaded into any available frame. (Trang có thể nạp vào bất kỳ khung trống nào).",
     "slide_comment": "Các mảnh (chunk) của chương trình gọi là page, được gán vào các khối bộ nhớ còn trống gọi là frame được gọi là __________.\nPhân trang (Paging)\nPaging ánh xạ page → frame để tránh phân mảnh ngoài."
   },
   {
