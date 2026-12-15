@@ -4140,8 +4140,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: MBR; MAR; IBR)\n\n📝 Dịch đề:\nChọn các từ thích hợp để điền vào các chỗ trống tương ứng trong các định nghĩa sau:\n______ chứa một từ dữ liệu sẽ được lưu vào bộ nhớ hoặc gửi tới đơn vị I/O, hoặc dùng để nhận một từ từ bộ nhớ hay từ đơn vị I/O.\n______ chỉ định địa chỉ trong bộ nhớ của từ sẽ được ghi từ MBR hoặc đọc vào MBR.\n______ được dùng để lưu giữ tạm thời lệnh bên phải lấy từ một từ nhớ (word) trong bộ nhớ.\n\n📋 Dịch đáp án:\n- A: MBR; MAR; IBR\n- B: AC; MAR; IR\n- C: MAR; MBR; IBR\n- D: AC; MBR; MAR\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Đối chiếu 3 thanh ghi kinh điển của máy tính IAS (John von Neumann, Chương 2):\n  1. Chỗ trống 1: Thanh ghi đệm trung chuyển từ dữ liệu với bộ nhớ và I/O → MBR (Memory Buffer Register).\n  2. Chỗ trống 2: Thanh ghi chỉ định địa chỉ ô nhớ cần đọc/ghi vào MBR → MAR (Memory Address Register).\n  3. Chỗ trống 3: Vì mỗi từ nhớ 40-bit của IAS chứa 2 lệnh 20-bit (trái và phải), lệnh bên phải được giữ tạm trong → IBR (Instruction Buffer Register).\n- Thứ tự đúng là MBR; MAR; IBR (chọn A). Các phương án B, C, D sắp xếp sai vai trò của MBR/MAR/AC/IR.\n\n💡 Mẹo nhớ:\nNhớ nhanh máy IAS: chứa word gửi/nhận = MBR; chỉ định address = MAR; giữ lệnh bên phải (right-hand instruction) = IBR.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "In the von Neumann IAS computer, MBR buffers data/instruction words to/from memory or I/O, MAR specifies the memory address, and IBR temporarily holds the right-hand instruction from a 40-bit memory word. (Trong máy IAS, MBR đệm từ dữ liệu với bộ nhớ/I/O, MAR giữ địa chỉ bộ nhớ và IBR giữ tạm lệnh bên phải.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0135–L0142)",
+    "theory_excerpt": "- Balanced design among CPU, memory, and I/O. (Thiết kế cân bằng giữa CPU, bộ nhớ và I/O.)",
     "slide_comment": "Hãy chọn các từ thích hợp để điền vào các ô trống tương ứng trong các định nghĩa sau:\n____ chứa một từ được lưu trữ trong bộ nhớ hoặc gửi đến đơn vị I/O, hoặc được sử dụng để nhận một từ từ bộ nhớ hoặc từ đơn vị I/O.\n\n____ chỉ định địa chỉ trong bộ nhớ của từ sẽ được ghi từ MBR hoặc đọc vào MBR.\n\n____ được sử dụng để giữ tạm thời lệnh bên phải từ một từ trong bộ nhớ."
   },
   {
@@ -4177,8 +4177,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Theo luật phân phối của đại số Boole)\n\n📝 Dịch đề:\nXét biểu thức: A + (B·C), biểu thức nào tương đương với biểu thức đã cho? (Câu hỏi gốc đã bằng tiếng Việt)\n\n📋 Dịch đáp án:\n- A: Theo luật phân phối của đại số Boole\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong đại số Boole, luật phân phối (Distributive Law) áp dụng cho cả phép nhân theo tổng và phép cộng theo tích:\n  A + (B · C) = (A + B) · (A + C).\n- Chú ý: khác với đại số thông thường, trong đại số Boole phép OR (+) phân phối được qua phép AND (·), đây là đặc điểm rất hay thi trong CEA201.\n\n💡 Mẹo nhớ:\nLuật phân phối đặc biệt của đại số Boole: A + (B·C) = (A + B)·(A + C).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra obeys the distributive law for both AND over OR and OR over AND: A + (B · C) = (A + B) · (A + C). (Đại số Boole tuân theo luật phân phối cho cả hai chiều: A + (B·C) = (A+B)·(A+C).)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1448–L1455)",
+    "theory_excerpt": "(Phương pháp dạng bảng, thuật toán → có thể xử lý nhiều biến hơn).",
     "slide_comment": "Xét biểu thức: A + (B.C), biểu thức nào bằng với biểu thức đã cho?\nTheo luật phân phối của đại số Boole"
   },
   {
@@ -4251,7 +4251,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Zeros)\n\n📝 Dịch đề:\nTrong phép dịch trái số học (arithmetic left shift), bit nào được chèn thêm vào các vị trí ngoài cùng bên phải?\n\n📋 Dịch đáp án:\n- A: Các bit 0 (Zeros)\n- B: Các bit 1 (Ones)\n- C: Bit ngoài cùng bên trái ban đầu (bit dấu)\n- D: Các bit ngẫu nhiên\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Cơ chế phép dịch trái số học (Arithmetic Left Shift):\n  + Dịch trái n bit tương đương với nhân giá trị nhị phân với 2^n.\n  + Khi tất cả các bit dịch sang trái, các vị trí trống mới tạo ra ở ngoài cùng bên phải (LSB) luôn được điền bằng các bit 0 (A).\n  + Lưu ý: Chỉ có phép dịch PHẢI số học (Arithmetic Right Shift) mới sao chép giữ nguyên bit dấu bên trái (C) vào các vị trí trống bên trái; B và D hoàn toàn sai.\n\n💡 Mẹo nhớ:\nMọi phép dịch TRÁI (logic hay số học) đều điền 0 vào bên phải; chỉ dịch PHẢI số học mới bảo toàn bit dấu bên trái.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1567–L1574)",
     "theory_excerpt": "In an arithmetic left shift, bits are shifted toward the most significant position and zeros are shifted into the vacant rightmost (least significant) bit positions. (Trong phép dịch trái số học, các bit dịch sang trái và các bit 0 được chèn vào các vị trí trống bên phải.)",
     "slide_comment": ""
   },
