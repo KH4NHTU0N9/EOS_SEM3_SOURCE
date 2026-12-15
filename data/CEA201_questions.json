@@ -24,8 +24,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: True)\n\n📝 Dịch đề:\nKhái niệm chương trình lưu trữ (stored-program concept) có nghĩa là máy tính có thể lấy các lệnh bằng cách đọc chúng từ bộ nhớ, và một chương trình có thể được thiết lập hoặc thay đổi bằng cách đặt giá trị cho một vùng nhớ.\n\n📋 Dịch đáp án:\n- A: Đúng (True)\n- B: Sai (False)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo kiến trúc von Neumann (máy IAS), cả lệnh (instructions) và dữ liệu (data) đều được lưu trữ chung trong một bộ nhớ đọc-ghi duy nhất.\n2. CPU lấy lệnh bằng cách đọc từ bộ nhớ thông qua thanh ghi đếm chương trình (PC) và bộ nhớ chính.\n3. Vì chương trình nằm trong bộ nhớ dưới dạng các giá trị nhị phân, ta có thể tạo mới hoặc chỉnh sửa chương trình bằng cách thay đổi giá trị tại vùng nhớ tương ứng.\n- Loại B vì phát biểu mô tả chính xác hoàn toàn bản chất của khái niệm stored-program.\n\n💡 Mẹo nhớ:\nStored-program (von Neumann) = lệnh & dữ liệu cùng nằm trong bộ nhớ; sửa giá trị vùng nhớ = sửa được chương trình.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "The stored-program concept (von Neumann/IAS) stores both instructions and data in a single read-write memory. / Khái niệm chương trình lưu trữ đặt cả lệnh và dữ liệu trong cùng một bộ nhớ, cho phép đọc lệnh và thay đổi chương trình trực tiếp qua vùng nhớ.",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0068–L0075)",
+    "theory_excerpt": "+ IAS Computer (1952, John von Neumann): Introduced the stored program concept (program + data stored in memory). (Máy tính IAS (1952, John von Neumann): Giới thiệu khái niệm chương trình lưu trữ (chương trình + dữ liệu được lưu trong bộ nhớ).)",
     "slide_comment": ""
   },
   {
@@ -53,7 +53,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: False)\n\n📝 Dịch đề:\nTrong định địa chỉ gián tiếp (indirect addressing), độ dài của trường địa chỉ thường lớn hơn độ dài từ (word length), vì không giới hạn dải địa chỉ.\n\n📋 Dịch đáp án:\n- A: Đúng (True)\n- B: Sai (False)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong chế độ định địa chỉ gián tiếp (Indirect Addressing), trường địa chỉ (address field) trong lệnh chứa địa chỉ của một ô nhớ (hoặc thanh ghi) đang giữ địa chỉ thực sự của toán hạng.\n2. Nhờ vậy, trường địa chỉ trong lệnh thực tế thường NHỎ hơn độ dài từ máy (word length), nhưng ô nhớ trung gian có độ dài bằng cả một từ máy nên mở rộng được không gian địa chỉ tối đa tới 2^W.\n3. Phát biểu nói trường địa chỉ 'lớn hơn độ dài từ' là sai ngược với bản chất tiết kiệm bit lệnh của định địa chỉ gián tiếp.\n- Loại A vì trường địa chỉ trong lệnh nhỏ hơn (chứ không lớn hơn) độ dài từ.\n\n💡 Mẹo nhớ:\nIndirect addressing giúp mở rộng dải địa chỉ dù trường địa chỉ trong lệnh NGẮN hơn độ dài từ (word length).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1673–L1680)",
     "theory_excerpt": "In indirect addressing, the address field points to a word-length memory location holding the full effective address. / Định địa chỉ gián tiếp dùng một trường địa chỉ ngắn hơn độ dài từ để trỏ tới ô nhớ chứa toàn bộ địa chỉ hiệu dụng.",
     "slide_comment": ""
   },
@@ -94,8 +94,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 8 bits)\n\n📝 Dịch đề:\nCần bao nhiêu bit kiểm tra (check bits) nếu sử dụng mã sửa lỗi Hamming để phát hiện và sửa lỗi 1 bit cho một từ dữ liệu dài 128 bit?\n\n📋 Dịch đáp án:\n- A: 6 bit\n- B: 7 bit\n- C: 8 bit\n- D: 9 bit\n- E: 5 bit\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng bất đẳng thức mã Hamming sửa lỗi đơn (SEC) với số bit dữ liệu M = 128 và số bit kiểm tra K:\n   2^K >= M + K + 1 = 128 + K + 1\n2. Thử lần lượt các giá trị K:\n   - K = 7: 2^7 = 128 < 128 + 7 + 1 = 136 (không thỏa mãn).\n   - K = 8: 2^8 = 256 >= 128 + 8 + 1 = 137 (thỏa mãn).\n3. Vậy cần tối thiểu K = 8 bit kiểm tra.\n- Loại A, B, E vì 2^K < 128 + K + 1; loại D vì 9 bit dư thừa so với mức tối thiểu 8 bit.\n\n💡 Mẹo nhớ:\nCông thức Hamming SEC: 2^K >= M + K + 1. Mẹo nhanh khi M = 2^n thì K = n + 1 (128 = 2^7 → K = 7 + 1 = 8).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "Hamming single-error-correcting (SEC) code requires K check bits satisfying 2^K - 1 >= M + K for an M-bit data word. / Mã sửa lỗi đơn Hamming yêu cầu số bit kiểm tra K thỏa mãn 2^K >= M + K + 1.",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0599–L0606)",
+    "theory_excerpt": "- With ECC, data word length increases (data bits + check bits). (Với ECC, độ dài từ dữ liệu tăng lên (bit dữ liệu + bit kiểm tra)).",
     "slide_comment": ""
   },
   {
