@@ -1973,8 +1973,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 32)\n\n📝 Dịch đề:\nGiả sử độ dài của mỗi mã lệnh (instruction code / opcode) là 5 bit. Số lượng lệnh tối đa mà CPU có thể thực hiện là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 32\n- B: 5\n- C: 16\n- D: 64\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Với mã lệnh (opcode) dài k = 5 bit, mỗi bit có 2 giá trị (0 hoặc 1).\n2. Tổng số tổ hợp nhị phân phân biệt tối đa là 2^5 = 32 lệnh.\n3. Loại B (5), C (2^4 = 16), D (2^6 = 64).\n\n💡 Mẹo nhớ:\nOpcode dài n bit → biểu diễn tối đa 2^n mã lệnh khác nhau.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "An opcode field of n bits can encode up to 2^n distinct machine instructions in a processor's instruction set. (Một trường opcode dài n bit có thể mã hóa tối đa 2^n lệnh máy phân biệt trong tập lệnh của bộ xử lý.)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1480–L1487)",
+    "theory_excerpt": "- Each instruction must specify enough information for CPU to execute. (Mỗi lệnh phải chỉ định đủ thông tin để CPU thực thi).",
     "slide_comment": "Giả sử độ dài bit của mỗi instruction code là 5 bit. Số lượng lệnh tối đa mà CPU có thể thực hiện là bao nhiêu?\n\nA. 32\n→ 32 lệnh.\n\nVới opcode dài 5 bit, số tổ hợp nhị phân khác nhau tối đa là 2⁵ = 32. Do đó CPU có thể biểu diễn tối đa 32 instruction codes khác nhau."
   },
   {
@@ -2010,8 +2010,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 6.89)\n\n📝 Dịch đề:\nNếu 95% một chương trình có thể được xử lý song song, hệ số tăng tốc (speedup) khi sử dụng 10 bộ xử lý là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 6.89\n- B: 7.20\n- C: 7.50\n- D: 8.00\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng Định luật Amdahl (Amdahl's Law):\n   Speedup = 1 / ((1 − f) + f / N)\n   trong đó f = 0.95 (phần song song hóa được), 1 − f = 0.05 (phần tuần tự), N = 10 (số bộ xử lý).\n2. Thay số:\n   Speedup = 1 / (0.05 + 0.95 / 10) = 1 / (0.05 + 0.095) = 1 / 0.145 ≈ 6.8965.\n3. Giá trị khớp trong các đáp án là 6.89 → Chọn A. Các đáp án B, C, D đều vượt quá giới hạn Amdahl.\n\n💡 Mẹo nhớ:\nCông thức Amdahl's Law: S = 1 / ((1 − f) + f/N). Khi N → ∞, Speedup tối đa bị chặn bởi 1 / (1 − f) (ở đây tối đa là 20).",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "Amdahl's Law states that speedup using N processors is S = 1 / ((1 − f) + f/N), limited by the sequential fraction (1 − f). (Định luật Amdahl phát biểu tăng tốc với N bộ xử lý là S = 1 / ((1 − f) + f/N), bị giới hạn bởi phần tuần tự 1 − f.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0180–L0187)",
+    "theory_excerpt": "- Deals with the potential speedup of a program using multiple processors compared to a single processor (Xem xét khả năng tăng tốc của một chương trình khi dùng nhiều bộ xử lý so với một bộ xử lý duy nhất.)",
     "slide_comment": "Nếu 95% chương trình có thể được xử lý song song, speedup khi sử dụng 10 processor là bao nhiêu?\n\nA. 6.89\n→ Tốc độ tăng khoảng 6,89 lần.\n\nTheo Amdahl's Law:\n\nSpeedup = 1 / [(1 − P) + P/N]\n\nVới P = 0,95 và N = 10:\n\nSpeedup = 1 / (0,05 + 0,95/10) = 1 / 0,145 ≈ 6,90\n\nGiá trị gần nhất trong các đáp án là 6,89."
   },
   {
@@ -2055,8 +2055,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 4096)\n\n📝 Dịch đề:\nXét một CPU có các đặc điểm sau: Độ dài lệnh 16 bit, Opcode 4 bit, các bit còn lại dùng để định địa chỉ. Có bao nhiêu địa chỉ bộ nhớ duy nhất có thể được truy xuất trực tiếp nếu lệnh sử dụng chế độ định địa chỉ trực tiếp (direct addressing)?\n\n📋 Dịch đáp án:\n- A: 4096\n- B: 1024\n- C: 8192\n- D: 2048\n- E: 512\n- F: 256\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tổng độ dài lệnh = 16 bit, trong đó Opcode chiếm 4 bit.\n2. Số bit còn lại dành cho trường địa chỉ (Address field) = 16 − 4 = 12 bit.\n3. Với direct addressing, mỗi giá trị 12-bit trỏ trực tiếp tới 1 ô nhớ → số địa chỉ duy nhất = 2^12 = 4096.\n4. Loại B (2^10), C (2^13), D (2^11), E (2^9), F (2^8).\n\n💡 Mẹo nhớ:\nSố bit địa chỉ = Độ dài lệnh − Độ dài opcode − (các bit mode/register nếu có). Số địa chỉ trực tiếp = 2^(số bit địa chỉ).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "In direct addressing mode, the address field A holds the effective address (EA = A), limiting the addressable space to 2^n locations for an n-bit address field. (Ở chế độ định địa chỉ trực tiếp, trường địa chỉ A chính là địa chỉ hiệu dụng EA = A, giới hạn không gian định địa chỉ ở 2^n vị trí.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1728–L1735)",
+    "theory_excerpt": "+ A multiple of character length (usually 8 bits). (Bội số của độ dài ký tự (thường là 8 bit)).",
     "slide_comment": ""
   },
   {
