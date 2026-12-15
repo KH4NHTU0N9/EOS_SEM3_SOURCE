@@ -8436,8 +8436,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Registers)\n\n📝 Dịch đề:\nTrong hệ thống phân cấp bộ nhớ (memory hierarchy), thành phần nào thường đại diện cho cấp bộ nhớ nhanh nhất, đắt nhất trên mỗi bit và nằm gần bộ xử lý nhất?\n\n📋 Dịch đáp án:\n- A: Các thanh ghi (Registers)\n- B: Bộ nhớ chính (Main memory)\n- C: Đĩa từ (Magnetic disk)\n- D: Bộ nhớ đệm (Cache)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Thứ tự phân cấp bộ nhớ từ đỉnh tháp (gần CPU nhất, nhanh nhất, đắt nhất/bit, dung lượng nhỏ nhất) xuống đáy tháp:\n   **Registers (Thanh ghi)** -> Cache (L1, L2, L3) -> Main Memory (RAM) -> Magnetic Disk / SSD -> Magnetic Tape / Optical.\n2. **Registers** nằm ngay bên trong lõi CPU nên có tốc độ truy cập nhanh nhất (1 chu kỳ xung nhịp), chi phí trên mỗi bit cao nhất và dung lượng nhỏ nhất.\n3. Các đáp án D, B, C lần lượt nằm ở các tầng thấp hơn, chậm hơn thanh ghi.\n\n💡 Mẹo nhớ:\nĐỉnh tháp phân cấp bộ nhớ luôn là Registers (nằm trong CPU), ngay dưới mới đến Cache.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "At the top of the memory hierarchy, processor registers are the fastest, smallest, and highest-cost-per-bit storage closest to the CPU. / Ở đỉnh phân cấp bộ nhớ, thanh ghi (registers) là cấp nhanh nhất, đắt nhất trên mỗi bit và nằm ngay trong CPU.",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0399–L0406)",
+    "theory_excerpt": "+ Small, fast, expensive memory close to CPU (registers, cache). (Bộ nhớ nhỏ, nhanh, đắt, gần CPU: thanh ghi, cache).",
     "slide_comment": "Trong hệ thống phân cấp bộ nhớ (Memory Hierarchy), thành phần nào thường đại diện cho cấp bộ nhớ nhanh nhất, có chi phí cao nhất trên mỗi bit và nằm gần bộ xử lý nhất?\n\nA. Thanh ghi (Registers).\n\nThanh ghi nằm trực tiếp bên trong CPU và có tốc độ truy cập nhanh nhất trong hệ thống phân cấp bộ nhớ thông thường. Thanh ghi được sử dụng để lưu trữ tạm thời dữ liệu, địa chỉ và kết quả tính toán trong quá trình xử lý."
   },
   {
@@ -8473,8 +8473,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Selects one input from many)\n\n📝 Dịch đề:\nBộ dồn kênh / ghép kênh (multiplexer) làm nhiệm vụ gì?\n\n📋 Dịch đáp án:\n- A: Trộn / kết hợp các tín hiệu lại với nhau\n- B: Chuyển đổi tín hiệu tương tự sang số\n- C: Lưu trữ dữ liệu\n- D: Chọn một đầu vào từ nhiều đầu vào (Selects one input from many)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Multiplexer (MUX)** là một mạch logic tổ hợp có $2^n$ (hoặc nhiều) đường dữ liệu đầu vào, $n$ đường chọn (select lines) và **1 đầu ra duy nhất**.\n2. Dựa vào giá trị nhị phân của các đường chọn, MUX sẽ chọn **đúng một tín hiệu đầu vào** để đưa ra đầu ra.\n3. Tại sao các đáp án khác sai:\n   - **A:** Không trộn các tín hiệu thành một tín hiệu mới.\n   - **B:** Đó là chức năng của bộ ADC (Analog-to-Digital Converter).\n   - **C:** Mạch tổ hợp như MUX không lưu trữ dữ liệu (lưu trữ là nhiệm vụ của mạch tuần tự như Flip-flop).\n\n💡 Mẹo nhớ:\nMUX (Multiplexer) = Many-to-One selector (chọn 1 từ nhiều đầu vào).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "A multiplexer (MUX) is a combinational circuit that selects one of multiple input lines and routes it to a single output based on select signals. / Multiplexer là mạch tổ hợp chọn một trong nhiều đầu vào để đưa ra một đầu ra duy nhất dựa trên tín hiệu chọn.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1362–L1369)",
+    "theory_excerpt": "- Input and output values = binary (0 or 1). (Giá trị đầu vào và đầu ra = nhị phân (0 hoặc 1)).",
     "slide_comment": "Bộ ghép kênh (Multiplexer) thực hiện chức năng gì?\n\nD. Lựa chọn một đầu vào từ nhiều đầu vào (Selects one input from many).\n\nMultiplexer (MUX) là một mạch logic tổ hợp có chức năng lựa chọn một trong nhiều tín hiệu đầu vào và chuyển tín hiệu được chọn đến một đầu ra duy nhất dựa trên tín hiệu điều khiển."
   },
   {
@@ -8510,8 +8510,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Request for CPU attention)\n\n📝 Dịch đề:\nTín hiệu ngắt (Interrupt signals):\n\n📋 Dịch đáp án:\n- A: Yêu cầu sự chú ý của CPU (Request for CPU attention)\n- B: Lỗi bộ nhớ (Memory fault)\n- C: Trượt cache (Cache miss)\n- D: Lỗi dữ liệu (Data error)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tín hiệu ngắt (Interrupt) là cơ chế cho phép các mô-đun khác (như I/O, timer, hoặc sự kiện phần mềm/phần cứng) **gửi yêu cầu để thu hút sự chú ý của CPU**, làm gián đoạn trình tự thực thi bình thường nhằm phục vụ sự kiện khẩn cấp hoặc hoàn tất I/O.\n2. Khi nhận ngắt, CPU lưu ngữ cảnh hiện tại, thực thi trình phục vụ ngắt (ISR) rồi quay lại chương trình cũ.\n3. Tại sao các đáp án khác sai: B, C, D là các sự kiện/tình huống cụ thể chứ không phải bản chất tổng quát của tín hiệu ngắt.\n\n💡 Mẹo nhớ:\nInterrupt = tín hiệu 'gọi' CPU (Request for CPU attention) để tránh CPU phải chờ đợi lãng phí.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Interrupts are signals sent to request CPU attention, allowing the processor to suspend the current program, run an ISR, and resume execution. / Tín hiệu ngắt yêu cầu CPU tạm dừng chương trình hiện tại để xử lý sự kiện qua ISR, giúp nâng cao hiệu suất hệ thống.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0279–L0286)",
+    "theory_excerpt": "+ CPU suspends current execution, saves context (PC, registers). (CPU tạm dừng thực thi hiện tại, lưu ngữ cảnh (PC, thanh ghi).)",
     "slide_comment": "Tín hiệu ngắt (Interrupt Signals) có chức năng gì?\n\nA. Yêu cầu sự chú ý của CPU (Request for CPU attention).\n\nTín hiệu ngắt thông báo cho CPU rằng có một sự kiện cần được xử lý. CPU có thể tạm dừng chương trình đang thực thi, chuyển sang thực hiện trình phục vụ ngắt (Interrupt Service Routine), sau đó tiếp tục chương trình trước đó."
   },
   {
