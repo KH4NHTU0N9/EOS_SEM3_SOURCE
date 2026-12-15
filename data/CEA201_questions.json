@@ -12542,8 +12542,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Cả hai đều trải qua nhiều giai đoạn xử lý)\n\n📝 Dịch đề:\nTrong ngữ cảnh thực thi lệnh, một sản phẩm trên dây chuyền lắp ráp tương đồng về mặt khái niệm với một lệnh trong đường ống (pipeline) như thế nào?\n\n📋 Dịch đáp án:\n- A: Cả hai đều trải qua nhiều công đoạn/giai đoạn xử lý.\n- B: Cả hai đều được thực hiện trong một chu kỳ xung nhịp duy nhất.\n- C: Cả hai đều tuân theo một chuỗi tác vụ tuyến tính đơn nhất không chồng lấn.\n- D: Cả hai đều được xử lý bởi đơn vị điều khiển.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong sản xuất dây chuyền lắp ráp, một sản phẩm đi qua nhiều trạm độc lập nối tiếp nhau (lắp khung, gắn linh kiện, sơn, kiểm tra...), nhờ đó nhiều sản phẩm ở các công đoạn khác nhau được xử lý gối đầu cùng lúc.\n2. Tương tự, kỹ thuật instruction pipelining chia quá trình thực thi mỗi lệnh thành nhiều giai đoạn (stages) như Fetch, Decode, Execute, Memory, Write-back; nhiều lệnh cùng tiến qua các stage này.\n3. Các phương án khác sai vì:\n   - B: Một lệnh trong pipeline vẫn cần nhiều chu kỳ để đi hết các giai đoạn (chỉ là thông lượng đạt gần 1 lệnh/chu kỳ).\n   - C: Điểm mấu chốt của pipeline là chồng lấn qua nhiều stage chứ không chỉ làm tuần tự từng công đoạn.\n   - D: Sản phẩm trên dây chuyền không do control unit của CPU xử lý.\n\n💡 Mẹo nhớ:\nPipeline = dây chuyền lắp ráp lệnh: chia nhỏ thành nhiều stage để nhiều lệnh chạy gối đầu nhau.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "Instruction pipelining is analogous to an assembly line where each instruction passes through multiple independent stages (fetch, decode, execute, etc.) concurrently with other instructions. Việc chia thành nhiều công đoạn giúp tăng thông lượng thực thi lệnh.",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1907–L1914)",
+    "theory_excerpt": "- Works like an assembly line: several operations run concurrently. (Hoạt động giống dây chuyền lắp ráp: nhiều thao tác diễn ra đồng thời).",
     "slide_comment": "Trong bối cảnh thực thi lệnh, một sản phẩm trên dây chuyền lắp ráp tương đồng về mặt khái niệm với một lệnh trong đường ống (pipeline) như thế nào?\nCả hai đều trải qua nhiều giai đoạn xử lý\nPipeline chia lệnh thành nhiều stage giống dây chuyền."
   },
   {
@@ -12579,7 +12579,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Lệnh thứ sáu đang được nạp)\n\n📝 Dịch đề:\nTrong ngữ cảnh chu kỳ lệnh cơ bản (có chồng lấn/pipeline), khi lệnh thứ năm đang được thực thi (executing), phát biểu nào sau đây là đúng?\n\n📋 Dịch đáp án:\n- A: Lệnh thứ sáu đang được nạp (fetched).\n- B: Lệnh thứ năm đang được nạp.\n- C: Lệnh thứ tư đang được nạp.\n- D: Tất cả các lệnh của chương trình đều được nạp.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Với mô hình nạp/thực thi gối đầu (pipelining 2 giai đoạn cơ bản Fetch–Execute): khi CPU thực thi lệnh thứ N, bộ phận nạp lệnh sẽ đồng thời nạp lệnh kế tiếp là lệnh thứ N + 1.\n2. Áp dụng với N = 5: khi lệnh thứ 5 đang ở pha Execute, thì lệnh thứ 6 đang ở pha Fetch.\n3. Các phương án khác sai vì:\n   - B: Lệnh thứ 5 đã nạp xong trước khi vào pha thực thi.\n   - C: Lệnh thứ 4 đã được nạp và thực thi trước lệnh thứ 5.\n   - D: CPU không nạp toàn bộ lệnh của chương trình cùng một lúc trong chu kỳ lệnh.\n\n💡 Mẹo nhớ:\nPipeline Fetch–Execute: lệnh thứ N đang Execute ⇒ lệnh thứ N+1 đang Fetch.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1882–L1889)",
     "theory_excerpt": "In a basic two-stage pipelined instruction cycle (instruction prefetch), while instruction N is in the execute stage, instruction N + 1 is concurrently fetched from memory. Cơ chế nạp trước song song giúp giảm thời gian chờ giữa các lệnh.",
     "slide_comment": "Trong chu kỳ lệnh cơ bản, khi lệnh thứ năm đang thực thi, phát biểu nào sau đây là đúng?\nLệnh thứ sáu đang được nạp\nPipeline cho phép thực thi và nạp song song."
   },
@@ -12616,8 +12616,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Điều khiển trình tự các thao tác)\n\n📝 Dịch đề:\nTrong CPU, chức năng của đơn vị điều khiển (control unit) là gì?\n\n📋 Dịch đáp án:\n- A: Giải mã các lệnh chương trình.\n- B: Điều khiển trình tự các thao tác.\n- C: Lưu trữ các lệnh chương trình.\n- D: Chuyển dữ liệu tới bộ nhớ chính.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đơn vị điều khiển (CU) đóng vai trò điều phối toàn bộ hoạt động của CPU: nó quyết định thứ tự các bước nạp lệnh, giải mã, phát tín hiệu điều khiển tới ALU, thanh ghi và bus theo từng chu kỳ xung nhịp.\n2. Phương án B ('To controls the sequence of operations') là định nghĩa bao quát nhất về vai trò của Control Unit.\n3. Lưu ý phân biệt với các phương án nhiễu:\n   - A: Giải mã lệnh chỉ là một bước con bên trong quá trình điều khiển.\n   - C: Lưu trữ lệnh là chức năng của bộ nhớ chính/cache/IR, không phải CU.\n   - D: Chuyển dữ liệu tới bộ nhớ chính do hệ thống bus/bộ điều khiển bộ nhớ thực hiện theo tín hiệu từ CU.\n\n💡 Mẹo nhớ:\nControl Unit = nhạc trưởng điều khiển TRÌNH TỰ (sequence) các thao tác của CPU.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "The Control Unit (CU) directs the operation of the processor by controlling the sequence of micro-operations and issuing control signals to the ALU, registers, and buses. Chức năng cốt lõi của CU là điều phối trình tự thực thi mọi thao tác trong CPU.",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1855–L1862)",
+    "theory_excerpt": "- Used internally by CPU and OS for execution control. (Được CPU và Hệ điều hành sử dụng nội bộ để điều khiển thực thi).",
     "slide_comment": "Trong CPU, chức năng của bộ điều khiển (control unit) là gì?\nĐiều khiển trình tự các thao tác\nCU sắp xếp thứ tự và điều phối các bước thực hiện lệnh trong CPU."
   },
   {
