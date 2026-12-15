@@ -6619,8 +6619,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: I/O modules)\n\n📝 Dịch đề:\nXét theo góc độ cấu trúc, các thiết bị ngoại vi (external devices) được điều khiển bởi ___.\n\n📋 Dịch đáp án:\n- A: Tín hiệu điều khiển (Control signals)\n- B: Thiết bị ngoại vi (Peripheral device)\n- C: Các mô-đun I/O (I/O modules)\n- D: Các thiết bị từ xa (Remote devices)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Về mặt cấu trúc máy tính, CPU không kết nối và điều khiển trực tiếp từng thiết bị ngoại vi vì tốc độ, định dạng dữ liệu và giao thức rất đa dạng.\n2. Thay vào đó, mỗi thiết bị ngoại vi được kết nối và điều khiển thông qua các mô-đun I/O (I/O modules) đóng vai trò cầu nối với bus hệ thống → Chọn C.\n3. Các phương án A, B, D không phải là thành phần phần cứng trung gian điều khiển ngoại vi trong cấu trúc máy tính.\n\n💡 Mẹo nhớ:\nCấu trúc phần cứng giao tiếp giữa System Bus và External Devices luôn là I/O modules.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "External (peripheral) devices interface with the system bus and are controlled by I/O modules rather than connecting directly to the CPU. (Thiết bị ngoại vi được điều khiển và kết nối với bus hệ thống thông qua các mô-đun I/O.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0904–L0911)",
+    "theory_excerpt": "⇒ Need I/O modules as intermediaries. (Cần các mô-đun I/O làm trung gian).",
     "slide_comment": "Xét ở góc độ cấu trúc, thiết bị ngoại vi được điều khiển bởi thành phần nào?\nMô-đun I/O\nI/O module quản lý giao tiếp và điều khiển thiết bị ngoài."
   },
   {
@@ -6693,7 +6693,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Cache Memory)\n\n📝 Dịch đề:\nTrong máy tính hiện đại, loại thiết bị nào trong số các loại bộ nhớ sau thường có dung lượng nhỏ nhất?\n\n📋 Dịch đáp án:\n- A: RAM (Bộ nhớ truy cập ngẫu nhiên)\n- B: Băng từ (Magnetic Tape)\n- C: Ổ đĩa cứng (Hard Disk Drive)\n- D: Bộ nhớ đệm (Cache Memory)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo tháp phân cấp bộ nhớ (Memory Hierarchy) từ đỉnh xuống đáy: Tốc độ tăng và chi phí/bit tăng thì dung lượng giảm dần (Registers → Cache → RAM → SSD/HDD → Magnetic Tape).\n2. Trong 4 lựa chọn được nêu (RAM, Magnetic Tape, HDD, Cache Memory), Cache Memory nằm ở tầng cao nhất (gần CPU nhất, dùng SRAM đắt tiền) nên có dung lượng nhỏ nhất (thường tính bằng KB đến vài chục MB, so với GB ở RAM và TB ở HDD/Tape) → Chọn D.\n3. Các phương án A, B, C đều nằm ở các tầng thấp hơn nên có dung lượng lớn hơn nhiều lần.\n\n💡 Mẹo nhớ:\nTháp bộ nhớ: Càng gần CPU → càng nhanh, càng đắt, dung lượng càng nhỏ (Registers < Cache < RAM < Disk < Tape).",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
     "theory_excerpt": "In the memory hierarchy, faster and more expensive levels closer to the CPU have smaller capacity; among cache, RAM, HDD, and tape, cache memory is the fastest and smallest. (Trong phân cấp bộ nhớ, càng gần CPU càng nhanh và dung lượng càng nhỏ; Cache nhỏ nhất trong 4 loại được liệt kê.)",
     "slide_comment": "Trong máy tính hiện đại, loại bộ nhớ nào thường có dung lượng nhỏ nhất?\nBộ nhớ đệm Cache\nCache nhanh nhất nhưng dung lượng nhỏ nhất."
   },
@@ -6730,8 +6730,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: [-512, 511])\n\n📝 Dịch đề:\nTrong chế độ địa chỉ tức thì (immediate addressing mode) của một lệnh máy, nếu trường dữ liệu này được cấp độ dài 10 bit, miền giá trị hợp lệ của số nguyên có dấu là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: [-512, 511]\n- B: [-108, 107]\n- C: [-32768, 32767]\n- D: Bất kỳ giá trị nguyên nào.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Biểu diễn số nguyên có dấu chuẩn trong máy tính là dạng bù 2 (Two's complement) với n bit.\n2. Miền giá trị của số nguyên có dấu n-bit là: [-2^(n-1), 2^(n-1) - 1].\n3. Thay n = 10 vào công thức:\n   - Cận dưới: -2^(10 - 1) = -2⁹ = -512.\n   - Cận trên: 2^(10 - 1) - 1 = 2⁹ - 1 = 512 - 1 = 511.\n   → Miền giá trị là [-512, 511] → Chọn A.\n4. Lưu ý: [-32768, 32767] (C) là miền của số 16-bit (2¹⁵ = 32768); B và D sai.\n\n💡 Mẹo nhớ:\nCông thức vàng n-bit bù 2: [-2^(n-1), 2^(n-1) - 1]. Với 10 bit → 2⁹ = 512 → [-512, 511].",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "In immediate addressing, the operand is stored directly in the instruction's address field, limiting a k-bit signed immediate operand (two's complement) to [-2^(k-1), 2^(k-1)-1]. (Trong chế độ địa chỉ tức thì, toán hạng nằm ngay trong lệnh nên số có dấu k-bit bị giới hạn trong [-2^(k-1), 2^(k-1)-1].)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1633)",
+    "theory_excerpt": "+ A = address field in instruction. (A = trường địa chỉ trong lệnh).",
     "slide_comment": ""
   },
   {
