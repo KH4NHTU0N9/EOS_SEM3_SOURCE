@@ -11757,8 +11757,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: It simplifies the implementation of desired functions)\n\n📝 Dịch đề:\nĐại số Boole đóng góp như thế nào vào việc thiết kế các mạch số?\n\n📋 Dịch đáp án:\n- A: Nó giúp đơn giản hóa việc hiện thực hóa các hàm logic mong muốn.\n- B: Nó giúp phân tích dữ liệu kinh tế.\n- C: Nó hỗ trợ thiết kế các mạch tương tự (analog).\n- D: Nó chủ yếu được sử dụng cho kỹ thuật hóa học và kỹ thuật vật lý.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Mạch số hoạt động dựa trên hai mức logic 0 và 1 (TRUE/FALSE).\n2. Đại số Boole (Boolean algebra) cung cấp các định luật và phép biến đổi (cùng với bìa Karnaugh, Quine-McCluskey) để tối giản biểu thức logic, từ đó giảm số lượng cổng logic (gates), giảm chi phí và tăng tốc độ khi hiện thực hóa mạch số.\n3. Loại trừ B, C (mạch tương tự dùng giải tích/tín hiệu liên tục, không phải đại số Boole), và D.\n\n💡 Mẹo nhớ:\nĐại số Boole = công cụ toán học để phân tích và TỐI GIẢN mạch logic số.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra provides the mathematical rules to represent, analyze, and simplify digital logic functions, minimizing the number of gates needed to implement circuits. (Đại số Boole cung cấp các quy tắc toán học để biểu diễn, phân tích và tối giản hàm logic số, giúp giảm số lượng cổng khi thiết kế mạch.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1334)",
+    "theory_excerpt": "- Mathematical discipline used to design and analyze digital circuits. (Ngành toán học dùng để thiết kế và phân tích mạch số).",
     "slide_comment": "Đại số Boole đóng góp gì cho thiết kế mạch số?\nNó đơn giản hóa việc hiện thực hóa các hàm mong muốn\nBoolean giúp tối thiểu hóa cổng logic."
   },
   {
@@ -11794,8 +11794,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: By using NOOP instructions inserted by the compiler or assembler)\n\n📝 Dịch đề:\nKỹ thuật đường ống (pipelining) trong kiến trúc RISC xử lý lệnh rẽ nhánh như thế nào?\n\n📋 Dịch đáp án:\n- A: Bằng cách sử dụng các lệnh NOOP do trình biên dịch (compiler) hoặc hợp dịch (assembler) chèn vào.\n- B: Bằng cách loại bỏ hoàn toàn các lệnh rẽ nhánh khỏi luồng lệnh.\n- C: Bằng cách thực thi các lệnh rẽ nhánh trong một đường ống riêng biệt.\n- D: Bằng cách trì hoãn mọi lệnh cho đến khi lệnh rẽ nhánh được thực thi xong.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Kiến trúc RISC truyền thống dùng kỹ thuật Delayed Branch (rẽ nhánh trễ): lệnh nằm ngay sau lệnh rẽ nhánh (trong delay slot) luôn được thực thi bất kể nhánh có được chọn hay không.\n2. Nếu trình biên dịch (compiler) hoặc assembler không tìm được lệnh hữu ích độc lập nào để điền vào delay slot, nó sẽ chèn lệnh NOOP (No Operation) để tránh xung đột dữ liệu/điều khiển mà không làm phình to phần cứng dự đoán nhánh phức tạp.\n3. Loại trừ B (không thể bỏ lệnh rẽ nhánh), C (không tách pipeline riêng cho branch), D (gây giảm hiệu năng nặng thay vì dùng delay slot).\n\n💡 Mẹo nhớ:\nRISC + Branch trong pipeline = Delayed Branch (compiler chèn lệnh hữu ích hoặc NOOP vào delay slot).",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
-    "theory_excerpt": "RISC pipelines commonly handle branches via delayed branching, where the compiler or assembler fills the branch delay slot with a useful instruction or a NOOP to avoid pipeline stalls. (Đường ống RISC thường xử lý rẽ nhánh bằng kỹ thuật rẽ nhánh trễ, trong đó compiler hoặc assembler chèn một lệnh hữu ích hoặc NOOP vào khe trễ để tránh nghẽn.)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2062–L2069)",
+    "theory_excerpt": "- Instruction pipelining = key for RISC performance. (Pipeline lệnh = yếu tố then chốt cho hiệu năng của RISC).",
     "slide_comment": "RISC xử lý lệnh rẽ nhánh trong pipeline bằng cách nào?\nBằng cách dùng lệnh NOOP được chèn bởi trình biên dịch hoặc assembler\nNOOP tránh hazard trước khi biết kết quả nhánh."
   },
   {
@@ -11831,7 +11831,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: All of the mentioned)\n\n📝 Dịch đề:\nĐa luồng (multithreading) cải thiện hiệu năng của bộ xử lý bằng cách nào?\n\n📋 Dịch đáp án:\n- A: Nó tăng song song mức lệnh (ILP) bằng cách phát hành nhiều lệnh từ các luồng khác nhau trong cùng một chu kỳ.\n- B: Nó tăng song song mức luồng (TLP) bằng cách thực thi nhiều luồng trên các lõi hoặc bộ xử lý khác nhau.\n- C: Nó tăng hiệu suất sử dụng tài nguyên bộ xử lý bằng cách che giấu độ trễ của các sự kiện có độ trễ cao như cache miss hoặc dự đoán sai nhánh.\n- D: Tất cả các phương án nêu trên.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Kỹ thuật đa luồng (Multithreading — gồm Interleaved, Blocked và Simultaneous Multithreading/SMT) cải thiện hiệu năng trên nhiều khía cạnh:\n   - A đúng: Với SMT (như Hyper-Threading), bộ xử lý superscalar phát hành lệnh từ nhiều luồng trong cùng chu kỳ để tận dụng tối đa các đơn vị thực thi.\n   - B đúng: Kết hợp đa lõi/đa xử lý (CMP + SMT), các luồng chạy song song thực sự (TLP) trên các lõi.\n   - C đúng: Khi một luồng bị dừng do cache miss hay branch misprediction, CPU chuyển sang chạy lệnh của luồng khác để che giấu độ trễ (latency hiding), tránh lãng phí chu kỳ CPU.\n\n💡 Mẹo nhớ:\nMultithreading mang lại cả ILP (nhờ SMT), TLP (trên đa lõi) và Latency Hiding (che trễ cache miss).",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2372–L2379)",
     "theory_excerpt": "Multithreading boosts processor utilization and throughput by exploiting both TLP and ILP (especially via SMT) and hiding long-latency stalls such as cache misses or branch mispredictions. (Đa luồng tăng hiệu suất sử dụng và thông lượng CPU nhờ khai thác cả TLP, ILP qua SMT và che giấu độ trễ từ cache miss hay đoán sai nhánh.)",
     "slide_comment": "Đa luồng cải thiện hiệu năng bộ xử lý bằng cách nào?"
   },
