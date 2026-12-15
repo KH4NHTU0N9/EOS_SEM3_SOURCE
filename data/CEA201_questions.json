@@ -3425,8 +3425,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: OR)\n\n📝 Dịch đề:\nGiả sử có bảng chân trị:\nX Y OUTPUT\n1 1 1\n1 0 1\n0 1 1\n0 0 0\nToán tử cơ bản nào phù hợp với bảng chân trị trên?\n\n📋 Dịch đáp án:\n- A: AND\n- B: OR\n- C: NAND\n- D: NOR\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Kiểm tra từng hàng của bảng chân trị (1,1→1; 1,0→1; 0,1→1; 0,0→0):\n  + Toán tử OR (B) trả về 1 khi có ít nhất một đầu vào bằng 1 và chỉ trả về 0 khi cả hai đầu vào đều bằng 0 → khớp 100% bảng trên.\n  + AND (A) chỉ trả về 1 tại (1,1) và bằng 0 ở 3 hàng còn lại.\n  + NAND (C) trả về 0 tại (1,1) và 1 ở 3 hàng còn lại.\n  + NOR (D) là đảo của OR: trả về 1 tại (0,0) và 0 ở 3 hàng còn lại.\n\n💡 Mẹo nhớ:\nThấy bảng chân trị có đúng 1 kết quả 0 tại hàng (0,0) và ba hàng còn lại bằng 1 → chắc chắn là cổng OR.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "In Boolean logic, the OR (+) operator outputs 1 whenever at least one operand is 1, and outputs 0 only when all operands are 0. (Trong logic Boole, toán tử OR cho đầu ra 1 khi có ít nhất một toán hạng bằng 1 và chỉ cho 0 khi tất cả toán hạng bằng 0.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1393–L1400)",
+    "theory_excerpt": "+ Truth table = inverse of AND. (Bảng chân trị = đảo của AND).",
     "slide_comment": "Giả sử bảng chân trị X Y OUTPUT: 11→1, 10→1, 01→1, 00→0. Toán tử cơ bản nào phù hợp với bảng trên?\nOR chỉ cho kết quả 0 khi cả hai đầu vào đều bằng 0"
   },
   {
@@ -3462,8 +3462,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: AND)\n\n📝 Dịch đề:\nPhép toán ______ cho kết quả đúng (giá trị nhị phân 1) nếu và chỉ nếu cả hai toán hạng của nó đều đúng.\n\n📋 Dịch đáp án:\n- A: OR\n- B: AND\n- C: XOR\n- D: NAND\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Theo định nghĩa các phép toán logic nhị phân:\n  + AND (B) chỉ cho đầu ra 1 khi và chỉ khi cả hai đầu vào đều bằng 1 (1 AND 1 = 1).\n  + OR (A) cho 1 chỉ cần một trong hai đầu vào bằng 1.\n  + XOR (C) cho 1 khi hai đầu vào khác nhau (nếu cả hai đều 1 thì XOR = 0).\n  + NAND (D) ngược lại: cho 0 khi cả hai đầu vào đều là 1.\n\n💡 Mẹo nhớ:\n'If and only if BOTH operands are true' = chỉ đúng khi cả hai cùng đúng → phép toán AND.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "The Boolean AND (·) operation yields 1 (true) if and only if all of its operands are 1. (Phép toán Boole AND chỉ cho kết quả 1 khi và chỉ khi tất cả các toán hạng của nó đều bằng 1.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1340–L1347)",
+    "theory_excerpt": "+ AND (·): result = 1 only if both operands = 1. (AND (·): kết quả = 1 chỉ khi cả hai toán hạng = 1).",
     "slide_comment": "Phép toán ______ trả về true (giá trị nhị phân 1) nếu và chỉ nếu cả hai toán hạng của nó đều đúng.\nAND chỉ đúng khi cả hai toán hạng đúng"
   },
   {
@@ -3499,7 +3499,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: DRAM)\n\n📝 Dịch đề:\n______ được chế tạo từ các ô nhớ lưu trữ dữ liệu dưới dạng điện tích trên các tụ điện.\n\n📋 Dịch đáp án:\n- A: SRAM (RAM tĩnh)\n- B: DRAM (RAM động)\n- C: RDRAM (Rambus DRAM)\n- D: CDRAM (Cached DRAM)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Phân biệt công nghệ bộ nhớ bán dẫn:\n  + DRAM (Dynamic RAM - B): Mỗi ô nhớ gồm 1 transistor và 1 tụ điện lưu dữ liệu bằng điện tích; vì tụ rò điện nên phải làm tươi (refresh) định kỳ.\n  + SRAM (Static RAM - A): Lưu dữ liệu bằng mạch flip-flop (cổng logic), không dùng tụ điện và không cần refresh.\n  + RDRAM (C) và CDRAM (D) là các biến thể cải tiến chuyên biệt dựa trên nền DRAM, nhưng định nghĩa chuẩn cơ bản trong giáo trình là DRAM.\n\n💡 Mẹo nhớ:\nNhớ cặp đối lập kinh điển: DRAM = tụ điện (Dynamic, cần refresh); SRAM = flip-flop (Static, dùng làm cache).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0603–L0610)",
     "theory_excerpt": "Dynamic RAM (DRAM) stores each bit as an electrical charge on a capacitor requiring periodic refresh, whereas Static RAM (SRAM) uses flip-flop logic gates. (DRAM lưu bit dưới dạng điện tích trên tụ điện cần làm tươi định kỳ, trong khi SRAM dùng mạch flip-flop.)",
     "slide_comment": ""
   },
