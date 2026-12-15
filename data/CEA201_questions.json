@@ -5184,8 +5184,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Requires the CPU to be constantly busy with I/O tasks)\n\n📝 Dịch đề:\nĐiều nào sau đây là NHƯỢC ĐIỂM của việc sử dụng I/O theo chương trình (programmed I/O)?\n\n📋 Dịch đáp án:\n- A: Tăng hiệu suất hệ thống\n- B: Giảm sự tham gia của CPU vào các thao tác I/O\n- C: Yêu cầu CPU phải liên tục bận rộn với các tác vụ I/O\n- D: Làm tăng độ phức tạp của hệ thống\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong **Programmed I/O**, CPU trực tiếp phát lệnh I/O rồi liên tục lặp kiểm tra trạng thái mô-đun I/O (busy-waiting/polling) cho đến khi thiết bị sẵn sàng.\n2. Nhược điểm lớn nhất là **CPU bị chiếm dụng liên tục (constantly busy)** để chờ thiết bị I/O chậm chạp, gây lãng phí chu kỳ xử lý.\n3. A và B sai (đó là ưu điểm của Interrupt/DMA); D sai vì Programmed I/O có phần cứng đơn giản nhất trong 3 kỹ thuật I/O.\n\n💡 Mẹo nhớ:\n**Programmed I/O** = đơn giản nhất nhưng **CPU phải chờ (busy-waiting)** tốn thời gian nhất.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "In Programmed I/O, the processor directly controls I/O and continuously polls the I/O module status until completion, wasting CPU cycles while waiting for slow peripherals. (Trong Programmed I/O, CPU trực tiếp điều khiển và liên tục kiểm tra trạng thái I/O cho đến khi xong, gây lãng phí chu kỳ CPU.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1014–L1021)",
+    "theory_excerpt": "- Programmed I/O: CPU controls and waits (inefficient). (I/O lập trình: CPU điều khiển và chờ – không hiệu quả).",
     "slide_comment": "Nhược điểm nào sau đây thuộc về phương pháp lập trình điều khiển I/O (programmed I/O)?\nYêu cầu CPU phải luôn bận rộn với các tác vụ I/O\nCPU phải chờ và xử lý trực tiếp từng yêu cầu, gây lãng phí chu kỳ."
   },
   {
@@ -5221,8 +5221,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Fixed instruction length)\n\n📝 Dịch đề:\nPhát biểu nào sau đây mô tả kiến trúc RISC (Máy tính có tập lệnh rút gọn)?\n\n📋 Dịch đáp án:\n- A: Nhiều lệnh phức tạp\n- B: Độ dài lệnh cố định\n- C: Sử dụng rộng rãi các chế độ định địa chỉ bộ nhớ\n- D: Nhấn mạnh vào khả năng đa nhiệm\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đặc trưng cốt lõi của kiến trúc **RISC**: tập lệnh ít và đơn giản, **độ dài lệnh cố định** (ví dụ 32-bit), định dạng lệnh đồng nhất, ít chế độ định địa chỉ và chỉ truy xuất bộ nhớ qua `LOAD`/`STORE`.\n2. A và C là đặc điểm của **CISC**; D không phải đặc trưng phân biệt của kiến trúc tập lệnh RISC.\n\n💡 Mẹo nhớ:\nNhớ 3 từ khóa của RISC: **Simple instructions + Fixed length + Load/Store**.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
-    "theory_excerpt": "RISC architectures feature a small set of simple instructions with fixed instruction length and uniform formats, enabling fast decoding and efficient pipelining. (Kiến trúc RISC có tập lệnh nhỏ, đơn giản với độ dài lệnh cố định và định dạng đồng nhất giúp giải mã nhanh và pipeline hiệu quả.)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2062–L2069)",
+    "theory_excerpt": "- Instruction pipelining = key for RISC performance. (Pipeline lệnh = yếu tố then chốt cho hiệu năng của RISC).",
     "slide_comment": "Phát biểu nào sau đây mô tả kiến trúc RISC (Reduced Instruction Set Computer)?\nĐộ dài lệnh cố định\nRISC dùng tập lệnh đơn giản, độ dài cố định giúp tối ưu tốc độ pipeline."
   },
   {
@@ -5258,8 +5258,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Multi-core processors)\n\n📝 Dịch đề:\nLoại bộ xử lý nào sau đây thường mang lại hiệu năng tốt hơn cho xử lý song song?\n\n📋 Dịch đáp án:\n- A: Bộ xử lý đơn lõi (Single-core processors)\n- B: Bộ xử lý đa lõi (Multi-core processors)\n- C: Vi điện tử (Microelectronics)\n- D: Bộ xử lý tín hiệu số (Digital signal processors - DSPs)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Multi-core processors** tích hợp nhiều lõi xử lý độc lập trên cùng một chip silicon, cho phép thực thi song song thực sự (true parallelism) nhiều luồng hoặc tiến trình cùng lúc.\n2. A (Single-core) chỉ chạy một luồng tại một thời điểm (chỉ giả lập đa nhiệm bằng chuyển ngữ cảnh hoặc SMT); C là ngành công nghệ bán dẫn nói chung; D (DSP) tối ưu cho xử lý tín hiệu số chuyên biệt hơn là xử lý song song đa dụng.\n\n💡 Mẹo nhớ:\nXử lý song song (parallel processing) ở cấp phần cứng → chọn **Multi-core processors**.",
-    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2425–L2527)",
-    "theory_excerpt": "Multicore processors place two or more independent processing cores on a single chip, providing higher throughput and better performance for parallel processing workloads. (Bộ xử lý đa lõi đặt nhiều lõi xử lý độc lập trên cùng một chip, mang lại hiệu năng vượt trội cho xử lý song song.)",
+    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2464–L2471)",
+    "theory_excerpt": "2.3. Effective Applications for Multicore Processors:",
     "slide_comment": "Loại bộ xử lý nào sau đây thường mang lại hiệu năng tốt hơn cho xử lý song song?\nBộ xử lý đa lõi (Multi-core processors)\nNhiều lõi giúp thực thi nhiều luồng hoặc tiến trình đồng thời."
   },
   {
