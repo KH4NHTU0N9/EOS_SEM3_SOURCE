@@ -7318,8 +7318,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Programmed I/O)\n\n📝 Dịch đề:\nKỹ thuật I/O mà trong đó bộ xử lý phải chờ bận (busy wait) cho đến khi thao tác I/O hoàn tất được gọi là ___.\n\n📋 Dịch đáp án:\n- A: Programmed I/O hoặc DMA\n- B: I/O điều khiển bằng ngắt (Interrupt-driven I/O)\n- C: Truy cập bộ nhớ trực tiếp (DMA)\n- D: I/O theo chương trình (Programmed I/O)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong Programmed I/O, CPU gửi lệnh tới mô-đun I/O rồi liên tục chạy vòng lặp kiểm tra bit trạng thái (polling / busy waiting) xem thiết bị đã sẵn sàng chưa, gây lãng phí chu kỳ CPU → Chọn D.\n2. Các phương án khác: Interrupt-driven I/O (B) cho phép CPU làm việc khác và chỉ quay lại khi có tín hiệu ngắt; DMA (C) giao việc truyền khối dữ liệu cho bộ điều khiển DMA, không có chuyện DMA 'busy wait' nên A cũng sai.\n\n💡 Mẹo nhớ:\nBusy wait / Polling liên tục = Programmed I/O; làm việc khác chờ báo hiệu = Interrupt; giao cho mạch riêng chuyển khối = DMA.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "In Programmed I/O, the processor issues an I/O command and then busy-waits by repeatedly polling the I/O module status register until the operation finishes. (Trong Programmed I/O, CPU liên tục kiểm tra cờ trạng thái theo kiểu chờ bận cho đến khi I/O xong.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1012–L1019)",
+    "theory_excerpt": "- Programmed I/O: CPU controls and waits (inefficient). (I/O lập trình: CPU điều khiển và chờ – không hiệu quả).",
     "slide_comment": "Kỹ thuật I/O trong đó CPU bận chờ cho đến khi thao tác I/O hoàn thành được gọi là ________.\nProgrammed I/O\nCPU liên tục kiểm tra cờ trạng thái nên bị chiếm dụng hoàn toàn."
   },
   {
@@ -7355,8 +7355,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Memory management)\n\n📝 Dịch đề:\nNhiệm vụ phân chia nhỏ bộ nhớ được hệ điều hành thực hiện một cách động được gọi là gì?\n\n📋 Dịch đáp án:\n- A: Lập lịch (Scheduling)\n- B: Quản lý bộ nhớ (Memory management)\n- C: Bộ nhớ ảo (Virtual Memory)\n- D: Tất cả các phương án trên\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hệ điều hành đa nhiệm (multiprogramming), bộ nhớ chính cần được chia nhỏ (subdivision) một cách linh hoạt (dynamically) để cấp phát cho nhiều tiến trình đồng thời.\n2. Nhiệm vụ phân chia, cấp phát và bảo vệ các phần bộ nhớ đó chính là chức năng Quản lý bộ nhớ (Memory management) của OS → Chọn B.\n3. Các phương án khác: Scheduling (A) là phân phối thời gian CPU; Virtual Memory (C) là một kỹ thuật cụ thể nằm trong quản lý bộ nhớ (như paging/segmentation), không phải tên gọi tổng quát của nhiệm vụ phân chia bộ nhớ nói chung.\n\n💡 Mẹo nhớ:\nTừ khóa nguyên văn trong Stallings Ch.8: 'The task of subdivision is carried out dynamically by the OS and is known as memory management.'",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "In a uniprogramming/multiprogramming OS, main memory must be subdivided dynamically among concurrent processes—a task performed by the OS called memory management. (Việc phân chia động bộ nhớ chính cho nhiều tiến trình do hệ điều hành thực hiện gọi là quản lý bộ nhớ.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1181–L1188)",
+    "theory_excerpt": "+ Memory protection: prevent user altering OS area. (Bảo vệ bộ nhớ: ngăn người dùng thay đổi vùng HĐH).",
     "slide_comment": "Nhiệm vụ phân chia/chia nhỏ được thực hiện một cách động bởi Hệ điều hành và được gọi là ______?\nMemory management (Quản lý bộ nhớ)."
   },
   {
@@ -7392,8 +7392,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Control and Status Registers)\n\n📝 Dịch đề:\nCác thanh ghi PC, IR, MAR, MBR thuộc nhóm thanh ghi nào sau đây?\n\n📋 Dịch đáp án:\n- A: Các thanh ghi điều khiển và trạng thái (Control and Status Registers)\n- B: Các thanh ghi hiển thị với người dùng (User-Visible Registers)\n- C: Các thanh ghi đa dụng (General Registers)\n- D: Các thanh ghi quản lý handle (Handle Registers)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bốn thanh ghi thiết yếu phục vụ chu kỳ nạp và thực thi lệnh là PC (Program Counter), IR (Instruction Register), MAR (Memory Address Register) và MBR (Memory Buffer Register).\n2. Chúng thuộc nhóm Control and Status Registers (thanh ghi điều khiển và trạng thái), do CPU/OS dùng để điều phối việc thực thi lệnh chứ không cho phép lập trình viên thông thường ghi tùy ý như thanh ghi đa dụng → Chọn A.\n3. Các phương án B và C thuộc nhóm User-Visible Registers (ví dụ AX, BX, CX, DX, thanh ghi chỉ số, con trỏ stack); Handle Registers (D) không tồn tại trong phân loại kiến trúc CPU.\n\n💡 Mẹo nhớ:\nPC, IR, MAR, MBR + PSW = Control and Status Registers (4 thanh ghi cốt lõi của chu kỳ lệnh).",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "Four essential control and status registers govern instruction execution: Program Counter (PC), Instruction Register (IR), Memory Address Register (MAR), and Memory Buffer Register (MBR). (Bốn thanh ghi PC, IR, MAR, MBR thuộc nhóm thanh ghi điều khiển và trạng thái.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1889–L1896)",
+    "theory_excerpt": "- MAR: gets address from PC. (MAR: nhận địa chỉ từ PC).",
     "slide_comment": "Các thanh ghi PC, IR, MAR, MBR thuộc nhóm nào sau đây?\nThanh ghi điều khiển và trạng thái\nChúng hỗ trợ điều khiển quá trình thực thi lệnh."
   },
   {
