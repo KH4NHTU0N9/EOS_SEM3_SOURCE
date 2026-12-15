@@ -9143,8 +9143,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: ABCD + ABC'D = ABD)\n\n📝 Dịch đề:\nXét đại số Boolean và ký hiệu X' là phủ định của X. Chọn phương án chứa hai biểu thức tương đương.\n\n📋 Dịch đáp án:\n- A: ABCD + ABC'D = ABD\n- B: ABCD + ABC'D = BCD\n- C: ABCD + ABC'D = ABC'D\n- D: ABCD + ABC'D = ABC'D'\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xét vế trái: ABCD + ABC'D.\n2. Áp dụng luật phân phối, đặt nhân tử chung ABD ra ngoài:\n   ABCD + ABC'D = ABD · (C + C')\n3. Áp dụng luật bù trong đại số Boolean: C + C' = 1.\n4. Áp dụng luật đơn vị: ABD · 1 = ABD.\n- Loại B vì mất biến A sai quy tắc; loại C và D vì rút gọn sai (lược bỏ sai số hạng ABCD, và ở D còn đổi nhầm D thành D').\n\n💡 Mẹo nhớ:\nThấy hai tích chỉ khác nhau đúng 1 biến bù (C và C') thì gộp lại và bỏ biến đó đi: X·Y + X·Y' = X.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities such as distributivity and the complement law (C + C' = 1) simplify combinational logic expressions by eliminating complementary literals. (Các định luật phân phối và luật bù trong đại số Boolean giúp rút gọn biểu thức logic bằng cách triệt tiêu biến bù.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1361–L1368)",
+    "theory_excerpt": "- Boolean expressions → simplified for implementation. (Biểu thức Boolean → được đơn giản hóa để triển khai).",
     "slide_comment": "Trong đại số Boolean, gọi X’ là phủ định của X. Hãy chọn phương án chứa hai biểu thức tương đương.\n\nA. ABCD + ABC’D = ABD.\n\nÁp dụng tính chất phân phối và tính chất bù trong đại số Boolean:\n\nABCD + ABC’D\n\n= ABD(C + C’)\n\n= ABD × 1\n\n= ABD."
   },
   {
@@ -9180,7 +9180,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: ARM)\n\n📝 Dịch đề:\nKiến trúc nào sau đây thường thuộc loại RISC?\n\n📋 Dịch đáp án:\n- A: x86\n- B: ARM\n- C: CISC\n- D: Intel 8086\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. RISC (Reduced Instruction Set Computer) thiết kế tập lệnh đơn giản, độ dài cố định, kiến trúc load/store nhằm tối ưu pipeline và tiết kiệm năng lượng.\n2. ARM là kiến trúc RISC tiêu biểu và phổ biến nhất hiện nay (trên di động, nhúng, Apple Silicon).\n- Loại A (x86) và D (Intel 8086) vì đây là họ kiến trúc CISC; loại C vì CISC là tên nhóm kiến trúc đối lập với RISC.\n\n💡 Mẹo nhớ:\nARM = RISC (tiết kiệm điện, tập lệnh gọn); x86 / 8086 = CISC (tập lệnh phức tạp, độ dài biến đổi).",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2062–L2069)",
     "theory_excerpt": "RISC architectures such as ARM use a small set of simple, fixed-length instructions and load/store memory access to enable efficient pipelining and low power consumption. (Kiến trúc RISC như ARM dùng tập lệnh đơn giản, độ dài cố định giúp tối ưu pipeline và tiết kiệm năng lượng.)",
     "slide_comment": "Kiến trúc nào sau đây thường thuộc loại RISC?\n\nB. ARM.\n\nARM sử dụng kiến trúc tập lệnh rút gọn (Reduced Instruction Set Computer), với các lệnh tương đối đơn giản, giúp xử lý hiệu quả và tiết kiệm năng lượng."
   },
@@ -9217,8 +9217,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Assembler)\n\n📝 Dịch đề:\nChương trình nào dịch ngôn ngữ hợp ngữ (assembly language) sang mã máy (machine code)?\n\n📋 Dịch đáp án:\n- A: Trình biên dịch (Compiler)\n- B: Trình hợp dịch (Assembler)\n- C: Trình liên kết (Linker)\n- D: Trình nạp (Loader)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Assembler (trình hợp dịch) là công cụ dịch trực tiếp các câu lệnh hợp ngữ (mnemonic như MOV, ADD) thành mã máy nhị phân (object code/machine code).\n- Loại A (Compiler) vì compiler dịch ngôn ngữ bậc cao (C/C++, Java) sang hợp ngữ hoặc mã máy.\n- Loại C (Linker) vì linker ghép các tệp đối tượng (object files) và thư viện thành tệp thực thi.\n- Loại D (Loader) vì loader nạp tệp thực thi từ đĩa vào bộ nhớ chính để chạy.\n\n💡 Mẹo nhớ:\nAssembly → Assembler → Machine code; High-level → Compiler; Ghép file → Linker; Nạp vào RAM → Loader.",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "An assembler translates symbolic assembly-language mnemonics and labels into executable binary machine code. (Trình hợp dịch chuyển đổi các lệnh gợi nhớ của hợp ngữ thành mã máy nhị phân thực thi được.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1790–L1797)",
+    "theory_excerpt": "- Assembler (compiler) translates assembly into executable machine code. (Trình dịch assembly (assembler) biên dịch mã assembly thành mã máy thực thi).",
     "slide_comment": "Chương trình nào chuyển đổi ngôn ngữ hợp ngữ thành mã máy?\n\nB. Assembler (Trình hợp dịch).\n\nAssembler chuyển đổi các lệnh được viết bằng ngôn ngữ hợp ngữ (Assembly Language) thành mã máy mà bộ xử lý có thể thực thi."
   },
   {
