@@ -8921,7 +8921,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Manage hardware and software resources)\n\n📝 Dịch đề:\nVai trò chính của một Hệ điều hành (Operating System) là gì?\n\n📋 Dịch đáp án:\n- A: Biên dịch chương trình\n- B: Chỉ thực thi các ứng dụng người dùng\n- C: Quản lý các tài nguyên phần cứng và phần mềm\n- D: Thiết kế các mạch máy tính\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Hệ điều hành (OS) là phần mềm hệ thống đóng vai trò trung gian giữa người dùng/ứng dụng và phần cứng máy tính.\n2. Nhiệm vụ cốt lõi của OS là **quản lý tài nguyên phần cứng và phần mềm** (lập lịch CPU, quản lý bộ nhớ, quản lý I/O, hệ thống tệp) và cung cấp giao diện thuận tiện cho ứng dụng.\n3. Tại sao các đáp án khác sai: A là việc của Compiler; B quá hẹp và sai; D là công việc của kỹ sư phần cứng.\n\n💡 Mẹo nhớ:\nOS = người quản lý tài nguyên (Resource Manager) và giao diện điều khiển phần cứng/phần mềm.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1138)",
     "theory_excerpt": "An operating system controls program execution and acts as an interface between applications and hardware, managing hardware and software resources. / Hệ điều hành điều phối thực thi chương trình và quản lý toàn bộ tài nguyên phần cứng, phần mềm của máy tính.",
     "slide_comment": "Vai trò chính của hệ điều hành (Operating System) là gì?\n\nC. Manage hardware and software resources – Quản lý tài nguyên phần cứng và phần mềm.\n\nHệ điều hành quản lý CPU, bộ nhớ, thiết bị vào/ra, tệp tin và điều phối hoạt động của các chương trình."
   },
@@ -8958,7 +8958,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Larger program size)\n\n📝 Dịch đề:\nNhược điểm của kiến trúc RISC là gì?\n\n📋 Dịch đáp án:\n- A: Thực thi chậm\n- B: Kích thước chương trình lớn hơn (Larger program size)\n- C: Phần cứng phức tạp\n- D: Không có pipelining\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kiến trúc RISC, các lệnh đều đơn giản và có độ dài cố định (thường 32 bit), mỗi lệnh chỉ làm một tác vụ nhỏ (như Load, Store, Add).\n2. Do đó, để thực hiện cùng một tác vụ phức tạp (mà CISC có thể gói trong 1 lệnh duy nhất), RISC cần **nhiều lệnh hơn**, dẫn đến **kích thước mã chương trình lớn hơn (larger program size / code bloat)** và gây áp lực lớn hơn lên compiler.\n3. Tại sao các đáp án khác sai: RISC thực thi nhanh (A sai), phần cứng điều khiển đơn giản hơn CISC (C sai), và được thiết kế tối ưu cho pipelining (D sai).\n\n💡 Mẹo nhớ:\nRISC đơn giản hóa từng lệnh -> cần nhiều lệnh hơn cho cùng tác vụ -> kích thước chương trình (code size) lớn hơn.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2062–L2069)",
     "theory_excerpt": "A primary disadvantage of RISC is larger program (code) size because complex operations require sequences of multiple simple instructions. / Nhược điểm chính của RISC là kích thước chương trình lớn hơn do các tác vụ phức tạp cần nhiều lệnh đơn giản ghép lại.",
     "slide_comment": "Nhược điểm của kiến trúc RISC là gì?\n\nB. Larger program size – Kích thước chương trình lớn hơn.\n\nRISC sử dụng các lệnh đơn giản nên một số tác vụ cần nhiều lệnh hơn, có thể làm tăng kích thước chương trình so với CISC."
   },
@@ -8995,8 +8995,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: PC)\n\n📝 Dịch đề:\nThanh ghi nào lưu giữ địa chỉ của lệnh tiếp theo sẽ được nạp (fetch)?\n\n📋 Dịch đáp án:\n- A: PC (Bộ đếm chương trình)\n- B: IR (Thanh ghi lệnh)\n- C: MAR (Thanh ghi địa chỉ bộ nhớ)\n- D: Accumulator (Thanh ghi tích lũy)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **PC (Program Counter)** luôn trỏ đến **địa chỉ của lệnh tiếp theo** cần được CPU nạp từ bộ nhớ. Ngay sau khi nạp xong một lệnh, PC tự động tăng lên để trỏ tới lệnh kế tiếp (trừ khi có lệnh rẽ nhánh).\n2. Tại sao các đáp án khác sai:\n   - **B (IR):** Lưu *nội dung mã lệnh* hiện tại đang thực thi, không lưu địa chỉ lệnh tiếp theo.\n   - **C (MAR):** Lưu địa chỉ của ô nhớ hiện đang được đọc/ghi dữ liệu hoặc lệnh ngay tại chu kỳ bus hiện tại.\n   - **D (Accumulator):** Thanh ghi lưu kết quả tạm của các phép toán ALU.\n\n💡 Mẹo nhớ:\nNext instruction address = PC (Program Counter). Nhớ: 'PC chỉ đường, IR giữ lệnh'.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "The Program Counter (PC) contains the address of the next instruction to be fetched from memory during the instruction cycle. / Thanh ghi Program Counter (PC) giữ địa chỉ của lệnh tiếp theo sẽ được nạp từ bộ nhớ.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0239–L0246)",
+    "theory_excerpt": "- Program Counter (PC): Holds the address of the next instruction. (Bộ đếm chương trình (PC): Giữ địa chỉ của chỉ thị kế tiếp.)",
     "slide_comment": "Thanh ghi nào lưu trữ địa chỉ của lệnh tiếp theo sẽ được CPU lấy từ bộ nhớ?\n\nA. PC – Program Counter (Bộ đếm chương trình).\n\nThanh ghi PC lưu địa chỉ của lệnh tiếp theo cần được nạp, trong khi IR lưu lệnh hiện tại và MAR lưu địa chỉ bộ nhớ đang được truy cập."
   },
   {
