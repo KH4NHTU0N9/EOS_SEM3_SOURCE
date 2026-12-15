@@ -6183,7 +6183,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 11s)\n\n📝 Dịch đề:\nMột chương trình benchmark được chạy 4 lần trên máy tính với thời gian thực thi lần lượt là: 8s, 10s, 12s, 14s. Giá trị trung bình cộng (arithmetic mean) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 11s\n- B: 10.5s\n- C: 11.5s\n- D: 12s\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Công thức tính trung bình cộng (Arithmetic Mean) của n giá trị: AM = (x₁ + x₂ + ... + xₙ) / n.\n2. Áp dụng với n = 4 và các thời gian 8s, 10s, 12s, 14s:\n   AM = (8 + 10 + 12 + 14) / 4 = 44 / 4 = 11s → Chọn A.\n3. Các phương án B (10.5s), C (11.5s), D (12s) đều cho kết quả sai so với phép chia 44 / 4.\n\n💡 Mẹo nhớ:\nArithmetic mean = tổng chia số lượng; với dãy cách đều (8, 10, 12, 14) thì chính là trung bình của đầu và cuối: (8+14)/2 = 11.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0073)",
     "theory_excerpt": "Computer performance evaluation uses means (arithmetic, geometric, harmonic) across benchmark runs; the arithmetic mean is the sum of execution times divided by the number of runs. (Đánh giá hiệu năng dùng các số trung bình trên các lần chạy benchmark; trung bình cộng là tổng thời gian chia cho số lần chạy.)",
     "slide_comment": ""
   },
@@ -6220,8 +6220,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 3.2 GB/s)\n\n📝 Dịch đề:\nMột bộ nhớ DDR truyền 64 bit mỗi chu kỳ xung nhịp ở tần số 200 MHz. Băng thông đỉnh (peak bandwidth) của nó là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 3.2 GB/s\n- B: 1.6 GB/s\n- C: 2.4 GB/s\n- D: 6.4 GB/s\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ nhớ DDR (Double Data Rate) truyền dữ liệu ở cả sườn lên và sườn xuống của xung clock → 2 lần truyền mỗi chu kỳ xung nhịp.\n2. Tốc độ truyền hiệu dụng: 200 MHz × 2 = 400 × 10⁶ lần truyền/giây (400 MT/s).\n3. Độ rộng bus dữ liệu: 64 bits = 64 / 8 = 8 Bytes.\n4. Băng thông đỉnh = 400 × 10⁶ × 8 Bytes/s = 3,200 × 10⁶ Bytes/s = 3.2 GB/s → Chọn A.\n5. Lưu ý sai lầm thường gặp: 1.6 GB/s (B) là quên nhân đôi cho DDR; 6.4 GB/s (D) là nhân thừa thêm 2 lần; 2.4 GB/s (C) tính sai hệ số.\n\n💡 Mẹo nhớ:\nBăng thông DDR = Tần số (MHz) × 2 (Double Data Rate) × (Số bit / 8). Ở đây: 200 × 2 × 8 = 3200 MB/s = 3.2 GB/s.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "DDR SDRAM (Double Data Rate) transfers data on both the rising and falling edges of the clock signal, doubling peak bandwidth compared to single data rate DRAM. (DDR SDRAM truyền dữ liệu ở cả cạnh lên và cạnh xuống của xung nhịp, giúp nhân đôi băng thông đỉnh.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0625–L0632)",
+    "theory_excerpt": "- Has specific read timing where data are delivered twice per clock cycle. (Có thời gian đọc cụ thể, dữ liệu được trả về hai lần mỗi chu kỳ xung nhịp).",
     "slide_comment": ""
   },
   {
@@ -6257,8 +6257,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: true, false)\n\n📝 Dịch đề:\n(1) Một mô-đun I/O phải nhận diện một địa chỉ duy nhất cho mỗi thiết bị ngoại vi mà nó điều khiển.\n(2) Kênh I/O (I/O channels) thường thấy trên máy vi tính (microcomputers), trong khi bộ điều khiển I/O (I/O controllers) được dùng trên máy tính lớn (mainframes).\nPhát biểu (1) là ___ và (2) là ___.\n\n📋 Dịch đáp án:\n- A: đúng, sai\n- B: đúng, đúng\n- C: sai, đúng\n- D: sai, sai\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xét phát biểu (1): Một mô-đun I/O có thể kết nối với nhiều thiết bị ngoại vi và phải nhận dạng được địa chỉ duy nhất của từng thiết bị (hoặc từng cổng I/O) để giao tiếp chính xác → (1) ĐÚNG.\n2. Xét phát biểu (2): Thực tế bị đảo ngược! I/O channel (bộ xử lý I/O độc lập, thực thi chương trình I/O riêng) thường dùng trên mainframe để giảm tải cho CPU, còn I/O controller (device controller đơn giản) phổ biến trên microcomputer/PC → (2) SAI.\n3. Kết hợp (true, false) → Chọn A.\n\n💡 Mẹo nhớ:\nNhớ cặp đối lập: Mainframe dùng I/O Channel (xịn hơn, đắt hơn); Microcomputer dùng I/O Controller (đơn giản hơn).",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "An I/O module recognizes a unique address for each peripheral it controls; simple I/O controllers are common on microcomputers while sophisticated I/O channels/processors are used on mainframes. (Mô-đun I/O nhận diện địa chỉ riêng cho từng ngoại vi; I/O controller dùng trên vi tính còn I/O channel dùng trên mainframe.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0968–L0975)",
+    "theory_excerpt": "- Read: Get data from peripheral → I/O module buffer → CPU. (Đọc: Lấy dữ liệu từ ngoại vi → đệm I/O → CPU).",
     "slide_comment": "(1) Một mô-đun I/O phải nhận dạng một địa chỉ duy nhất cho mỗi thiết bị ngoại vi nó điều khiển.\n(2) Kênh I/O thường thấy trên máy vi tính, trong khi bộ điều khiển I/O được dùng trong mainframe.\n(1) đúng vì mỗi thiết bị cần địa chỉ riêng; (2) sai vì I/O channel thường dùng trên mainframe, không phải microcomputer."
   },
   {
