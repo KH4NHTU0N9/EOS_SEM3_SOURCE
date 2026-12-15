@@ -8547,7 +8547,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Store a single bit of data)\n\n📝 Dịch đề:\nChức năng chính của một flip-flop là gì?\n\n📋 Dịch đáp án:\n- A: Thực hiện phép cộng\n- B: Lưu trữ một bit dữ liệu (Store a single bit of data)\n- C: Tạo ra các tín hiệu\n- D: Thực thi các phép toán số học\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Flip-flop** (mạch lật song ổn - bistable multivibrator) là phần tử cơ bản của mạch logic tuần tự (sequential logic).\n2. Nó có hai trạng thái ổn định (0 và 1), cho phép **lưu trữ 1 bit dữ liệu** cho đến khi có tín hiệu điều khiển/xung nhịp làm thay đổi trạng thái.\n3. Tại sao các đáp án khác sai: Phép cộng và các phép toán số học (A, D) do mạch tổ hợp như Adder/ALU thực hiện; tạo tín hiệu (C) là chức năng của bộ tạo xung/dao động.\n\n💡 Mẹo nhớ:\nFlip-flop = mạch tuần tự cơ bản nhất, dùng để lưu trữ 1 bit (cấu tạo nên thanh ghi và SRAM).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1455–L1462)",
     "theory_excerpt": "A flip-flop is a bistable sequential logic circuit whose primary function is to store a single bit of binary data. / Flip-flop là phần tử mạch tuần tự hai trạng thái ổn định, có chức năng chính là lưu trữ 1 bit dữ liệu.",
     "slide_comment": "Chức năng chính của Flip-Flop là gì?\n\nB. Store a single bit of data – Lưu trữ một bit dữ liệu.\n\nFlip-Flop là mạch logic tuần tự có khả năng lưu trữ một trạng thái nhị phân 0 hoặc 1."
   },
@@ -8584,8 +8584,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Interrupt-driven I/O)\n\n📝 Dịch đề:\nKỹ thuật I/O nào cho phép các thiết bị gửi ngắt đến CPU một cách bất đồng bộ?\n\n📋 Dịch đáp án:\n- A: Vào/ra theo chương trình (Programmed I/O)\n- B: Thăm dò liên tục (Polling)\n- C: Vào/ra điều khiển bằng ngắt (Interrupt-driven I/O)\n- D: Truy cập bộ nhớ trực tiếp (Direct Memory Access)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Có 3 kỹ thuật I/O chính:\n   - **Programmed I/O (dùng Polling):** CPU chủ động kiểm tra (poll) trạng thái thiết bị liên tục -> đồng bộ theo vòng lặp của CPU, lãng phí thời gian chờ.\n   - **Interrupt-driven I/O:** CPU ra lệnh cho I/O rồi làm việc khác; khi thiết bị sẵn sàng, nó gửi tín hiệu **ngắt bất đồng bộ (asynchronously)** cho CPU.\n   - **Direct Memory Access (DMA):** Cho phép bộ điều khiển DMA truyền thẳng dữ liệu giữa I/O và RAM mà không cần CPU can thiệp từng word (chỉ ngắt khi xong cả khối).\n2. Đề hỏi kỹ thuật cho phép thiết bị ngắt CPU bất đồng bộ -> **C (Interrupt-driven I/O)**.\n\n💡 Mẹo nhớ:\nDevices interrupt the CPU asynchronously -> Interrupt-driven I/O (tránh bẫy Polling hay DMA).",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "Interrupt-driven I/O allows I/O modules to signal the CPU asynchronously when ready for data transfer, eliminating busy-waiting polling. / Interrupt-driven I/O cho phép thiết bị chủ động ngắt CPU bất đồng bộ khi sẵn sàng, tránh CPU phải chờ thăm dò liên tục.",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1018–L1025)",
+    "theory_excerpt": "- Interrupt-driven I/O: CPU issues command then continues; interrupted when device ready. (I/O điều khiển ngắt: CPU ra lệnh rồi tiếp tục xử lý; bị ngắt khi thiết bị sẵn sàng).",
     "slide_comment": "Kỹ thuật I/O nào cho phép các thiết bị gửi tín hiệu ngắt đến CPU một cách bất đồng bộ?\n\nC. Interrupt-driven I/O – Vào/ra điều khiển bằng ngắt.\n\nThiết bị có thể gửi tín hiệu ngắt khi cần CPU xử lý mà không cần CPU liên tục kiểm tra trạng thái thiết bị."
   },
   {
@@ -8621,7 +8621,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: SPARC)\n\n📝 Dịch đề:\nKiến trúc RISC nào có tích hợp kỹ thuật nhánh trễ (delayed branch) như một tính năng đặc trưng?\n\n📋 Dịch đáp án:\n- A: Intel x86\n- B: SPARC\n- C: ARM\n- D: VAX\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Delayed branch** là kỹ thuật RISC giúp giảm tổn thất do control hazard: lệnh nằm ngay sau lệnh rẽ nhánh (trong delay slot) luôn được thực thi trước khi bước nhảy thực sự có hiệu lực.\n2. Trong các kiến trúc được liệt kê:\n   - **SPARC** (và MIPS) nổi tiếng sử dụng **delayed branch** trong thiết kế tập lệnh RISC chuẩn.\n   - **Intel x86** và **VAX** là kiến trúc CISC, không dùng delayed branch.\n   - **ARM** (RISC) không sử dụng delayed branch (ARM dùng thực thi có điều kiện - conditional execution thay thế).\n3. Vậy đáp án đúng là **B (SPARC)**.\n\n💡 Mẹo nhớ:\nNhắc đến Delayed branch + Register windows trong chương RISC của Stallings -> nhớ ngay SPARC (và MIPS).",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2062–L2069)",
     "theory_excerpt": "SPARC is a classic RISC architecture that incorporates delayed branching (executing the delay-slot instruction) to mitigate pipeline branch penalties. / SPARC là kiến trúc RISC tiêu biểu sử dụng kỹ thuật delayed branch (thực thi lệnh trong delay slot) để giảm phạt rẽ nhánh trên pipeline.",
     "slide_comment": "Kiến trúc RISC nào có tính năng nhảy trễ (Delayed Branch)?\n\nB. SPARC – Kiến trúc SPARC.\n\nSPARC truyền thống sử dụng kỹ thuật Delayed Branch, cho phép thực thi lệnh ngay sau lệnh nhảy trước khi chuyển đến địa chỉ đích."
   },
