@@ -13101,8 +13101,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Lệnh được giải mã để xác định hành động cần làm)\n\n📝 Dịch đề:\nXét các bước thực thi một lệnh máy, hãy chọn phát biểu phù hợp nhất về vai trò của bước thông dịch/giải mã lệnh (interpret instruction).\n\n📋 Dịch đáp án:\n- A: Lệnh được giải mã để xác định hành động nào được yêu cầu.\n- B: Bộ xử lý đọc một lệnh từ bộ nhớ (cache, bộ nhớ chính).\n- C: Việc thực thi lệnh có thể yêu cầu thực hiện một số phép toán số học hoặc logic trên dữ liệu.\n- D: Kết quả thực thi có thể yêu cầu ghi dữ liệu vào bộ nhớ hoặc mô-đun I/O.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong 5 bước chi tiết của chu kỳ lệnh theo Stallings (Instruction Address Calculation → Instruction Fetch → Instruction Operation Decoding/Interpretation → Operand Address Calculation/Fetch → Data Operation → Operand Store):\n2. Bước 'interpret instruction' (giải mã lệnh) phân tích mã lệnh (opcode và chế độ địa chỉ) trong thanh ghi IR để xác định thao tác nào cần thực hiện và toán hạng ở đâu → đúng với phương án A.\n3. Các phương án B, C, D lần lượt mô tả bước Fetch (B), Data Operation/Execute (C), và Operand Store (D).\n\n💡 Mẹo nhớ:\nInterpret instruction = Decode instruction = giải mã mã lệnh để biết phải thực hiện hành động gì.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Instruction interpretation (decoding) analyzes the opcode and addressing fields of the fetched instruction to determine the required operation and control signals. Bước này biến chuỗi bit lệnh thành hành động điều khiển cụ thể.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0241–L0248)",
+    "theory_excerpt": "- The processor decodes the instruction and executes the required action. (Bộ xử lý giải mã chỉ thị và thực hiện hành động yêu cầu.)",
     "slide_comment": ""
   },
   {
@@ -13138,8 +13138,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Interrupt-driven I/O không phải chờ đợi rảnh rỗi đến khi I/O xong)\n\n📝 Dịch đề:\nƯu điểm của Interrupt-driven I/O (I/O điều khiển bằng ngắt) so với Programmed I/O (I/O theo chương trình) là:\n\n📋 Dịch đáp án:\n- A: Phương thức sau (programmed I/O) truyền dữ liệu nhanh hơn.\n- B: Phương thức trước (interrupt-driven I/O) không phải chờ cho đến khi thao tác I/O hoàn tất.\n- C: Các thiết bị phải xử lý ít đường địa chỉ hơn.\n- D: Không có ưu điểm đáng kể nào như vậy.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phân biệt đại từ chỉ định trong đề: 'the former' = phương thức nhắc trước (interrupt-driven I/O); 'the latter' = phương thức nhắc sau (programmed I/O).\n2. Trong Programmed I/O, CPU phải đứng chờ bằng vòng lặp thăm dò (busy-waiting/polling) cho tới khi thiết bị I/O sẵn sàng, gây lãng phí chu kỳ CPU.\n3. Trong Interrupt-driven I/O, CPU phát lệnh I/O xong có thể làm tác vụ khác ngay, không cần chờ; khi I/O sẵn sàng sẽ gửi tín hiệu ngắt (interrupt) báo CPU xử lý → phương án B chính xác.\n4. Các phương án A, C, D sai vì cả hai vẫn để CPU trực tiếp chuyển từng từ dữ liệu qua bus và dùng số đường địa chỉ như nhau.\n\n💡 Mẹo nhớ:\nChú ý tiếng Anh: 'the former' = cái đứng trước (Interrupt-driven I/O), 'the latter' = cái đứng sau (Programmed I/O).",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "Interrupt-driven I/O eliminates CPU busy-waiting: after issuing an I/O command, the processor executes other instructions and responds only when the I/O module sends an interrupt signal. Nhờ đó hiệu suất sử dụng CPU tăng rõ rệt so với programmed I/O.",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0988–L0995)",
+    "theory_excerpt": "+ CPU waits until I/O module completes the operation. (CPU chờ cho đến khi mô-đun I/O hoàn tất thao tác).",
     "slide_comment": ""
   },
   {
@@ -13175,8 +13175,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Sửa lỗi 1 bit và phát hiện lỗi 2 bit)\n\n📝 Dịch đề:\nMục đích chính của mã Hamming (Hamming code) là để:\n\n📋 Dịch đáp án:\n- A: Chỉ phát hiện lỗi 1 bit.\n- B: Sửa lỗi 1 bit và phát hiện lỗi 2 bit.\n- C: Phát hiện lỗi cụm (burst errors).\n- D: Tăng dung lượng bộ nhớ.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong giáo trình CEA201 (Stallings Chương 5 - Internal Memory), mã sửa lỗi Hamming mở rộng (SEC-DED: Single-Error-Correcting, Double-Error-Detecting) được dùng phổ biến trong bộ nhớ bán dẫn ECC RAM.\n2. Bằng cách chèn các bit kiểm tra chẵn lẻ (parity check bits) tại các vị trí lũy thừa của 2 (1, 2, 4, 8...) và thêm 1 bit parity tổng, mã tạo ra hội chứng (syndrome) xác định chính xác vị trí 1 bit bị lật để sửa, đồng thời phát hiện được trường hợp 2 bit cùng lỗi.\n3. Các phương án A (quá hẹp - đó là parity đơn giản), C (thường dùng CRC), D (mã Hamming làm tăng nhẹ số bit lưu trữ chứ không tăng dung lượng hữu dụng) đều sai.\n\n💡 Mẹo nhớ:\nHamming code trong CEA201 = SEC-DED = Sửa lỗi 1 bit (Single Error Correct) + Phát hiện lỗi 2 bit (Double Error Detect).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "Hamming error-correcting code (SEC-DED) adds parity check bits to data words so the memory controller can automatically correct single-bit errors and detect double-bit errors. Đây là cơ chế nền tảng của bộ nhớ ECC hiện đại.",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0589–L0596)",
+    "theory_excerpt": "+ Can detect and correct single-bit errors. (Có thể phát hiện và sửa lỗi 1 bit).",
     "slide_comment": ""
   },
   {
