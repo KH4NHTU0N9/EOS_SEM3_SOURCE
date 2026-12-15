@@ -1751,7 +1751,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 3)\n\n📝 Dịch đề:\nSố lượng ổ đĩa tối thiểu được sử dụng cho cấu hình RAID 5 là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 1\n- B: 2\n- C: 3\n- D: 4\n- E: 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. RAID 5 sử dụng kỹ thuật phân dải theo block (block-level striping) kết hợp lưu thông tin parity phân tán đều trên tất cả các ổ đĩa.\n2. Để vừa có ít nhất 2 phần dữ liệu phân dải vừa có chỗ cho parity phân tán (và khôi phục được khi hỏng 1 ổ), RAID 5 yêu cầu tối thiểu 3 ổ đĩa.\n3. Loại A (1 ổ: không có RAID dự phòng), B (2 ổ: tối đa chỉ dùng được cho RAID 0 hoặc RAID 1), D và E lớn hơn mức tối thiểu.\n\n💡 Mẹo nhớ:\nNhớ nhanh số ổ tối thiểu các mức RAID: RAID 0/1 ≥ 2 ổ, RAID 5 ≥ 3 ổ, RAID 6/10 ≥ 4 ổ.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0696–L0703)",
     "theory_excerpt": "RAID 5 uses block-level striping with distributed parity across all member disks, requiring a minimum of 3 disks and tolerating 1 disk failure. (RAID 5 phân dải theo block với parity phân tán trên các đĩa, yêu cầu tối thiểu 3 ổ đĩa và chịu lỗi được 1 ổ.)",
     "slide_comment": ""
   },
@@ -1788,8 +1788,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 0101)\n\n📝 Dịch đề:\nSử dụng mã Hamming sửa 1 lỗi đơn để lưu một từ 12-bit trong bộ nhớ, từ đã lưu 111001001101 gồm 8 bit dữ liệu và 4 bit kiểm tra chẵn lẻ (parity). Các bit parity là gì?\n\n📋 Dịch đáp án:\n- A: 0110\n- B: 0111\n- C: 1110\n- D: 0101\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đánh chỉ số bit của từ 12-bit 111001001101 từ trái sang phải từ vị trí 12 xuống 1:\n   Pos 12=1, 11=1, 10=1, 9=0, 8=0, 7=1, 6=0, 5=0, 4=1, 3=1, 2=0, 1=1.\n2. Các bit parity đặt tại các vị trí lũy thừa của 2 là 8, 4, 2, 1:\n   - P8 (vị trí 8) = 0\n   - P4 (vị trí 4) = 1\n   - P2 (vị trí 2) = 0\n   - P1 (vị trí 1) = 1\n3. Ghép theo thứ tự P8 P4 P2 P1 ta được 0101. (Kiểm tra thêm syndrome: C1=0, C2=0, C4=1, C8=1 → lỗi ở vị trí 12 là bit data D8, nên 4 bit parity vẫn hoàn toàn đúng).\n4. Vậy chọn D (0101). Các phương án A, B, C đọc sai vị trí bit.\n\n💡 Mẹo nhớ:\nĐọc parity từ từ Hamming 12-bit: chỉ cần đánh số 12→1 từ trái sang phải rồi nhặt đúng các bit tại vị trí 8, 4, 2, 1.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "In a 12-bit Hamming word (8 data + 4 check bits), the 4 parity bits occupy bit positions 1, 2, 4, and 8 (powers of 2). (Trong từ Hamming 12-bit (8 bit dữ liệu + 4 bit kiểm tra), 4 bit parity nằm ở các vị trí 1, 2, 4 và 8.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0599–L0606)",
+    "theory_excerpt": "- With ECC, data word length increases (data bits + check bits). (Với ECC, độ dài từ dữ liệu tăng lên (bit dữ liệu + bit kiểm tra)).",
     "slide_comment": ""
   },
   {
@@ -1825,8 +1825,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 5.45)\n\n📝 Dịch đề:\nBa máy tính hoàn thành cùng một tác vụ với tốc độ lần lượt là 4, 5 và 10 tác vụ/giây. Tốc độ trung bình điều hòa (harmonic mean) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 5.45\n- B: 5.00\n- C: 6.00\n- D: 6.67\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Công thức trung bình điều hòa (Harmonic Mean) cho n tốc độ R1, R2, ..., Rn:\n   H = n / (1/R1 + 1/R2 + ... + 1/Rn).\n2. Thay n = 3 và R1 = 4, R2 = 5, R3 = 10:\n   H = 3 / (1/4 + 1/5 + 1/10) = 3 / (0.25 + 0.20 + 0.10) = 3 / 0.55 = 5.4545... ≈ 5.45.\n3. Loại B (5.00), C (6.00), D (6.67) — chú ý 6.33 là trung bình cộng (arithmetic mean), không dùng để tính trung bình các tốc độ (rates).\n\n💡 Mẹo nhớ:\nKhi đề hỏi trung bình của các tốc độ (rate: tasks/sec, MIPS, MFLOPS), luôn dùng Harmonic Mean: n / Σ(1/Ri).",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "For comparing performance rates across benchmarks, the harmonic mean H = n / Σ(1/Ri) accurately reflects total work divided by total execution time. (Để so sánh các tốc độ thực thi, trung bình điều hòa H = n / Σ(1/Ri) phản ánh chính xác tổng công việc chia tổng thời gian.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0168–L0175)",
+    "theory_excerpt": "- MIPS: Millions of Instructions per Second. (MIPS: Hàng triệu lệnh mỗi giây.)",
     "slide_comment": "Ba máy tính hoàn thành cùng một loại tác vụ với tốc độ lần lượt là 4, 5 và 10 tác vụ/giây. Tốc độ trung bình điều hòa (harmonic mean) là bao nhiêu?\n\nA. 5.45\n→ 5,45 tác vụ/giây.\n\nHarmonic mean được tính bằng:\nH = 3 / (1/4 + 1/5 + 1/10) = 3 / 0,55 ≈ 5,45."
   },
   {
