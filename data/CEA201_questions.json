@@ -821,8 +821,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 01100000)\n\n📝 Dịch đề:\nKết quả của toán tử dịch trái << trên (00011000 << 2) là gì?\n\n📋 Dịch đáp án:\n- A: 01100000\n- B: 11000000\n- C: 00000110\n- D: 00000011\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Toán tử dịch trái 2 bit (<< 2) đẩy toàn bộ dãy 8 bit sang trái 2 vị trí, bỏ 2 bit đầu bên trái và thêm 2 bit 0 vào cuối bên phải.\n2. Với 00011000:\n   - Bỏ 2 bit đầu '00', còn '011000'.\n   - Thêm '00' vào bên phải → 01100000.\n3. Kiểm tra theo thập phân: 00011000_2 = 24; 24 × 2^2 = 96 = 01100000_2.\n- Loại B (dịch 3 bit), C và D (dịch phải thay vì dịch trái).\n\n💡 Mẹo nhớ:\nDịch trái k bit (khi không tràn) tương đương nhân với 2^k; bỏ k bit trái, thêm k số 0 bên phải.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "A left shift by k bits discards the leftmost k bits and shifts zeros into the rightmost k positions, multiplying unsigned values by 2^k when no overflow occurs. / Dịch trái k bit bỏ k bit bên trái và điền k số 0 bên phải, tương đương nhân 2^k nếu không tràn.",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1581–L1588)",
+    "theory_excerpt": "- Shift operations: logical shift left/right. (Phép dịch: dịch logic trái/phải).",
     "slide_comment": "Đẩy trái 2 bit: bỏ 2 bit 00 đầu và thêm 2 bit 00 vào cuối bên phải."
   },
   {
@@ -858,8 +858,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 00010010)\n\n📝 Dịch đề:\nBiểu diễn số nguyên +18 (dùng độ dài 8 bit) theo dạng bù hai (two's complement).\n\n📋 Dịch đáp án:\n- A: 00010010\n- B: 10010010\n- C: 00001101\n- D: 10011101\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Với số nguyên DƯƠNG trong biểu diễn bù 2, cách biểu diễn giống hệt số nhị phân không dấu với bit dấu (MSB) bằng 0.\n2. Đổi 18 sang nhị phân: 18 = 16 + 2 = 2^4 + 2^1 = 10010_2.\n3. Mở rộng đủ 8 bit bằng cách thêm 3 số 0 ở đầu: 00010010.\n- Loại B (đây là -18 ở dạng sign-magnitude), C (= +13), D (bit dấu = 1 là số âm).\n\n💡 Mẹo nhớ:\nSố DƯƠNG trong bù 2 không cần đảo bit hay cộng 1 — chỉ cần đổi sang nhị phân rồi thêm số 0 bên trái cho đủ bit.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "In two's complement representation, non-negative integers share the standard binary encoding with a leading sign bit of 0. / Trong biểu diễn bù hai, các số nguyên không âm giữ nguyên dạng nhị phân chuẩn với bit dấu đầu tiên bằng 0.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1353–L1360)",
+    "theory_excerpt": "- Used to express logical relationships in circuits. (Dùng để biểu diễn các quan hệ logic trong mạch).",
     "slide_comment": "Chia 18 liên tiếp cho 2 lấy dư được 10010, thêm 3 bit 0 ở đầu cho đủ 8 bit thành 00010010."
   },
   {
@@ -895,8 +895,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 10010010)\n\n📝 Dịch đề:\n(Chọn 1 đáp án) Nếu số nguyên +18 trong biểu diễn dấu-độ lớn (sign-magnitude) là 00010010, đâu là biểu diễn đúng cho -18?\n\n📋 Dịch đáp án:\n- A: 00010010\n- B: 10010010\n- C: 11110010\n- D: 01110010\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong biểu diễn dấu-độ lớn (Sign-Magnitude) 8 bit:\n   - Bit cao nhất (MSB) là bit dấu: 0 = dương (+), 1 = âm (-).\n   - 7 bit còn lại biểu diễn độ lớn (magnitude).\n2. Ta có +18 = 0 0010010. Để biểu diễn -18, chỉ cần đổi bit dấu từ 0 thành 1 và giữ nguyên 7 bit độ lớn:\n   -18 = 1 0010010 = 10010010.\n- Loại A (đây là +18), C và D (sai phần 7 bit độ lớn).\n\n💡 Mẹo nhớ:\nSign-magnitude đổi dấu cực đơn giản: chỉ lật duy nhất bit đầu tiên (MSB), giữ nguyên toàn bộ các bit còn lại.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Sign-magnitude representation uses the MSB as the sign bit (0 for positive, 1 for negative) while keeping the remaining magnitude bits unchanged. / Biểu diễn dấu-độ lớn dùng bit MSB làm bit dấu (0 là dương, 1 là âm) và giữ nguyên các bit độ lớn.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1340–L1347)",
+    "theory_excerpt": "+ AND (·): result = 1 only if both operands = 1. (AND (·): kết quả = 1 chỉ khi cả hai toán hạng = 1).",
     "slide_comment": ""
   },
   {
