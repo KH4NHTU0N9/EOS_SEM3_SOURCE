@@ -6298,8 +6298,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: system interconnection)\n\n📝 Dịch đề:\n___ là một cơ chế cung cấp khả năng giao tiếp giữa CPU, bộ nhớ chính và I/O.\n\n📋 Dịch đáp án:\n- A: kết nối hệ thống (system interconnection)\n- B: kết nối nội bộ CPU (CPU interconnection)\n- C: thiết bị ngoại vi (peripheral)\n- D: bộ xử lý (processor)\n- E: bộ nhớ (memory)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo 4 thành phần cấu trúc chính của máy tính (Stallings Chapter 1): CPU, Main Memory, I/O và System Interconnection.\n2. System interconnection là cơ chế (ví dụ system bus) đảm nhiệm việc liên lạc giữa CPU, bộ nhớ chính và các mô-đun I/O → Chọn A.\n3. Các phương án khác: CPU interconnection (B) chỉ kết nối các khối bên trong CPU (ALU, Control Unit, Registers); peripheral (C), processor (D), memory (E) là các thành phần chức năng riêng lẻ chứ không phải cơ chế liên kết giữa cả 3 khối.\n\n💡 Mẹo nhớ:\nGiữa các khối lớn (CPU – Memory – I/O) là 'System interconnection'; bên trong CPU (ALU – CU – Registers) mới là 'CPU interconnection'.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The four main structural components of a computer are CPU, main memory, I/O, and system interconnection (the mechanism for communication among CPU, main memory, and I/O). (Bốn thành phần cấu trúc chính của máy tính gồm CPU, bộ nhớ chính, I/O và kết nối hệ thống.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0048–L0055)",
+    "theory_excerpt": "- System Interconnection: The communication pathways linking CPU, memory, and I/O. (Liên kết hệ thống: Các đường truyền thông tin kết nối CPU, bộ nhớ và I/O.)",
     "slide_comment": ""
   },
   {
@@ -6335,8 +6335,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Comparator)\n\n📝 Dịch đề:\nMột mạch tổ hợp nhận đầu vào là hai số nhị phân 4-bit và tạo ra một đầu ra 1-bit. Loại mạch nào sau đây phải được sử dụng nếu đầu ra biểu diễn việc số thứ nhất có lớn hơn số thứ hai hay không?\n\n📋 Dịch đáp án:\n- A: Bộ cộng toàn phần (Full Adder)\n- B: Bộ dồn kênh (Multiplexer)\n- C: Bộ so sánh (Comparator)\n- D: Bộ giải mã (Decoder)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đề bài yêu cầu so sánh hai số nhị phân 4-bit A và B để xuất tín hiệu 1-bit cho biết A > B.\n2. Bộ so sánh (Comparator / Magnitude Comparator) là mạch tổ hợp chuyên dùng để so sánh độ lớn hai số nhị phân (A > B, A = B, A < B) → Chọn C.\n3. Các phương án khác: Full Adder (A) dùng để cộng bit; Multiplexer (B) chọn 1 trong nhiều ngõ vào dữ liệu theo tín hiệu chọn; Decoder (D) giải mã n bit thành tối đa 2ⁿ đường ra.\n\n💡 Mẹo nhớ:\nTừ khóa 'greater than / equal / less than' trên hai số nhị phân → chắc chắn là Comparator.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Combinational logic circuits implement memoryless functions such as adders, multiplexers, decoders, and comparators (which compare binary magnitudes like A > B). (Mạch logic tổ hợp gồm bộ cộng, bộ dồn kênh, giải mã và bộ so sánh độ lớn hai số nhị phân.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1407–L1414)",
+    "theory_excerpt": "- Combinational circuit = output depends only on current inputs. (Mạch tổ hợp = đầu ra chỉ phụ thuộc vào đầu vào hiện tại).",
     "slide_comment": ""
   },
   {
@@ -6372,8 +6372,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Privileged, operating system programs)\n\n📝 Dịch đề:\nCác thanh ghi điều khiển và trạng thái (Control and status registers) được thực thể nào sử dụng để điều khiển hoạt động của bộ xử lý?\n\n📋 Dịch đáp án:\n- A: Các chương trình hệ điều hành có đặc quyền (Privileged, operating system programs)\n- B: Lập trình viên ngôn ngữ máy hoặc hợp ngữ\n- C: Các thiết bị I/O bên ngoài\n- D: Các mô-đun bộ nhớ chính\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tập thanh ghi trong CPU chia làm 2 nhóm lớn: User-Visible Registers (lập trình viên máy/hợp ngữ dùng để giảm truy cập bộ nhớ) và Control and Status Registers (điều khiển hoạt động CPU và hỗ trợ thực thi hệ điều hành).\n2. Các thanh ghi điều khiển và trạng thái được thiết kế cho khối điều khiển (Control Unit) của CPU và các chương trình hệ điều hành có đặc quyền (privileged OS programs) sử dụng để quản lý CPU → Chọn A.\n3. Các phương án khác: Lập trình viên hợp ngữ thông thường (B) thao tác với User-Visible Registers; thiết bị I/O (C) và RAM (D) không trực tiếp điều khiển CPU qua các thanh ghi này.\n\n💡 Mẹo nhớ:\nUser-visible = Programmer (lập trình viên); Control & Status = Control Unit + Privileged OS (hệ điều hành đặc quyền).",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "Processor registers divide into user-visible registers (for machine/assembly programmers) and control and status registers (used by the control unit and privileged OS programs to control CPU operation). (Thanh ghi gồm nhóm user-visible và nhóm điều khiển/trạng thái dùng bởi khối điều khiển và chương trình HĐH đặc quyền.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1841–L1848)",
+    "theory_excerpt": "- Used by OS (privileged programs) to control execution. (Được Hệ điều hành (các chương trình đặc quyền) dùng để điều khiển quá trình thực thi).",
     "slide_comment": "Thanh ghi điều khiển và trạng thái được các thực thể nào dùng để điều khiển hoạt động của bộ xử lý?\nCác chương trình hệ điều hành có đặc quyền\nChỉ hệ điều hành mới có quyền truy cập và điều khiển ở mức thấp."
   },
   {
