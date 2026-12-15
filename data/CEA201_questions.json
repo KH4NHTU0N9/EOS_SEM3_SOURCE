@@ -6878,8 +6878,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Memory cell)\n\n📝 Dịch đề:\nXét về mặt tổ chức, phần tử cơ bản của bộ nhớ bán dẫn (semiconductor memory) là gì?\n\n📋 Dịch đáp án:\n- A: Dung lượng bộ nhớ (Memory capacity)\n- B: Khối nhớ (Memory block)\n- C: Ô nhớ (Memory cell)\n- D: Vị trí nhớ (Memory location)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phần tử cơ bản nhất cấu tạo nên bộ nhớ bán dẫn là ô nhớ (Memory cell), có 3 đặc tính: tồn tại ở 2 trạng thái ổn định (biểu diễn 0 và 1), có khả năng ghi (ít nhất 1 lần) và có khả năng đọc để cảm nhận trạng thái → Chọn C.\n2. Các phương án khác: Memory capacity (A) là kích thước/dung lượng lưu trữ; Memory block (B) và Memory location (D) là tập hợp nhiều bit/byte ở mức tổ chức cao hơn.\n\n💡 Mẹo nhớ:\nĐơn vị phần cứng nhỏ nhất lưu 1 bit trong bộ nhớ bán dẫn = Memory cell (ô nhớ).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "The basic element of a semiconductor memory is the memory cell, which exhibits two stable states (1 and 0) and supports write and read operations. (Phần tử cơ bản của bộ nhớ bán dẫn là ô nhớ với hai trạng thái ổn định biểu diễn 0 và 1.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0510)",
+    "theory_excerpt": "- Basic element: Memory cell with three properties: (Phần tử cơ bản: Ô nhớ với ba đặc tính)",
     "slide_comment": "Trong tổ chức bộ nhớ bán dẫn, phần tử cơ bản là gì?\nÔ nhớ (Memory cell)\nCell là đơn vị nhỏ nhất lưu trữ bit."
   },
   {
@@ -6915,8 +6915,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Execution sequencing)\n\n📝 Dịch đề:\nTrong các vấn đề liên quan đến tổ chức CPU sau đây, yếu tố nào quyết định tổ chức khối điều khiển và đường ống lệnh (control and pipeline organization)?\n\n📋 Dịch đáp án:\n- A: Trình tự thực thi lệnh (Execution sequencing)\n- B: Các toán hạng được sử dụng (Operands used)\n- C: Các phép toán được thực hiện (Operations performed)\n- D: Các loại câu lệnh trong ngôn ngữ lập trình bậc cao\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo phân tích đặc trưng thực thi lệnh trong kiến trúc RISC/CPU (Stallings Chapter 15): 3 khía cạnh chính từ chương trình bậc cao ảnh hưởng đến thiết kế CPU gồm:\n   - Operations performed → quyết định các hàm của opcode.\n   - Operands used → quyết định kiểu dữ liệu và chế độ đánh địa chỉ.\n   - Execution sequencing → quyết định tổ chức khối điều khiển (control) và đường ống (pipeline organization) → Chọn A.\n2. Phương án D chỉ là nguồn khảo sát thống kê đầu vào chứ không trực tiếp là yếu tố kiến trúc quyết định control & pipeline.\n\n💡 Mẹo nhớ:\nNhớ bộ 3 Stallings: Operations → opcode; Operands → addressing/types; Execution sequencing → control & pipeline.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
-    "theory_excerpt": "High-level language execution characteristics shape CPU design: operations determine opcodes, operands determine types/addressing, and execution sequencing determines control and pipeline organization. (Đặc trưng thực thi chi phối thiết kế CPU: trình tự thực thi quyết định tổ chức điều khiển và pipeline.)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L1973)",
+    "theory_excerpt": "- Program issues requests; CPU responds through instruction execution. (Chương trình đưa ra yêu cầu; CPU đáp ứng bằng cách thực thi lệnh).",
     "slide_comment": ""
   },
   {
@@ -6952,8 +6952,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: To reduce conflict misses)\n\n📝 Dịch đề:\nTrong thiết kế cache ánh xạ liên kết theo tập (set-associative cache), lý do chính để tăng độ kết hợp / số đường trong tập (higher associativity) là gì?\n\n📋 Dịch đáp án:\n- A: Để giảm kích thước bộ nhớ cache\n- B: Để cải thiện hiệu năng thuật toán thay thế cache\n- C: Để giảm tỷ lệ trượt do xung đột (conflict misses)\n- D: Để tăng tốc độ truy cập cache\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khi nhiều block bộ nhớ cùng ánh xạ vào một vị trí trong direct-mapped cache, chúng đẩy nhau ra dù cache vẫn còn chỗ trống ở nơi khác → gây ra conflict miss (trượt do xung đột).\n2. Tăng độ kết hợp (higher associativity, ví dụ từ 1-way lên 2-way hoặc 4-way set-associative) cho phép nhiều block cùng ánh xạ vào một set được đồng thời nằm trong cache → giảm mạnh conflict misses → Chọn C.\n3. Các phương án khác: Tăng associativity thực tế làm tăng độ phức tạp mạch so sánh (có thể làm chậm nhẹ tốc độ truy cập, nên D sai), không nhằm giảm dung lượng cache (A), và không trực tiếp làm thuật toán thay thế tốt hơn (B).\n\n💡 Mẹo nhớ:\nTăng Associativity → giảm Conflict Misses (nhưng đánh đổi bằng phần cứng so sánh phức tạp hơn). Lưu ý đề dùng cụm 'number of cache sets (higher associativity)' theo nghĩa tăng bậc kết hợp.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Higher associativity in set-associative caches allows multiple blocks mapping to the same set to coexist, primarily reducing conflict misses at the cost of extra tag-comparison hardware. (Tăng độ kết hợp trong cache liên kết tập giúp giảm trượt do xung đột conflict miss.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0462–L0469)",
+    "theory_excerpt": "- Set-Associative Mapping: Compromise; cache is divided into sets, block maps to any line in a set. (Ánh xạ tập hợp kết hợp: giải pháp thỏa hiệp; cache được chia thành các tập hợp, khối có thể ánh xạ vào bất kỳ dòng nào trong một tập).",
     "slide_comment": ""
   },
   {
