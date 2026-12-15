@@ -12653,8 +12653,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Thời gian truy cập nhanh hơn, độ trễ thấp hơn và độ tin cậy cao hơn)\n\n📝 Dịch đề:\nVề mặt hiệu năng, ưu điểm chính của ổ đĩa thể rắn (SSD) so với đĩa từ (magnetic disk/HDD) là gì?\n\n📋 Dịch đáp án:\n- A: Ổ SSD có thời gian truy cập nhanh hơn, độ trễ thấp hơn và độ tin cậy cao hơn.\n- B: Ổ SSD có dung lượng lớn hơn, tiêu thụ điện năng thấp hơn và chi phí rẻ hơn.\n- C: Ổ SSD có khả năng tương thích tốt hơn, tuổi thọ lâu hơn và bảo mật cao hơn.\n- D: Ổ SSD không có bất kỳ ưu điểm nào được nêu so với đĩa từ.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. SSD lưu trữ trên chip nhớ bán dẫn (NAND flash), không có bộ phận chuyển động cơ học như đĩa quay (platter) và cần đầu đọc/ghi (actuator arm) của HDD.\n2. Nhờ không tốn thời gian tìm track (seek time) và chờ quay đĩa (rotational delay), SSD có thời gian truy cập nhanh hơn nhiều, độ trễ thấp hơn và độ tin cậy chống sốc cơ học cao hơn hẳn HDD.\n3. Các phương án khác sai vì:\n   - B: Tính trên mỗi GB, SSD đắt hơn HDD (không có 'lower cost') và HDD vẫn lợi thế về dung lượng lớn giá rẻ.\n   - C: SSD không mặc định 'bảo mật hơn' hay có tuổi thọ ghi vượt trội vô điều kiện (flash bị giới hạn chu kỳ P/E).\n   - D: Sai rõ ràng.\n\n💡 Mẹo nhớ:\nSSD thắng HDD ở: Tốc độ truy cập + Độ trễ thấp + Độ tin cậy (không cơ khí); HDD thắng ở Giá/GB.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "Solid-state drives (SSDs) use flash memory without moving mechanical parts, yielding much faster access times, lower latency, and higher physical reliability than magnetic hard disks. Tuy nhiên chi phí trên mỗi đơn vị dung lượng của SSD cao hơn HDD.",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0784–L0791)",
+    "theory_excerpt": "+ Faster access time & lower latency. (Thời gian truy cập nhanh hơn & độ trễ thấp hơn).",
     "slide_comment": "Về hiệu năng, ưu điểm chính của ổ SSD so với đĩa từ (magnetic disk) là gì?\nỔ SSD có thời gian truy cập nhanh hơn, độ trễ thấp hơn và độ tin cậy cao hơn\nSSD không có bộ phận cơ khí nên truy cập nhanh và ít hỏng hơn HDD."
   },
   {
@@ -12690,8 +12690,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Lệnh trỏ tới địa chỉ bộ nhớ chứa địa chỉ thực sự của toán hạng)\n\n📝 Dịch đề:\nTrong chu kỳ lệnh (instruction cycle), phát biểu nào sau đây mô tả đúng chu kỳ gián tiếp (indirect cycle)?\n\n📋 Dịch đáp án:\n- A: Trong chu kỳ này, lệnh trỏ tới một địa chỉ bộ nhớ chứa địa chỉ thực sự của toán hạng.\n- B: Trong chu kỳ này, địa chỉ của lệnh cụ thể được xác định và nạp vào thanh ghi IR để đơn vị điều khiển giải mã.\n- C: Trong chu kỳ này, một mô-đun phần cứng thực thi trong đơn vị điều khiển được xác định để chạy.\n- D: Trong chu kỳ này, các toán hạng được lưu trong thanh ghi con trỏ ngăn xếp rồi nạp vào ALU để thực thi.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Chu kỳ lệnh mở rộng của CPU gồm 4 chu kỳ con: Fetch (nạp lệnh) → Indirect (gián tiếp, nếu có) → Execute (thực thi) → Interrupt (ngắt, nếu có).\n2. Trong Indirect cycle, khi trường địa chỉ của lệnh dùng chế độ định địa chỉ gián tiếp, địa chỉ ghi trong lệnh không chứa ngay dữ liệu toán hạng mà trỏ đến một ô nhớ trung gian; CPU phải đọc ô nhớ đó để lấy địa chỉ thực sự (effective address) của toán hạng.\n3. Các phương án khác sai vì:\n   - B: Mô tả chu kỳ nạp lệnh (Fetch cycle).\n   - C, D: Không phải định nghĩa của bất kỳ chu kỳ chuẩn nào trong mô hình chu kỳ lệnh Stallings.\n\n💡 Mẹo nhớ:\nIndirect cycle = bước đọc bộ nhớ trung gian để lấy ĐỊA CHỈ THẬT của toán hạng trước khi Execute.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "When an instruction uses indirect addressing, the indirect cycle fetches the actual operand address from the memory location referenced by the instruction before entering the execute cycle. Chu kỳ gián tiếp diễn ra giữa Fetch và Execute khi toán hạng dùng địa chỉ gián tiếp.",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1882–L1889)",
+    "theory_excerpt": "- PC: holds next instruction address. (PC: giữ địa chỉ của lệnh tiếp theo).",
     "slide_comment": ""
   },
   {
@@ -12727,8 +12727,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Đĩa từ dùng đĩa quay + đầu đọc/ghi; SSD dùng chip nhớ flash)\n\n📝 Dịch đề:\nVề mặt lưu trữ dữ liệu, sự khác biệt chính giữa ổ đĩa thể rắn (SSD) và đĩa từ (magnetic disk) là gì?\n\n📋 Dịch đáp án:\n- A: Đĩa từ sử dụng đĩa quay và đầu đọc/ghi, trong khi ổ SSD sử dụng các chip nhớ flash.\n- B: Đĩa từ sử dụng chip nhớ flash, trong khi ổ SSD sử dụng đĩa quay và đầu đọc/ghi.\n- C: Đĩa từ và ổ SSD đều sử dụng chip nhớ flash nhưng khác giao tiếp.\n- D: Đĩa từ và ổ SSD đều sử dụng đĩa quay và đầu đọc/ghi nhưng khác tốc độ.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đĩa từ (HDD - Magnetic Disk) lưu bit dữ liệu bằng cách từ hóa bề mặt các đĩa kim loại/gốm quay liên tục (spinning platters) thông qua đầu từ đọc/ghi di chuyển cơ học.\n2. Ổ SSD (Solid State Drive) lưu bit dữ liệu bằng điện tích trong các cell bán dẫn của chip bộ nhớ flash (NAND flash), hoàn toàn không có đĩa quay hay bộ phận chuyển động.\n3. Các phương án B, C, D đảo ngược hoặc gộp sai bản chất vật lý của hai công nghệ lưu trữ này.\n\n💡 Mẹo nhớ:\nMagnetic disk (HDD) = cơ khí (đĩa quay + đầu từ); Solid State (SSD) = bán dẫn (chip flash).",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "Magnetic disks store data on spinning magnetized platters accessed by mechanical read/write heads, whereas SSDs store data electronically in solid-state NAND flash memory chips. Sự khác biệt cấu tạo vật lý này quyết định tốc độ và độ bền của mỗi loại.",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0654–L0661)",
+    "theory_excerpt": "- Inductive write: Uses magnetic field to store data. (Ghi cảm ứng: Dùng từ trường để lưu dữ liệu).",
     "slide_comment": "Về lưu trữ dữ liệu, khác biệt chính giữa ổ SSD và đĩa từ là gì?\nĐĩa từ dùng các đĩa quay và đầu đọc/ghi, còn SSD dùng các chip bộ nhớ flash\nHDD là cơ khí, SSD là bộ nhớ bán dẫn nên đặc tính rất khác nhau."
   },
   {
