@@ -7100,8 +7100,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: clock speed)\n\n📝 Dịch đề:\nTần suất phát xung (pulse rate) trong hệ thống xung nhịp được gọi là ___.\n\n📋 Dịch đáp án:\n- A: chu kỳ xung nhịp (clock cycle)\n- B: tốc độ xung nhịp (clock speed)\n- C: thời gian xung nhịp (clock time)\n- D: nhịp xung (clock tick)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Hoạt động của bộ xử lý được đồng bộ bằng một xung nhịp hệ thống (system clock) phát xung tuần hoàn.\n2. Tốc độ phát xung (pulse rate), đo bằng số chu kỳ mỗi giây (Hz, MHz, GHz), được gọi là tốc độ xung nhịp (clock speed / clock rate) → Chọn B.\n3. Các phương án khác: Clock cycle / clock time (A, C) là khoảng thời gian của 1 chu kỳ (T = 1/f), còn clock tick (D) là từng nhịp đếm đơn lẻ.\n\n💡 Mẹo nhớ:\nPulse rate (tốc độ xung / tần số Hz) = Clock speed (hoặc Clock rate); còn thời gian 1 xung (T) = Clock cycle time.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "Processor operations are governed by a system clock whose pulse rate (frequency in cycles per second, Hz) is known as the clock speed or clock rate. (Tần suất phát xung của hệ thống đồng hồ tính bằng Hz gọi là clock speed hay tốc độ xung nhịp.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0165–L0172)",
+    "theory_excerpt": "- Generates pulses; clock rate measured in Hz. (Tạo ra xung; tốc độ xung nhịp được đo bằng Hz.)",
     "slide_comment": "Tốc độ xung (pulse rate) trong hệ thống xung nhịp được gọi là _______.\nTốc độ xung nhịp"
   },
   {
@@ -7137,8 +7137,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: XOR)\n\n📝 Dịch đề:\nPhép toán ___ của hai toán hạng logic cho kết quả bằng 1 khi và chỉ khi có đúng một toán hạng mang giá trị 1.\n\n📋 Dịch đáp án:\n- A: NOR (Phủ định của OR)\n- B: OR (Hoặc)\n- C: AND (Và)\n- D: XOR (Hoặc loại trừ)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bảng chân trị phép XOR (Exclusive OR): 0⊕0 = 0; 0⊕1 = 1; 1⊕0 = 1; 1⊕1 = 0.\n2. Như vậy, kết quả bằng 1 khi và chỉ khi hai toán hạng khác nhau (tức có đúng một toán hạng bằng 1) → Chọn D (XOR).\n3. Các phương án khác: NOR (A) chỉ bằng 1 khi cả hai bằng 0; OR (B) bằng 1 khi có ít nhất một toán hạng bằng 1 (kể cả 1,1); AND (C) chỉ bằng 1 khi cả hai đều bằng 1.\n\n💡 Mẹo nhớ:\n'Exactly one is 1' (đúng 1 bit là 1, tức 2 bit khác nhau) = XOR; 'At least one is 1' = OR.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "The XOR (exclusive OR) gate outputs 1 if and only if its two inputs differ (exactly one input is 1). (Cổng XOR cho đầu ra bằng 1 khi và chỉ khi hai đầu vào khác nhau, tức có đúng một đầu vào bằng 1.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1345–L1352)",
+    "theory_excerpt": "- Other operators: NAND, NOR, XOR (exclusive OR). (Các toán tử khác: NAND, NOR, XOR (OR loại trừ)).",
     "slide_comment": ""
   },
   {
@@ -7174,8 +7174,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Đèn chân không (Vacuum tubes))\n\n📝 Dịch đề:\nThế hệ máy tính đầu tiên sử dụng linh kiện nào để chế tạo mạch logic và bộ nhớ?\n\n📋 Dịch đáp án:\n- A: Phương án A (xem ghi chú slide gốc)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Đèn chân không (Vacuum tubes)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Lịch sử các thế hệ máy tính:\n   - Thế hệ 1 (1946–1957, tiêu biểu ENIAC, IAS): sử dụng đèn chân không (Vacuum tubes) cho các phần tử logic và bộ nhớ → Chọn D.\n   - Thế hệ 2: sử dụng bóng bán dẫn (Transistors).\n   - Thế hệ 3: sử dụng vi mạch tích hợp (Integrated Circuits - SSI/MSI).\n   - Thế hệ sau: LSI/VLSI (vi xử lý).\n\n💡 Mẹo nhớ:\nNhớ nhanh 3 thế hệ đầu: Gen 1 = Vacuum tubes → Gen 2 = Transistors → Gen 3 = IC.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "First-generation computers (such as ENIAC and the IAS machine) used vacuum tubes for digital logic elements and memory circuitry before transistors arrived in the second generation. (Máy tính thế hệ thứ nhất sử dụng đèn chân không cho mạch logic và bộ nhớ.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0067–L0074)",
+    "theory_excerpt": "(ENIAC (1943–46): Máy tính điện tử kỹ thuật số đa dụng đầu tiên, dùng cho tính toán quân sự, sau đó cho khả thi bom hydro.)",
     "slide_comment": "Thế hệ máy tính đầu tiên dùng thành phần nào cho mạch logic và bộ nhớ?\nĐèn chân không (Vacuum tubes)\nVacuum tubes dùng trước transistor và IC."
   },
   {
