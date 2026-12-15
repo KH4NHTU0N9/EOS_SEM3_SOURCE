@@ -6409,8 +6409,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: NOT (x > 10 AND y > 15), x <= 10 OR y <= 15)\n\n📝 Dịch đề:\nĐại số Boolean xử lý x và y như các biến số. Hãy chọn phương án chứa hai biểu thức tương đương nhau.\n\n📋 Dịch đáp án:\n- A: NOT (x > 10 AND y > 15), x <= 10 OR y <= 15\n- B: NOT (x > 10 AND y > 15), x <= 10 AND y <= 15\n- C: NOT (x > 10 AND y > 15), x < 10 OR y < 15\n- D: NOT (x > 10 AND y > 15), x < 10 AND y < 15\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng định luật De Morgan cho biểu thức phủ định: NOT (P AND Q) ≡ (NOT P) OR (NOT Q).\n2. Với P là (x > 10) → NOT P là (x <= 10) (lưu ý dấu '>' khi phủ định trở thành '<=', không phải '<').\n3. Với Q là (y > 15) → NOT Q là (y <= 15).\n4. Vậy NOT (x > 10 AND y > 15) ≡ (x <= 10 OR y <= 15) → Chọn A.\n5. Các phương án khác sai vì giữ nguyên AND (B, D) hoặc bỏ mất dấu '=' khi phủ định '>' (C, D).\n\n💡 Mẹo nhớ:\nPhủ định của AND là OR, và phủ định của '>' phải có dấu '=' thành '<='.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, including De Morgan's theorems — NOT(A AND B) = (NOT A) OR (NOT B) — allow transforming and simplifying logical expressions. (Các định lý đại số Boolean như định luật De Morgan giúp biến đổi các biểu thức logic tương đương.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1357–L1364)",
+    "theory_excerpt": "- Boolean expressions → simplified for implementation. (Biểu thức Boolean → được đơn giản hóa để triển khai).",
     "slide_comment": ""
   },
   {
@@ -6446,8 +6446,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Program counter (PC))\n\n📝 Dịch đề:\nHãy chọn thanh ghi điều khiển quá trình thực thi tuần tự các lệnh.\n\n📋 Dịch đáp án:\n- A: Bộ đếm chương trình (Program counter - PC)\n- B: Thanh ghi lệnh (Instruction register - IR)\n- C: Thanh ghi địa chỉ bộ nhớ (Memory address register - MAR)\n- D: Thanh ghi đệm bộ nhớ (Memory buffer register - MBR)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Program Counter (PC) lưu giữ địa chỉ của lệnh kế tiếp sẽ được nạp (fetch) từ bộ nhớ và tự động tăng sau mỗi lần nạp lệnh, nhờ đó điều khiển trình tự thực thi tuần tự của chương trình → Chọn A.\n2. Các phương án khác: IR (B) lưu mã lệnh đang được giải mã/thực thi; MAR (C) giữ địa chỉ ô nhớ cần đọc/ghi; MBR (D) giữ dữ liệu vừa đọc từ bộ nhớ hoặc chuẩn bị ghi vào bộ nhớ.\n\n💡 Mẹo nhớ:\nPC = 'địa chỉ lệnh tiếp theo' (chỉ đường tuần tự); IR = 'lệnh hiện tại'; MAR = 'địa chỉ'; MBR = 'dữ liệu'.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "The Program Counter (PC) holds the address of the instruction to be fetched next, controlling sequential execution unless altered by a branch or interrupt. (Thanh ghi PC chứa địa chỉ lệnh kế tiếp cần nạp, điều khiển luồng thực thi tuần tự.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1861–L1868)",
+    "theory_excerpt": "+ Program Counter (PC): address of next instruction. (Bộ đếm chương trình (PC): địa chỉ của lệnh kế tiếp).",
     "slide_comment": ""
   },
   {
@@ -6483,8 +6483,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Daisy chain)\n\n📝 Dịch đề:\nĐối với ngắt, tất cả các mô-đun I/O dùng chung một đường yêu cầu ngắt (interrupt request line). Khi bộ xử lý phát hiện có ngắt, nó gửi ra tín hiệu xác nhận ngắt (interrupt acknowledge). Tín hiệu này truyền nối tiếp qua một chuỗi các mô-đun I/O cho đến khi gặp mô-đun đang yêu cầu.\nĐây là kỹ thuật xử lý ngắt nào?\n\n📋 Dịch đáp án:\n- A: Nhiều đường ngắt (Multiple interrupt lines)\n- B: Thăm dò bằng phần mềm (Software poll)\n- C: Mắc nối tiếp dạng chuỗi (Daisy chain)\n- D: Phân xử bus (Bus arbitration)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kỹ thuật Daisy chain (vectored interrupt bằng phần cứng nối chuỗi), mọi mô-đun I/O dùng chung một đường INTR. Khi CPU phát tín hiệu INTA (interrupt acknowledge), tín hiệu đi lần lượt qua từng mô-đun theo chuỗi; mô-đun nào gần CPU hơn và đang yêu cầu ngắt sẽ chặn tín hiệu và đặt vector ngắt lên bus → Chọn C.\n2. Các phương án khác: Multiple interrupt lines (A) dùng nhiều đường ngắt riêng lẻ; Software poll (B) dùng CPU chạy vòng lặp kiểm tra từng thiết bị; Bus arbitration (D) là cơ chế cấp quyền dùng bus (dùng cho DMA/multi-master) nói chung.\n\n💡 Mẹo nhớ:\nThấy 'common interrupt request line' + tín hiệu 'propagates through a series of modules' (truyền nối tiếp qua chuỗi) → Daisy chain.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "In a daisy chain interrupt scheme, all I/O modules share a common interrupt request line and the interrupt acknowledge signal propagates serially from module to module until reaching the requester. (Trong kỹ thuật Daisy chain, các mô-đun dùng chung đường yêu cầu ngắt và tín hiệu xác nhận truyền nối tiếp qua từng mô-đun.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1022–L1029)",
+    "theory_excerpt": "- When device ready, I/O module sends interrupt signal to CPU. (Khi thiết bị sẵn sàng, mô-đun I/O gửi tín hiệu ngắt đến CPU).",
     "slide_comment": "Với ngắt, tất cả mô-đun I/O dùng chung một đường yêu cầu ngắt… kỹ thuật nào được mô tả?\nMắc chuỗi Daisy chain\nDaisy chain truyền tín hiệu xác nhận theo chuỗi qua các mô-đun."
   },
   {
