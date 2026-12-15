@@ -2203,8 +2203,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 0000 1001 0011 0111)\n\n📝 Dịch đề:\nVới số thập phân đóng gói (packed decimal), mỗi chữ số thập phân được biểu diễn bằng mã 4 bit, nên một byte biểu diễn được hai chữ số thập phân. Giả sử một ô nhớ có kích thước 1 byte, chuỗi bit packed decimal của giá trị 937 là gì?\n\n📋 Dịch đáp án:\n- A: 0000 1001 0011 0111\n- B: 1001 0011 0111 0000\n- C: 0000 0111 0011 1001\n- D: 1001 0011 0111\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Chuyển từng chữ số thập phân của 937 sang mã BCD 4-bit:\n   - 9 = 1001\n   - 3 = 0011\n   - 7 = 0111\n2. Ba chữ số chiếm 12 bit, nhưng bộ nhớ cấp phát theo đơn vị byte (8 bit) nên cần 2 byte = 16 bit.\n3. Chèn 4 bit 0 vào bên trái (most significant nibble) để giữ nguyên giá trị 0937: 0000 1001 0011 0111 → Chọn A.\n   (B sai vì đệm 0 bên phải thành 9370; C đảo ngược thứ tự chữ số thành 739; D chỉ có 12 bit, không tròn byte).\n\n💡 Mẹo nhớ:\nPacked decimal (BCD) mã hóa mỗi chữ số 4 bit; nếu số chữ số lẻ, luôn đệm 0000 ở phía TRÁI (high-order nibble) cho đủ bội số của 1 byte (8 bit).",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "Packed decimal representation encodes each decimal digit (0–9) in a 4-bit BCD nibble, packing two digits per byte with leading zero padding if needed. (Biểu diễn thập phân đóng gói mã hóa mỗi chữ số thành 4 bit BCD, ghép 2 chữ số mỗi byte và đệm số 0 ở đầu nếu lẻ chữ số.)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1531–L1538)",
+    "theory_excerpt": "- Decimal (packed decimal): each decimal digit stored in 4 bits (two digits per byte). (Số thập phân (dạng đóng gói): mỗi chữ số thập phân lưu trong 4 bit (hai chữ số mỗi byte)).",
     "slide_comment": "Trong phương pháp biểu diễn số thập phân đóng gói (Packed Decimal), mỗi chữ số thập phân được biểu diễn bằng mã 4 bit. Do đó, một byte có thể biểu diễn hai chữ số thập phân. Giả sử một ô nhớ có kích thước một byte, chuỗi bit thập phân đóng gói của giá trị 937 là gì?\n\nA. 0000 1001 0011 0111.\n\nBiểu diễn từng chữ số thập phân bằng 4 bit:\n- 9 = 1001.\n- 3 = 0011.\n- 7 = 0111.\nBa chữ số cần 12 bit. Vì mỗi ô nhớ có kích thước 8 bit nên cần sử dụng 2 byte (16 bit), bổ sung 4 bit 0 vào phía trước.\n\nKết quả: 0000 1001 0011 0111."
   },
   {
@@ -2245,8 +2245,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: B, C (B: To hold the fetched instruction from memory.; C: To interpret the fetched instruction.)\n\n📝 Dịch đề:\nHai vai trò của thanh ghi lệnh (Instruction Register - IR) trong chu kỳ lệnh là gì?\n\n📋 Dịch đáp án:\n- A: Lưu trữ lệnh tiếp theo sẽ được thực thi.\n- B: Giữ lệnh vừa được nạp (fetched) từ bộ nhớ.\n- C: Giải mã/diễn giải (interpret) lệnh vừa được nạp.\n- D: Tính toán địa chỉ của lệnh tiếp theo.\n- E: Chuyển các lệnh tới bộ đếm chương trình (PC).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong pha Fetch của chu kỳ lệnh (Instruction Cycle), lệnh được đọc từ bộ nhớ thông qua MBR rồi đưa vào thanh ghi lệnh IR (Instruction Register) → B đúng.\n2. Sau đó, Control Unit đọc/diễn giải opcode và các trường của lệnh đang giữ trong IR để điều khiển thực thi → C đúng.\n3. Loại A và D (đây là vai trò của Program Counter - PC, không phải IR) và loại E (PC giữ địa chỉ lệnh, không nhận lệnh từ IR).\n\n💡 Mẹo nhớ:\nPhân biệt nhanh: PC giữ ĐỊA CHỈ lệnh kế tiếp; IR giữ NỘI DUNG LỆNH hiện tại để giải mã.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "During the instruction cycle, the fetched instruction is loaded into the Instruction Register (IR), where it is held and interpreted to generate control signals. (Trong chu kỳ lệnh, lệnh nạp từ bộ nhớ được đặt vào thanh ghi IR để lưu giữ và diễn giải nhằm tạo các tín hiệu điều khiển.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0240–L0247)",
+    "theory_excerpt": "- The fetched instruction is loaded into the Instruction Register (IR). (Chỉ thị vừa lấy được nạp vào thanh ghi chỉ thị (IR).)",
     "slide_comment": ""
   },
   {
@@ -2283,8 +2283,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: A, B (A: Its role is data transfer, it will transfer data to and from peripheral devices.; B: Its role is device communication control, it manages and controls the flow of data betw...)\n\n📝 Dịch đề:\nVai trò chính của mô-đun I/O là gì? (chọn hai đáp án đúng)\n\n📋 Dịch đáp án:\n- A: Vai trò là truyền dữ liệu: truyền dữ liệu tới và từ các thiết bị ngoại vi.\n- B: Vai trò là điều khiển giao tiếp thiết bị: quản lý và điều khiển luồng dữ liệu giữa CPU và các thiết bị ngoại vi.\n- C: Vai trò là định dạng dữ liệu và chuyển tín hiệu tương tự (analog) thành dữ liệu âm thanh số cho CPU.\n- D: Vai trò là bảo vệ dữ liệu khỏi người dùng, đảm bảo thông tin nhạy cảm không bị mất hoặc đánh cắp.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Mô-đun I/O đóng vai trò cầu nối giữa bus hệ thống (CPU/bộ nhớ) và thiết bị ngoại vi.\n2. Hai chức năng cốt lõi của mô-đun I/O là:\n   - Truyền dữ liệu (Data transfer) hai chiều giữa hệ thống và thiết bị ngoại vi → A đúng.\n   - Điều khiển & phối hợp giao tiếp (Control & timing / Device communication) điều phối luồng dữ liệu giữa CPU và ngoại vi → B đúng.\n3. Loại C (quá hẹp/sai — âm thanh analog→digital là nhiệm vụ của codec/sound card ADC, không phải vai trò chính của mọi I/O module) và loại D (bảo mật khỏi người dùng là của OS/bảo mật, không phải I/O module).\n\n💡 Mẹo nhớ:\nNhớ 2 từ khóa của I/O module: Data transfer (truyền dữ liệu) và Control/Communication (điều khiển giao tiếp giữa CPU và ngoại vi).",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "An I/O module interfaces the CPU and memory with peripheral devices, handling data buffering/transfer and device communication control. (Mô-đun I/O làm giao diện giữa CPU/bộ nhớ với thiết bị ngoại vi, thực hiện truyền dữ liệu và điều khiển giao tiếp thiết bị.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1014–L1021)",
+    "theory_excerpt": "- Read instruction: Transfers data from I/O device to CPU. (Lệnh đọc: Chuyển dữ liệu từ thiết bị I/O vào CPU).",
     "slide_comment": ""
   },
   {
