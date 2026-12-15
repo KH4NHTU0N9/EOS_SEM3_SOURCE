@@ -3665,7 +3665,7 @@
     "options": [
       {
         "key": "A",
-        "text": "RAID O"
+        "text": "RAID 0"
       },
       {
         "key": "B",
