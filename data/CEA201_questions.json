@@ -1632,8 +1632,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 14/8/4)\n\n📝 Dịch đề:\nMột bộ nhớ cache ánh xạ tập hợp 2 chiều (two-way set-associative) có kích thước mỗi dòng 16 byte và tổng dung lượng 8 KB. Bộ nhớ chính 64 MB được định địa chỉ theo byte. Giá trị độ dài các trường Tag, Set và Byte offset lần lượt là bao nhiêu bit?\n\n📋 Dịch đáp án:\n- A: 14/8/4\n- B: 16/6/4\n- C: 12/10/4\n- D: 15/7/4\n- E: 13/9/4\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tổng số bit địa chỉ bộ nhớ chính: 64 MB = 2^6 × 2^20 = 2^26 bytes → Địa chỉ dài 26 bit.\n2. Số bit Byte offset (Word/Offset): mỗi dòng (block) 16 bytes = 2^4 bytes → Offset = 4 bit.\n3. Tổng số dòng cache: 8 KB / 16 B = 8192 / 16 = 512 dòng.\n4. Số tập hợp (Sets) với 2-way set-associative (2 dòng/tập): v = 512 / 2 = 256 sets = 2^8 → Set = 8 bit.\n5. Số bit Tag: Tag = 26 − 8 − 4 = 14 bit.\n6. Vậy Tag / Set / Byte offset = 14 / 8 / 4 → Chọn A. Các phương án B, C, D, E tính sai số tập hợp hoặc số bit Tag.\n\n💡 Mẹo nhớ:\nLàm ngược từ phải sang trái: Offset = log2(Line size), Set = log2(Cache size / (Line size × k-way)), Tag = Address bits − Set − Offset.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "In a k-way set-associative cache, memory addresses are split into Tag, Set (d = log2(v) bits where v = lines/k), and Word/Byte offset (w = log2(line size)). (Trong cache k-way set-associative, địa chỉ được chia thành Tag, Set (d bit với v = số dòng/k) và Byte offset (w = log2(kích thước dòng)).)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
+    "theory_excerpt": "- Each cache line includes a tag (identifies which memory block is stored). (Mỗi dòng cache bao gồm một nhãn (xác định khối bộ nhớ nào đang được lưu)).",
     "slide_comment": ""
   },
   {
@@ -1673,8 +1673,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 10101011)\n\n📝 Dịch đề:\nSử dụng mã Hamming sửa 1 lỗi đơn để lưu một từ 12-bit trong bộ nhớ, từ đã lưu 101001011101 gồm 8 bit dữ liệu và 4 bit kiểm tra chẵn lẻ (parity). Hãy xác định 8 bit dữ liệu (sau khi kiểm tra/sửa lỗi nếu có).\n\n📋 Dịch đáp án:\n- A: 01001101\n- B: 10100100\n- C: 10101011\n- D: 01011101\n- E: Không có đáp án nào đúng\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đánh chỉ số bit từ trái sang phải từ vị trí 12 xuống 1 cho chuỗi 101001011101:\n   Pos: 12(1) 11(0) 10(1) 9(0) | 8(0) | 7(1) 6(0) 5(1) | 4(1) | 3(1) | 2(0) 1(1).\n2. Các bit parity nằm ở vị trí lũy thừa 2 (1, 2, 4, 8): P8=0, P4=1, P2=0, P1=1.\n   Các bit dữ liệu (D8..D1) nằm ở vị trí 12,11,10,9, 7,6,5, 3: 1 0 1 0 1 0 1 1.\n3. Kiểm tra parity chẵn (even parity) để tìm syndrome C8C4C2C1:\n   - C1 (vị trí 1,3,5,7,9,11): 1,1,1,1,0,0 → tổng bốn số 1 (chẵn) → C1 = 0.\n   - C2 (vị trí 2,3,6,7,10,11): 0,1,0,1,1,0 → tổng ba số 1 (lẻ) → C2 = 1.\n   - C4 (vị trí 4,5,6,7,12): 1,1,0,1,1 → tổng bốn số 1 (chẵn) → C4 = 0.\n   - C8 (vị trí 8,9,10,11,12): 0,0,1,0,1 → tổng hai số 1 (chẵn) → C8 = 0.\n4. Syndrome = 0010₂ = 2 → lỗi nằm ở vị trí 2 (chính là bit parity P2, không phải bit dữ liệu).\n5. Do đó 8 bit dữ liệu vẫn nguyên vẹn là 10101011 → Chọn C. Các phương án A, B, D, E lấy nhầm vị trí bit hoặc đảo sai bit.\n\n💡 Mẹo nhớ:\nTrong Hamming 12-bit chuẩn Stallings, đánh số 12→1 từ trái sang phải; bit parity ở 8, 4, 2, 1. Luôn kiểm tra syndrome xem lỗi rơi vào bit data hay parity!",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "Hamming SEC code places check bits at power-of-two positions (1, 2, 4, 8...) so the syndrome word identifies the exact single-bit error position. (Mã sửa lỗi đơn Hamming đặt các bit kiểm tra tại vị trí lũy thừa của 2 để từ hội chứng syndrome xác định chính xác vị trí 1 bit bị lỗi.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0599–L0606)",
+    "theory_excerpt": "- With ECC, data word length increases (data bits + check bits). (Với ECC, độ dài từ dữ liệu tăng lên (bit dữ liệu + bit kiểm tra)).",
     "slide_comment": "Đặt vị trí bit từ 12 về 1: parity ở vị trí 1, 2, 4, 8 (2^0..2^3), data nằm ở 3, 5, 6, 7, 9, 10, 11, 12.\nC1 (1,3,5,7,9,11): 111100 (chẵn) -> C1=0; C2 (2,3,6,7,10,11): 010110 (lẻ) -> C2=1; C4 (4,5,6,7,12): 11011 (chẵn) -> C4=0; C8 (8,9,10,11,12): 00101 (chẵn) -> C8=0.\nSyndrome C8C4C2C1 = 0010 (lỗi ở bit parity P2) -> Data bits (D8..D1) = 10101011."
   },
   {
@@ -1710,8 +1710,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 1; 0; 0)\n\n📝 Dịch đề:\nViệc sử dụng mã Hamming cho từ dữ liệu 4-bit (M = 4) được minh họa bằng biểu đồ Venn bên dưới. Với ba vòng tròn giao nhau tạo thành 7 vùng, 4 bit dữ liệu được gán vào các vùng giao ở bên trong, các vùng còn lại chứa bit kiểm tra (parity). Mỗi bit parity được chọn sao cho tổng số bit 1 trong vòng tròn của nó là số chẵn. Hãy chọn giá trị đúng của các bit parity tương ứng trong các vòng tròn A, B, C.\n\n📋 Dịch đáp án:\n- A: 1; 0; 0\n- B: 0; 1; 0\n- C: 0; 0; 1\n- D: 1; 0; 1\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đọc 4 bit dữ liệu bên trong từ hình vẽ trên slide (slide_058.png):\n   - Vùng giao A∩B (trên) = 1\n   - Vùng giao tâm A∩B∩C (giữa) = 1\n   - Vùng giao A∩C (trái) = 1\n   - Vùng giao B∩C (phải) = 0\n2. Tính parity chẵn (tổng số bit 1 trong mỗi vòng tròn phải chẵn):\n   - Vòng A có các bit trong: 1 + 1 + 1 = 3 (lẻ) → Parity A = 1 (để tổng = 4, chẵn).\n   - Vòng B có các bit trong: 1 + 1 + 0 = 2 (chẵn) → Parity B = 0.\n   - Vòng C có các bit trong: 1 + 1 + 0 = 2 (chẵn) → Parity C = 0.\n3. Kết quả (A; B; C) = 1; 0; 0 → Chọn A. B, C, D sai ở ít nhất một vòng tròn.\n\n💡 Mẹo nhớ:\nVới biểu đồ Venn Hamming (even parity): đếm số bit 1 nằm trong mỗi vòng tròn; nếu lẻ thì parity = 1, nếu chẵn thì parity = 0.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "Venn-diagram Hamming code for 4-bit data places 3 parity bits in outer regions so each circle maintains even parity (even number of 1s). (Biểu đồ Venn cho mã Hamming 4-bit đặt 3 bit parity ở vùng ngoài sao cho mỗi vòng tròn có số bit 1 là chẵn.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0588–L0595)",
+    "theory_excerpt": "+ Parity bit = 1 if number of 1s is odd. (Bit chẵn lẻ = 1 nếu số lượng bit 1 là lẻ).",
     "slide_comment": ""
   },
   {
