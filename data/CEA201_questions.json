@@ -4399,8 +4399,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Set Associative)\n\n📝 Dịch đề:\nKỹ thuật ánh xạ (mapping) phổ biến nhất được sử dụng trong bộ nhớ cache ở các máy tính hiện đại là gì?\n\n📋 Dịch đáp án:\n- A: Ánh xạ trực tiếp (Direct Mapping)\n- B: Ánh xạ kết hợp hoàn toàn (Fully Associative)\n- C: Ánh xạ kết hợp theo tập (Set Associative)\n- D: Không có phương án nào đúng\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- So sánh 3 kỹ thuật ánh xạ cache (Chương 4):\n  + Set Associative (C - thường là 4-way hoặc 8-way): Kết hợp ưu điểm của cả hai phương pháp còn lại — vừa giảm xung đột cache (miss rate thấp hơn Direct Mapping) vừa không tốn quá nhiều mạch so sánh song song như Fully Associative, nên được dùng phổ biến nhất trong CPU hiện đại.\n  + Direct Mapping (A): Đơn giản, rẻ nhất nhưng dễ bị xung đột (thrashing) khi nhiều block cùng ánh xạ vào 1 line.\n  + Fully Associative (B): Linh hoạt nhất nhưng mạch tìm kiếm toàn bộ cache quá đắt và chậm cho cache lớn.\n\n💡 Mẹo nhớ:\nHiện đại = cân bằng giữa tốc độ, chi phí và tỷ lệ trúng cache → luôn chọn Set Associative (ánh xạ liên kết theo tập).",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Set-associative mapping combines direct and associative strengths, dividing cache into sets to balance hit rate and hardware cost, making it standard in modern CPUs. (Ánh xạ liên kết theo tập cân bằng giữa tỷ lệ trúng và chi phí phần cứng nên là chuẩn phổ biến trên CPU hiện đại.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0462–L0469)",
+    "theory_excerpt": "- Associative Mapping: A block can go into any cache line (flexible, but costly). (Ánh xạ kết hợp: một khối có thể đặt vào bất kỳ dòng cache nào (linh hoạt, nhưng tốn kém)).",
     "slide_comment": "Kỹ thuật ánh xạ cache phổ biến nhất trong máy tính hiện đại là gì?\nCân bằng giữa tốc độ và chi phí phần cứng"
   },
   {
@@ -4436,8 +4436,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: L1 cache)\n\n📝 Dịch đề:\nCấp độ bộ nhớ cache nào được tích hợp ngay trong chip bộ xử lý và có độ trễ (latency) thấp nhất?\n\n📋 Dịch đáp án:\n- A: L1 cache\n- B: L2 cache\n- C: L3 cache\n- D: L4 cache\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Hệ thống phân cấp bộ nhớ cache đa cấp (Chương 4):\n  + L1 cache (A): Nằm gần nhân xử lý nhất (tích hợp bên trong lõi CPU), dung lượng nhỏ nhất nhưng tốc độ nhanh nhất và độ trễ thấp nhất.\n  + L2 cache (B) và L3 cache (C): Dung lượng lớn hơn nhưng độ trễ cao hơn L1 (L3 thường dùng chung giữa các nhân).\n  + L4 cache (D): Hiếm gặp, dung lượng lớn nhất trong các cấp cache nhưng độ trễ cao nhất.\n\n💡 Mẹo nhớ:\nSố thứ tự cấp cache càng nhỏ thì càng gần lõi CPU, càng nhanh và độ trễ càng thấp: L1 nhanh nhất!",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Multi-level cache hierarchy places L1 cache closest to the processor core with the smallest capacity and lowest access latency compared to L2 and L3. (Phân cấp cache đặt L1 gần nhân CPU nhất với dung lượng nhỏ nhất nhưng độ trễ truy cập thấp nhất so với L2 và L3.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0418–L0425)",
+    "theory_excerpt": "- Levels: L0 (inside CPU), L1, L2, L3. (Các cấp độ: L0 (bên trong CPU), L1, L2, L3).",
     "slide_comment": "Độ trễ (latency): Là thời gian cần thiết để truy xuất dữ liệu từ bộ nhớ cache. Độ trễ càng thấp, tốc độ truy xuất càng nhanh\nVí dụ hiệu suất cache: L1 cache có hiệu suất cao nhất nhưng kích thước nhỏ nhất, trong khi L3 cache có kích thước lớn hơn nhưng hiệu suất thấp hơn\n(L4 không phổ biến Kích thước lớn nhất nhưng tốc độ truy xuất chậm nhất, độ trễ cao nhất"
   },
   {
@@ -4473,7 +4473,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: To facilitate indexed addressing)\n\n📝 Dịch đề:\nMục đích chính của các thanh ghi chỉ số (index registers) bên trong bộ xử lý là gì?\n\n📋 Dịch đáp án:\n- A: Quản lý các tín hiệu điều khiển\n- B: Lưu giữ các mã điều kiện (condition codes)\n- C: Hỗ trợ định địa chỉ theo chỉ số (indexed addressing)\n- D: Thực hiện các phép toán số học\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Phân loại thanh ghi hiển thị với người dùng (User-Visible Registers, Chương 14):\n  + Index registers (C): Dùng để lưu giá trị chỉ số/độ dời hỗ trợ chế độ định địa chỉ theo chỉ số (indexed addressing: EA = A + (IX)), rất hữu ích khi duyệt mảng hoặc bảng dữ liệu.\n  + Quản lý tín hiệu điều khiển (A) là nhiệm vụ của Control Unit.\n  + Giữ mã điều kiện (B) là chức năng của thanh ghi cờ / PSW (Condition Codes / Flags).\n  + Thực hiện phép toán số học (D) là nhiệm vụ của ALU và các thanh ghi dữ liệu.\n\n💡 Mẹo nhớ:\nTên gọi nói lên mục đích: Index registers → to facilitate indexed addressing.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1839–L1846)",
     "theory_excerpt": "Index registers are address registers used for indexed addressing, holding an offset that is added to a base address to access array or table elements. (Thanh ghi chỉ số là thanh ghi địa chỉ hỗ trợ định địa chỉ theo chỉ số bằng cách cộng độ dời vào địa chỉ cơ sở.)",
     "slide_comment": "Mục đích chính của thanh ghi chỉ số trong bộ xử lý là gì?\nHỗ trợ định địa chỉ theo chỉ số\nDùng để tham chiếu mảng hoặc dữ liệu có quy luật"
   },
