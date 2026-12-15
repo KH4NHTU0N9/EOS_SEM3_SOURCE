@@ -14545,8 +14545,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: F(A,B,C,D) = A'B+CD+BD+B'C'D')\n\n📝 Dịch đề:\nTừ bìa Karnaugh (K-map) bên dưới, hãy rút gọn để tìm biểu thức Boolean tối giản.\n\n📋 Dịch đáp án:\n- A: F(A,B,C,D) = A'B + CD + BD + B'C'D\n- B: F(A,B,C,D) = A'B + C'D + BD + B'C'D\n- C: F(A,B,C,D) = A'B + CD + BD + B'C'D'\n- D: F(A,B,C,D) = A'B + CD + BD + B'C'D\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đọc các nhóm số 1 trên bìa K-map (cột AB: 00, 01, 11, 10; hàng CD: 00, 01, 11, 10):\n   - Cột AB = 01 có cả 4 ô bằng 1 -> rút gọn thành A'B.\n   - Hàng CD = 11 có cả 4 ô bằng 1 -> rút gọn thành CD.\n   - Khối 2x2 ở giữa (AB = 01, 11 và CD = 01, 11) đều bằng 1 -> B=1 và D=1 cố định -> BD.\n   - Hai ô còn lại chưa phủ là (AB=00, CD=00) và (AB=10, CD=00) cuộn mép trái-phải liền kề nhau: A đổi (0<->1), B=0, C=0, D=0 cố định -> B'C'D'.\n2. Cộng tất cả các nhóm: F(A,B,C,D) = A'B + CD + BD + B'C'D' -> khớp chính xác đáp án C.\n3. Đáp án A, D sai ở số hạng cuối viết B'C'D (D không bù); B sai cả CD thành C'D và sai B'C'D.\n\n💡 Mẹo nhớ:\nNhớ kiểm tra các ô ở hai mép bìa K-map (cột 00 và 10 hoặc hàng 00 và 10) vì chúng kề nhau theo vòng tròn!",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1416–L1423)",
+    "theory_excerpt": "+ Example: F(A,B,C) = A′BC + AB′C + ABC. (Ví dụ: F(A,B,C) = A′BC + AB′C + ABC).",
     "slide_comment": ""
   },
   {
@@ -14582,8 +14582,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: F = A'B'D + AC'D' + ABD)\n\n📝 Dịch đề:\nViết biểu thức Boolean tương ứng cho mạch logic trong hình.\n\n📋 Dịch đáp án:\n- A: F = A'B'D' + AC'D + ABD\n- B: F = A'B'D + AC'D + ABD\n- C: F = A'B'D + AC'D' + ABD\n- D: F = A'B'D + A'C'D + ABD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Truy vết từng cổng logic từ trái sang phải trên hình vẽ:\n   - Cổng AND trên-trái nhận A và D -> ngõ ra = AD.\n   - Cổng AND trên-phải nhận AD và B -> ngõ ra = ABD.\n   - Cổng AND giữa nhận AD và ngõ ra cổng NOT của C (tức C') -> ngõ ra = AC'D.\n   - Cổng OR thứ nhất gộp hai nhánh trên: ABD + AC'D.\n   - Cổng AND dưới-trái nhận ngõ ra NOT của A (A') và ngõ ra NOT của D (D') -> ngõ ra = A'D'.\n   - Cổng AND dưới-phải nhận A'D' và ngõ ra NOT của B (B') -> ngõ ra = A'B'D'.\n   - Cổng OR cuối cùng gộp tất cả: F = A'B'D' + AC'D + ABD.\n2. Lưu ý sai sót của đáp án gốc: Hình vẽ cho kết quả chính xác là phương án A (A'B'D' + AC'D + ABD), trong khi key của slide lại đánh dấu C (A'B'D + AC'D' + ABD — bị đặt nhầm dấu bù ở D của số hạng 1 và 2).\n\n💡 Mẹo nhớ:\nKhi đọc mạch logic, đánh dấu rõ từng dây sau mỗi cổng NOT trước khi gộp qua các cổng AND/OR để tránh nhầm dấu bù.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1361–L1368)",
+    "theory_excerpt": "- Logic gate = physical device implementing a Boolean function. (Cổng logic = thiết bị vật lý thực hiện một hàm Boolean).",
     "slide_comment": "Cách giải xem trong docs ở trên nha",
     "suspect_answer": "Truy vết trực tiếp sơ đồ mạch trên slide_421.png cho thấy cổng AND dưới-trái nối với A' và D' (qua hai cổng NOT của A và D), rồi kết hợp B' cho A'B'D'; còn cổng AND giữa nối với AD (không qua NOT của D) và C' cho AC'D; cổng AND trên cho ABD. Vậy biểu thức đúng của mạch là F = A'B'D' + AC'D + ABD (phương án A), không phải C (F = A'B'D + AC'D' + ABD).",
     "alt_answers": [
