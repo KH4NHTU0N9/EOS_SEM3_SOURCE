@@ -484,8 +484,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 9)\n\n📝 Dịch đề:\nTrong phương pháp ánh xạ trực tiếp (direct mapping) từ bộ nhớ chính 256 MB với bộ nhớ cache 512 KB, số bit cho thành phần TAG trong địa chỉ là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 6\n- B: 7\n- C: 8\n- D: 9\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tổng số bit địa chỉ của bộ nhớ chính 256 MB:\n   256 MB = 2^8 × 2^20 = 2^28 bytes → Địa chỉ có 28 bit.\n2. Trong ánh xạ trực tiếp, phần (Line Index + Word Offset) xác định đúng toàn bộ dung lượng cache:\n   512 KB = 2^9 × 2^10 = 2^19 bytes → (Index + Offset) = 19 bit.\n3. Số bit TAG = Tổng bit địa chỉ - (Index + Offset) = 28 - 19 = 9 bit.\n- Loại A, B, C vì tính sai số mũ của 256 MB hoặc 512 KB.\n\n💡 Mẹo nhớ:\nMẹo Direct Mapping không cần biết kích thước block: Tag bits = log2(Main Memory) - log2(Cache Size).",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "In direct mapping, the Line and Word fields together span log2(cache_size) bits, so Tag bits = log2(main_memory_size) - log2(cache_size). / Trong ánh xạ trực tiếp, tổng số bit Line và Word bằng log2(dung lượng cache), suy ra Tag = số bit địa chỉ - log2(dung lượng cache).",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
+    "theory_excerpt": "- Requires mapping between main memory address and cache line. (Cần ánh xạ giữa địa chỉ bộ nhớ chính và dòng cache).",
     "slide_comment": "TAG bits = Tổng bit địa chỉ - (Index bits + Block Offset bits) = 28 - 19 = 9 bits (Main memory 256 MB = 2^28 B; Cache 512 KB = 2^19 B)."
   },
   {
@@ -521,8 +521,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 4)\n\n📝 Dịch đề:\nTrong mã sửa lỗi (single ECC), cần bao nhiêu bit kiểm tra để sửa được 1 bit lỗi trong dữ liệu 8 bit?\n\n📋 Dịch đáp án:\n- A: 4\n- B: 5\n- C: 6\n- D: 7\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng điều kiện mã Hamming sửa lỗi 1 bit với M = 8 bit dữ liệu:\n   2^K >= M + K + 1 = 8 + K + 1 = 9 + K\n2. Thử các giá trị K:\n   - K = 3: 2^3 = 8 < 9 + 3 = 12 (không thỏa mãn).\n   - K = 4: 2^4 = 16 >= 9 + 4 = 13 (thỏa mãn).\n3. Vậy cần K = 4 bit kiểm tra.\n- Loại B, C, D vì dư thừa so với số bit kiểm tra tối thiểu là 4.\n\n💡 Mẹo nhớ:\nVới dữ liệu 8 bit (M = 2^3): K = 3 + 1 = 4 bit kiểm tra (tổng từ mã 12 bit).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "For an 8-bit data word, single-error correction (SEC) Hamming code uses 4 check bits (2^4 = 16 >= 8 + 4 + 1), producing a 12-bit stored word. / Với dữ liệu 8 bit, mã Hamming SEC dùng 4 bit kiểm tra (16 >= 13) tạo thành từ mã 12 bit.",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0599–L0606)",
+    "theory_excerpt": "- With ECC, data word length increases (data bits + check bits). (Với ECC, độ dài từ dữ liệu tăng lên (bit dữ liệu + bit kiểm tra)).",
     "slide_comment": "Điều kiện mã Hamming SEC: 2^r >= m + r + 1. Với m = 8, r = 4 cho 2^4 = 16 >= 8 + 4 + 1 = 13."
   },
   {
@@ -558,8 +558,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 0000 0101)\n\n📝 Dịch đề:\nXét biểu thức: NOT (1111 1010). Kết quả của biểu thức này là gì?\n\n📋 Dịch đáp án:\n- A: 0000 1010\n- B: 0000 0101\n- C: 1111 0101\n- D: 1111 1010\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phép toán NOT (đảo bit / bù 1) biến từng bit 1 thành 0 và bit 0 thành 1.\n2. Thực hiện đảo từng bit cho 1111 1010:\n   - Nửa cao 1111 → 0000\n   - Nửa thấp 1010 → 0101\n3. Ghép lại được 0000 0101.\n- Loại A (chỉ đảo 4 bit đầu), C (chỉ đảo 4 bit cuối), D (giữ nguyên).\n\n💡 Mẹo nhớ:\nNOT là đảo toàn bộ từng bit: 1 → 0, 0 → 1; kiểm tra nhanh bằng tổng bit gốc + bit NOT = 1111 1111.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "The bitwise NOT (inverter) operator complements every binary digit independently: NOT(0) = 1 and NOT(1) = 0. / Phép toán NOT đảo ngược từng bit độc lập: NOT(0) = 1 và NOT(1) = 0.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1340–L1347)",
+    "theory_excerpt": "+ AND (·): result = 1 only if both operands = 1. (AND (·): kết quả = 1 chỉ khi cả hai toán hạng = 1).",
     "slide_comment": "Phép NOT đảo từng bit: 0 → 1, 1 → 0."
   },
   {
