@@ -9032,7 +9032,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Modified)\n\n📝 Dịch đề:\nTrong giao thức nhất quán cache MESI, trạng thái nào biểu thị rằng một cache line đã được cập nhật, hiện đang không nhất quán với bộ nhớ chính và chỉ tồn tại trong cache cục bộ?\n\n📋 Dịch đáp án:\n- A: Exclusive (Độc quyền)\n- B: Shared (Chia sẻ)\n- C: Invalid (Không hợp lệ)\n- D: Modified (Đã sửa đổi)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Kiểm tra định nghĩa 4 trạng thái trong MESI:\n   - **Modified (M):** Cache line **đã bị thay đổi/cập nhật** (dirty), hiện **không khớp với main memory**, và bản sao hợp lệ **chỉ có duy nhất ở local cache**.\n   - **Exclusive (E):** Chỉ có ở local cache nhưng *khớp* với main memory.\n   - **Shared (S):** Khớp với main memory và có thể có ở nhiều cache.\n   - **Invalid (I):** Dữ liệu không hợp lệ.\n2. Khớp hoàn toàn với mô tả -> chọn **D (Modified)**.\n\n💡 Mẹo nhớ:\nUpdated + inconsistent (dirty) + local cache only = Modified (M).",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2312–L2319)",
     "theory_excerpt": "In MESI, the Modified (M) state means the cache line has been modified relative to main memory (dirty) and exists validly only in that local cache. / Trong MESI, trạng thái Modified cho biết cache line đã bị ghi sửa đổi (khác RAM) và chỉ tồn tại hợp lệ tại cache cục bộ.",
     "slide_comment": "Trong giao thức nhất quán bộ nhớ đệm MESI, trạng thái nào cho biết một dòng bộ nhớ đệm đã được cập nhật, hiện không nhất quán với bộ nhớ chính và chỉ tồn tại hợp lệ trong bộ nhớ đệm cục bộ?\n\nD. Modified (Đã sửa đổi).\n\nTrạng thái Modified cho biết dữ liệu trong bộ nhớ đệm đã được thay đổi nhưng chưa được ghi trở lại bộ nhớ chính và không có bản sao hợp lệ trong các bộ nhớ đệm khác."
   },
@@ -9069,8 +9069,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Performance)\n\n📝 Dịch đề:\nVào/ra điều khiển bằng ngắt (Interrupt-driven I/O) giúp cải thiện yếu tố nào?\n\n📋 Dịch đáp án:\n- A: Thời gian rỗi của CPU (CPU idle time)\n- B: Dung lượng bộ nhớ (Memory size)\n- C: Hiệu năng hệ thống (Performance)\n- D: Tốc độ đĩa (Disk speed)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Với Programmed I/O (thăm dò - polling), CPU phải liên tục kiểm tra trạng thái thiết bị I/O, gây lãng phí chu kỳ CPU.\n2. Với Interrupt-driven I/O, CPU phát lệnh I/O rồi tiếp tục thực thi công việc khác; khi thiết bị sẵn sàng, nó gửi tín hiệu ngắt (interrupt) để CPU xử lý.\n3. Nhờ giảm thời gian chờ đợi vô ích của CPU, hiệu năng tổng thể (Performance) của hệ thống được cải thiện rõ rệt.\n- Loại A vì interrupt-driven I/O giảm thời gian chờ bận (busy-waiting) để CPU làm việc hữu ích chứ không nhằm tăng 'idle time'; loại B và D vì cơ chế I/O không làm tăng dung lượng RAM hay tốc độ vật lý của ổ đĩa.\n\n💡 Mẹo nhớ:\nProgrammed I/O = CPU chờ bận; Interrupt-driven I/O = CPU làm việc khác rồi nhận ngắt → tăng Performance.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "Interrupt-driven I/O eliminates busy-waiting by allowing the processor to execute other instructions until the I/O module issues an interrupt, thereby improving system performance. (Vào/ra bằng ngắt loại bỏ việc chờ bận của CPU, giúp tăng hiệu năng hệ thống.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1018–L1025)",
+    "theory_excerpt": "- Interrupt-driven I/O: CPU issues command then continues; interrupted when device ready. (I/O điều khiển ngắt: CPU ra lệnh rồi tiếp tục xử lý; bị ngắt khi thiết bị sẵn sàng).",
     "slide_comment": "Phương pháp vào/ra điều khiển bằng ngắt cải thiện điều gì?\n\nC. Hiệu năng (Performance).\n\nInterrupt-driven I/O cho phép CPU thực hiện các công việc khác trong khi chờ thiết bị vào/ra. Thiết bị sẽ gửi tín hiệu ngắt khi cần CPU xử lý, giúp giảm thời gian chờ và nâng cao hiệu năng hệ thống."
   },
   {
@@ -9106,8 +9106,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: MISD)\n\n📝 Dịch đề:\nTrong kiến trúc bộ xử lý song song, mô hình tính toán nào được coi là kém hiệu quả nhất trong quá trình phát triển?\n\n📋 Dịch đáp án:\n- A: SISD (Một luồng lệnh, một luồng dữ liệu)\n- B: SIMD (Một luồng lệnh, nhiều luồng dữ liệu)\n- C: MIMD (Nhiều luồng lệnh, nhiều luồng dữ liệu)\n- D: MISD (Nhiều luồng lệnh, một luồng dữ liệu)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo phân loại Flynn, kiến trúc máy tính gồm 4 mô hình: SISD, SIMD, MISD và MIMD.\n2. SISD là kiến trúc tuần tự đơn nhân truyền thống; SIMD phổ biến trong GPU/vector; MIMD là nền tảng cho hệ thống đa nhân, SMP và cluster.\n3. MISD (Multiple Instruction, Single Data) gửi cùng một luồng dữ liệu tới nhiều bộ xử lý chạy các lệnh khác nhau, rất ít ứng dụng thực tế và kém hiệu quả nhất khi phát triển.\n- Loại A, B, C vì cả ba đều được ứng dụng rộng rãi và phát triển mạnh trong phần cứng hiện đại.\n\n💡 Mẹo nhớ:\nTrong 4 mô hình Flynn (SISD, SIMD, MISD, MIMD), MISD gần như không có ứng dụng thương mại phổ biến.",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
-    "theory_excerpt": "Flynn's taxonomy classifies parallel systems into SISD, SIMD, MISD, and MIMD; MISD applies multiple instruction streams to a single data stream and is rarely used in practice. (Phân loại Flynn chia kiến trúc song song thành 4 nhóm, trong đó MISD hầu như ít được triển khai thực tế.)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2253)",
+    "theory_excerpt": "- Classic uniprocessor model. (Mô hình đơn xử lý cổ điển).",
     "slide_comment": "Trong kiến trúc bộ xử lý song song, mô hình tính toán nào được coi là kém hiệu quả nhất trong quá trình phát triển?\n\nD. MISD (Multiple Instruction, Single Data).\n\nMISD sử dụng nhiều luồng lệnh để xử lý một luồng dữ liệu. Kiến trúc này ít được sử dụng trong thực tế vì có phạm vi ứng dụng hạn chế và khó triển khai hiệu quả cho các tác vụ thông thường."
   },
   {
