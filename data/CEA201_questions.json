@@ -3314,8 +3314,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 25.8)\n\n📝 Dịch đề:\nMột chương trình chuẩn (benchmark) được chạy trên bộ xử lý 40 MHz. Chương trình thực thi gồm 100.000 lệnh với tỷ lệ phân bố lệnh và số chu kỳ xung nhịp (CPI) như bảng:\n- Số học và logic: CPI = 1, Tỷ lệ = 45%\n- Truyền dữ liệu: CPI = 2, Tỷ lệ = 32%\n- Dấu phẩy động: CPI = 2, Tỷ lệ = 15%\n- Điều khiển rẽ nhánh: CPI = 2, Tỷ lệ = 8%\nHỏi tốc độ MIPS (triệu lệnh trên giây) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 22.8\n- B: 23.8\n- C: 26.8\n- D: 25.8\n- E: 24.8\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Bước 1: Tính CPI trung bình (Average CPI) theo tỷ lệ phần trăm từng loại lệnh:\n  CPI = 1 × 0.45 + 2 × 0.32 + 2 × 0.15 + 2 × 0.08\n      = 0.45 + 0.64 + 0.30 + 0.16 = 1.55 (chu kỳ/lệnh).\n- Bước 2: Tính tốc độ MIPS với tần số xung nhịp f = 40 MHz = 40 × 10^6 Hz:\n  MIPS = f / (CPI × 10^6) = 40 / 1.55 ≈ 25.806 ≈ 25.8.\n- Các phương án A, B, C, E lệch giá trị 25.8 nên không đúng.\n\n💡 Mẹo nhớ:\nCông thức vàng: CPI_tb = Σ(CPI_i × tỷ_lệ_i), sau đó MIPS = f(MHz) / CPI_tb (không cần dùng tới số lượng lệnh 100.000).",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "Processor performance metrics relate clock rate (f), average cycles per instruction (CPI), and MIPS rate via CPI = Σ(CPI_i × f_i) and MIPS = f / (CPI × 10^6). (Các chỉ số hiệu năng CPU liên hệ tần số xung nhịp f, CPI trung bình và tốc độ MIPS qua công thức MIPS = f / (CPI × 10^6).)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0168–L0175)",
+    "theory_excerpt": "- MIPS: Millions of Instructions per Second. (MIPS: Hàng triệu lệnh mỗi giây.)",
     "slide_comment": ""
   },
   {
@@ -3351,8 +3351,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: NOT A AND NOT B)\n\n📝 Dịch đề:\nXét biểu thức: NOT(A + B) = ?\nÁp dụng Định lý DeMorgan để thay thế vào dấu \"?\".\n\n📋 Dịch đáp án:\n- A: NOT A AND NOT B\n- B: NOT A OR NOT B\n- C: NOT A AND B\n- D: A OR NOT B\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Định lý DeMorgan trong đại số Boole phát biểu:\n  + Phủ định của một tổng bằng tích các phủ định: (A + B)' = A' · B', tức NOT(A + B) = NOT A AND NOT B (chọn A).\n  + Phủ định của một tích bằng tổng các phủ định: (A · B)' = A' + B'.\n- B là kết quả của NOT(A · B) chứ không phải NOT(A + B); C và D sai quy tắc đảo dấu phép toán.\n\n💡 Mẹo nhớ:\nNhớ quy tắc DeMorgan: 'Phá ngoặc đổi dấu' — phủ định của OR (+) đổi thành AND (·) và phủ định từng biến.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "DeMorgan's laws in Boolean algebra transform negation across sums and products: NOT(A + B) = (NOT A) · (NOT B) and NOT(A · B) = (NOT A) + (NOT B). (Định lý DeMorgan chuyển đổi phép phủ định qua tổng và tích: phủ định của OR bằng AND các phủ định, và ngược lại.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1424–L1431)",
+    "theory_excerpt": "- Apply Boolean algebra laws (identity, null, idempotent, distributive, etc.). (Áp dụng các luật của đại số Boolean (đồng nhất, vô hiệu, lũy đẳng, phân phối, …)).",
     "slide_comment": "Xét biểu thức: NOT(A + B) = ? Áp dụng Định lý DeMorgan để thay thế vào “?”.\nNOT A AND NOT B\nNOT(A + B) theo DeMorgan bằng (NOT A) AND (NOT B)"
   },
   {
@@ -3388,8 +3388,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: A NOR B)\n\n📝 Dịch đề:\n(Chọn 1 đáp án)\nXét biểu thức: NOT (A OR B)\nChọn biểu thức đúng bằng với biểu thức đã cho.\n\n📋 Dịch đáp án:\n- A: A NOR B\n- B: A NAND B\n- C: NOT A NOR B\n- D: NOT A OR B\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Theo định nghĩa các cổng logic tổ hợp:\n  + NOR (NOT-OR) cho đầu ra bằng phủ định của phép OR: A NOR B = NOT (A OR B) (chọn A).\n  + NAND (B) tương ứng với NOT (A AND B), không phải NOT (A OR B).\n  + C tương ứng NOT((NOT A) OR B) và D là (NOT A) OR B, đều khác bảng chân trị của NOR.\n\n💡 Mẹo nhớ:\nChữ 'N' đứng trước OR trong NOR là viết tắt của NOT → NOR = NOT(OR).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Basic and universal logic gates include NOR, defined as the logical complement of OR: A NOR B = NOT(A OR B). (Các cổng logic cơ bản và phổ quát gồm cổng NOR, được định nghĩa là phần bù logic của cổng OR: A NOR B = NOT(A OR B).)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1345–L1352)",
+    "theory_excerpt": "- Other operators: NAND, NOR, XOR (exclusive OR). (Các toán tử khác: NAND, NOR, XOR (OR loại trừ)).",
     "slide_comment": "Xét biểu thức: NOT (A OR B). Chọn biểu thức đúng bằng với biểu thức đã cho.\nA NOR B\nA NOR B tương đương phủ định (A OR B)"
   },
   {
