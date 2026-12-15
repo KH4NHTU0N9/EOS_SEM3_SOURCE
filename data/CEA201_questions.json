@@ -12990,8 +12990,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Được quản lý bởi hệ điều hành hiện tại)\n\n📝 Dịch đề:\nNếu một chương trình truy cập dữ liệu trong một tệp tin xác định, các thuộc tính của tệp như vị trí trên đĩa và thuộc tính tệp được quản lý như thế nào?\n\n📋 Dịch đáp án:\n- A: Chúng được quản lý bởi hệ điều hành hiện tại.\n- B: Chúng được quản lý bằng các biến của chương trình đang chạy.\n- C: Chúng được lưu trữ trên đĩa cứng.\n- D: Chúng được quản lý bởi lập trình viên.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Chương trình người dùng chỉ làm việc với tệp tin ở mức logic (tên tệp, đường dẫn, thao tác open/read/write) thông qua lời gọi hệ thống (system calls).\n2. Hệ điều hành (hệ thống tệp - File System của OS) quản lý toàn bộ siêu dữ liệu (metadata) như vị trí các sector/block trên đĩa, kích thước, quyền truy cập, thời gian tạo/sửa và bảo vệ tính toàn vẹn đĩa.\n3. Các phương án B, C, D chưa đúng vì chương trình ứng dụng và lập trình viên không tự quản lý ánh xạ block vật lý trên đĩa, còn C chỉ nêu nơi lưu trữ chứ không trả lời thành phần nào thực hiện việc quản lý thuộc tính tệp.\n\n💡 Mẹo nhớ:\nVị trí vật lý trên đĩa, quyền, thuộc tính file (metadata) luôn do Hệ điều hành (OS) quản lý thay cho ứng dụng.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "The operating system abstracts physical storage details by managing file metadata—such as disk block locations, access permissions, and attributes—on behalf of user programs. Nhờ hệ điều hành, ứng dụng chỉ cần truy cập file qua các lời gọi hệ thống chuẩn.",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1196–L1203)",
+    "theory_excerpt": "- Program = executable file (on disk). (Chương trình = tệp thực thi trên đĩa).",
     "slide_comment": "Nếu một chương trình truy cập dữ liệu trong một tập tin cụ thể, việc quản lý thuộc tính của tập tin như vị trí trên đĩa, thuộc tính tập tin được thực hiện thế nào?\nChúng được quản lý bởi hệ điều hành hiện tại\nOS lưu metadata và điều khiển truy cập tập tin cho chương trình."
   },
   {
@@ -13027,8 +13027,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Bộ xử lý đọc lệnh từ bộ nhớ (cache, bộ nhớ chính))\n\n📝 Dịch đề:\nXét các bước thực thi một lệnh máy, hãy chọn phát biểu đúng mô tả vai trò của bước nạp lệnh (fetching instruction).\n\n📋 Dịch đáp án:\n- A: Bộ xử lý đọc một lệnh từ bộ nhớ (cache, bộ nhớ chính).\n- B: Lệnh được giải mã để xác định hành động nào được yêu cầu.\n- C: Việc thực thi lệnh có thể yêu cầu thực hiện một số phép toán số học hoặc logic trên dữ liệu.\n- D: Kết quả của quá trình thực thi có thể yêu cầu ghi dữ liệu vào bộ nhớ hoặc mô-đun I/O.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Một chu kỳ lệnh cơ bản gồm các bước theo trình tự:\n   - Fetch (Nạp lệnh): Bộ xử lý đọc mã lệnh từ bộ nhớ (cache hoặc bộ nhớ chính) tại địa chỉ trong PC vào thanh ghi lệnh IR → trùng khớp với phương án A.\n   - Decode/Interpret (Giải mã): Giải mã lệnh để biết cần làm thao tác gì → mô tả ở B.\n   - Execute (Thực thi): Thực hiện phép toán ALU hoặc truy cập dữ liệu → mô tả ở C.\n   - Write-back/Store result: Ghi kết quả ra bộ nhớ hoặc I/O → mô tả ở D.\n\n💡 Mẹo nhớ:\nFetch = đọc lệnh từ bộ nhớ vào CPU; Decode/Interpret = giải mã; Execute = thực hiện phép tính/ghi kết quả.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "In the basic instruction cycle, the fetch step reads the next machine instruction from memory (cache or main memory) using the Program Counter address into the Instruction Register. Sau bước nạp lệnh mới đến bước giải mã và thực thi.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0239–L0246)",
+    "theory_excerpt": "- At the start of each cycle, the processor fetches an instruction from memory. (Đầu mỗi chu kỳ, bộ xử lý lấy một chỉ thị từ bộ nhớ.)",
     "slide_comment": "Xét các bước thực thi lệnh máy, phát biểu nào mô tả đúng vai trò của bước nạp lệnh (fetch instruction)?\nBộ xử lý đọc một lệnh từ bộ nhớ (cache, bộ nhớ chính)\nFetch lấy mã lệnh từ bộ nhớ vào CPU để chuẩn bị giải mã."
   },
   {
@@ -13064,8 +13064,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: HDD - Bộ nhớ chính - Cache L2 - Cache L1)\n\n📝 Dịch đề:\nSắp xếp các loại bộ nhớ sau theo thứ tự TĂNG DẦN về tốc độ truy cập:\n\n📋 Dịch đáp án:\n- A: HDD - Bộ nhớ chính - Cache L2 - Cache L1\n- B: HDD - Bộ nhớ chính - Cache L1 - Cache L2\n- C: HDD - Cache L2 - Cache L1 - Bộ nhớ chính\n- D: Bộ nhớ chính - Cache L2 - Cache L1 - HDD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo tháp phân cấp bộ nhớ (Memory Hierarchy), càng gần nhân CPU thì dung lượng càng nhỏ nhưng tốc độ truy cập càng NHANH:\n   - Chậm nhất: Ổ đĩa cứng (HDD, cỡ mili-giây).\n   - Nhanh hơn: Bộ nhớ chính / RAM (cỡ vài chục nano-giây).\n   - Nhanh hơn nữa: Cache L2 (vài nano-giây).\n   - Nhanh nhất trong danh sách: Cache L1 (vài chu kỳ xung nhịp, dưới 1–2 ns).\n2. Thứ tự TĂNG DẦN tốc độ (từ chậm nhất đến nhanh nhất) là: HDD → Main Memory → L2 cache → L1 cache (đáp án A).\n3. B sai vì xếp L1 chậm hơn L2; C và D xếp bộ nhớ chính nhanh hơn cache/HDD là sai hoàn toàn.\n\n💡 Mẹo nhớ:\nĐọc kỹ 'ascending' (tăng dần = chậm → nhanh) hay 'descending' (giảm dần = nhanh → chậm). Tốc độ: HDD < RAM < L3 < L2 < L1 < Register.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Along the memory hierarchy, access speed increases as storage moves closer to the CPU core: HDD (slowest) < Main Memory < L2 Cache < L1 Cache (fastest). Tốc độ tăng tỷ lệ nghịch với dung lượng và chi phí trên mỗi bit.",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0418–L0425)",
+    "theory_excerpt": "- Levels: L0 (inside CPU), L1, L2, L3. (Các cấp độ: L0 (bên trong CPU), L1, L2, L3).",
     "slide_comment": "Sắp xếp các loại bộ nhớ sau theo thứ tự tăng dần theo tốc độ truy cập:\nHDD – Bộ nhớ chính – Cache L2 – Cache L1\nHDD chậm nhất, L1 nhanh nhất vì nằm sát CPU."
   },
   {
