@@ -1049,8 +1049,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 1)\n\n📝 Dịch đề:\nĐầu ra của cổng NOT là gì khi đầu vào bằng 0?\n\n📋 Dịch đáp án:\n- A: 0\n- B: 1\n- C: Không xác định (Undefined)\n- D: 2\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Cổng NOT (cổng đảo) chỉ có 1 đầu vào và thực hiện phép phủ định logic.\n2. Khi đầu vào là 0, đầu ra là NOT(0) = 1.\n- Loại A (giữ nguyên giá trị), C (cổng NOT luôn xác định với đầu vào 0/1), D (không thuộc hệ nhị phân).\n\n💡 Mẹo nhớ:\nCổng NOT đảo bit: vào 0 ra 1, vào 1 ra 0.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "A NOT gate (inverter) produces the logical complement of its single binary input: 0 yields 1 and 1 yields 0. / Cổng NOT tạo ra giá trị bù logic của đầu vào: vào 0 ra 1 và vào 1 ra 0.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1375–L1382)",
+    "theory_excerpt": "+ Function: output = complement of input. (Chức năng: đầu ra = phần bù của đầu vào).",
     "slide_comment": ""
   },
   {
@@ -1090,8 +1090,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 1)\n\n📝 Dịch đề:\nKhi cả hai đầu vào đều bằng 0, kết quả của cổng NOR là gì?\n\n📋 Dịch đáp án:\n- A: 0\n- B: 1\n- C: 2\n- D: Không xác định (Undefined)\n- E: #NA\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Cổng NOR tương đương cổng OR nối tiếp cổng NOT: NOR(A, B) = NOT(A OR B).\n2. Khi A = 0 và B = 0:\n   - 0 OR 0 = 0\n   - NOT(0) = 1\n3. Vậy đầu ra của cổng NOR là 1.\n- Loại A (đây là kết quả cổng OR), C, D, E vì sai bảng chân lý cổng logic nhị phân.\n\n💡 Mẹo nhớ:\nCổng NOR chỉ cho kết quả 1 duy nhất khi TẤT CẢ đầu vào đều bằng 0.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "A NOR gate computes NOT(A OR B), outputting 1 if and only if all inputs are 0. / Cổng NOR thực hiện phép NOT(A OR B), chỉ cho đầu ra 1 khi mọi đầu vào đều bằng 0.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1345–L1352)",
+    "theory_excerpt": "- Other operators: NAND, NOR, XOR (exclusive OR). (Các toán tử khác: NAND, NOR, XOR (OR loại trừ)).",
     "slide_comment": ""
   },
   {
@@ -1131,8 +1131,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 0)\n\n📝 Dịch đề:\nKhi cả hai đầu vào đều bằng 1, kết quả của cổng NAND là gì?\n\n📋 Dịch đáp án:\n- A: 0\n- B: 1\n- C: 2\n- D: Không xác định (Undefined)\n- E: #NA\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Cổng NAND tương đương cổng AND nối tiếp cổng NOT: NAND(A, B) = NOT(A AND B).\n2. Khi A = 1 và B = 1:\n   - 1 AND 1 = 1\n   - NOT(1) = 0\n3. Vậy đầu ra của cổng NAND là 0.\n- Loại B (đây là đầu ra của cổng AND), C, D, E vì sai giá trị logic nhị phân.\n\n💡 Mẹo nhớ:\nCổng NAND chỉ cho kết quả 0 duy nhất khi TẤT CẢ đầu vào đều bằng 1.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "A NAND gate computes NOT(A AND B), outputting 0 if and only if all inputs are 1. / Cổng NAND thực hiện phép NOT(A AND B), chỉ cho đầu ra 0 khi mọi đầu vào đều bằng 1.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1345–L1352)",
+    "theory_excerpt": "- Other operators: NAND, NOR, XOR (exclusive OR). (Các toán tử khác: NAND, NOR, XOR (OR loại trừ)).",
     "slide_comment": "Cả 2 đầu vào là 1 thì đầu ra AND là 1, nên đầu ra NAND (phủ định AND) là 0."
   },
   {
