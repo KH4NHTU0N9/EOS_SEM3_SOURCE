@@ -5961,8 +5961,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Output depends on current inputs and past inputs)\n\n📝 Dịch đề:\nĐiều nào sau đây là đặc điểm của mạch tuần tự (sequential circuits) so với mạch tổ hợp (combinational circuits)?\n\n📋 Dịch đáp án:\n- A: Không sử dụng cổng logic\n- B: Đầu ra chỉ phụ thuộc vào các đầu vào hiện tại\n- C: Đầu ra phụ thuộc vào cả đầu vào hiện tại và các đầu vào trong quá khứ\n- D: Đơn giản hơn để thiết kế và triển khai\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Mạch tổ hợp (Combinational circuit)**: không có phần tử nhớ, đầu ra chỉ phụ thuộc vào tổ hợp đầu vào *hiện tại* (đây là nội dung của phương án B).\n2. **Mạch tuần tự (Sequential circuit)**: có phần tử nhớ (Flip-Flop / Latch) lưu trạng thái cũ, nên đầu ra phụ thuộc vào **cả đầu vào hiện tại lẫn các đầu vào trong quá khứ** (trạng thái trước đó).\n3. A sai vì mạch tuần tự vẫn dùng cổng logic kết hợp phần tử nhớ; D sai vì mạch tuần tự phức tạp hơn mạch tổ hợp.\n\n💡 Mẹo nhớ:\n**Tổ hợp** = chỉ phụ thuộc *hiện tại*; **Tuần tự** = có *nhớ* (Flip-Flop) nên phụ thuộc *hiện tại + quá khứ*.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Unlike combinational circuits whose outputs depend solely on current inputs, sequential circuits contain memory elements (flip-flops) so outputs depend on both current and past inputs. (Khác với mạch tổ hợp chỉ phụ thuộc đầu vào hiện tại, mạch tuần tự có phần tử nhớ nên đầu ra phụ thuộc cả đầu vào hiện tại và quá khứ.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1407–L1414)",
+    "theory_excerpt": "- Combinational circuit = output depends only on current inputs. (Mạch tổ hợp = đầu ra chỉ phụ thuộc vào đầu vào hiện tại).",
     "slide_comment": "Đặc điểm nào sau đây đúng về mạch tuần tự so với mạch tổ hợp?\nĐầu ra phụ thuộc vào đầu vào hiện tại và đầu vào trong quá khứ\nMạch tuần tự có phần tử nhớ nên đầu ra phụ thuộc lịch sử trạng thái."
   },
   {
@@ -5998,8 +5998,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Set-associative mapping)\n\n📝 Dịch đề:\nKỹ thuật ánh xạ cache nào chia cache thành nhiều tập (sets), và mỗi khối bộ nhớ chính có thể ánh xạ vào bất kỳ dòng nào trong một tập xác định?\n\n📋 Dịch đáp án:\n- A: Ánh xạ kết hợp theo tập (Set-associative mapping)\n- B: Ánh xạ trực tiếp (Direct mapping)\n- C: Ánh xạ kết hợp (Associative mapping)\n- D: Ánh xạ kết hợp hoàn toàn (Fully-associative mapping)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Set-associative mapping** là sự kết hợp giữa Direct và Fully-associative: cache được chia thành `v` **sets**, mỗi set có `k` lines; block `j` của RAM được ánh xạ cố định vào set `i = j mod v`, nhưng có thể đặt vào **bất kỳ line nào trong set đó**.\n2. B (Direct) chỉ cho phép 1 line duy nhất; C và D (Associative / Fully-associative) cho phép đặt vào bất kỳ line nào của toàn bộ cache (không chia set).\n\n💡 Mẹo nhớ:\nThấy cụm từ **\"number of sets\"** + **\"any line within a specific set\"** → chọn ngay **Set-associative mapping**.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Set-associative mapping divides the cache into sets of lines; each main memory block maps to one specific set (i = j mod v) and can reside in any line within that set. (Ánh xạ kết hợp theo tập chia cache thành nhiều set; mỗi block ánh xạ vào một set xác định và có thể nằm ở bất kỳ line nào trong set đó.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0462–L0469)",
+    "theory_excerpt": "- Set-Associative Mapping: Compromise; cache is divided into sets, block maps to any line in a set. (Ánh xạ tập hợp kết hợp: giải pháp thỏa hiệp; cache được chia thành các tập hợp, khối có thể ánh xạ vào bất kỳ dòng nào trong một tập).",
     "slide_comment": ""
   },
   {
@@ -6035,8 +6035,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Gate control signal from the control unit.)\n\n📝 Dịch đề:\nTín hiệu điều khiển nào chịu trách nhiệm mở tạm thời cổng (gate) để cho phép dữ liệu đi qua trong đường dữ liệu (data path)?\n\n📋 Dịch đáp án:\n- A: Tín hiệu truyền dữ liệu bus hệ thống (System bus data transfer signal)\n- B: Tín hiệu điều khiển bộ đệm bộ nhớ (Memory buffer control signal)\n- C: Tín hiệu kích hoạt ALU (ALU activation signal)\n- D: Tín hiệu điều khiển cổng từ khối điều khiển (Gate control signal from the control unit)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hoạt động vi thao tác (micro-operations) của khối điều khiển (Control Unit) bên trong đường dữ liệu CPU, mỗi tuyến truyền giữa các thanh ghi và bus nội bộ được nối qua các cổng logic (gates).\n2. **Gate control signal from the control unit** kích hoạt mở cổng tạm thời trong đúng một xung nhịp để dữ liệu đi qua theo đúng luồng thực thi lệnh.\n3. A, B, C là các tín hiệu phục vụ bus hệ thống, bộ đệm hoặc kích hoạt phép tính ALU, không phải tín hiệu mở cổng trên data path.\n\n💡 Mẹo nhớ:\nCâu hỏi nhắc tới **\"opening the gate\"** → khớp trực tiếp với **\"Gate control signal from the control unit\"**.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "During instruction execution, the Control Unit issues gate control signals that momentarily open data path gates to route data between internal registers, ALU, and system buses. (Khi thực thi lệnh, khối điều khiển phát các tín hiệu mở cổng tạm thời trên đường dữ liệu để truyền dữ liệu giữa thanh ghi, ALU và bus.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1824–L1831)",
+    "theory_excerpt": "- To perform above tasks, processor needs small internal memory to temporarily store data. (Để thực hiện các tác vụ trên, bộ xử lý cần một bộ nhớ trong nhỏ để lưu trữ tạm thời dữ liệu).",
     "slide_comment": ""
   },
   {
