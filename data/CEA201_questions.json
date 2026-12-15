@@ -11944,7 +11944,11 @@
     "explanation": "🎯 Đáp án đúng: C (C: It allows a programmer to place shared utilities or data in a segment accessible by other processes.)\n\n📝 Dịch đề:\nTại sao không gian địa chỉ phân đoạn (segmented address space) lại rất phù hợp cho việc chia sẻ giữa các tiến trình?\n\n📋 Dịch đáp án:\n- A: Nó bắt buộc tất cả tiến trình phải biên dịch lại trước khi chia sẻ dữ liệu.\n- B: Nó ép buộc tất cả tiến trình phải dùng chung một phân đoạn bộ nhớ duy nhất.\n- C: Nó cho phép lập trình viên đặt các tiện ích hoặc dữ liệu dùng chung vào một phân đoạn mà các tiến trình khác có thể truy cập được.\n- D: Nó cho phép lập trình viên đặt các tiện ích hoặc dữ liệu dùng chung vào một phân đoạn mà các tiến trình khác có thể truy cập được.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Cơ chế phân đoạn (Segmentation) tổ chức bộ nhớ theo từng khối logic độc lập (code, data, stack, thư viện dùng chung) với kích thước linh hoạt.\n2. Nhờ tách thành các segment logic có thuộc tính bảo vệ riêng, lập trình viên/HĐH có thể đặt dữ liệu hoặc hàm tiện ích dùng chung vào một segment và cho phép nhiều tiến trình cùng trỏ/truy cập tới segment đó mà không cần nhân bản dữ liệu hay biên dịch lại.\n3. Loại trừ:\n   - A sai: Không cần biên dịch lại các tiến trình.\n   - B sai: Mỗi tiến trình vẫn có các phân đoạn riêng, chỉ chia sẻ phân đoạn cần thiết.\n   - Lưu ý: Trên slide gốc, phương án C và D có nội dung in trùng nhau hoàn toàn, và đáp án chính thức của slide là C.\n\n💡 Mẹo nhớ:\nSegmentation chia bộ nhớ theo module logic -> cực kỳ thuận tiện cho chia sẻ (sharing) và bảo vệ (protection).",
     "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
     "theory_excerpt": "Segmentation divides memory into logical variable-sized segments (code, data, stack), making it easy to share common routines or data structures safely across processes. (Phân đoạn chia bộ nhớ thành các đoạn logic có kích thước thay đổi, giúp dễ dàng chia sẻ hàm tiện ích hoặc dữ liệu dùng chung an toàn giữa các tiến trình.)",
-    "slide_comment": ""
+    "slide_comment": "",
+    "alt_answers": [
+      "D"
+    ],
+    "suspect_answer": "Trên slide gốc, phương án C và D có nội dung in trùng nhau hoàn toàn (\"It allows a programmer to place shared utilities or data in a segment accessible by other processes.\"), nên D cũng đúng tương đương đáp án C."
   },
   {
     "id": 319,
