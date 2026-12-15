@@ -12879,8 +12879,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Cân bằng phân phối công việc giữa nhân lớn và nhân nhỏ)\n\n📝 Dịch đề:\nTrong bộ xử lý đa nhân không đồng nhất (heterogeneous multicore), một số nhân có hiệu năng cao (big cores) trong khi các nhân khác tiết kiệm điện (small cores). Thách thức chính khi khai thác hiệu quả kiến trúc này là gì?\n\n📋 Dịch đáp án:\n- A: Cân bằng phân phối khối lượng công việc giữa các nhân lớn (big) và nhân nhỏ (small).\n- B: Tăng số lượng nhân nhỏ để đạt hiệu năng ngang bằng với các nhân lớn.\n- C: Sử dụng tập lệnh giống hệt nhau cho tất cả các nhân.\n- D: Giảm kích thước vật lý của các nhân lớn.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Kiến trúc đa nhân bất đối xứng/không đồng nhất (ví dụ ARM big.LITTLE hoặc Intel P-core/E-core) kết hợp nhân hiệu năng cao (tốn điện) với nhân tiết kiệm điện (hiệu năng vừa phải).\n2. Thách thức lớn nhất ở lớp hệ điều hành/bộ lập lịch (scheduler) và phần cứng là phân phối và cân bằng tải công việc (workload distribution): gán tác vụ nặng/khẩn cấp cho big core và tác vụ nền/nhẹ cho small core để tối ưu đồng thời hiệu năng và điện năng.\n3. Các phương án khác sai vì:\n   - B: Small core được thiết kế để tiết kiệm điện cho tác vụ nhẹ, không thể thay thế hiệu năng đơn luồng của big core.\n   - C: Nhiều thiết kế không đồng nhất như big.LITTLE thực tế vẫn dùng chung một tập lệnh ISA để dễ di chuyển tiến trình, đó không phải thách thức vận hành chính.\n   - D: Giảm kích thước vật lý thuộc về công nghệ bán dẫn, không phải bài toán khai thác kiến trúc.\n\n💡 Mẹo nhớ:\nHeterogeneous multicore (big.LITTLE) ⇒ bài toán khó nhất là LẬP LỊCH / CÂN BẰNG TẢI giữa big core và small core.",
-    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2425–L2527)",
-    "theory_excerpt": "Heterogeneous multicore designs combine high-performance cores and energy-efficient cores; efficiently scheduling and balancing workloads across dissimilar cores is the key operational challenge. Việc phân phối tác vụ hợp lý quyết định hiệu năng và mức tiêu thụ năng lượng.",
+    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2483–L2490)",
+    "theory_excerpt": "- Number of processor cores on chip. (Số lượng lõi xử lý trên chip).",
     "slide_comment": ""
   },
   {
@@ -12916,8 +12916,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Cân bằng giữa tốc độ và dung lượng qua các mức cache)\n\n📝 Dịch đề:\nTrong các bộ xử lý hiện đại, tại sao bộ nhớ cache thường được tổ chức thành nhiều mức như L1, L2 và L3?\n\n📋 Dịch đáp án:\n- A: Để cân bằng sự đánh đổi giữa tốc độ và dung lượng bằng cách có các mức cache khác nhau.\n- B: Để tiết kiệm diện tích chip bằng cách giảm kích thước cache và tăng kích thước bộ nhớ chính.\n- C: Để cung cấp khả năng dự phòng trong trường hợp cache bị lỗi.\n- D: Để cải thiện tính nhất quán cache (cache coherence) trong các hệ thống đa bộ xử lý.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Cache càng sát CPU (L1) cần cực nhanh nên chỉ thiết kế được dung lượng nhỏ (vài chục KB); các mức xa hơn (L2, L3) có dung lượng lớn hơn nhiều (hàng trăm KB đến hàng chục MB) với độ trễ cao hơn một chút nhưng vẫn nhanh hơn RAM rất nhiều.\n2. Phân tầng L1–L2–L3 giúp tối ưu bài toán đánh đổi giữa tốc độ truy cập và dung lượng lưu trữ.\n3. Các phương án khác sai vì:\n   - B: Thêm L2, L3 thực chất tốn thêm rất nhiều diện tích transistor trên chip (die area) chứ không phải giảm cache.\n   - C: L1/L2/L3 phục vụ hiệu năng phân cấp, không nhằm dự phòng phần cứng hỏng.\n   - D: Nhiều mức cache riêng thực ra làm bài toán cache coherence phức tạp hơn chứ không đơn giản hóa nó.\n\n💡 Mẹo nhớ:\nThấy câu hỏi 'Why multi-level cache (L1, L2, L3)?' ⇒ chọn ngay 'balance trade-off between speed and size'.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Organizing cache into L1, L2, and L3 levels balances the trade-off between access latency and storage capacity along the memory hierarchy. Tầng gần CPU ưu tiên tốc độ tối đa, tầng dưới ưu tiên dung lượng lớn để tăng tỷ lệ hit tổng thể.",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0418–L0425)",
+    "theory_excerpt": "- Levels: L0 (inside CPU), L1, L2, L3. (Các cấp độ: L0 (bên trong CPU), L1, L2, L3).",
     "slide_comment": "Trong bộ xử lý hiện đại, tại sao bộ nhớ cache thường được tổ chức thành nhiều mức như L1, L2, L3?\nĐể cân bằng đánh đổi giữa tốc độ và kích thước bằng cách có nhiều mức cache khác nhau\nCache gần CPU nhỏ nhưng nhanh, xa hơn thì lớn hơn nhưng chậm hơn."
   },
   {
@@ -12953,8 +12953,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Khả năng thực thi nhiều phép toán đồng thời)\n\n📝 Dịch đề:\nTrong các bộ số học và logic song song (parallel ALUs), yếu tố chính quyết định sự cải thiện hiệu năng là gì?\n\n📋 Dịch đáp án:\n- A: Số lượng thanh ghi trong hệ thống.\n- B: Kích thước của bộ nhớ đệm lệnh (instruction cache).\n- C: Khả năng thực thi nhiều phép toán đồng thời.\n- D: Tốc độ xung nhịp của bộ xử lý.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Mục đích thiết kế nhiều ALU hoạt động song song (trong kiến trúc superscalar hoặc xử lý vector/song song) là tăng số lượng phép tính số học/logic được xử lý trong cùng một khoảng thời gian.\n2. Do đó, yếu tố quyết định hiệu năng của parallel ALUs chính là khả năng thực thi nhiều phép toán đồng thời (concurrently/simultaneously).\n3. Các phương án A, B, D tuy ảnh hưởng chung đến CPU nhưng không phải đặc trưng cốt lõi của 'parallel ALUs'.\n\n💡 Mẹo nhớ:\nParallel ALUs = song song các phép toán → từ khóa đáp án là 'simultaneously' (đồng thời).",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
-    "theory_excerpt": "Having multiple parallel ALUs/functional units increases processor throughput primarily by enabling multiple independent arithmetic and logic operations to execute simultaneously. Khả năng tính toán đồng thời là nguyên lý cốt lõi giúp tăng hiệu năng.",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2127–L2134)",
+    "theory_excerpt": "- Goal: maximize parallel execution → high performance. (Mục tiêu: tối đa hóa thực thi song song → hiệu năng cao).",
     "slide_comment": ""
   },
   {
