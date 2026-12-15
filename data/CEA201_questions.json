@@ -4025,8 +4025,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: I/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp)\n\n📝 Dịch đề:\nThanh ghi cơ bản nào giúp CPU kết nối với thiết bị I/O? (Câu hỏi gốc đã bằng tiếng Việt)\n\n📋 Dịch đáp án:\n- A: I/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong mô hình kết nối mức đỉnh của máy tính (Chương 3 - Stallings):\n  + I/OAR (I/O Address Register) chỉ định một thiết bị hoặc cổng I/O cụ thể.\n  + I/OBR (I/O Buffer Register) dùng để trao đổi dữ liệu giữa mô-đun I/O và bộ xử lý (CPU).\n  + Tương tự như cặp MAR/MBR đối với bộ nhớ chính, cặp thanh ghi cơ bản phục vụ kết nối I/O là I/OAR và I/OBR (chọn A).\n\n💡 Mẹo nhớ:\nBộ nhớ chính dùng MAR + MBR; thiết bị I/O dùng I/OAR (địa chỉ) + I/OBR (dữ liệu đệm).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "CPU interacts with I/O modules via I/OAR (specifying a particular I/O device) and I/OBR (exchanging data between an I/O module and the processor). (CPU giao tiếp với mô-đun I/O thông qua I/OAR để định địa chỉ thiết bị và I/OBR để trao đổi dữ liệu.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0286–L0293)",
+    "theory_excerpt": "(Chờ I/O dài: Nếu không có ngắt, CPU sẽ rảnh → ngắt giúp cải thiện hiệu suất.)",
     "slide_comment": "Thanh ghi cơ bản nào giúp CPU kết nối với thiết bị I/O?\nI/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp"
   },
   {
@@ -4062,8 +4062,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 10 tasks/sec)\n\n📝 Dịch đề:\nMột hệ thống song song hoàn thành 500 tác vụ trong 50 giây. Thông lượng (throughput) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 10 tác vụ/giây\n- B: 5 tác vụ/giây\n- C: 15 tác vụ/giây\n- D: 20 tác vụ/giây\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Thông lượng (Throughput) là số lượng tác vụ (công việc/lệnh) hoàn thành trên một đơn vị thời gian:\n  Throughput = Số tác vụ / Thời gian = 500 tasks / 50 sec = 10 tasks/sec.\n- Các phương án B (5), C (15), D (20) đều sai phép chia 500 / 50.\n\n💡 Mẹo nhớ:\nThroughput = Tổng số công việc hoàn thành ÷ Tổng thời gian thực hiện (500 / 50 = 10).",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
-    "theory_excerpt": "System throughput measures the rate of work completed per unit time (tasks/second), increasing when parallel processing units execute independent workloads concurrently. (Thông lượng hệ thống đo lượng công việc hoàn thành trên mỗi đơn vị thời gian, tăng lên nhờ xử lý song song.)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2303–L2310)",
+    "theory_excerpt": "- Scheduling: any CPU can schedule tasks → must avoid conflicts; assign ready processes properly. (Lập lịch: bất kỳ CPU nào cũng có thể lập lịch → phải tránh xung đột; gán tiến trình sẵn sàng hợp lý).",
     "slide_comment": ""
   },
   {
@@ -4103,7 +4103,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Y = 10 + 7)\n\n📝 Dịch đề:\nHãy chọn một thao tác mà không cần gọi bất kỳ tiện ích/dịch vụ nào của hệ điều hành.\n\n📋 Dịch đáp án:\n- A: Y = 10 + 7\n- B: Đọc một số nguyên từ bàn phím.\n- C: In dữ liệu ra màn hình.\n- D: Đọc dữ liệu từ một tệp.\n- E: Không có phương án nào khác\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Phân tích từng thao tác:\n  + A (Y = 10 + 7): Phép cộng số học thuần túy được thực hiện trực tiếp bởi ALU/thanh ghi của CPU ở chế độ người dùng (user mode), không cần lời gọi hệ thống (system call) tới OS.\n  + B (đọc bàn phím), C (in ra màn hình), D (đọc file) đều là các thao tác I/O hoặc quản lý hệ thống tệp, bắt buộc phải thông qua các dịch vụ/lời gọi hệ thống của hệ điều hành.\n  + E sai vì A là đáp án đúng.\n\n💡 Mẹo nhớ:\nThao tác thuần tính toán trong CPU (cộng trừ nhân chia biến) không cần OS; hễ đụng bàn phím, màn hình, file, mạng (I/O) là phải gọi OS.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1138)",
     "theory_excerpt": "The operating system provides privileged utilities and system calls for I/O operations and file access, whereas pure arithmetic instructions execute directly on the CPU without OS intervention. (Hệ điều hành cung cấp dịch vụ và lời gọi hệ thống cho I/O và tệp tin, còn phép toán số học chạy trực tiếp trên CPU.)",
     "slide_comment": ""
   },
