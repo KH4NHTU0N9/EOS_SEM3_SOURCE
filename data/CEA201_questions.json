@@ -5517,8 +5517,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 2's complement)\n\n📝 Dịch đề:\nCách biểu diễn nào hiệu quả nhất để thực hiện các phép toán số học trên số nguyên có dấu?\n\n📋 Dịch đáp án:\n- A: Dấu - độ lớn (Sign-magnitude)\n- B: Bù 2 (2's complement)\n- C: Bù 1 & bù 2 (1's & 2's complement)\n- D: Bù 1 (1's complement)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **2's complement (Bù 2)** là chuẩn biểu diễn số nguyên có dấu phổ biến và hiệu quả nhất trong phần cứng máy tính vì:\n   - Chỉ có **duy nhất một biểu diễn cho số 0** (khác với Sign-magnitude và 1's complement có cả `+0` và `-0`).\n   - Phép cộng và trừ xử lý đồng nhất bằng cùng một mạch cộng (không cần kiểm tra dấu hay cộng vòng bit nhớ `end-around carry` như bù 1).\n2. A và D đều gặp vấn đề hai số 0 và mạch tính phức tạp hơn.\n\n💡 Mẹo nhớ:\nMọi CPU hiện đại đều dùng **2's complement (Bù 2)** cho số nguyên có dấu vì chỉ có 1 số 0 và cộng/trừ cực gọn.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "Signed binary integers are most efficiently represented in 2's complement because it provides a unique representation of zero and unifies addition and subtraction in hardware. (Số nguyên có dấu được biểu diễn hiệu quả nhất bằng bù 2 vì chỉ có một giá trị 0 duy nhất và thống nhất phép cộng/trừ trên phần cứng.)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1567–L1574)",
+    "theory_excerpt": "- Integer arithmetic: ADD, SUB, MUL, DIV. (Số học nguyên: ADD, SUB, MUL, DIV).",
     "slide_comment": "Biểu diễn nào hiệu quả nhất khi thực hiện tính toán số nguyên có dấu?\nBù hai (2’s complement)\n2’s complement giúp tính toán số học đơn giản và xử lý dấu chính xác."
   },
   {
@@ -5554,8 +5554,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Running)\n\n📝 Dịch đề:\nTrạng thái nào cho biết một tiến trình hiện đang được bộ xử lý thực thi?\n\n📋 Dịch đáp án:\n- A: Đang chạy (Running)\n- B: Sẵn sàng (Ready)\n- C: Mới tạo (NewBorn / New)\n- D: Bị dừng (Halted / Exit)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong mô hình 5 trạng thái tiến trình của Hệ điều hành (Chapter 8: New → Ready → Running → Blocked → Exit):\n   - **Running**: tiến trình đang chiếm giữ CPU và thực thi lệnh.\n   - **Ready**: đã đủ điều kiện chạy nhưng đang xếp hàng chờ CPU.\n   - **New/NewBorn**: mới được khởi tạo.\n   - **Halted/Exit**: đã kết thúc thực thi.\n\n💡 Mẹo nhớ:\nĐang thực thi trên CPU = **Running**; đã sẵn sàng nhưng chờ đến lượt = **Ready**.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "In the five-state process model (New, Ready, Running, Blocked, Exit), the Running state indicates that the process is currently executing instructions on the processor. (Trong mô hình 5 trạng thái tiến trình, trạng thái Running cho biết tiến trình đang trực tiếp thực thi lệnh trên CPU.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1226–L1233)",
+    "theory_excerpt": "+ New → Ready → Running → Blocked (Waiting) → Exit. (Mới → Sẵn sàng → Đang chạy → Bị chặn (chờ) → Kết thúc).",
     "slide_comment": "Trạng thái nào biểu thị tiến trình đang được CPU thực thi?\nĐang chạy (Running)\nTiến trình xử lý lệnh ngay tại CPU là trạng thái running."
   },
   {
@@ -5591,7 +5591,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Application Binary Interface)\n\n📝 Dịch đề:\nThành phần nào định nghĩa giao diện lời gọi hệ thống tới hệ điều hành và hỗ trợ tính khả chuyển ở mức mã nhị phân (binary portability)?\n\n📋 Dịch đáp án:\n- A: Giao diện nhị phân ứng dụng (Application Binary Interface - ABI)\n- B: Giao diện lập trình ứng dụng (Application Programming Interface - API)\n- C: Kiến trúc tập lệnh (Instruction Set Architecture - ISA)\n- D: Bộ xử lý trung tâm (Central Processing Unit - CPU)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **ABI (Application Binary Interface)** định nghĩa chuẩn giao tiếp ở mức nhị phân giữa chương trình đã biên dịch với hệ điều hành (giao diện system call) và phần cứng (quy ước thanh ghi, gọi hàm), giúp file nhị phân chạy được trên các hệ thống tương thích (**binary portability**).\n2. B (**API**) định nghĩa giao diện ở mức *mã nguồn* (source-code portability); C (**ISA**) định nghĩa tập lệnh máy cho trình biên dịch/lập trình viên assembly; D (**CPU**) là phần cứng thực thi.\n\n💡 Mẹo nhớ:\nPhân biệt: **API** = khả chuyển mức *mã nguồn*; **ABI** = khả chuyển mức *nhị phân (binary portability)*.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1138)",
     "theory_excerpt": "The Application Binary Interface (ABI) defines the binary-level interface for system calls to the OS and hardware conventions, enabling binary portability across compatible systems. (ABI định nghĩa giao diện mức nhị phân cho các lời gọi hệ thống tới HĐH, giúp chương trình nhị phân có tính khả chuyển.)",
     "slide_comment": "Thành phần nào định nghĩa giao diện lời gọi hệ thống và hỗ trợ khả năng chạy nhị phân trên nhiều hệ thống?\nGiao diện nhị phân ứng dụng (Application Binary Interface – ABI)\nABI cho phép chương trình chạy đúng trên nhiều nền tảng phần cứng."
   },
