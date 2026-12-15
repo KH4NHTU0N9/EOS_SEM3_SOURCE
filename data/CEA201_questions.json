@@ -1406,7 +1406,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 8)\n\n📝 Dịch đề:\nCó bao nhiêu thanh ghi đa dụng (general-purpose registers) trong tổ chức thanh ghi của các bộ vi xử lý Intel 80386 đến Pentium 4?\n\n📋 Dịch đáp án:\n- A: 8\n- B: 16\n- C: 4\n- D: 12\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kiến trúc x86 32-bit (IA-32, từ dòng Intel 80386 đến Pentium 4), bộ xử lý cung cấp 8 thanh ghi đa dụng 32-bit:\n   EAX, EBX, ECX, EDX, ESI, EDI, EBP và ESP.\n2. Vì vậy đáp án là 8.\n- Loại B (16 thanh ghi đa dụng là của kiến trúc x86-64 / AMD64 đời sau), C (4 chỉ tính EAX–EDX), D (không đúng).\n\n💡 Mẹo nhớ:\nIntel 80386–Pentium 4 (32-bit) có 8 thanh ghi đa dụng (EAX, EBX, ECX, EDX, ESI, EDI, EBP, ESP); 64-bit mới lên 16.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1863–L1870)",
     "theory_excerpt": "The Intel 80386 through Pentium 4 (IA-32) microprocessor register organization provides 8 general-purpose 32-bit registers (EAX–EDX, ESI, EDI, EBP, ESP). / Tổ chức thanh ghi từ Intel 80386 đến Pentium 4 có 8 thanh ghi đa dụng 32 bit.",
     "slide_comment": ""
   },
@@ -1443,8 +1443,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 8 rows)\n\n📝 Dịch đề:\nNếu bạn có một hàm Boolean gồm 3 biến, bảng chân lý sẽ có bao nhiêu hàng?\n\n📋 Dịch đáp án:\n- A: 8 hàng\n- B: 3 hàng\n- C: 6 hàng\n- D: 12 hàng\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Mỗi biến Boolean nhận 2 giá trị (0 hoặc 1).\n2. Với n biến độc lập, số tổ hợp đầu vào (tức số hàng của bảng chân lý) là 2^n.\n3. Với n = 3 biến: số hàng = 2^3 = 8 hàng.\n- Loại B (= n), C (= 2n), D (= 4n) vì dùng sai công thức lũy thừa 2^n.\n\n💡 Mẹo nhớ:\nBảng chân lý n biến luôn có đúng 2^n hàng (3 biến → 2^3 = 8).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "A Boolean function of n binary variables has 2^n possible input combinations, yielding 2^n rows in its truth table. / Hàm Boolean gồm n biến nhị phân có 2^n tổ hợp đầu vào nên bảng chân lý có 2^n hàng.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1393–L1400)",
+    "theory_excerpt": "+ Truth table = inverse of AND. (Bảng chân trị = đảo của AND).",
     "slide_comment": "Số hàng bảng chân lý của hàm Boolean n biến = 2^n = 2^3 = 8."
   },
   {
@@ -1480,8 +1480,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 307%)\n\n📝 Dịch đề:\nTheo định luật Amdahl cho hệ đa xử lý, nếu chỉ có 10% mã nguồn là tuần tự cố hữu (f = 0.9), khi chạy chương trình trên hệ thống đa nhân có 4 bộ xử lý, hệ số tăng tốc (speedup factor) đạt được sẽ là\n\n📋 Dịch đáp án:\n- A: 307%\n- B: 297%\n- C: 317%\n- D: 327%\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng định luật Amdahl: Speedup = 1 / ((1 - f) + f / N).\n2. Thay số: phần song song hóa f = 0.9, phần tuần tự (1 - f) = 0.1, số bộ xử lý N = 4:\n   Speedup = 1 / (0.1 + 0.9 / 4) = 1 / (0.1 + 0.225) = 1 / 0.325 ≈ 3.0769.\n3. Quy đổi sang phần trăm: 3.0769 × 100% ≈ 307.7%, khớp với phương án làm tròn 307% (hoặc 308% trong ghi chú).\n- Loại B, C, D vì lệch khỏi giá trị tính theo công thức 1 / 0.325.\n\n💡 Mẹo nhớ:\nĐịnh luật Amdahl: Speedup = 1 / ((1 - f) + f/N), trong đó f là phần SONG SONG hóa được (0.9 chứ không phải 0.1!).",
-    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2425–L2527)",
-    "theory_excerpt": "Amdahl's law gives speedup as S = 1 / ((1 - f) + f / N), where f is the parallelizable fraction and N is the number of processors. / Định luật Amdahl tính hệ số tăng tốc S = 1 / ((1 - f) + f / N) với f là phần song song hóa và N là số bộ xử lý.",
+    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2455–L2462)",
+    "theory_excerpt": "- Amdahl’s Law: speedup limited by fraction of program that is sequential. (Định luật Amdahl: tốc độ tăng bị giới hạn bởi phần tuần tự của chương trình).",
     "slide_comment": "Speedup = 1 / ((1 - f) + f / N) = 1 / (0.1 + 0.9 / 4) = 1 / 0.325 ≈ 3.077 ≈ 307%."
   },
   {
