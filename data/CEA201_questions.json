@@ -2092,8 +2092,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 2.50)\n\n📝 Dịch đề:\nMột chương trình dành 75% thời gian thực thi cho một phần có thể cải tiến nhanh hơn gấp 5 lần. Hệ số tăng tốc (speedup) tối đa đạt được cho toàn bộ chương trình là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 2.50\n- B: 1.82\n- C: 3.33\n- D: 4.00\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng Định luật Amdahl: Speedup = 1 / ((1 − f) + f / k).\n2. Trong đó phần được cải tiến f = 0.75 (75%), phần không đổi 1 − f = 0.25, hệ số cải tiến k = 5.\n3. Thay số: Speedup = 1 / (0.25 + 0.75 / 5) = 1 / (0.25 + 0.15) = 1 / 0.40 = 2.50.\n4. Vậy chọn A (2.50). B, C, D sai phép tính.\n\n💡 Mẹo nhớ:\nAmdahl tổng quát cho mọi cải tiến phần cứng/phần mềm: phần f nhanh gấp k lần → S = 1 / ((1 − f) + f/k).",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "General Amdahl's Law calculates overall speedup as S = 1 / ((1 − f) + f/k) when fraction f of execution time is sped up by factor k. (Định luật Amdahl tổng quát tính tăng tốc toàn cục S = 1 / ((1 − f) + f/k) khi phần f được tăng tốc k lần.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0184–L0191)",
+    "theory_excerpt": "- Deals with the potential speedup of a program using multiple processors compared to a single processor (Xem xét khả năng tăng tốc của một chương trình khi dùng nhiều bộ xử lý so với một bộ xử lý duy nhất.)",
     "slide_comment": ""
   },
   {
@@ -2129,7 +2129,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 400 MB/s)\n\n📝 Dịch đề:\nNếu mỗi ổ đĩa trong mảng RAID 0 có băng thông 100 MB/s và có 4 ổ đĩa, tổng băng thông (lý tưởng) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 400 MB/s\n- B: 500 MB/s\n- C: 200 MB/s\n- D: 300 MB/s\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. RAID 0 (striping) chia dữ liệu thành các strip ghi/đọc song song trên toàn bộ N ổ đĩa mà không có parity hay mirror.\n2. Trong điều kiện lý tưởng, băng thông cộng gộp tỷ lệ thuận với số ổ đĩa: Băng thông tổng = 4 × 100 MB/s = 400 MB/s.\n3. Loại B (500), C (200), D (300).\n\n💡 Mẹo nhớ:\nRAID 0 với N ổ đĩa giống nhau cho dung lượng lý tưởng = N × C và băng thông đọc/ghi lý tưởng = N × B.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0696–L0703)",
     "theory_excerpt": "RAID 0 (non-redundant striping) distributes data strips across N disks, achieving ideal aggregate I/O throughput of N times a single disk's bandwidth. (RAID 0 phân dải không dự phòng trên N ổ đĩa, đạt băng thông lý tưởng gấp N lần băng thông một ổ đơn.)",
     "slide_comment": "Nếu mỗi ổ đĩa trong một mảng RAID 0 có băng thông 100 MB/s và có tổng cộng 4 ổ đĩa, tổng băng thông lý tưởng là bao nhiêu?\n\nA. 400 MB/s.\n\nRAID 0 phân chia dữ liệu trên nhiều ổ đĩa để tăng tốc độ đọc và ghi. Trong điều kiện lý tưởng, tổng băng thông bằng tổng băng thông của các ổ đĩa.\n\nTổng băng thông = 4 × 100 = 400 MB/s."
   },
@@ -2166,8 +2166,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 000101 000000000011)\n\n📝 Dịch đề:\nTrong cơ chế phân trang bộ nhớ (memory paging), một chương trình có 6 trang (dùng 3 bit cho số trang, 12 bit cho offset). Các giá trị trong bảng trang (page table) là 7, 8, 5, 2, 9, 10. Địa chỉ vật lý nhị phân của địa chỉ logic nhị phân 010 000000000011 là gì nếu số khung trang (frame number) được biểu diễn bằng 6 bit?\n\n📋 Dịch đáp án:\n- A: 000101 000000000011\n- B: 000111 000000000011\n- C: 000000 000000010111\n- D: 001001 000000000011\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tách địa chỉ logic 010 000000000011:\n   - Page number (3 bit đầu) = 010₂ = 2 (hệ thập phân).\n   - Offset (12 bit sau) = 000000000011.\n2. Tra bảng trang (chỉ số bắt đầu từ 0): Page 0 → 7, Page 1 → 8, Page 2 → 5, Page 3 → 2, Page 4 → 9, Page 5 → 10.\n   Vậy Page 2 ánh xạ sang Frame số 5.\n3. Đổi Frame 5 sang nhị phân 6-bit: 5₁₀ = 000101₂.\n4. Ghép Frame number + Offset (giữ nguyên offset): 000101 000000000011 → Chọn A.\n   (B dùng frame 7 = Page 0; D dùng frame 9 = Page 4; C ghép sai vào phần offset).\n\n💡 Mẹo nhớ:\nDịch địa chỉ phân trang: chỉ đổi Page number → Frame number qua Page Table, còn phần Offset luôn giữ nguyên y hệt!",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "In paging, a logical address (page number + offset) is translated to a physical address by looking up the frame number in the page table while keeping the offset unchanged. (Trong phân trang, địa chỉ logic gồm số trang + offset được dịch sang địa chỉ vật lý bằng cách tra số khung trong page table và giữ nguyên offset.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1290–L1297)",
+    "theory_excerpt": "- Logical address = (page number, offset). (Địa chỉ logic = (số trang, độ dời)).",
     "slide_comment": "Trong cơ chế phân trang bộ nhớ, một chương trình chứa 6 trang, sử dụng 3 bit cho số trang và 12 bit cho độ lệch. Các giá trị trong bảng trang lần lượt là 7, 8, 5, 2, 9, 10. Địa chỉ vật lý nhị phân của địa chỉ logic nhị phân 010 000000000011 là gì nếu số khung trang được biểu diễn bằng 6 bit?\n\nA. 000101 000000000011.\n- Số trang: 010 = 2.\n- Trang số 2 tương ứng với khung trang số 5 (bảng trang bắt đầu từ 0).\n- Số 5 biểu diễn bằng 6 bit là 000101.\n- Độ lệch giữ nguyên là 000000000011.\nĐịa chỉ vật lý = 000101 000000000011."
   },
   {
