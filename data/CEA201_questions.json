@@ -1295,8 +1295,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 8)\n\n📝 Dịch đề:\nMột lệnh cộng 1 vào giá trị tại một ô nhớ gồm 5 giai đoạn: nạp mã lệnh (2 chu kỳ bus), nạp địa chỉ toán hạng (2 chu kỳ bus), nạp toán hạng (2 chu kỳ bus), cộng 1 vào toán hạng (1 chu kỳ bus), và lưu toán hạng (3 chu kỳ bus). Một ngắt gửi yêu cầu ở đầu giai đoạn nạp địa chỉ toán hạng (fetch operand address). Sau bao nhiêu chu kỳ thì bộ xử lý bước vào chu trình xử lý ngắt?\n\n📋 Dịch đáp án:\n- A: 6\n- B: 7\n- C: 8\n- D: 9\n- E: 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. CPU luôn thực thi xong lệnh hiện tại rồi mới chuyển sang chu trình xử lý ngắt.\n2. Ngắt đến vào ĐẦU giai đoạn 'fetch operand address', nên chỉ giai đoạn 'fetch opcode' đã hoàn thành.\n3. Cộng số chu kỳ bus của 4 giai đoạn còn lại:\n   fetch operand address (2) + fetch operand (2) + add 1 to operand (1) + store operand (3) = 8 chu kỳ bus.\n- Loại A, B, D, E vì đếm thiếu hoặc thừa giai đoạn.\n\n💡 Mẹo nhớ:\nĐọc kỹ ngắt đến ở ĐẦU stage nào thì tính tổng chu kỳ từ chính stage đó đến hết lệnh.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "With interrupts enabled, the processor completes every remaining step of the current instruction before entering the interrupt cycle. / Khi cho phép ngắt, bộ xử lý hoàn thành toàn bộ các bước còn lại của lệnh hiện hành trước khi vào chu trình ngắt.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0256–L0263)",
+    "theory_excerpt": "+ 0101 941h: Add AC with contents of memory address 941h. (0101 941h: Cộng AC với nội dung tại địa chỉ bộ nhớ 941h.)",
     "slide_comment": "Ngắt xuất hiện đầu stage fetch operand address → còn 4 stage (2 + 2 + 1 + 3 = 8 bus cycles)."
   },
   {
@@ -1332,7 +1332,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 4)\n\n📝 Dịch đề:\nTrong khái niệm Cửa sổ thanh ghi (Register Windows), có bao nhiêu nhóm thanh ghi?\n\n📋 Dịch đáp án:\n- A: 4\n- B: 3\n- C: 2\n- D: Không phân biệt (No distinction)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kiến trúc RISC sử dụng Register Windows (như SPARC), một cửa sổ thanh ghi tại một thời điểm được chia làm 4 nhóm:\n   - Global registers (toàn cục, dùng chung mọi hàm)\n   - Input / Parameter registers (nhận tham số truyền vào)\n   - Local registers (biến cục bộ riêng của hàm)\n   - Output / Temporary registers (truyền tham số ra hàm con)\n2. Vì vậy có tất cả 4 nhóm thanh ghi.\n- Loại B (3 nhóm chỉ tính phần cửa sổ cục bộ mà bỏ sót Global), C, D.\n\n💡 Mẹo nhớ:\nNhớ 4 chữ cái G-I-L-O trong Register Windows: Global, Input, Local, Output.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2002–L2009)",
     "theory_excerpt": "RISC register windows organize registers into four functional groups: Global, Input (Parameter), Local, and Output (Temporary) registers. / Cửa sổ thanh ghi RISC chia thanh ghi thành 4 nhóm: Global, Input (Parameter), Local và Output (Temporary).",
     "slide_comment": "4 nhóm chính: Global Registers, Input Registers, Local Registers, Output Registers."
   },
@@ -1369,8 +1369,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 4)\n\n📝 Dịch đề:\nCó bao nhiêu phân loại hệ thống song song phổ biến do Flynn đề xuất?\n\n📋 Dịch đáp án:\n- A: 2\n- B: 3\n- C: 4\n- D: 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phân loại Flynn (Flynn's taxonomy) dựa trên số lượng luồng lệnh (Instruction stream) và luồng dữ liệu (Data stream) chia hệ thống máy tính thành 4 loại:\n   - SISD (Single Instruction, Single Data)\n   - SIMD (Single Instruction, Multiple Data)\n   - MISD (Multiple Instruction, Single Data)\n   - MIMD (Multiple Instruction, Multiple Data)\n2. Do đó có 4 phân loại.\n- Loại A, B, D vì số tổ hợp giữa Single/Multiple cho Instruction và Data là 2 × 2 = 4.\n\n💡 Mẹo nhớ:\nFlynn's taxonomy = 2 loại luồng (Instruction, Data) × 2 trạng thái (Single, Multiple) = 4 phân loại.",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
-    "theory_excerpt": "Flynn's taxonomy classifies computer architectures into four categories: SISD, SIMD, MISD, and MIMD. / Phân loại Flynn chia kiến trúc máy tính thành 4 loại: SISD, SIMD, MISD và MIMD.",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2288–L2295)",
+    "theory_excerpt": "+ All memory access via common bus → performance bottleneck. (Mọi truy cập bộ nhớ đều qua bus chung → nghẽn hiệu năng).",
     "slide_comment": "4 loại chính: SISD, SIMD, MISD, MIMD."
   },
   {
