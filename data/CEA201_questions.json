@@ -12209,8 +12209,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Các chương trình hệ điều hành có đặc quyền)\n\n📝 Dịch đề:\nCác thanh ghi điều khiển và trạng thái (control and status registers) được sử dụng bởi thực thể nào để điều khiển hoạt động của bộ xử lý?\n\n📋 Dịch đáp án:\n- A: Các chương trình hệ điều hành có đặc quyền (privileged).\n- B: Các lập trình viên ngôn ngữ máy hoặc hợp ngữ.\n- C: Các thiết bị I/O bên ngoài.\n- D: Các mô-đun bộ nhớ chính.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Thanh ghi trong CPU gồm 2 nhóm chính: thanh ghi nhìn thấy được bởi người dùng (user-visible) và thanh ghi điều khiển/trạng thái (control and status registers như PC, IR, MAR, MBR, PSW).\n2. Phần lớn các thanh ghi điều khiển và trạng thái không cho phép chương trình người dùng thông thường tự ý thay đổi trực tiếp mà do bộ xử lý và các chương trình hệ điều hành ở chế độ đặc quyền (privileged/kernel mode) sử dụng để điều phối tiến trình, ngắt và bảo vệ bộ nhớ.\n3. Các phương án B, C, D sai vì lập trình viên ứng dụng thông thường, thiết bị I/O hay module RAM không trực tiếp dùng các thanh ghi đặc quyền này để điều khiển CPU.\n\n💡 Mẹo nhớ:\nControl & status registers = dành cho CPU và OS ở chế độ privileged, tách biệt với user-visible registers.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "Control and status registers are employed by the control unit and privileged operating system routines to control processor execution and system state. Hầu hết các thanh ghi này ẩn với người dùng thông thường và chỉ hệ điều hành đặc quyền mới quản lý được.",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1841–L1848)",
+    "theory_excerpt": "- Used by OS (privileged programs) to control execution. (Được Hệ điều hành (các chương trình đặc quyền) dùng để điều khiển quá trình thực thi).",
     "slide_comment": "Các thanh ghi điều khiển và trạng thái được dùng bởi thực thể nào để điều khiển hoạt động của bộ xử lý?\nChương trình hệ điều hành ở mức đặc quyền\nOS dùng để điều khiển CPU và trạng thái hoạt động."
   },
   {
@@ -12246,8 +12246,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: ALU và CU)\n\n📝 Dịch đề:\nBộ xử lý trung tâm (CPU) của máy tính IAS bao gồm _____.\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chính và ALU (đơn vị số học và logic).\n- B: ALU (đơn vị số học và logic) và CU (đơn vị điều khiển).\n- C: CU (đơn vị điều khiển) và mô-đun I/O.\n- D: ALU (đơn vị số học và logic) và mô-đun I/O.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Máy tính IAS (của John von Neumann) có 4 thành phần mức cao: Bộ nhớ chính (Main Memory), ALU (xử lý dữ liệu), CU (điều khiển giải mã và thực thi lệnh), và thiết bị I/O.\n2. Trong cấu trúc đó, CPU của máy IAS (cũng như kiến trúc Von Neumann cơ bản) gồm hai khối cốt lõi là ALU (Arithmetic and Logic Unit) và CU (Control Unit) cùng các thanh ghi nội bộ.\n3. Các phương án A, C, D sai vì bộ nhớ chính và mô-đun I/O nằm ngoài CPU (là các thành phần hệ thống kết nối với CPU).\n\n💡 Mẹo nhớ:\nCông thức chuẩn mọi máy Von Neumann/IAS: CPU = ALU + CU (+ thanh ghi); Main Memory và I/O nằm ngoài CPU.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "The IAS computer follows the von Neumann architecture, where the CPU consists of the Arithmetic and Logic Unit (ALU) and the Program Control Unit (CU). Main memory and I/O modules reside outside the CPU.",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0069–L0076)",
+    "theory_excerpt": "- Examples: ENIAC, EDVAC, IAS computer. (Ví dụ: ENIAC, EDVAC, máy tính IAS.)",
     "slide_comment": "CPU của máy IAS gồm _____\nALU và đơn vị điều khiển (CU)\nIAS dùng kiến trúc Von Neumann nên CPU = ALU + CU."
   },
   {
@@ -12283,8 +12283,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Thế hệ thứ ba sử dụng transistor)\n\n📝 Dịch đề:\nTrong quá trình phát triển của máy tính, phát biểu nào sau đây là SAI?\n\n📋 Dịch đáp án:\n- A: Thế hệ thứ hai sử dụng transistor.\n- B: Thế hệ thứ nhất sử dụng ống chân không (vacuum tubes).\n- C: Thế hệ thứ tư sử dụng mạch tích hợp (integrated circuit).\n- D: Thế hệ thứ ba sử dụng transistor.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Lịch sử phân chia các thế hệ máy tính theo công nghệ phần cứng cơ bản:\n   - Thế hệ 1: Ống chân không (Vacuum tubes) → B đúng.\n   - Thế hệ 2: Transistor → A đúng.\n   - Thế hệ 3: Mạch tích hợp (Integrated Circuits - IC, mức SSI/MSI) → D nói 'thế hệ 3 dùng transistor' là SAI.\n   - Thế hệ 4+: Mạch tích hợp mật độ cao hơn (LSI, VLSI, vi xử lý — bản chất vẫn là IC) → C đúng.\n\n💡 Mẹo nhớ:\nNhớ mốc 4 thế hệ: 1-Đèn chân không, 2-Transistor, 3-IC, 4-VLSI/Vi xử lý.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "Computer generations are categorized by hardware technology: 1st generation used vacuum tubes, 2nd used transistors, 3rd introduced integrated circuits (ICs), and 4th+ used LSI/VLSI microprocessors. Thế hệ thứ ba chuyển sang dùng vi mạch tích hợp IC chứ không còn dùng transistor rời.",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0097–L0104)",
+    "theory_excerpt": "- Moore’s Law: Transistor count doubles every 18–24 months. (Định luật Moore: Số lượng transistor tăng gấp đôi sau mỗi 18–24 tháng.)",
     "slide_comment": "Phát biểu nào sai về quá trình phát triển máy tính?\nThế hệ thứ ba dùng transistor\nThế hệ ba dùng mạch tích hợp IC, transistor thuộc thế hệ hai."
   },
   {
