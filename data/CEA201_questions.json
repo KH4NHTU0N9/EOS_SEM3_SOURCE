@@ -3088,8 +3088,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Instruction address calculation)\n\n📝 Dịch đề:\n__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.\n\n📋 Dịch đáp án:\n- A: Phương án A (xem ghi chú slide gốc)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Tính địa chỉ lệnh (Instruction address calculation)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong sơ đồ chu kỳ lệnh (Instruction Cycle State Diagram - Chương 3), bước đầu tiên trước khi nạp lệnh (Instruction fetch) là tính toán địa chỉ của lệnh kế tiếp cần thực thi.\n2. Thông thường thao tác này tăng giá trị bộ đếm chương trình (PC) lên một khoảng cố định bằng độ dài lệnh vừa thực thi → đó chính là bước Instruction address calculation (IAC) → Chọn C.\n3. Các phương án A, B, D trên slide gốc bị thiếu ảnh/nội dung nên không phải đáp án đúng.\n\n💡 Mẹo nhớ:\nThấy 'determine the address of the next instruction' + 'adding a fixed number to the address of the previous instruction' → Instruction address calculation.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Instruction Address Calculation (IAC) determines the address of the next instruction to be executed, usually by adding a fixed offset to the Program Counter (PC). (Bước tính địa chỉ lệnh IAC xác định địa chỉ của lệnh kế tiếp cần thực thi, thường bằng cách cộng một giá trị cố định vào thanh ghi PC.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0242–L0249)",
+    "theory_excerpt": "(Sau khi lấy lệnh, PC được tăng để trỏ đến chỉ thị tiếp theo.)",
     "slide_comment": "__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.\nInstruction address calculation\nĐây là bước tính toán địa chỉ bộ đếm chương trình (PC) để chuyển sang lệnh tiếp theo."
   },
   {
@@ -3125,8 +3125,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Machine parallelism)\n\n📝 Dịch đề:\n______ được xác định bởi số lượng lệnh có thể được nạp và thực thi cùng một lúc (số lượng pipeline song song) và bởi tốc độ cũng như độ tinh vi của các cơ chế mà bộ xử lý dùng để tìm các lệnh độc lập.\n\n📋 Dịch đáp án:\n- A: Song song mức lệnh (Instruction-level parallelism - ILP)\n- B: Song song mức máy (Machine parallelism)\n- C: Cả song song mức lệnh và song song mức máy\n- D: Không có phương án nào đúng\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Theo kiến trúc bộ xử lý superscalar (William Stallings, Chương 16):\n  + Machine parallelism (song song mức máy) phản ánh năng lực phần cứng: phụ thuộc vào số lượng lệnh có thể nạp và thực thi đồng thời (số pipeline song song) cùng độ tinh vi của cơ chế tìm lệnh độc lập (register renaming, out-of-order issue...).\n  + Instruction-level parallelism (A - ILP) là tính chất của chương trình, được xác định bởi tần suất phụ thuộc dữ liệu thật (true data dependencies) và phụ thuộc điều khiển (procedural dependencies) giữa các lệnh.\n  + C và D sai vì định nghĩa trong đề mô tả chính xác riêng khái niệm Machine parallelism.\n\n💡 Mẹo nhớ:\nThấy 'number of parallel pipelines' + 'mechanisms that processor uses' (khả năng phần cứng máy) → chọn Machine parallelism; còn phụ thuộc dữ liệu trong code → ILP.",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
-    "theory_excerpt": "Machine parallelism is determined by the number of parallel pipelines and hardware mechanisms to find independent instructions, whereas ILP depends on data and procedural dependencies in code. (Song song mức máy phụ thuộc số pipeline song song và cơ chế phần cứng tìm lệnh độc lập, còn ILP phụ thuộc mức độ phụ thuộc dữ liệu trong mã nguồn.)",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2127–L2134)",
+    "theory_excerpt": "- Superscalar: multiple instructions issued & executed in parallel. (Superscalar: nhiều lệnh được phát hành và thực thi song song).",
     "slide_comment": "_______ được xác định bởi số lượng lệnh có thể được nạp và thực thi cùng một lúc và bởi tốc độ cũng như sự tinh vi của các cơ chế mà bộ xử lý sử dụng để tìm các lệnh độc lập."
   },
   {
@@ -3162,8 +3162,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Instruction fetch)\n\n📝 Dịch đề:\n______: Đọc lệnh từ vị trí lưu trữ trong bộ nhớ đưa vào bộ xử lý.\n\n📋 Dịch đáp án:\n- A: Nạp lệnh (Instruction fetch)\n- B: Giải mã thao tác lệnh (Instruction operation decoding)\n- C: Tính toán địa chỉ toán hạng (Operand address calculation)\n- D: Thao tác dữ liệu (Data operation)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong biểu đồ trạng thái chu trình lệnh (Instruction Cycle State Diagram):\n  + Bước 1 — Instruction fetch (A): Đọc lệnh từ ô nhớ (theo địa chỉ ở PC) vào bộ xử lý (IR).\n  + Bước 2 — Instruction operation decoding (B): Phân tích mã lệnh (opcode) để xác định thao tác cần làm.\n  + Bước 3 — Operand address calculation (C): Tính địa chỉ của toán hạng nếu lệnh tham chiếu bộ nhớ hoặc I/O.\n  + Bước 4 — Data operation (D): Thực hiện phép toán số học hoặc logic trên dữ liệu đã nạp.\n\n💡 Mẹo nhớ:\n'Read instruction from memory into processor' = lấy/nạp lệnh → Instruction fetch (bước đầu tiên của chu trình lệnh).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "The instruction cycle begins with Instruction Fetch (reading the instruction from memory into the processor), followed by decoding, operand fetch, execution, and optional interrupt handling. (Chu trình lệnh bắt đầu bằng nạp lệnh từ bộ nhớ vào CPU, tiếp theo là giải mã, lấy toán hạng, thực thi và xử lý ngắt nếu có.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0307–L0314)",
+    "theory_excerpt": "+ Processor ↔ Memory: Instruction fetch, data read/write. (Bộ xử lý ↔ Bộ nhớ: Lấy chỉ thị, đọc/ghi dữ liệu.)",
     "slide_comment": "________________ đọc chỉ thị từ vị trí của nó trong bộ nhớ vào bộ xử lý.\nInstruction fetch\nĐây là bước đầu tiên trong chu trình xử lý lệnh."
   },
   {
