@@ -5295,8 +5295,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Direct)\n\n📝 Dịch đề:\nChế độ định địa chỉ nào cho phép chỉ định trực tiếp địa chỉ bộ nhớ ngay trong câu lệnh?\n\n📋 Dịch đáp án:\n- A: Trực tiếp (Direct)\n- B: Gián tiếp (Indirect)\n- C: Gián tiếp qua thanh ghi (Register Indirect)\n- D: Dịch chuyển (Displacement)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong chế độ định địa chỉ **Direct** (trực tiếp), trường địa chỉ `A` nằm ngay trong lệnh chính là địa chỉ hiệu dụng của toán hạng trong bộ nhớ: `EA = A`.\n2. B (**Indirect**): `EA = (A)` (ô nhớ `A` chứa địa chỉ thật); C (**Register Indirect**): `EA = (R)` (thanh ghi `R` chứa địa chỉ thật); D (**Displacement**): `EA = A + (R)`.\n\n💡 Mẹo nhớ:\nCông thức nhanh: Immediate (`Operand = A`), **Direct (`EA = A`)**, Indirect (`EA = (A)`).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "In Direct addressing, the address field of the instruction directly contains the effective address of the operand (EA = A), requiring only one memory reference to fetch the data. (Trong định địa chỉ trực tiếp, trường địa chỉ của lệnh chứa trực tiếp địa chỉ hiệu dụng của toán hạng EA = A.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1650–L1657)",
+    "theory_excerpt": "- Instruction gives memory address containing full operand address. (Lệnh cung cấp địa chỉ bộ nhớ chứa toàn bộ địa chỉ toán hạng).",
     "slide_comment": "Chế độ định địa chỉ nào cho phép chỉ định trực tiếp địa chỉ bộ nhớ ngay trong lệnh?\nĐịnh địa chỉ trực tiếp (Direct addressing)\nLệnh chứa trực tiếp địa chỉ ô nhớ cần truy cập."
   },
   {
@@ -5332,8 +5332,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Simultaneous multithreading)\n\n📝 Dịch đề:\nKhái niệm kiến trúc nào liên quan đến việc nhân bản các dãy thanh ghi để tạo điều kiện chia sẻ tài nguyên pipeline giữa nhiều luồng?\n\n📋 Dịch đáp án:\n- A: Xử lý đường ống (Pipelining)\n- B: Siêu vô hướng (Superscalar)\n- C: Đa luồng đồng thời (Simultaneous multithreading)\n- D: Siêu đường ống (Superpipelining)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Simultaneous Multithreading (SMT)** (ví dụ Hyper-Threading của Intel) nhân bản tập thanh ghi kiến trúc (register banks) cho mỗi luồng phần cứng, nhờ đó nhiều luồng có thể phát lệnh đồng thời để tận dụng chung các đơn vị thực thi và pipeline của một lõi.\n2. A (Pipelining) chia một lệnh thành nhiều tầng gối đầu nhau; B (Superscalar) phát nhiều lệnh cùng lúc từ *một* luồng; D (Superpipelining) chia pipeline thành nhiều tầng sâu hơn.\n\n💡 Mẹo nhớ:\nThấy **replicating register banks** + **multiple threads** chia sẻ pipeline → chọn **Simultaneous multithreading (SMT)**.",
-    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2425–L2527)",
-    "theory_excerpt": "Simultaneous Multithreading (SMT) replicates register banks so multiple hardware threads can share superscalar pipeline resources simultaneously, improving processor utilization. (Đa luồng đồng thời SMT nhân bản các dãy thanh ghi để nhiều luồng phần cứng chia sẻ tài nguyên pipeline đồng thời.)",
+    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2430–L2437)",
+    "theory_excerpt": "1.3. Simultaneous Multithreading (SMT): Replicate register banks so multiple threads share pipeline resources. (Đa luồng đồng thời (SMT): nhân bản các tập thanh ghi để nhiều luồng chia sẻ tài nguyên đường ống).",
     "slide_comment": "Khái niệm kiến trúc nào liên quan đến việc nhân bản các tập thanh ghi để chia sẻ tài nguyên pipeline cho nhiều luồng?\nSiêu đa luồng đồng thời (Simultaneous multithreading)\nSMT cho phép nhiều luồng dùng chung pipeline bằng nhân bản tập thanh ghi."
   },
   {
@@ -5369,8 +5369,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Cache)\n\n📝 Dịch đề:\nLoại bộ nhớ nào có tốc độ nhanh nhất và dung lượng nhỏ nhất?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ đệm (Cache)\n- B: Bộ nhớ chính (Main memory)\n- C: Ổ đĩa cứng (HDD)\n- D: Đĩa từ (Magnetic Disk)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo quy luật phân cấp bộ nhớ (Chapter 4), khi đi lên đỉnh tháp thì **tốc độ càng nhanh, chi phí/bit càng cao và dung lượng càng nhỏ**.\n2. Trong 4 lựa chọn (Cache, Main memory, HDD, Magnetic Disk), **Cache** nằm ở tầng cao nhất nên có tốc độ nhanh nhất và dung lượng nhỏ nhất.\n\n💡 Mẹo nhớ:\nLên đỉnh tháp bộ nhớ: **Tốc độ tăng – Dung lượng giảm – Giá/bit tăng** (Registers > **Cache** > RAM > Disk).",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Moving up the memory hierarchy (from magnetic disk to main memory to cache) decreases capacity and access time while increasing speed and cost per bit. (Đi lên trên trong phân cấp bộ nhớ từ đĩa từ qua RAM đến cache thì dung lượng giảm nhưng tốc độ tăng mạnh.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0404–L0411)",
+    "theory_excerpt": "- Principle: Combine multiple technologies for balance of capacity, speed, cost. (Nguyên tắc: Kết hợp nhiều công nghệ để cân bằng giữa dung lượng, tốc độ và chi phí).",
     "slide_comment": "Loại bộ nhớ nào có tốc độ nhanh nhất và dung lượng nhỏ nhất?\nBộ nhớ đệm Cache\nCache có tốc độ cao nhất nhưng dung lượng hạn chế."
   },
   {
