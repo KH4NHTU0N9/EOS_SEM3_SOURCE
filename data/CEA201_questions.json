@@ -10043,7 +10043,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Reduction in memory accesses, saving time)\n\n📝 Dịch đề:\nMột trong những lợi thế của việc sử dụng tập thanh ghi (register file) trong kiến trúc máy tính là gì?\n\n📋 Dịch đáp án:\n- A: Giảm số lần truy cập bộ nhớ, giúp tiết kiệm thời gian\n- B: Sử dụng không gian hiệu quả hơn nhờ thích ứng động\n- C: Xử lý hiệu quả cả biến cục bộ và biến toàn cục\n- D: Quản lý việc lưu trú trong cache dễ dàng hơn\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tập thanh ghi (register file) kích thước lớn (nhất là trong kiến trúc RISC với cửa sổ thanh ghi / trình biên dịch tối ưu) giữ các biến cục bộ và toán hạng hay dùng ngay bên trong CPU.\n2. Truy cập thanh ghi nhanh hơn rất nhiều so với truy cập RAM, nhờ đó giảm đáng kể số lần phải đọc/ghi bộ nhớ và tiết kiệm thời gian thực thi.\n- Loại B, C, D vì tập thanh ghi có kích thước cố định, chủ yếu tối ưu biến cục bộ/trung gian của hàm chứ không quản lý biến toàn cục động hay cư trú cache.\n\n💡 Mẹo nhớ:\nRegister file nằm ngay trong CPU → giữ biến hay dùng để giảm truy cập bộ nhớ ngoài (giảm memory traffic).",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2020–L2027)",
     "theory_excerpt": "A large register file keeps frequently used local variables inside the CPU, reducing slow main-memory accesses and improving execution speed. (Tập thanh ghi lớn giữ biến hay dùng ngay trong CPU, giúp giảm truy cập bộ nhớ và tiết kiệm thời gian.)",
     "slide_comment": "Một trong những lợi thế của việc sử dụng tập thanh ghi (register file) trong kiến trúc máy tính là gì?\nGiảm số lần truy cập bộ nhớ, tiết kiệm thời gian\nThanh ghi nằm trong CPU nên truy xuất nhanh hơn nhiều so với truy cập bộ nhớ chính."
   },
@@ -10080,8 +10080,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Both data and instructions are stored in the memory)\n\n📝 Dịch đề:\nĐiều nào sau đây đúng về định dạng bộ nhớ của máy tính IAS?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ của IAS gồm 1000 ô nhớ (gọi là word), mỗi word dài 32 bit\n- B: Chỉ dữ liệu được lưu trong bộ nhớ\n- C: Cả dữ liệu và lệnh đều được lưu trữ trong bộ nhớ\n- D: Chỉ lệnh được lưu trong bộ nhớ\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Máy tính IAS (1952, John von Neumann) là nguyên mẫu kinh điển của kiến trúc chương trình lưu trữ (stored-program computer).\n2. Theo thiết kế IAS: bộ nhớ gồm 1000 ô nhớ (words), mỗi word dài **40 bit** (chứa 1 số nhị phân 40 bit hoặc 2 lệnh 20 bit), và **cả dữ liệu lẫn lệnh** đều nằm chung trong cùng một bộ nhớ này.\n- Loại A vì IAS dùng word **40 bit**, không phải 32 bit; loại B và D vì sai nguyên lý lưu trữ chung lệnh và dữ liệu.\n\n💡 Mẹo nhớ:\nMáy IAS (von Neumann): 1000 words × 40 bits (không phải 32 bits!), lưu CHUNG cả dữ liệu và lệnh.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "The IAS computer (von Neumann architecture) stores both instructions and data in a single memory of 1000 40-bit words. (Máy tính IAS lưu trữ cả lệnh và dữ liệu trong cùng một bộ nhớ gồm 1000 từ nhớ 40 bit.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0069–L0076)",
+    "theory_excerpt": "+ IAS Computer (1952, John von Neumann): Introduced the stored program concept (program + data stored in memory). (Máy tính IAS (1952, John von Neumann): Giới thiệu khái niệm chương trình lưu trữ (chương trình + dữ liệu được lưu trong bộ nhớ).)",
     "slide_comment": "Điều gì đúng về định dạng bộ nhớ IAS?\nCả dữ liệu và lệnh đều được lưu trữ trong bộ nhớ\nIAS là kiến trúc lưu trữ chương trình, cả lệnh và dữ liệu đều nằm trong cùng bộ nhớ."
   },
   {
@@ -10117,8 +10117,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Nó tăng thông lượng lệnh và cải thiện hiệu năng)\n\n📝 Dịch đề:\nLợi ích của tổ chức superscalar so với tổ chức scalar là gì?\n\n📋 Dịch đáp án:\n- A: Nó tăng thông lượng lệnh và cải thiện hiệu năng\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ xử lý scalar thông thường chỉ phát hành (issue) tối đa 1 lệnh trong mỗi chu kỳ xung nhịp.\n2. Bộ xử lý superscalar nhân bản nhiều đơn vị thực thi (ALU, FPU...) và có mạch lập lịch song song để nạp, phát hành và thực thi **nhiều lệnh độc lập đồng thời** trong cùng một chu kỳ.\n3. Kết quả là tăng thông lượng lệnh (instruction throughput / IPC > 1) và cải thiện rõ rệt hiệu năng (A).\n\n💡 Mẹo nhớ:\nScalar = tối đa 1 lệnh/chu kỳ; Superscalar = nhiều pipeline song song → tăng thông lượng lệnh (IPC > 1).",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
-    "theory_excerpt": "A superscalar processor uses multiple parallel pipelines to issue and execute multiple independent instructions per clock cycle, increasing instruction throughput and performance over scalar designs. (Kiến trúc superscalar thực thi nhiều lệnh đồng thời mỗi chu kỳ giúp tăng thông lượng và hiệu năng.)",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2207–L2214)",
+    "theory_excerpt": "(Kết quả ví dụ: càng nhân bản nhiều → tăng tốc độ cao hơn so với kiến trúc scalar cơ bản).",
     "slide_comment": "Lợi ích của tổ chức superscalar so với tổ chức scalar là gì?\nNó tăng thông lượng lệnh và cải thiện hiệu năng\nSuperscalar cho phép thực thi nhiều lệnh song song trong một chu kỳ."
   },
   {
