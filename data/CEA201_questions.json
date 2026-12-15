@@ -5073,8 +5073,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Vacuum tubes)\n\n📝 Dịch đề:\nLinh kiện nào sau đây đã được sử dụng trong máy tính ENIAC đầu tiên?\n\n📋 Dịch đáp án:\n- A: Transistor lưỡng cực (Bipolar transistors)\n- B: Transistor trường (Field transistors)\n- C: Đèn điện tử chân không (Vacuum tubes)\n- D: Vi mạch bán dẫn (Semiconductor ICs)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **ENIAC** (1943–1946) là máy tính điện tử thế hệ thứ nhất, sử dụng khoảng 18.000 **đèn điện tử chân không (Vacuum tubes)**.\n2. Thế hệ thứ 2 mới chuyển sang dùng **Transistor** (A, B), và thế hệ thứ 3 mới sử dụng **mạch tích hợp bán dẫn IC** (D).\n\n💡 Mẹo nhớ:\nNhớ 4 thế hệ phần cứng: Gen 1 = **Vacuum tubes** (ENIAC/IAS) → Gen 2 = Transistor → Gen 3 = IC → Gen 4 = Microprocessor.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "First-generation computers such as ENIAC and the IAS computer were built using vacuum tube technology before the invention of transistors and integrated circuits. (Máy tính thế hệ thứ nhất như ENIAC và IAS được chế tạo bằng công nghệ đèn điện tử chân không trước khi có transistor và vi mạch.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0068–L0075)",
+    "theory_excerpt": "+ ENIAC (1943–46): First general-purpose electronic digital computer, used for military calculations, later for hydrogen bomb feasibility. (ENIAC (1943–46): Máy tính điện tử kỹ thuật số đa dụng đầu tiên, dùng cho tính toán quân sự, sau đó cho khả thi bom hydro.)",
     "slide_comment": "Thành phần nào được sử dụng trong máy tính ENIAC đầu tiên?\nĐèn điện tử chân không (Vacuum tubes)\nThời kỳ đầu chưa có transistor và IC."
   },
   {
@@ -5110,7 +5110,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Round Robin (RR))\n\n📝 Dịch đề:\nThuật toán nào sau đây thường không được sử dụng để thay thế khối trong bộ nhớ đệm (cache)?\n\n📋 Dịch đáp án:\n- A: Ít được dùng gần đây nhất (Least Recently Used - LRU)\n- B: Vào trước ra trước (First-In-First-Out - FIFO)\n- C: Ít được dùng thường xuyên nhất (Least Frequently Used - LFU)\n- D: Xoay vòng theo lượt (Round Robin - RR)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khi cache đầy và cần thay thế một line (trong ánh xạ kết hợp hoàn toàn hoặc theo tập), 4 thuật toán thay thế cache phổ biến là **LRU**, **FIFO**, **LFU** và **Random**.\n2. **Round Robin (RR)** là thuật toán lập lịch CPU (CPU scheduling) chia lát thời gian cho các tiến trình trong hệ điều hành, không dùng để thay thế dòng cache.\n\n💡 Mẹo nhớ:\nCache replacement chỉ có **LRU, FIFO, LFU, Random**; thấy **Round Robin** là thuật toán lập lịch tiến trình của OS → loại ngay.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0465–L0472)",
     "theory_excerpt": "Common cache replacement algorithms include Least Recently Used (LRU), First-In-First-Out (FIFO), Least Frequently Used (LFU), and Random; Round Robin is an OS CPU scheduling policy. (Các thuật toán thay thế cache phổ biến gồm LRU, FIFO, LFU và Random; còn Round Robin là giải thuật lập lịch CPU của hệ điều hành.)",
     "slide_comment": "Thuật toán nào sau đây không thường được sử dụng trong thay thế bộ nhớ đệm (cache)?\nRound Robin (RR)\nRR không được dùng trong thay thế cache, chủ yếu dùng cho lập lịch CPU."
   },
@@ -5147,8 +5147,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Control Unit (CU))\n\n📝 Dịch đề:\nThành phần nào sau đây của CPU chịu trách nhiệm điều khiển hệ thống thực thi các lệnh?\n\n📋 Dịch đáp án:\n- A: Khối số học và logic (ALU)\n- B: Khối điều khiển (Control Unit - CU)\n- C: Các thanh ghi (Registers)\n- D: Bộ nhớ truy cập ngẫu nhiên (RAM)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Control Unit (CU)** giải mã lệnh và phát ra các tín hiệu điều khiển để điều phối CPU cũng như toàn hệ thống thực hiện lệnh.\n2. A (ALU) chỉ thực hiện tính toán; C (Registers) lưu dữ liệu/địa chỉ tạm thời bên trong CPU; D (RAM) là bộ nhớ chính nằm ngoài CPU.\n\n💡 Mẹo nhớ:\nTừ khóa **direct / control** (điều khiển, điều phối thực thi) → chọn **Control Unit (CU)**.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The Control Unit (CU) controls the operation of the CPU and directs system components to fetch, decode, and execute instructions. (Khối điều khiển CU điều phối hoạt động của CPU và chỉ đạo các thành phần hệ thống nạp, giải mã và thực thi lệnh.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0057–L0064)",
+    "theory_excerpt": "- Control Unit (CU): Directs CPU operations and overall computer activity. (Đơn vị điều khiển (CU): Chỉ đạo hoạt động của CPU và toàn bộ máy tính.)",
     "slide_comment": "Thành phần nào sau đây của CPU chịu trách nhiệm điều khiển hệ thống thực thi các lệnh?\nBộ điều khiển (Control Unit – CU)\nCU điều phối và điều khiển toàn bộ quá trình thi hành lệnh."
   },
   {
