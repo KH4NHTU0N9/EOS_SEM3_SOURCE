@@ -12764,8 +12764,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Thực thi nhiều hơn một lệnh trong mỗi chu kỳ máy)\n\n📝 Dịch đề:\nTrong kiến trúc máy tính Superscalar, mục tiêu chính của việc sử dụng đồng thời nhiều đơn vị thực thi/xử lý là để:\n\n📋 Dịch đáp án:\n- A: Tăng tốc độ xử lý bằng cách tăng tần số xung nhịp CPU.\n- B: Cải thiện hiệu năng bằng cách thực thi nhiều hơn một lệnh trong mỗi chu kỳ máy.\n- C: Giảm kích thước của CPU để tiết kiệm năng lượng.\n- D: Tăng cường năng lực tính toán bằng cách tăng số lượng nhân (core) CPU.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Pipeline vô hướng (scalar pipeline) lý tưởng chỉ hoàn thành tối đa 1 lệnh/chu kỳ xung nhịp (IPC ≤ 1).\n2. Kiến trúc Superscalar bổ sung nhiều đường ống/đơn vị thực thi song song (nhiều ALU, FPU) ngay bên trong một nhân xử lý để phát hành và thực thi đồng thời nhiều lệnh độc lập, giúp đạt thông lượng lớn hơn 1 lệnh/chu kỳ máy (IPC > 1).\n3. Các phương án khác sai vì:\n   - A: Superscalar khai thác song song mức lệnh (ILP), không phải tăng xung nhịp.\n   - C: Thêm nhiều đơn vị thực thi làm CPU phức tạp hơn chứ không giảm kích thước.\n   - D: Tăng số core là kiến trúc Multicore, khác với Superscalar trong một nhân.\n\n💡 Mẹo nhớ:\nSuperscalar = nhiều pipeline song song trong 1 nhân ⇒ thực thi > 1 lệnh mỗi chu kỳ (IPC > 1).",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
-    "theory_excerpt": "A superscalar processor incorporates multiple parallel execution pipelines to issue and execute more than one instruction per clock cycle, exploiting instruction-level parallelism (ILP). Mục tiêu cốt lõi của superscalar là vượt ngưỡng 1 lệnh/chu kỳ của pipeline thường.",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2131)",
+    "theory_excerpt": "- Goal: maximize parallel execution → high performance. (Mục tiêu: tối đa hóa thực thi song song → hiệu năng cao).",
     "slide_comment": "Trong kiến trúc máy tính SuperScalar, mục tiêu chính của việc tận dụng nhiều bộ xử lý/đơn vị thực thi đồng thời là gì?\nCải thiện hiệu năng bằng cách thực thi nhiều hơn một lệnh trong mỗi chu kỳ máy\nSuperscalar cố gắng phát hành và thực thi song song nhiều lệnh."
   },
   {
@@ -12805,8 +12805,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Thiết bị I/O có không gian địa chỉ tách biệt với bộ nhớ)\n\n📝 Dịch đề:\nTrong phương thức Isolated I/O (I/O tách biệt):\n\n📋 Dịch đáp án:\n- A: Các thiết bị I/O và bộ nhớ dùng chung một không gian địa chỉ.\n- B: Các thiết bị I/O có một không gian địa chỉ tách biệt với bộ nhớ.\n- C: Bộ nhớ và thiết bị I/O có một không gian địa chỉ liên kết với nhau.\n- D: Một phần của bộ nhớ được dành riêng cho hoạt động I/O.\n- E: Không có đáp án nào đúng.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Có hai cách đánh địa chỉ cổng I/O trong hệ thống máy tính:\n   - Memory-mapped I/O: bộ nhớ chính và thiết bị I/O dùng chung một không gian địa chỉ duy nhất (mô tả ở A và D).\n   - Isolated I/O (còn gọi là Port-mapped / I/O-mapped I/O): thiết bị I/O có không gian địa chỉ riêng biệt hoàn toàn với không gian địa chỉ bộ nhớ chính; CPU phải dùng các lệnh I/O chuyên biệt (như IN, OUT trên x86) và đường điều khiển I/O riêng.\n2. Do đó B là đáp án chính xác; A, C, D, E sai.\n\n💡 Mẹo nhớ:\nIsolated = cô lập/tách biệt không gian địa chỉ I/O khỏi Memory; Memory-mapped = dùng chung không gian địa chỉ.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "With isolated I/O, the address space for I/O ports is separate from main memory, requiring dedicated I/O instructions and control lines, unlike memory-mapped I/O where both share a single address space. Isolated I/O không làm hao hụt không gian địa chỉ của RAM.",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0975–L0982)",
+    "theory_excerpt": "+ Separate address space for I/O. (Có không gian địa chỉ riêng cho I/O).",
     "slide_comment": "Trong isolated I/O,_____\nCác thiết bị I/O có không gian địa chỉ tách biệt với bộ nhớ\nI/O-mapped I/O dùng không gian địa chỉ riêng, khác với memory."
   },
   {
@@ -12842,8 +12842,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Một dòng lệnh, một dòng dữ liệu (SISD))\n\n📝 Dịch đề:\nTrong phân loại kiến trúc bộ xử lý song song (Flynn's taxonomy), máy tính đơn bộ xử lý (uni-processor) thuộc loại nào?\n\n📋 Dịch đáp án:\n- A: Nhiều dòng lệnh, một dòng dữ liệu (MISD).\n- B: Nhiều dòng lệnh, nhiều dòng dữ liệu (MIMD).\n- C: Một dòng lệnh, một dòng dữ liệu (SISD).\n- D: Một dòng lệnh, nhiều dòng dữ liệu (SIMD).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo phân loại của Flynn (Flynn's Taxonomy), kiến trúc máy tính chia thành 4 loại dựa theo số luồng lệnh (Instruction stream) và số luồng dữ liệu (Data stream):\n   - SISD (Single Instruction, Single Data): Một bộ xử lý thực thi một luồng lệnh duy nhất trên một luồng dữ liệu tại một thời điểm — đây chính là máy tính đơn bộ xử lý (uni-processor) truyền thống.\n   - SIMD (D): 1 lệnh xử lý nhiều dữ liệu (vector/array/GPU).\n   - MISD (A): nhiều lệnh trên 1 dữ liệu (hiếm gặp về mặt thực tế).\n   - MIMD (B): nhiều lệnh trên nhiều dữ liệu (SMP, multicore, cluster).\n\n💡 Mẹo nhớ:\nUni-processor (1 CPU truyền thống) = SISD (Single Instruction, Single Data).",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
-    "theory_excerpt": "Under Flynn's taxonomy, SISD (Single Instruction stream, Single Data stream) characterizes traditional single-processor (uniprocessor) computers executing one instruction stream on one data stream at a time. Ba nhóm còn lại là SIMD, MISD và MIMD.",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2253)",
+    "theory_excerpt": "- One processor executes single instruction stream on single data memory. (Một bộ xử lý thực hiện một luồng lệnh trên một bộ nhớ dữ liệu).",
     "slide_comment": ""
   },
   {
