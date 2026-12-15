@@ -9254,8 +9254,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Parallel task execution)\n\n📝 Dịch đề:\nLợi ích hiệu năng chính của bộ xử lý đa lõi (multicore processors) là gì?\n\n📋 Dịch đáp án:\n- A: Giảm mức tiêu thụ điện năng\n- B: Tốc độ xung nhịp cao hơn\n- C: Cải thiện hiệu năng xử lý tuần tự\n- D: Thực thi tác vụ song song (Parallel task execution)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ xử lý đa lõi tích hợp nhiều nhân xử lý (cores) độc lập trên cùng một đế chip (die).\n2. Nhờ có nhiều nhân, hệ thống có thể thực thi đồng thời nhiều luồng hoặc tiến trình (Parallel task execution), tăng thông lượng công việc.\n- Loại B và C vì đa lõi ra đời chính do giới hạn tản nhiệt/xung nhịp và không trực tiếp làm một luồng tuần tự đơn lẻ chạy nhanh hơn hẳn; loại A vì tiết kiệm điện chỉ là hệ quả so với việc tăng xung nhịp đơn nhân, không phải lợi ích hiệu năng chính.\n\n💡 Mẹo nhớ:\nMulticore = nhiều nhân trên 1 chip → lợi ích hiệu năng cốt lõi là xử lý song song (parallel execution).",
-    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2425–L2527)",
-    "theory_excerpt": "Multicore processors place multiple independent processor cores on a single chip to achieve higher throughput through parallel task execution without excessive clock frequency scaling. (Vi xử lý đa lõi đặt nhiều nhân trên một chip để tăng hiệu năng qua thực thi song song.)",
+    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2464–L2471)",
+    "theory_excerpt": "- Many servers also benefit because they handle many independent transactions in parallel. (Nhiều máy chủ cũng được lợi vì xử lý nhiều giao dịch độc lập song song).",
     "slide_comment": ""
   },
   {
@@ -9291,8 +9291,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: All of the mentioned)\n\n📝 Dịch đề:\nƯu điểm chính của việc sử dụng DMA so với Programmed I/O hoặc Interrupt-Driven I/O là gì?\n\n📋 Dịch đáp án:\n- A: DMA giảm sự tham gia và chi phí xử lý của CPU trong quá trình truyền dữ liệu\n- B: DMA tăng tốc độ và hiệu quả truyền dữ liệu\n- C: DMA cho phép thực thi đồng thời các thao tác CPU và I/O\n- D: Tất cả các ý trên (All of the mentioned)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong Programmed I/O và Interrupt-Driven I/O, CPU vẫn phải trực tiếp thực hiện lệnh chuyển từng từ dữ liệu giữa I/O module và bộ nhớ.\n2. Với DMA (Direct Memory Access), bộ điều khiển DMA tiếp quản bus để truyền trực tiếp cả khối dữ liệu giữa thiết bị I/O và RAM, chỉ ngắt CPU khi hoàn tất.\n3. Do đó DMA đạt cả ba lợi ích: giảm tải/chi phí cho CPU (A), tăng tốc độ và hiệu suất truyền khối lớn (B), và cho phép CPU làm việc song song với truyền I/O (C) → chọn D.\n\n💡 Mẹo nhớ:\nDMA truyền thẳng I/O ↔ RAM theo khối, vừa giảm tải CPU, vừa tăng tốc độ, vừa chạy song song.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "Direct Memory Access (DMA) delegates block data transfers between I/O devices and main memory to a DMA controller, minimizing CPU overhead and enabling concurrent CPU and I/O execution. (DMA giao việc truyền khối dữ liệu trực tiếp cho bộ điều khiển DMA, giảm tải CPU và tăng hiệu suất.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1018–L1025)",
+    "theory_excerpt": "- DMA (Direct Memory Access): I/O module transfers data directly with memory (CPU bypassed). (DMA – Truy cập bộ nhớ trực tiếp: Mô-đun I/O truyền dữ liệu trực tiếp với bộ nhớ, không qua CPU).",
     "slide_comment": ""
   },
   {
@@ -9328,7 +9328,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Addresses, numbers, characters, and logical data)\n\n📝 Dịch đề:\nNhững nhóm dữ liệu tổng quát quan trọng nhất mà lệnh máy thao tác lên là gì?\n\n📋 Dịch đáp án:\n- A: Địa chỉ, số, ký tự và dữ liệu logic (Addresses, numbers, characters, and logical data)\n- B: Văn bản, hình ảnh và âm thanh\n- C: Biến, hàm và mảng\n- D: Lệnh, tín hiệu điều khiển và thanh ghi\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Ở tầng kiến trúc tập lệnh (ISA), mọi dữ liệu đều được mã hóa nhị phân và phân thành 4 loại toán hạng cơ bản theo giáo trình Stallings:\n   - Addresses (địa chỉ bộ nhớ)\n   - Numbers (số nguyên, số thực dấu phẩy động, số thập phân)\n   - Characters (ký tự ASCII/Unicode)\n   - Logical data (dữ liệu logic bit/boolean)\n- Loại B (dữ liệu đa phương tiện tầng ứng dụng), C (cấu trúc ngôn ngữ bậc cao) và D (thành phần phần cứng/lệnh).\n\n💡 Mẹo nhớ:\n4 loại dữ liệu chuẩn của lệnh máy trong Chương 12: Addresses, Numbers, Characters, Logical data.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1484)",
     "theory_excerpt": "Machine instructions operate on four general categories of data: addresses, numbers, characters, and logical data. (Lệnh máy thao tác trên bốn nhóm dữ liệu tổng quát: địa chỉ, số, ký tự và dữ liệu logic.)",
     "slide_comment": "Các loại dữ liệu quan trọng nhất mà lệnh máy thao tác là gì?\nĐịa chỉ, số, ký tự và dữ liệu logic\nLệnh máy thao tác chủ yếu trên dữ liệu biểu diễn dưới dạng nhị phân và địa chỉ."
   },
