@@ -10413,8 +10413,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: RISC has faster instruction execution and simpler instruction decoding than CISC)\n\n📝 Dịch đề:\nLợi ích chính của việc sử dụng RISC so với CISC là gì?\n\n📋 Dịch đáp án:\n- A: RISC có nhiều lệnh và chế độ định địa chỉ hơn CISC\n- B: RISC có tốc độ thực thi lệnh nhanh hơn và giải mã lệnh đơn giản hơn CISC\n- C: RISC có định dạng lệnh độ dài biến đổi và truy cập bộ nhớ trực tiếp hơn CISC\n- D: RISC có nhiều thanh ghi và pipeline hơn CISC\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Triết lý RISC (Reduced Instruction Set Computer) cắt giảm các lệnh phức tạp ít dùng, chuẩn hóa độ dài lệnh cố định và chỉ cho phép truy cập bộ nhớ qua lệnh Load/Store.\n2. Nhờ vậy, mạch giải mã lệnh bằng phần cứng (hardwired control) rất đơn giản và tối ưu pipeline, giúp thực thi lệnh nhanh hơn (hướng tới 1 lệnh/chu kỳ).\n- Loại A và C vì có nhiều lệnh/chế độ định địa chỉ và độ dài biến đổi là đặc điểm của CISC, không phải RISC; loại D vì 'nhiều pipeline hơn' không phải bản chất phân biệt chính bằng ưu điểm đơn giản & nhanh khi giải mã/thực thi.\n\n💡 Mẹo nhớ:\nRISC thắng CISC ở: giải mã phần cứng đơn giản (lệnh cố định) + thực thi nhanh (tối ưu pipeline).",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
-    "theory_excerpt": "RISC simplifies instruction decoding with fixed-length formats and load/store operations, enabling faster execution and efficient pipelining compared to CISC. (RISC có giải mã lệnh đơn giản và tốc độ thực thi nhanh hơn nhờ cấu trúc lệnh chuẩn hóa cho pipeline.)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2099–L2106)",
+    "theory_excerpt": "- Quantitative: compare program size & execution speed on RISC vs. CISC. (Định lượng: so sánh kích thước chương trình & tốc độ thực thi giữa RISC và CISC).",
     "slide_comment": "Lợi ích chính của RISC so với CISC là gì?\nRISC có tốc độ thực thi lệnh nhanh và giải mã lệnh đơn giản hơn so với CISC\nLệnh RISC ngắn, đơn giản nên xử lý tối ưu bằng pipeline."
   },
   {
@@ -10450,8 +10450,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Interrupt-Driven I/O involves the CPU in every data transfer, while DMA bypasses the CPU and transfers data directly between I/O device and memory)\n\n📝 Dịch đề:\nSự khác biệt chính giữa Interrupt-Driven I/O và Truy cập Bộ nhớ Trực tiếp (DMA) là gì?\n\n📋 Dịch đáp án:\n- A: Interrupt-Driven I/O có sự tham gia của CPU trong mỗi lần truyền dữ liệu, trong khi DMA bỏ qua CPU và truyền trực tiếp giữa thiết bị I/O và bộ nhớ\n- B: Interrupt-Driven I/O cần phần cứng và phần mềm hỗ trợ đặc biệt, còn DMA không cần thành phần bổ sung nào\n- C: Interrupt-Driven I/O phù hợp cho truyền dữ liệu nhỏ và thường xuyên, còn DMA phù hợp cho truyền dữ liệu lớn và ít thường xuyên\n- D: Tất cả các ý trên\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong Interrupt-Driven I/O, tuy CPU không phải chờ bận như Programmed I/O, nhưng cứ mỗi đơn vị dữ liệu (byte/word) sẵn sàng, thiết bị lại ngắt và CPU vẫn phải trực tiếp thực hiện chuyển dữ liệu giữa I/O và RAM.\n2. Ngược lại, DMA sử dụng bộ điều khiển DMA riêng để truyền thẳng cả khối dữ liệu giữa I/O và bộ nhớ mà không cần CPU can thiệp ở từng lần truyền.\n- Loại B vì DMA bắt buộc phải có thêm phần cứng là DMA Controller (DMAC); loại C sai ở 'infrequent' và không phải điểm phân biệt cơ chế cốt lõi; do đó loại D.\n\n💡 Mẹo nhớ:\nInterrupt-Driven I/O: CPU vẫn copy từng byte/word. DMA: bỏ qua CPU, DMAC truyền thẳng khối I/O ↔ RAM.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "Unlike interrupt-driven I/O where the CPU executes every data transfer word by word, DMA bypasses the CPU via a DMA controller to transfer blocks directly between I/O and memory. (Khác với I/O ngắt cần CPU chuyển từng từ dữ liệu, DMA bỏ qua CPU để truyền khối trực tiếp giữa I/O và bộ nhớ.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1016–L1023)",
+    "theory_excerpt": "- DMA (Direct Memory Access): I/O module transfers data directly with memory (CPU bypassed). (DMA – Truy cập bộ nhớ trực tiếp: Mô-đun I/O truyền dữ liệu trực tiếp với bộ nhớ, không qua CPU).",
     "slide_comment": "Sự khác biệt giữa I/O điều khiển bằng ngắt và DMA là gì?\nI/O điều khiển bằng ngắt dùng CPU trong từng lần truyền dữ liệu, còn DMA bỏ qua CPU và truyền trực tiếp giữa thiết bị và bộ nhớ\nDMA giảm tải CPU khi truyền dữ liệu khối lớn."
   },
   {
@@ -10487,8 +10487,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Contains the address in memory of the word to be written from or read into the MBR.)\n\n📝 Dịch đề:\nThanh ghi Địa chỉ Bộ nhớ (MAR - Memory Address Register) là gì?\n\n📋 Dịch đáp án:\n- A: Chứa một word cần lưu vào bộ nhớ hoặc gửi tới khối I/O, hoặc dùng để nhận một word từ bộ nhớ hay khối I/O.\n- B: Được dùng để lưu tạm thời lệnh bên phải lấy từ một word trong bộ nhớ.\n- C: Chứa địa chỉ trong bộ nhớ của word sẽ được ghi từ MBR hoặc đọc vào MBR.\n- D: Chứa địa chỉ của cặp lệnh tiếp theo sẽ được nạp từ bộ nhớ.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. MAR (Memory Address Register) giữ địa chỉ ô nhớ mà CPU sắp thực hiện thao tác đọc (lấy dữ liệu/lệnh đưa vào MBR) hoặc ghi (lấy dữ liệu từ MBR ghi xuống RAM).\n- Loại A vì đó là định nghĩa của **MBR** (Memory Buffer Register).\n- Loại B vì đó là định nghĩa của **IBR** (Instruction Buffer Register trong máy IAS).\n- Loại D vì đó là định nghĩa của **PC** (Program Counter).\n\n💡 Mẹo nhớ:\nMAR = Address (địa chỉ đọc/ghi); MBR = Buffer (dữ liệu đọc/ghi); IBR = lệnh phải; PC = địa chỉ lệnh kế tiếp.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "The Memory Address Register (MAR) specifies the memory address for a read or write operation involving the Memory Buffer Register (MBR). (Thanh ghi MAR chứa địa chỉ ô nhớ cần đọc vào hoặc ghi từ thanh ghi đệm MBR.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1865–L1872)",
+    "theory_excerpt": "+ Memory Buffer Register (MBR): word of data being read/written. (Thanh ghi đệm bộ nhớ (MBR): từ dữ liệu đang được đọc/ghi).",
     "slide_comment": "Thanh ghi địa chỉ bộ nhớ (MAR) là gì?\nChứa địa chỉ trong bộ nhớ của từ sẽ được ghi từ MBR hoặc đọc vào MBR\nMAR đóng vai trò xác định nơi đọc/ghi dữ liệu trong bộ nhớ."
   },
   {
