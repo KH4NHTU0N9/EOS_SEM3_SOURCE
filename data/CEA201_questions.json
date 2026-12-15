@@ -1517,8 +1517,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 333%)\n\n📝 Dịch đề:\nTheo định luật Amdahl cho hệ đa xử lý, nếu chỉ có 20% mã nguồn là tuần tự cố hữu (f = 0.8), khi chạy chương trình trên hệ thống đa nhân có 8 bộ xử lý, hệ số tăng tốc (speedup factor) đạt được sẽ là\n\n📋 Dịch đáp án:\n- A: 333%\n- B: 303%\n- C: 313%\n- D: 323%\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng định luật Amdahl: Speedup = 1 / ((1 - f) + f / N).\n2. Thay số: f = 0.8, (1 - f) = 0.2, N = 8:\n   Speedup = 1 / (0.2 + 0.8 / 8) = 1 / (0.2 + 0.1) = 1 / 0.3 = 3.3333...\n3. Quy đổi sang phần trăm: 3.3333 × 100% ≈ 333%.\n- Loại B, C, D vì kết quả 1 / 0.3 chính xác là 3.333 (333%).\n\n💡 Mẹo nhớ:\nNhẩm nhanh khi N = 8 và f = 0.8: f/N = 0.1, cộng (1-f) = 0.2 ra mẫu 0.3 → 1/0.3 = 333%.",
-    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2425–L2527)",
-    "theory_excerpt": "Even with 8 processors, a 20% serial portion (1 - f = 0.2) caps speedup at 1 / (0.2 + 0.8 / 8) = 3.33 (333%). / Ngay cả với 8 nhân, 20% mã tuần tự giới hạn độ tăng tốc ở mức 1 / (0.2 + 0.8 / 8) = 3.33 (333%).",
+    "theory_citation": "CEA201 Theory — Chapter 18. Multicore Computers (L2455–L2462)",
+    "theory_excerpt": "- Amdahl’s Law: speedup limited by fraction of program that is sequential. (Định luật Amdahl: tốc độ tăng bị giới hạn bởi phần tuần tự của chương trình).",
     "slide_comment": ""
   },
   {
@@ -1554,8 +1554,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: MIPS rate = 285.7)\n\n📝 Dịch đề:\nMột chương trình benchmark đang chạy trên bộ xử lý 400 MHz. Chương trình thực thi gồm 500 lệnh, với cơ cấu lệnh và số chu kỳ xung nhịp trên mỗi lệnh (CPI) như bảng sau: Arithmetic: 300 lệnh (CPI = 1), Data transfer: 100 lệnh (CPI = 2), Control transfer: 100 lệnh (CPI = 2). Hãy tính tốc độ MIPS trong trường hợp này.\n\n📋 Dịch đáp án:\n- A: Tốc độ MIPS = 285.7\n- B: Tốc độ MIPS = 275.7\n- C: Tốc độ MIPS = 265.7\n- D: Tốc độ MIPS = 295.7\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tính tổng số chu kỳ xung nhịp (Total cycles):\n   Total cycles = (300 × 1) + (100 × 2) + (100 × 2) = 300 + 200 + 200 = 700 chu kỳ.\n2. Tính CPI trung bình:\n   CPI = Total cycles / Tổng số lệnh = 700 / 500 = 1.4.\n3. Tính tốc độ MIPS (Millions of Instructions Per Second) với tần số f = 400 MHz = 400 × 10^6 Hz:\n   - Cách 1: Thời gian thực thi T = 700 / (400 × 10^6) = 1.75 × 10^-6 s → MIPS = 500 / (T × 10^6) = 500 / 1.75 ≈ 285.71.\n   - Cách 2: MIPS = f / (CPI × 10^6) = 400 / 1.4 ≈ 285.7.\n4. Các phương án B (275.7), C (265.7), D (295.7) đều sai kết quả tính toán.\n\n💡 Mẹo nhớ:\nNhớ công thức nhanh: MIPS = f(MHz) / CPI_tb. Tính CPI_tb = Σ(I_i × CPI_i) / ΣI_i rồi lấy f(MHz) chia thẳng cho CPI_tb.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "CPU performance is evaluated using clock rate (f), cycles per instruction (CPI), and MIPS rate = f / (CPI × 10^6). (Hiệu năng CPU được đánh giá qua tần số xung nhịp f, số chu kỳ mỗi lệnh CPI và tốc độ MIPS = f / (CPI × 10^6).)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0168–L0175)",
+    "theory_excerpt": "- MIPS: Millions of Instructions per Second. (MIPS: Hàng triệu lệnh mỗi giây.)",
     "slide_comment": "Tổng số chu kỳ += instruction x Cycles per = 700\nThời gian thực thi = chu kỳ/ tần số(400x10^6)\nMIPS rate= tổng số lệnh(500)/ thời gian thực thi\nRa A"
   },
   {
@@ -1591,8 +1591,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 7, 17, 27, 37, ...)\n\n📝 Dịch đề:\nTrong một hệ thống cache sử dụng kỹ thuật ánh xạ trực tiếp (direct mapping) với cache gồm 10 dòng (lines), dữ liệu của những block bộ nhớ nào có thể được nạp vào dòng cache số 7?\n\n📋 Dịch đáp án:\n- A: 7, 17, 27, 37, ...\n- B: 0, 1, 2, 3, 4, 5, 6, 7, ...\n- C: 0, 7, 17, 27, 37, ...\n- D: 0, 7, 77, 777, ...\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Công thức ánh xạ trực tiếp (Direct Mapping): i = j mod m, trong đó i là chỉ số dòng cache, j là số hiệu block bộ nhớ chính, m là tổng số dòng cache.\n2. Đề cho m = 10 và i = 7 → cần tìm các block j sao cho j mod 10 = 7.\n3. Các giá trị j thỏa mãn là: 7, 17, 27, 37, ... (chữ số hàng đơn vị bằng 7).\n4. Loại B (chứa 0..6 có mod 10 ≠ 7), loại C và D vì chứa block 0 (0 mod 10 = 0 ≠ 7; ngoài ra 777 mod 10 = 7 nhưng thiếu 17, 27, 37).\n\n💡 Mẹo nhớ:\nDirect mapping luôn dùng phép chia lấy dư: Line = Block mod (số dòng cache). Với 10 dòng, line 7 chỉ nhận các block có tận cùng là 7.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "In direct mapping, each main memory block j maps to exactly one cache line i = j mod m, where m is the number of cache lines. (Trong ánh xạ trực tiếp, mỗi block bộ nhớ chính j chỉ ánh xạ vào duy nhất một dòng cache i = j mod m với m là số dòng cache.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0462–L0469)",
+    "theory_excerpt": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts). (Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột)).",
     "slide_comment": "Cache line = (Block address) mod (Number of cache lines)\n17 % 10 = 7 (this maps to line 7)\n27 % 10 = 7 (this maps to line 7)\n37 % 10 = 7 (this maps to line 7)"
   },
   {
