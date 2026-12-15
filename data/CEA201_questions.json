@@ -9928,8 +9928,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Connect components in the computer)\n\n📝 Dịch đề:\nChức năng của hệ thống bus trong máy tính là gì?\n\n📋 Dịch đáp án:\n- A: Mở rộng chức năng giao tiếp của máy tính\n- B: Kết nối các thành phần bên trong máy tính\n- C: Điều khiển các thiết bị ngoại vi\n- D: Biến đổi tín hiệu trong máy tính\n- E: Tất cả các ý trên\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Hệ thống bus (System Bus gồm Data bus, Address bus, Control bus) là tuyến đường truyền thông chung kết nối CPU, bộ nhớ chính và các mô-đun I/O.\n2. Chức năng cốt lõi của bus là truyền tải dữ liệu, địa chỉ và tín hiệu điều khiển để liên kết các thành phần trong máy tính.\n- Loại A, C, D vì bus là kênh kết nối chứ không tự điều khiển ngoại vi (việc đó của CPU/I/O module) hay biến đổi tín hiệu; do đó loại E.\n\n💡 Mẹo nhớ:\nSystem Bus = con đường truyền thông kết nối các thành phần máy tính (CPU ↔ RAM ↔ I/O).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "A bus is a shared communication pathway that connects the major components of a computer system—CPU, main memory, and I/O modules—by carrying data, address, and control signals. (Hệ thống bus là tuyến kết nối các thành phần chính của máy tính để truyền dữ liệu, địa chỉ và điều khiển.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0339–L0346)",
+    "theory_excerpt": "- Alternative to shared bus: direct links between components. (Thay thế cho bus chia sẻ: liên kết trực tiếp giữa các thành phần.)",
     "slide_comment": "Chức năng của hệ thống bus trong máy tính là gì?\nKết nối các thành phần trong máy tính\nBus truyền dữ liệu, địa chỉ và tín hiệu điều khiển."
   },
   {
@@ -9969,7 +9969,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Allows faster access than DRAM memory)\n\n📝 Dịch đề:\nĐặc điểm nổi bật của bộ nhớ đệm (Memory Cache) là gì?\n\n📋 Dịch đáp án:\n- A: Cho phép truy cập nhanh hơn bộ nhớ DRAM\n- B: Bộ nhớ cache là bộ nhớ lưu trữ ngoài (outboard storage)\n- C: Cho phép truy cập nhanh hơn thanh ghi CPU\n- D: Bộ nhớ cố định - Chỉ đọc (ROM)\n- E: Có dung lượng lớn hơn ổ cứng HDD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ nhớ cache sử dụng công nghệ SRAM tốc độ cao, dung lượng nhỏ và đặt gần/bên trong chip CPU để lưu bản sao các dữ liệu thường dùng từ bộ nhớ chính (DRAM).\n2. Nhờ vậy, cache cho phép CPU truy cập dữ liệu nhanh hơn nhiều so với truy cập trực tiếp vào DRAM.\n- Loại B vì cache là bộ nhớ trong gắn liền với CPU; loại C vì thanh ghi CPU luôn nhanh hơn cache; loại D vì cache đọc/ghi được và khả biến (không phải ROM); loại E vì dung lượng cache (KB–MB) nhỏ hơn HDD (GB–TB) rất nhiều.\n\n💡 Mẹo nhớ:\nCache dùng SRAM: chậm hơn thanh ghi một chút nhưng nhanh hơn DRAM (RAM chính) rất nhiều.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
     "theory_excerpt": "Cache memory uses fast SRAM placed close to the processor to bridge the speed gap between the CPU and slower DRAM main memory. (Bộ nhớ cache dùng SRAM tốc độ cao đặt gần CPU để truy cập nhanh hơn bộ nhớ chính DRAM.)",
     "slide_comment": "Đặc điểm đặc biệt của bộ nhớ cache là gì?\nCho phép truy cập nhanh hơn bộ nhớ DRAM\nCache gần CPU và được tối ưu tốc độ truy cập."
   },
@@ -10006,8 +10006,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Perform actual computations and data processing)\n\n📝 Dịch đề:\nChức năng chính của Đơn vị Số học và Logic (ALU) trong bộ xử lý là gì?\n\n📋 Dịch đáp án:\n- A: Thực hiện các phép tính thực tế và xử lý dữ liệu\n- B: Điều khiển sự di chuyển của dữ liệu và lệnh\n- C: Đóng vai trò giao tiếp với bus hệ thống\n- D: Quản lý bộ nhớ bên trong bộ xử lý\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. ALU (Arithmetic and Logic Unit) là khối tính toán cốt lõi trong CPU, trực tiếp thực hiện các phép toán số học (cộng, trừ, nhân, chia) và phép toán logic/bitwise (AND, OR, NOT, dịch bit).\n- Loại B và D vì việc điều khiển luồng lệnh/dữ liệu và quản lý hoạt động bên trong CPU là chức năng của Control Unit (CU) và các thanh ghi; loại C là vai trò của Bus Interface Unit.\n\n💡 Mẹo nhớ:\nALU = tính toán & xử lý dữ liệu; CU = điều khiển mọi hoạt động; Registers = lưu trữ tạm thời trong CPU.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The Arithmetic and Logic Unit (ALU) performs the computer's actual arithmetic and logical data processing operations. (Đơn vị số học và logic ALU thực hiện các phép tính toán học, logic và xử lý dữ liệu thực tế.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0057–L0064)",
+    "theory_excerpt": "- Arithmetic and Logic Unit (ALU): Performs mathematical and logical operations. (Đơn vị số học và logic (ALU): Thực hiện các phép toán số học và logic.)",
     "slide_comment": "Chức năng chính của ALU trong bộ xử lý là gì?\nThực hiện các phép tính và xử lý dữ liệu\nALU thực hiện số học, logic và bitwise."
   },
   {
