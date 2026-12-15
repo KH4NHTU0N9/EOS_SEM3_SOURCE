@@ -10265,8 +10265,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: The instructions that have as one of its operands the address of the next instruction to be executed)\n\n📝 Dịch đề:\nLệnh rẽ nhánh (branch instruction) là gì?\n\n📋 Dịch đáp án:\n- A: Các lệnh dùng để chia một chương trình thành nhiều chương trình con\n- B: Các lệnh có một trong các toán hạng là địa chỉ của lệnh tiếp theo sẽ được thực thi\n- C: Các lệnh dùng để tạm dừng chương trình\n- D: Các lệnh dùng để quay về đầu chương trình\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bình thường CPU thực thi lệnh tuần tự theo thứ tự tăng dần của thanh ghi PC.\n2. Lệnh rẽ nhánh (Branch instruction, có điều kiện hoặc không điều kiện) chứa một toán hạng là **địa chỉ đích** — tức địa chỉ của lệnh kế tiếp cần nhảy tới thực thi (cập nhật vào PC nếu thỏa điều kiện).\n- Loại A, C, D vì chia chương trình con là hàm/thủ tục (CALL/RET), tạm dừng là HALT/WAIT, còn rẽ nhánh không chỉ quay về đầu mà nhảy tới bất kỳ địa chỉ đích nào.\n\n💡 Mẹo nhớ:\nBranch instruction mang địa chỉ đích của lệnh kế tiếp cần thực thi để thay đổi luồng điều khiển (PC).",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "A branch instruction transfers control by specifying the address of the next instruction to be executed as one of its operands. (Lệnh rẽ nhánh chuyển luồng điều khiển bằng cách mang địa chỉ của lệnh kế tiếp làm toán hạng.)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1484)",
+    "theory_excerpt": "- Machine instruction: low-level command executed by processor. (Lệnh máy: lệnh cấp thấp được bộ xử lý thực thi).",
     "slide_comment": "Lệnh rẽ nhánh (branch instruction) là gì?\nLệnh có một toán hạng là địa chỉ của lệnh kế tiếp sẽ được thực thi\nLệnh rẽ nhánh thay đổi luồng điều khiển chương trình."
   },
   {
@@ -10302,8 +10302,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: It directs the operation of the other CPU components.)\n\n📝 Dịch đề:\nChức năng quan trọng nhất của đơn vị điều khiển (Control Unit - CU) là gì?\n\n📋 Dịch đáp án:\n- A: Nó quản lý thứ tự chạy các lệnh.\n- B: Nó đọc và xử lý dữ liệu từ bộ nhớ chính.\n- C: Nó điều phối (chỉ đạo) hoạt động của các thành phần khác trong CPU.\n- D: Nó đọc lệnh từ bộ nhớ chính rồi giải mã chúng.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đơn vị điều khiển (Control Unit - CU) là trung tâm điều phối của bộ xử lý.\n2. Chức năng quan trọng nhất của CU là giải mã lệnh rồi phát ra các tín hiệu điều khiển (control signals) để chỉ đạo hoạt động của ALU, thanh ghi, bus nội bộ và bộ nhớ/I/O.\n- Loại A và D vì chỉ mô tả một phần nhỏ trong chu kỳ lệnh; loại B vì việc xử lý tính toán dữ liệu thuộc về ALU.\n\n💡 Mẹo nhớ:\nCU = 'nhạc trưởng' phát tín hiệu điều khiển hoạt động của mọi thành phần khác trong CPU.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The Control Unit (CU) controls the operation of the CPU by generating control signals that direct the ALU, registers, and data paths. (Đơn vị điều khiển CU điều phối hoạt động của các thành phần khác trong CPU và toàn hệ thống.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0057–L0064)",
+    "theory_excerpt": "- Control Unit (CU): Directs CPU operations and overall computer activity. (Đơn vị điều khiển (CU): Chỉ đạo hoạt động của CPU và toàn bộ máy tính.)",
     "slide_comment": "Chức năng quan trọng nhất của đơn vị điều khiển (CU) là gì?\nNó điều khiển hoạt động của các thành phần CPU khác\nCU gửi tín hiệu điều khiển phối hợp mọi hoạt động trong CPU."
   },
   {
@@ -10376,8 +10376,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: x86 instructions are variable in length, while ARM instructions are fixed)\n\n📝 Dịch đề:\nSự khác biệt chính giữa định dạng lệnh x86 và ARM là gì?\n\n📋 Dịch đáp án:\n- A: Lệnh x86 có độ dài biến đổi, trong khi lệnh ARM có độ dài cố định\n- B: Lệnh x86 có độ dài cố định, trong khi lệnh ARM có độ dài biến đổi\n- C: Cả lệnh x86 và ARM đều có độ dài cố định\n- D: Cả lệnh x86 và ARM đều có độ dài biến đổi\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. x86 theo triết lý CISC nên hỗ trợ nhiều định dạng và chế độ định địa chỉ phức tạp; độ dài lệnh x86 thay đổi linh hoạt từ 1 đến 15 byte (variable-length).\n2. ARM theo triết lý RISC nên dùng các lệnh có độ dài cố định (tiêu chuẩn 32 bit, riêng Thumb dùng 16/32 bit cố định theo chế độ) để giải mã nhanh bằng phần cứng.\n- Loại B, C, D vì đảo ngược hoặc đồng nhất sai bản chất CISC vs RISC.\n\n💡 Mẹo nhớ:\nx86 (CISC) = độ dài lệnh biến đổi (1–15 byte); ARM (RISC) = độ dài lệnh cố định (32 bit).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "The CISC-based x86 architecture uses variable-length instruction formats (1 to 15 bytes), whereas the RISC-based ARM architecture uses fixed-length instructions for simpler decoding. (x86 dùng lệnh độ dài biến đổi còn ARM dùng lệnh độ dài cố định giúp giải mã đơn giản.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1768–L1775)",
+    "theory_excerpt": "- x86: complex, variable length, widely used; supports multiple addressing modes. (x86: phức tạp, độ dài biến đổi, được sử dụng rộng rãi; hỗ trợ nhiều chế độ địa chỉ).",
     "slide_comment": "Sự khác biệt chính giữa định dạng lệnh x86 và ARM là gì?\nLệnh x86 có độ dài biến đổi, còn lệnh ARM có độ dài cố định\nARM dạng RISC cố định 32 bit, x86 dạng CISC dài biến đổi."
   },
   {
