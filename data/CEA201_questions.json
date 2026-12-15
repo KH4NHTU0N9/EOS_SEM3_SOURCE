@@ -4843,7 +4843,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Single instruction, multiple data (SIMD))\n\n📝 Dịch đề:\nLựa chọn nào đúng cho mô tả: \"Một lệnh máy duy nhất điều khiển việc thực thi đồng thời của nhiều phần tử xử lý như bộ xử lý vector và bộ xử lý mảng\"?\n\n📋 Dịch đáp án:\n- A: Đơn lệnh, đơn dữ liệu (SISD)\n- B: Đơn lệnh, đa dữ liệu (SIMD)\n- C: Đa lệnh, đơn dữ liệu (MISD)\n- D: Đa lệnh, đa dữ liệu (MIMD)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo phân loại Flynn (Chapter 17): cụm từ **\"A single machine instruction\"** (một lệnh máy) ứng với **Single Instruction (SI)**, và **\"simultaneous execution of a number of processing elements\"** (thực thi đồng thời trên nhiều phần tử dữ liệu như vector/array) ứng với **Multiple Data (MD)** → **SIMD**.\n2. A (SISD) chỉ xử lý tuần tự 1 luồng lệnh và 1 luồng dữ liệu; C (MISD) là nhiều lệnh cùng xử lý trên 1 luồng dữ liệu (hiếm gặp); D (MIMD) là nhiều bộ xử lý chạy các lệnh khác nhau trên dữ liệu khác nhau.\n\n💡 Mẹo nhớ:\nThấy **vector / array processors** + **single instruction** → chọn **SIMD**.",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2252–L2259)",
     "theory_excerpt": "In Flynn's taxonomy, SIMD (Single Instruction, Multiple Data) executes a single machine instruction simultaneously across multiple processing elements, typical of vector and array processors. (Trong phân loại Flynn, SIMD dùng một lệnh máy điều khiển đồng thời nhiều phần tử xử lý, điển hình ở bộ xử lý vector và mảng.)",
     "slide_comment": "Lựa chọn nào mô tả đúng: “Một lệnh máy điều khiển việc thực thi đồng thời nhiều phần tử xử lý như vector và bộ xử lý mảng”?\nSingle instruction, multiple data (SIMD)\nMột lệnh áp dụng cho nhiều dữ liệu cùng lúc."
   },
@@ -4880,8 +4880,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Multiple instruction, multiple data (MIMD))\n\n📝 Dịch đề:\nMô hình tính toán nào được đặc trưng bởi một lượng lớn bộ xử lý làm việc đồng thời trên các phần khác nhau của cùng một bài toán?\n\n📋 Dịch đáp án:\n- A: Đơn lệnh, đơn dữ liệu (SISD)\n- B: Đơn lệnh, đa dữ liệu (SIMD)\n- C: Đa lệnh, đa dữ liệu (MIMD)\n- D: Đa lệnh, đơn dữ liệu (MISD)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khi nhiều bộ xử lý cùng giải quyết các phần khác nhau của bài toán một cách độc lập và đồng thời, mỗi bộ xử lý chạy luồng lệnh riêng trên dữ liệu riêng → đó là mô hình **MIMD (Multiple Instruction, Multiple Data)**.\n2. A (SISD) chỉ có một bộ xử lý tuần tự; B (SIMD) bắt buộc tất cả các phần tử xử lý chạy chung một lệnh đồng bộ; D (MISD) nhiều lệnh trên một dữ liệu duy nhất.\n\n💡 Mẹo nhớ:\nNhiều bộ xử lý làm các việc khác nhau trên dữ liệu khác nhau (đa nhân, SMP, cluster) = **MIMD**.",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
-    "theory_excerpt": "MIMD (Multiple Instruction, Multiple Data) systems use multiple processors executing different instruction streams on different data sets simultaneously, characteristic of SMPs, clusters, and multicore systems. (Hệ thống MIMD dùng nhiều bộ xử lý thực thi đồng thời các luồng lệnh khác nhau trên các tập dữ liệu khác nhau.)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2257–L2264)",
+    "theory_excerpt": "- Multiple processors execute different instructions on different data simultaneously. (Nhiều bộ xử lý thực hiện các lệnh khác nhau trên các dữ liệu khác nhau cùng lúc).",
     "slide_comment": "Mô hình tính toán nào có nhiều bộ xử lý làm việc đồng thời trên những phần khác nhau của cùng một bài toán?\nMultiple instruction, multiple data (MIMD)\nNhiều lệnh và nhiều dữ liệu xử lý song song."
   },
   {
@@ -4921,8 +4921,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: System interconnection)\n\n📝 Dịch đề:\nThành phần nào sau đây không thuộc về bộ xử lý trung tâm (CPU)?\n\n📋 Dịch đáp án:\n- A: Kết nối hệ thống (System interconnection)\n- B: Khối số học và logic (ALU)\n- C: Các thanh ghi (Registers)\n- D: Khối điều khiển (Control unit)\n- E: Kết nối nội bộ CPU (CPU interconnection)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo cấu trúc phân cấp máy tính (Chapter 1), **CPU** gồm 4 thành phần chính bên trong: **Control Unit (CU)**, **Arithmetic and Logic Unit (ALU)**, **Registers**, và **CPU interconnection**.\n2. **System interconnection** (ví dụ: bus hệ thống) nằm ở cấp toàn máy tính, dùng để kết nối CPU với Bộ nhớ chính (Main Memory) và Thiết bị vào/ra (I/O), nên không nằm bên trong CPU.\n\n💡 Mẹo nhớ:\nPhân biệt rõ **CPU interconnection** (nội bộ CPU) với **System interconnection** (bus nối CPU – RAM – I/O).",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The CPU consists of the Control Unit, ALU, Registers, and internal CPU interconnection; System Interconnection is a top-level computer component linking CPU, main memory, and I/O. (CPU gồm khối điều khiển, ALU, thanh ghi và kết nối nội bộ CPU; còn System Interconnection là thành phần cấp hệ thống nối CPU, bộ nhớ chính và I/O.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0052–L0059)",
+    "theory_excerpt": "- System Interconnection: The communication pathways linking CPU, memory, and I/O. (Liên kết hệ thống: Các đường truyền thông tin kết nối CPU, bộ nhớ và I/O.)",
     "slide_comment": "Thành phần nào sau đây không thuộc bộ xử lý trung tâm (CPU)?\nKết nối hệ thống (System interconnection)\nĐây là phần giao tiếp của toàn hệ thống, không nằm trong CPU."
   },
   {
