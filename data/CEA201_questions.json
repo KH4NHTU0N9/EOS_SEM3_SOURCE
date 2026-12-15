@@ -12098,7 +12098,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Di chuyển dữ liệu, lưu trữ dữ liệu, xử lý dữ liệu, điều khiển)\n\n📝 Dịch đề:\nChọn bốn chức năng cơ bản nhất của một máy tính.\n\n📋 Dịch đáp án:\n- A: Di chuyển dữ liệu, lưu trữ dữ liệu, xử lý dữ liệu, điều khiển.\n- B: Hỗ trợ hệ điều hành, truy cập đĩa cứng, hỗ trợ kết nối mạng, hỗ trợ cổng HDMI.\n- C: Đọc đĩa, truy cập tài nguyên mạng.\n- D: Đọc dữ liệu từ bàn phím, in dữ liệu ra màn hình, cho phép kết nối mạng.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo mô hình kiến trúc máy tính của William Stallings (Chương 1), bất kỳ máy tính nào cũng thực hiện đúng 4 chức năng cơ bản:\n   - Xử lý dữ liệu (Data processing)\n   - Lưu trữ dữ liệu (Data storage)\n   - Di chuyển dữ liệu (Data movement)\n   - Điều khiển (Control)\n2. Các phương án khác sai vì:\n   - B, C, D chỉ mô tả các tác vụ/thiết bị ngoại vi cụ thể (HDMI, bàn phím, mạng, đĩa) chứ không phải 4 chức năng trừu tượng cốt lõi của mọi hệ thống máy tính.\n\n💡 Mẹo nhớ:\nNhớ bộ 4 kinh điển của Stallings: Process (xử lý) - Store (lưu) - Move (chuyển) - Control (điều khiển).",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0035–L0042)",
     "theory_excerpt": "A computer performs four basic functions: data processing, data storage, data movement, and control. Mọi hệ thống máy tính đều xoay quanh bốn chức năng cốt lõi này bất kể kích thước hay công nghệ.",
     "slide_comment": "Bốn chức năng cơ bản nhất của máy tính là gì?\nDi chuyển dữ liệu, lưu trữ dữ liệu, xử lý dữ liệu, điều khiển\nĐây là 4 chức năng cốt lõi trong mọi kiến trúc máy tính."
   },
@@ -12135,8 +12135,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Số lượng tiến trình được chấp nhận là vô hạn)\n\n📝 Dịch đề:\nChọn một xu hướng KHÔNG CHÍNH XÁC trong thiết kế bộ xử lý hiện đại.\n\n📋 Dịch đáp án:\n- A: Số lượng tiến trình được chấp nhận là vô hạn.\n- B: Số lượng transistor tích hợp ngày càng tăng và lớn hơn.\n- C: Tần số xung nhịp cao hơn được áp dụng.\n- D: Nhiều nhân (core) hơn được tích hợp trên một chip.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong thiết kế vi xử lý hiện đại, các xu hướng thực tế gồm: tăng mật độ tích hợp transistor (định luật Moore), tăng/tối ưu xung nhịp, và tích hợp nhiều nhân (multicore) trên cùng một chip.\n2. Tài nguyên phần cứng (CPU, thanh ghi, RAM, bảng tiến trình của hệ điều hành) luôn có giới hạn vật lý, nên không thể chấp nhận số lượng tiến trình vô hạn.\n3. Các phương án B, C, D đều phản ánh đúng các xu hướng phát triển của bộ xử lý qua các thế hệ, nên không phải đáp án cần chọn (câu hỏi tìm phát biểu INCORRECT).\n\n💡 Mẹo nhớ:\nThấy từ tuyệt đối như 'infinitive/infinite' (vô hạn) đối với tài nguyên phần cứng thì đó gần như chắc chắn là phát biểu SAI.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "Modern processor evolution relies on increasing transistor density, higher clock speeds, and multicore integration within physical hardware limits. Tài nguyên hệ thống luôn hữu hạn nên không thể xử lý số lượng tiến trình vô hạn.",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0135–L0142)",
+    "theory_excerpt": "- Memory latency: Memory speed lags behind processor speed. (Độ trễ bộ nhớ: Tốc độ bộ nhớ chậm hơn tốc độ bộ xử lý.)",
     "slide_comment": "Xu hướng nào không chính xác trong thiết kế bộ xử lý hiện đại?\nSố lượng tiến trình được chấp nhận là vô hạn\nTài nguyên hữu hạn nên không thể xử lý vô hạn tiến trình."
   },
   {
@@ -12172,8 +12172,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: HLLs hỗ trợ chỉ thị truy cập thanh ghi CPU)\n\n📝 Dịch đề:\nChọn một phát biểu KHÔNG ĐÚNG về các ngôn ngữ lập trình bậc cao (HLLs).\n\n📋 Dịch đáp án:\n- A: HLLs hỗ trợ các chỉ thị để truy cập trực tiếp vào các thanh ghi của CPU.\n- B: HLLs cho phép lập trình viên diễn đạt thuật toán một cách súc tích hơn.\n- C: HLLs cho phép trình biên dịch xử lý những chi tiết không quan trọng trong việc diễn đạt thuật toán của lập trình viên.\n- D: HLLs thường hỗ trợ sử dụng lập trình có cấu trúc và/hoặc thiết kế hướng đối tượng.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Ngôn ngữ lập trình bậc cao (High-Level Languages - HLLs) như C++, Java, Python được thiết kế để trừu tượng hóa phần cứng, giúp lập trình viên tập trung vào logic thuật toán thay vì chi tiết thanh ghi hay địa chỉ vật lý.\n2. Việc thao tác trực tiếp với thanh ghi CPU thuộc về ngôn ngữ máy hoặc hợp ngữ (Assembly), không phải đặc trưng chuẩn của HLLs.\n3. Các phương án B, C, D đều đúng: HLLs viết ngắn gọn hơn, trình biên dịch tự lo cấp phát thanh ghi/bộ nhớ, và hỗ trợ lập trình có cấu trúc hoặc hướng đối tượng.\n\n💡 Mẹo nhớ:\nHLL = trừu tượng phần cứng; truy cập trực tiếp thanh ghi CPU là việc của Assembly/Machine code.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "High-level languages abstract away low-level hardware details such as CPU registers, delegating register allocation and instruction scheduling to the compiler. Ngôn ngữ bậc cao giúp viết thuật toán ngắn gọn và độc lập với kiến trúc phần cứng.",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1520–L1527)",
+    "theory_excerpt": "- Registers: how many, how they’re used. (Thanh ghi: số lượng và cách sử dụng).",
     "slide_comment": "Phát biểu nào không đúng về ngôn ngữ lập trình bậc cao?\nHLL hỗ trợ chỉ thị truy cập thanh ghi CPU\nTruy cập thanh ghi thuộc assembly, HLL không yêu cầu."
   },
   {
