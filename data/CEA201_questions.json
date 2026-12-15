@@ -3199,7 +3199,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: B + AC')\n\n📝 Dịch đề:\nCho bìa Karnaugh sau đây, biểu thức tối ưu ở dạng tổng các tích (SOP - Sum of Products) là gì (X' nghĩa là phủ định của X)?\n\n📋 Dịch đáp án:\n- A: B + AC'\n- B: B + AB'C'\n- C: B + AC\n- D: AB + B'C\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Đọc bảng K-map trên ảnh (hàng A ∈ {0, 1}, cột BC ∈ {00, 01, 11, 10}):\n  + Hàng A = 0 có giá trị 1 tại cột BC = 11, 10.\n  + Hàng A = 1 có giá trị 1 tại cột BC = 00, 11, 10.\n- Khoanh nhóm tối ưu:\n  + Nhóm 4 ô gồm hai cột BC = 11 và BC = 10 trên cả hai hàng A = 0, 1 → biến A và C thay đổi, chỉ còn B = 1 không đổi ⇒ tích là B.\n  + Ô còn lại ở (A = 1, BC = 00) ghép vòng (wrap-around) với ô (A = 1, BC = 10) ở hàng A = 1 → A = 1 và C = 0 không đổi (B đổi) ⇒ tích là AC'.\n- Tổng hợp dạng SOP tối ưu: F = B + AC' (chọn A).\n- B chưa rút gọn hết (nhóm 2 ô cho AC' thay vì giữ đơn lẻ AB'C'); C và D sai vùng giá trị 1 trên K-map.\n\n💡 Mẹo nhớ:\nNhớ hai cột ngoài cùng của K-map (00 và 10) kề nhau theo kiểu cuộn tròn (wrap-around); ghép nhóm 2 ở hàng A=1 sẽ khử được B để ra AC'.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1436–L1443)",
     "theory_excerpt": "Karnaugh maps simplify Boolean functions in Sum-of-Products form by grouping adjacent powers-of-two cells of 1s (including wrap-around edges) to eliminate changing variables. (Bìa Karnaugh tối giản hàm Boole dạng SOP bằng cách khoanh nhóm 2^k ô số 1 liền kề, kể cả nối vòng hai mép, để khử biến thay đổi.)",
     "slide_comment": ""
   },
@@ -3236,7 +3236,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: A'B + AC'D + ACD')\n\n📝 Dịch đề:\n(Chọn 1 đáp án)\nCho bìa Karnaugh sau đây, biểu thức tối ưu ở dạng tổng các tích (SOP) là gì (X' nghĩa là phủ định của X)?\n\n📋 Dịch đáp án:\n- A: A'B + AC'D + ACD'\n- B: AB + AC' + ACD'\n- C: AB' + AD + ACD'\n- D: A'B + C'D + BCD'\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Đọc bảng K-map 4 biến trên ảnh (hàng AB ∈ {00, 01, 11, 10}, cột CD ∈ {00, 01, 11, 10}):\n  + Hàng AB = 01: cả 4 ô (00, 01, 11, 10) đều bằng 1.\n  + Hàng AB = 11: có 1 tại CD = 01 và CD = 10.\n  + Hàng AB = 10: có 1 tại CD = 01 và CD = 10.\n- Khoanh nhóm các ô 1 lớn nhất:\n  + Nhóm 4 ô toàn hàng AB = 01 → khử C, D ⇒ cho A'B.\n  + Nhóm 2 ô ở cột CD = 01 tại hàng AB = 11 và AB = 10 → khử B, giữ A=1, C=0, D=1 ⇒ cho AC'D.\n  + Nhóm 2 ô ở cột CD = 10 tại hàng AB = 11 và AB = 10 → khử B, giữ A=1, C=1, D=0 ⇒ cho ACD'.\n- Kết quả SOP: F = A'B + AC'D + ACD' (chọn A).\n- B, C, D sai vì chứa các tích (như AB, AC', C'D) phủ lên các ô bằng 0 trên K-map.\n\n💡 Mẹo nhớ:\nKiểm tra nhanh từng tích trong đáp án: hàng AB=01 toàn 1 cho ngay A'B, loại được B và C; kiểm tra cột 01 ở hai hàng dưới thấy ô AB=00 cột 01 trống nên không thể có C'D (loại D).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1436–L1443)",
     "theory_excerpt": "A 4-variable Karnaugh map arranges Gray-coded pairs (AB rows, CD columns) so each prime implicant group of 2, 4, or 8 cells cancels 1, 2, or 3 variables respectively. (Bìa K-map 4 biến sắp xếp theo mã Gray cho hàng AB và cột CD; mỗi nhóm 2, 4 hoặc 8 ô sẽ khử tương ứng 1, 2 hoặc 3 biến.)",
     "slide_comment": ""
   },
@@ -3273,7 +3273,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: A' + C')\n\n📝 Dịch đề:\nCho bìa Karnaugh sau đây, biểu thức tối ưu ở dạng tổng các tích (SOP) là gì (X' nghĩa là phủ định của X)?\n\n📋 Dịch đáp án:\n- A: A' + C'\n- B: A + B\n- C: B + C'\n- D: A + B'C' + BC'\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Đọc bảng K-map trên ảnh (hàng A ∈ {0, 1}, cột BC ∈ {00, 01, 11, 10}):\n  + Hàng A = 0: cả 4 ô (00, 01, 11, 10) đều bằng 1.\n  + Hàng A = 1: hai ô ở cột BC = 00 và BC = 10 bằng 1.\n- Khoanh nhóm tối ưu:\n  + Nhóm 4 ô toàn hàng A = 0 → khử cả B và C ⇒ cho A'.\n  + Nhóm 4 ô gồm hai cột BC = 00 và BC = 10 trên cả 2 hàng A = 0, 1 (hoặc nhóm 2 ô hàng A=1 tại BC=00, 10) → ghép nhóm 4 wrap-around hai cột ngoài cùng cho C = 0 (khử A, B) ⇒ cho C'.\n- Biểu thức SOP tối ưu: F = A' + C' (chọn A).\n- B, C, D sai vì chứa A hoặc B làm phủ sai các ô có giá trị 0.\n\n💡 Mẹo nhớ:\nCả hàng A=0 toàn 1 cho ngay A'; hai cột ngoài cùng (00 và 10) đều có C=0 nên ghép vòng 4 ô sẽ cho C' cực gọn.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1436–L1443)",
     "theory_excerpt": "Adjacent 1-cells in a 3-variable Karnaugh map, including wrap-around columns 00 and 10, merge into larger prime implicants to minimize literal count in SOP expressions. (Các ô 1 liền kề trên K-map 3 biến, gồm cả hai cột ngoài cùng 00 và 10, gộp thành nhóm lớn hơn để tối giản số biến.)",
     "slide_comment": "Hàng A = 0: có 4 số 1 → nhóm được 1 nhóm 4\n⇒ bỏ B, C → còn A'\nHai ô còn lại ở hàng A = 1:\n(BC = 00) và (BC = 10) đều là 1\n⇒ nhóm ngang (wrap-around)\n⇒ C = 0 → C'\n\n⇒ F=A′+C′"
   },
