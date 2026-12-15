@@ -13212,8 +13212,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Chỉ định phép toán cần thực hiện)\n\n📝 Dịch đề:\nXét các thành phần của một lệnh máy, mã lệnh (instruction code / opcode) có nghĩa là gì?\n\n📋 Dịch đáp án:\n- A: Nó chỉ định phép toán (operation) sẽ được thực hiện.\n- B: Nó chỉ định dữ liệu sẽ được xử lý.\n- C: Nó chỉ định việc truy cập bộ nhớ.\n- D: Nó chỉ định một thiết bị I/O.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Một lệnh máy tiêu chuẩn gồm các thành phần cơ bản: Operation code (mã lệnh/opcode), Source operand reference (toán hạng nguồn), Result operand reference (toán hạng đích), và Next instruction reference (lệnh kế tiếp).\n2. Trong đó, instruction code (hay operation code / opcode) quy định phép toán cụ thể mà CPU phải thực thi (như ADD, SUB, LOAD, STORE, JMP).\n3. Các phương án B, C, D sai vì dữ liệu, địa chỉ bộ nhớ hay thiết bị I/O được xác định bởi các trường toán hạng/địa chỉ (operand/address fields).\n\n💡 Mẹo nhớ:\nInstruction code / Opcode = nói CPU LÀM GÌ (phép toán); Operand/Address = làm TRÊN CÁI GÌ (dữ liệu/địa chỉ).",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "The operation code (opcode or instruction code) is the element of a machine instruction that specifies the operation to be performed, while operand references specify data sources and destinations. Opcode là thành phần bắt buộc định nghĩa hành động của lệnh.",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1480–L1487)",
+    "theory_excerpt": "- Operation code (opcode): action to be performed (ADD, LOAD, JUMP…). (Mã thao tác (opcode): hành động cần thực hiện (ADD, LOAD, JUMP…)).",
     "slide_comment": ""
   },
   {
@@ -13249,8 +13249,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Một luồng thực thi tuần tự và không cho phép ngắt)\n\n📝 Dịch đề:\nLiên quan đến kỹ thuật đa luồng (multi-threading), hãy chọn một phát biểu KHÔNG ĐÚNG.\n\n📋 Dịch đáp án:\n- A: Một luồng (thread) là một đơn vị công việc có thể điều phối (dispatchable) trong một tiến trình.\n- B: Mỗi luồng cần một bộ đếm chương trình (PC) và con trỏ ngăn xếp (stack pointer) riêng.\n- C: Mỗi luồng có vùng dữ liệu riêng cho ngăn xếp (để hỗ trợ rẽ nhánh chương trình con).\n- D: Một luồng thực thi tuần tự và không được phép bị ngắt (interrupts cannot be allowed).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hệ điều hành (Stallings Chương 8), các đặc điểm chuẩn của thread là:\n   - Là một đơn vị công việc có thể được lập lịch/điều phối trong một process → A đúng.\n   - Mỗi thread cần ngữ cảnh thực thi riêng gồm Program Counter (PC), Stack Pointer (SP) và tập thanh ghi riêng → B đúng.\n   - Mỗi thread có stack riêng để lưu lời gọi hàm/chương trình con và biến cục bộ → C đúng.\n   - Một thread thực thi tuần tự VÀ CÓ THỂ BỊ NGẮT (is interruptible) để chuyển ngữ cảnh (context switch) sang thread khác → do đó D nói 'interrupts cannot be allowed' là SAI.\n\n💡 Mẹo nhớ:\nThread thực thi tuần tự nhưng LUÔN có thể bị ngắt (interruptible) để OS đa nhiệm chuyển giữa các thread.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "A thread is a dispatchable unit of work within a process that executes sequentially and is interruptible; each thread maintains its own program counter, stack pointer, and stack. Tính khả ngắt cho phép hệ điều hành chuyển đổi nhanh giữa các luồng.",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1181–L1188)",
+    "theory_excerpt": "+ Privileged instructions: only OS executes them (e.g., I/O). (Lệnh đặc quyền: chỉ HĐH được phép thực thi, ví dụ: I/O).",
     "slide_comment": ""
   },
   {
@@ -13286,8 +13286,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Gồm các hệ thống con liên quan sắp xếp theo tầng/lớp)\n\n📝 Dịch đề:\nĐặc điểm cơ bản của một hệ thống phân cấp (hierarchical system) là gì?\n\n📋 Dịch đáp án:\n- A: Nó hoạt động độc lập mà không có các hệ thống con.\n- B: Nó sử dụng các kết nối ngẫu nhiên giữa các thành phần.\n- C: Nó được thiết kế để hoạt động mà không cần bất kỳ sự trừu tượng hóa nào.\n- D: Nó bao gồm các hệ thống con có liên quan với nhau được sắp xếp theo từng tầng/lớp.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo định nghĩa hệ thống phân cấp (Hierarchical System) của Simon được trích dẫn ở Chương 1 Stallings: một hệ thống phức tạp luôn được cấu tạo từ các hệ thống con (subsystems) liên kết với nhau, và mỗi hệ thống con lại phân rã thành các mức thấp hơn (tạo thành các lớp/layers).\n2. Nhờ cấu trúc phân tầng và trừu tượng hóa, người thiết kế chỉ cần quan tâm đến một mức độ chi tiết tại một thời điểm (cấu trúc và chức năng ở từng tầng).\n3. Các phương án A, B, C đều mâu thuẫn trực tiếp với khái niệm phân cấp (không có subsystem, kết nối ngẫu nhiên, không trừu tượng hóa).\n\n💡 Mẹo nhớ:\nHierarchical system = phân tầng thành các subsystems theo lớp (layers), ở mỗi tầng xét Structure & Function.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "A hierarchical system is a set of interrelated subsystems arranged in layers, each in turn hierarchical until reaching elementary components, enabling top-down abstraction. Kiến trúc máy tính dùng cách tiếp cận phân tầng này để quản lý độ phức tạp.",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0020–L0027)",
+    "theory_excerpt": "- A computer is a system composed of interrelated subsystems. (Máy tính là một hệ thống được tạo thành từ các hệ thống con có liên kết với nhau.)",
     "slide_comment": "Đặc điểm cơ bản của một hệ thống phân cấp (hierarchical system) là gì?\n\nD. It consists of interrelated subsystems arranged in layers.\n→ Nó bao gồm các hệ thống con có liên quan với nhau và được sắp xếp theo từng lớp.\n\nHệ thống phân cấp tổ chức các thành phần theo nhiều cấp độ, trong đó các subsystem ở mỗi lớp có mối quan hệ và chức năng riêng."
   },
   {
