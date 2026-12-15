@@ -10750,8 +10750,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Adding extra parity bits to the data bits such that the parity bits form a binary number...)\n\n📝 Dịch đề:\nÝ tưởng chính của việc sử dụng mã Hamming để sửa lỗi là gì?\n\n📋 Dịch đáp án:\n- A: Thêm các bit chẵn lẻ vào các bit dữ liệu sao cho số lượng bit 1 trong mỗi tập con là chẵn.\n- B: Thêm các bit chẵn lẻ vào các bit dữ liệu sao cho số lượng bit 1 trong mỗi tập con là lẻ.\n- C: Thêm các bit chẵn lẻ vào các bit dữ liệu sao cho các bit chẵn lẻ tạo thành một số nhị phân chỉ ra vị trí của bit bị lỗi.\n- D: Thêm các bit chẵn lẻ vào các bit dữ liệu sao cho các bit chẵn lẻ tạo thành một số nhị phân chỉ ra số lượng bit bị lỗi.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Mã Hamming (Hamming code) là mã sửa lỗi đơn bit (SEC - Single Error Correction) bằng cách đặt các bit kiểm tra (parity/check bits) tại các vị trí lũy thừa của 2 (1, 2, 4, 8, ...).\n2. Khi kiểm tra lại dữ liệu đọc ra, các bit hội chứng (syndrome bits = kết quả XOR giữa parity tính lại và parity lưu trữ) ghép thành một số nhị phân (ví dụ C4 C2 C1): nếu khác 0, giá trị nhị phân đó chính là VỊ TRÍ của bit bị lỗi cần đảo lại.\n3. Loại trừ các đáp án sai:\n   - A, B chỉ mô tả nguyên tắc kiểm tra chẵn/lẻ chung, chưa nêu cơ chế định vị lỗi của Hamming.\n   - D sai vì số nhị phân hội chứng chỉ VỊ TRÍ (position) bit lỗi, không phải số lượng bit lỗi.\n\n💡 Mẹo nhớ:\nMã Hamming: các bit parity tạo thành số nhị phân (syndrome) chỉ đúng VỊ TRÍ bit lỗi để tự sửa 1 bit.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "Hamming code adds parity bits at power-of-two positions so that syndrome bits form a binary number identifying the exact position of a single-bit error for automatic correction. (Mã Hamming thêm các bit parity ở vị trí lũy thừa của 2 để các bit hội chứng tạo thành số nhị phân xác định chính xác vị trí lỗi 1 bit nhằm tự động sửa lỗi.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0587–L0594)",
+    "theory_excerpt": "+ Parity bit = 1 if number of 1s is odd. (Bit chẵn lẻ = 1 nếu số lượng bit 1 là lẻ).",
     "slide_comment": "Ý tưởng chính của mã Hamming để sửa lỗi là gì?\nThêm các bit chẵn lẻ sao cho các bit chẵn lẻ tạo thành một số nhị phân chỉ ra vị trí bit lỗi\nHamming định vị lỗi để sửa tự động 1 bit."
   },
   {
@@ -10787,8 +10787,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: It specifies the address in memory for the next read or write operation.)\n\n📝 Dịch đề:\nVai trò của thanh ghi địa chỉ bộ nhớ (MAR) trong hệ thống máy tính là gì?\n\n📋 Dịch đáp án:\n- A: Nó giữ dữ liệu đang được truyền giữa bộ nhớ và bộ xử lý.\n- B: Nó chỉ định địa chỉ trong bộ nhớ cho thao tác đọc hoặc ghi tiếp theo.\n- C: Nó thực hiện các phép toán số học trên dữ liệu lưu trong bộ nhớ.\n- D: Nó lưu trữ các lệnh chương trình sau khi chúng được thực thi.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. MAR (Memory Address Register) là thanh ghi điều khiển/trạng thái nối trực tiếp với bus địa chỉ để xác định ô nhớ cần truy xuất.\n2. Trước mỗi thao tác đọc (Read) hoặc ghi (Write) bộ nhớ, CPU nạp địa chỉ đích vào MAR.\n3. Loại trừ các đáp án sai:\n   - A sai: Giữ dữ liệu trao đổi với bộ nhớ là nhiệm vụ của MBR/MDR (Memory Buffer/Data Register).\n   - C sai: Phép toán số học do ALU thực hiện.\n   - D sai: Lệnh vừa nạp được giữ trong IR (Instruction Register).\n\n💡 Mẹo nhớ:\nMAR = Address (địa chỉ đọc/ghi); MBR/MDR = Data/Buffer (dữ liệu đọc/ghi).",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "The Memory Address Register (MAR) specifies the memory address for the next read or write operation, while the Memory Buffer Register (MBR) holds the data being transferred. (Thanh ghi địa chỉ bộ nhớ (MAR) chỉ định địa chỉ cho thao tác đọc/ghi tiếp theo, còn thanh ghi đệm bộ nhớ (MBR) giữ dữ liệu được truyền.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1863–L1870)",
+    "theory_excerpt": "+ Memory Address Register (MAR): memory location being accessed. (Thanh ghi địa chỉ bộ nhớ (MAR): vị trí bộ nhớ đang được truy cập).",
     "slide_comment": "Vai trò của thanh ghi địa chỉ bộ nhớ (MAR) trong hệ thống máy tính là gì?\nNó chỉ định địa chỉ trong bộ nhớ cho thao tác đọc hoặc ghi tiếp theo\nMAR dùng để xác định vị trí truy cập trong bộ nhớ."
   },
   {
@@ -10824,8 +10824,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: It can send data twice per clock cycle.)\n\n📝 Dịch đề:\nƯu điểm chính của DDR SDRAM (Double-Data-Rate SDRAM) so với SDRAM chuẩn là gì?\n\n📋 Dịch đáp án:\n- A: Nó có dung lượng bộ nhớ lớn hơn.\n- B: Nó có thể truyền dữ liệu hai lần trong mỗi chu kỳ xung nhịp.\n- C: Nó tiêu thụ ít điện năng hơn SDRAM.\n- D: Nó chỉ tương thích với máy tính để bàn.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. SDRAM chuẩn chỉ truyền dữ liệu một lần trong mỗi chu kỳ xung nhịp (thường ở cạnh lên - rising edge).\n2. DDR SDRAM (Double-Data-Rate SDRAM) truyền dữ liệu ở cả cạnh lên (rising edge) và cạnh xuống (falling edge) của xung nhịp, giúp đạt tốc độ truyền dữ liệu gấp đôi trên cùng tần số xung.\n3. Các đáp án A, C, D không phải ưu điểm cốt lõi định nghĩa tên gọi Double-Data-Rate của DDR SDRAM.\n\n💡 Mẹo nhớ:\nDDR = Double Data Rate = truyền 2 lần mỗi chu kỳ xung (cạnh lên + cạnh xuống).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "DDR SDRAM improves upon standard SDRAM by transferring data twice per clock cycle—on both the rising and falling edges of the clock signal. (DDR SDRAM cải tiến so với SDRAM chuẩn bằng cách truyền dữ liệu hai lần mỗi chu kỳ xung nhịp, ở cả cạnh lên và cạnh xuống.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0625–L0632)",
+    "theory_excerpt": "- Has specific read timing where data are delivered twice per clock cycle. (Có thời gian đọc cụ thể, dữ liệu được trả về hai lần mỗi chu kỳ xung nhịp).",
     "slide_comment": "Lợi thế quan trọng của SDRAM tốc độ truyền dữ liệu gấp đôi (DDR SDRAM) so với SDRAM chuẩn là gì?\nNó có thể gửi dữ liệu hai lần trong mỗi chu kỳ xung nhịp\nDDR truyền dữ liệu ở cả cạnh lên và xuống của xung nên băng thông cao hơn."
   },
   {
