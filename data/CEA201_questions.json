@@ -14433,8 +14433,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: F = A'C + BC)\n\n📝 Dịch đề:\nBiểu thức Boolean nào sau đây tương đương với F = BC + A'B'C?\n\n📋 Dịch đáp án:\n- A: F = A'C + BC\n- B: F = AC + BC\n- C: F = AC + B'C\n- D: F = A'C + B'C\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đặt nhân tử chung C ra ngoài:\n   F = C(B + A'B')\n2. Áp dụng luật X + X'Y = X + Y cho (B + B'A'):\n   B + A'B' = (B + B')(B + A') = 1·(B + A') = A' + B\n3. Nhân lại với C:\n   F = C(A' + B) = A'C + BC\n4. Đối chiếu: đáp án A (F = A'C + BC) chính xác. B, C, D sai dấu bù trên A hoặc B.\n\n💡 Mẹo nhớ:\nĐặt biến chung (C) ra ngoài trước rồi mới áp dụng B + A'B' = B + A' sẽ không bao giờ nhầm.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1416–L1423)",
+    "theory_excerpt": "+ Example: F(A,B,C) = A′BC + AB′C + ABC. (Ví dụ: F(A,B,C) = A′BC + AB′C + ABC).",
     "slide_comment": ""
   },
   {
@@ -14470,8 +14470,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: (A + B + C)(A + B' + C)(A' + B' + C')(A + B + C')(A' + B' + C'))\n\n📝 Dịch đề:\nChuyển đổi biểu thức SOP (Tổng các tích) sau sang biểu thức POS (Tích các tổng) tương đương: ABC' + A'B'C + AB'C'\n\n📋 Dịch đáp án:\n- A: (A + B + C')(A' + B' + C)(A' + B' + C')(A + B' + C)(A + B' + C')\n- B: (A + B + C)(A + B' + C)(A' + B' + C')(A + B + C')(A' + B' + C')\n- C: (A + B + C)(A + B' + C')(A' + B' + C)(A + B' + C')(A + B' + C)\n- D: (A' + B + C')(A' + B' + C)(A + B' + C)(A + B' + C')(A' + B' + C)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xác định các minterm (giá trị F = 1) của SOP: ABC' (110), A'B'C (001), AB'C' (100).\n2. Các tổ hợp còn lại (5 tổ hợp có F = 0) sẽ tạo thành các maxterm trong POS chuẩn (quy tắc POS: bit 0 viết thường, bit 1 viết bù):\n   - 000 -> (A + B + C)\n   - 010 -> (A + B' + C)\n   - 011 -> (A + B' + C')\n   - 101 -> (A' + B + C')\n   - 111 -> (A' + B' + C')\n3. Kết quả POS đúng phải là: (A + B + C)(A + B' + C)(A + B' + C')(A' + B + C')(A' + B' + C').\n4. Lưu ý lỗi đề trên slide: Cả 4 phương án A, B, C, D trên slide đều không khớp hoàn toàn với biểu thức chuẩn (đáp án B của slide bị lặp maxterm (A' + B' + C') hai lần và viết nhầm (A + B + C') thay cho (A + B' + C') và (A' + B + C')). Khi đi thi theo key slide chọn B, nhưng về mặt toán học đề gốc bị lỗi gõ.\n\n💡 Mẹo nhớ:\nChuyển SOP -> POS: liệt kê các minterm có F=1 rồi lấy phần bù các tổ hợp F=0 (trong maxterm: 0 giữ nguyên, 1 lấy bù).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1417–L1424)",
+    "theory_excerpt": "- Sum of Products (SOP): OR of multiple AND terms.",
     "slide_comment": "",
     "suspect_answer": "Biểu thức SOP ABC' + A'B'C + AB'C' gồm các minterm 110, 001, 100 nên 5 maxterm tương ứng (tại 000, 010, 011, 101, 111) phải cho POS chuẩn là (A + B + C)(A + B' + C)(A + B' + C')(A' + B + C')(A' + B' + C'). Không có phương án nào trong A–D trên slide khớp hoàn toàn (phương án B lặp lại (A' + B' + C') hai lần và chứa (A + B + C') vốn ứng với F=1, đồng thời thiếu (A + B' + C') và (A' + B + C'))."
   },
@@ -14508,8 +14508,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: (A + B + C)(A + B' + C')(A' + B + C)(A' + B' + C))\n\n📝 Dịch đề:\nChuyển đổi biểu thức SOP sau sang biểu thức POS tương đương: ABC + A'BC' + AB'C + A'B'C\n\n📋 Dịch đáp án:\n- A: (A + B + C)(A + B' + C)(A' + B + C')(A' + B' + C)\n- B: (A + B + C')(A + B' + C)(A' + B + C)(A' + B' + C)\n- C: (A + B + C)(A + B' + C')(A' + B + C)(A' + B' + C)\n- D: (A' + B + C')(A' + B' + C)(A + B' + C)(A + B + C')\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xác định 4 minterm có mặt trong SOP (F = 1):\n   - ABC = 111\n   - A'BC' = 010\n   - AB'C = 101\n   - A'B'C = 001\n2. Bốn tổ hợp còn lại có F = 0 tạo thành 4 maxterm (bit 0 viết thường, bit 1 viết bù):\n   - 000 -> (A + B + C)\n   - 011 -> (A + B' + C')\n   - 100 -> (A' + B + C)\n   - 110 -> (A' + B' + C)\n3. Ghép thành POS: (A + B + C)(A + B' + C')(A' + B + C)(A' + B' + C) -> khớp chính xác với đáp án C.\n4. A sai ở số hạng thứ 2 và 3; B sai ở số hạng đầu; D sai dấu hầu hết các maxterm.\n\n💡 Mẹo nhớ:\nSOP có 4 minterm trên tổng 8 tổ hợp (3 biến) -> POS chắc chắn có đúng 8 - 4 = 4 maxterm; chỉ cần đổi 0 thành thường, 1 thành bù.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1417–L1424)",
+    "theory_excerpt": "- Sum of Products (SOP): OR of multiple AND terms.",
     "slide_comment": ""
   },
   {
