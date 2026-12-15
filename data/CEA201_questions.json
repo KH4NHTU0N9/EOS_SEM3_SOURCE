@@ -1172,8 +1172,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 8)\n\n📝 Dịch đề:\nMột cache kết hợp tập (set-associative) gồm 64 line, chia thành các tập 4 line (4-way). Bộ nhớ chính 2^19 từ chứa 4K block, mỗi block gồm 128 từ. Trường Tag trong địa chỉ cache có bao nhiêu bit?\n\n📋 Dịch đáp án:\n- A: 5\n- B: 6\n- C: 7\n- D: 8\n- E: 9\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tổng số bit địa chỉ bộ nhớ chính: 2^19 từ → 19 bit địa chỉ.\n2. Số bit Word Offset (kích thước block): mỗi block có 128 từ = 2^7 từ → 7 bit.\n3. Số bit trường Set (Index): cache có 64 line, mỗi set 4 line → số set = 64 / 4 = 16 = 2^4 sets → 4 bit.\n4. Số bit trường Tag = Tổng bit địa chỉ - Set bits - Word Offset bits = 19 - 4 - 7 = 8 bit.\n- Loại A, B, C, E vì tính sai số bit Set hoặc Offset.\n\n💡 Mẹo nhớ:\nTag bits = Tổng bit địa chỉ - log2(số set) - log2(kích thước block) = 19 - 4 - 7 = 8.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "In set-associative cache addressing, a memory address splits into Tag, Set (log2(number of sets)), and Word (log2(block size)) fields. / Địa chỉ trong cache kết hợp tập chia thành 3 trường: Tag, Set (log2 số tập) và Word (log2 kích thước block).",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
+    "theory_excerpt": "- Memory divided into fixed-size blocks (pages). (Bộ nhớ được chia thành các khối có kích thước cố định (trang)).",
     "slide_comment": "Main memory: 2^19 words (19 bit); Block size: 128 words = 2^7 (7 bit offset); Số set: 64/4 = 16 = 2^4 (4 bit set) → Tag = 19 - 4 - 7 = 8 bits."
   },
   {
@@ -1213,8 +1213,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 5)\n\n📝 Dịch đề:\nXét một máy tính có bộ nhớ chính đánh địa chỉ theo byte dung lượng 2^16 byte và kích thước block là 8 byte. Giả sử máy dùng cache ánh xạ trực tiếp (direct mapped) gồm 32 line. Trường Line trong địa chỉ cache có bao nhiêu bit?\n\n📋 Dịch đáp án:\n- A: 3\n- B: 4\n- C: 5\n- D: 6\n- E: 7\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong ánh xạ trực tiếp (direct mapping), địa chỉ bộ nhớ chia thành 3 phần: Tag | Line (Index) | Word (Offset).\n2. Số bit trường Line chỉ phụ thuộc vào số lượng line của cache:\n   Số line = 32 = 2^5 → Số bit trường Line = log2(32) = 5 bit.\n   (Tham khảo thêm: Word Offset = log2(8) = 3 bit; Tag = 16 - 5 - 3 = 8 bit).\n- Loại A (đây là số bit Word Offset), B, D, E vì tính sai log2(32).\n\n💡 Mẹo nhớ:\nHỏi số bit trường Line (Index) của direct-mapped cache: chỉ cần tính ngay log2(số dòng cache) = log2(32) = 5.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "In a direct-mapped cache with m = 2^r lines, the Line (index) field requires r = log2(m) bits to select one cache line. / Trong cache ánh xạ trực tiếp gồm m = 2^r line, trường Line cần đúng r = log2(m) bit.",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0465–L0472)",
+    "theory_excerpt": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts). (Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột)).",
     "slide_comment": "Số bit trường Line (Index) = log2(số dòng cache) = log2(32) = 5 bits."
   },
   {
@@ -1254,8 +1254,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 9)\n\n📝 Dịch đề:\nMột lệnh cộng 1 vào giá trị tại một ô nhớ gồm 5 giai đoạn: nạp mã lệnh (4 chu kỳ), nạp địa chỉ toán hạng (3 chu kỳ), nạp toán hạng (3 chu kỳ), cộng 1 vào toán hạng (3 chu kỳ), và lưu toán hạng (3 chu kỳ). Một ngắt gửi yêu cầu ở đầu giai đoạn nạp toán hạng (fetch operand). Sau bao nhiêu chu kỳ thì bộ xử lý bước vào chu trình xử lý ngắt?\n\n📋 Dịch đáp án:\n- A: 6\n- B: 7\n- C: 8\n- D: 9\n- E: 10\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ xử lý chỉ kiểm tra và phục vụ ngắt sau khi hoàn tất toàn bộ lệnh đang thực thi hiện tại.\n2. Yêu cầu ngắt đến vào ĐẦU giai đoạn 'fetch operand' (tức 2 giai đoạn đầu fetch opcode và fetch operand address đã xong).\n3. Các giai đoạn còn lại của lệnh phải chạy tiếp gồm:\n   - fetch operand: 3 chu kỳ\n   - add 1 to operand: 3 chu kỳ\n   - store operand: 3 chu kỳ\n4. Tổng thời gian chờ = 3 + 3 + 3 = 9 chu kỳ.\n- Loại A (thiếu 1 stage), B, C, E vì cộng sai các stage còn lại.\n\n💡 Mẹo nhớ:\nNgắt luôn đợi hết lệnh hiện tại: cộng tất cả chu kỳ từ stage xảy ra ngắt (nếu ở đầu stage) cho đến stage cuối cùng.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Interrupts are checked and serviced at the end of the current instruction execution cycle, so all remaining stages of the active instruction must finish first. / Bộ xử lý chỉ kiểm tra ngắt sau khi kết thúc chu kỳ thực thi lệnh hiện tại, nên các giai đoạn còn lại phải hoàn tất trước.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0256–L0263)",
+    "theory_excerpt": "+ 0101 941h: Add AC with contents of memory address 941h. (0101 941h: Cộng AC với nội dung tại địa chỉ bộ nhớ 941h.)",
     "slide_comment": "Ngắt xuất hiện đầu stage fetch operand → còn 3 stage (fetch operand + add 1 + store operand) = 3 + 3 + 3 = 9 cycles."
   },
   {
