@@ -7211,8 +7211,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: long-term; short-term)\n\n📝 Dịch đề:\nBộ lập lịch ___ thực thi tương đối ít thường xuyên và đưa ra quyết định ở mức thô về việc có tiếp nhận tiến trình mới hay không và chọn tiến trình nào. Bộ lập lịch ___, còn gọi là dispatcher, thực thi thường xuyên và đưa ra quyết định chi tiết xem công việc nào sẽ chạy tiếp theo.\n\n📋 Dịch đáp án:\n- A: ngắn hạn; trung hạn (short-term; medium-term)\n- B: trung hạn; ngắn hạn (medium-term; short-term)\n- C: dài hạn; ngắn hạn (long-term; short-term)\n- D: dài hạn; trung hạn (long-term; medium-term)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Long-term scheduling (lập lịch dài hạn): kiểm soát mức độ đa chương (degree of multiprogramming), chạy ít thường xuyên để quyết định đưa chương trình nào vào hàng đợi sẵn sàng của hệ thống (tạo tiến trình mới).\n2. Short-term scheduling (lập lịch ngắn hạn / dispatcher): chạy rất thường xuyên (hàng mili-giây) để chọn tiến trình nào trong trạng thái Ready sẽ được cấp CPU thực thi kế tiếp → Chọn C (long-term; short-term).\n3. Medium-term scheduling (A, B, D) liên quan đến việc hoán đổi tiến trình ra/vào giữa RAM và đĩa (swapping).\n\n💡 Mẹo nhớ:\nNhận tiến trình mới = Long-term; Swapping = Medium-term; Dispatcher chọn tiến trình cho CPU = Short-term.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "The long-term scheduler admits new processes to the system infrequently, whereas the short-term scheduler (dispatcher) executes frequently to select the next ready process for the CPU. (Bộ lập lịch dài hạn nhận tiến trình mới; bộ lập lịch ngắn hạn/dispatcher chọn tiến trình chạy trên CPU.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1224–L1231)",
+    "theory_excerpt": "- Short-term scheduling (CPU scheduling / dispatcher) (Lập lịch ngắn hạn – còn gọi là lập lịch CPU hoặc bộ phân phối):",
     "slide_comment": "Bộ lập lịch ____ thực thi không thường xuyên và đưa ra quyết định ở mức thô về việc có nhận tiến trình mới hay không và chọn tiến trình nào. Bộ lập lịch ____ còn gọi là dispatcher, thực thi thường xuyên và đưa ra quyết định chi tiết về tiến trình nào sẽ được chạy tiếp theo.\nBộ lập lịch dài hạn; bộ lập lịch ngắn hạn\nDài hạn chọn tiến trình vào hệ thống, ngắn hạn chọn tiến trình để CPU thực thi."
   },
   {
@@ -7252,8 +7252,8 @@
       "E"
     ],
     "explanation": "🎯 Đáp án đúng: E (E: Implicit)\n\n📝 Dịch đề:\nĐịa chỉ hiệu dụng (effective address) của chế độ địa chỉ ___ là EA = đỉnh ngăn xếp (top of stack).\n\n📋 Dịch đáp án:\n- A: Tức thì (Immediate)\n- B: Trực tiếp (Direct)\n- C: Gián tiếp (Indirect)\n- D: Dịch chuyển (Displacement)\n- E: Ngầm định (Implicit)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kiến trúc ngăn xếp (stack architecture) hoặc các lệnh thao tác ngăn xếp (như PUSH, POP, hoặc phép toán cộng trên đỉnh stack), toán hạng nằm sẵn trên đỉnh stack và không cần ghi rõ địa chỉ trong lệnh — đây gọi là đánh địa chỉ ngầm định (Implicit / Stack addressing) với EA = top of stack → Chọn E.\n2. Các phương án khác: Immediate (A) lấy toán hạng ngay trong lệnh; Direct (B) có EA = A; Indirect (C) có EA = (A); Displacement (D) có EA = A + (R).\n\n💡 Mẹo nhớ:\nKhông ghi địa chỉ toán hạng trong lệnh vì mặc định nằm ở đỉnh stack → Stack / Implicit addressing (EA = top of stack).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "In stack (implicit) addressing, the operand is implicitly located on top of the stack so no explicit address field is needed and the effective address is EA = top of stack. (Trong đánh địa chỉ ngầm định/stack, toán hạng nằm ngầm trên đỉnh stack với EA = top of stack.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1711–L1718)",
+    "theory_excerpt": "- Operand on stack top, pointer stored in register. (Toán hạng ở đỉnh stack, con trỏ được lưu trong thanh ghi).",
     "slide_comment": "Địa chỉ hiệu dụng của ______ là EA = đỉnh của stack.\nNgầm định (Implicit)\nTrong addressing implicit, thao tác sử dụng stack nên EA = top of stack."
   },
   {
@@ -7281,8 +7281,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: True)\n\n📝 Dịch đề:\nKhái niệm chương trình được lưu trữ (stored-program concept) có nghĩa là máy tính có thể lấy các lệnh bằng cách đọc chúng từ bộ nhớ, và một chương trình có thể được thiết lập hoặc thay đổi bằng cách cài đặt giá trị cho một phần của bộ nhớ.\n\n📋 Dịch đáp án:\n- A: Đúng (True)\n- B: Sai (False)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khái niệm Stored-program (đề xuất bởi John von Neumann năm 1945) là nền tảng của máy tính hiện đại: cả dữ liệu và mã lệnh (instructions) đều được mã hóa thành nhị phân và lưu chung trong bộ nhớ chính.\n2. Nhờ vậy, CPU đọc lệnh từ bộ nhớ để chạy, và muốn đổi chương trình chỉ cần nạp giá trị mới vào bộ nhớ chứ không cần nối lại dây phần cứng (hardwired) như ENIAC ban đầu → Phát biểu hoàn toàn đúng, Chọn A (True).\n\n💡 Mẹo nhớ:\nStored-program (Von Neumann) = lưu cả lệnh và dữ liệu trong bộ nhớ, thay vì nối dây cứng.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "The stored-program concept (von Neumann architecture) stores both instructions and data in main memory so programs can be fetched and altered without physical rewiring. (Khái niệm stored-program lưu cả lệnh và dữ liệu trong bộ nhớ chính.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0068–L0075)",
+    "theory_excerpt": "+ IAS Computer (1952, John von Neumann): Introduced the stored program concept (program + data stored in memory). (Máy tính IAS (1952, John von Neumann): Giới thiệu khái niệm chương trình lưu trữ (chương trình + dữ liệu được lưu trong bộ nhớ).)",
     "slide_comment": "Khái niệm lưu chương trình (stored-program) nghĩa là máy tính có thể lấy lệnh bằng cách đọc từ bộ nhớ, và chương trình có thể được thiết lập hoặc thay đổi bằng cách thay đổi giá trị trong một phần bộ nhớ.\nĐúng\nStored-program là nền tảng của kiến trúc Von Neumann."
   },
   {
