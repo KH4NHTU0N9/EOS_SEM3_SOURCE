@@ -9591,8 +9591,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Sequential access, Direct access, Random access, Associative)\n\n📝 Dịch đề:\nNhững phương thức nào có thể được sử dụng để truy cập các đơn vị dữ liệu trong bộ nhớ?\n\n📋 Dịch đáp án:\n- A: Truy cập gián tiếp, Truy cập trực tiếp, Truy cập ngẫu nhiên, Truy cập kết hợp\n- B: Truy cập tuần tự, Truy cập gián tiếp, Truy cập ngẫu nhiên, Truy cập kết hợp\n- C: Truy cập tuần tự, Truy cập trực tiếp, Truy cập ngẫu nhiên, Truy cập kết hợp\n- D: Truy cập tuần tự, Truy cập trực tiếp, Truy cập ngẫu nhiên, Truy cập gián tiếp\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo đặc trưng hệ thống bộ nhớ (Stallings Chương 4), có đúng 4 phương thức truy cập đơn vị dữ liệu:\n   - Sequential access (Tuần tự — ví dụ: băng từ)\n   - Direct access (Trực tiếp — ví dụ: đĩa từ)\n   - Random access (Ngẫu nhiên — ví dụ: RAM, Cache)\n   - Associative access (Kết hợp theo nội dung — ví dụ: Cache tag / CAM)\n- Loại A, B, D vì đều chứa 'Indirect access' (truy cập gián tiếp là chế độ định địa chỉ lệnh, không phải phương thức truy cập vật lý của bộ nhớ).\n\n💡 Mẹo nhớ:\n4 phương thức truy cập bộ nhớ: Sequential, Direct, Random, Associative (không có Indirect).",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Memory systems use four access methods: sequential access (tape), direct access (disk), random access (RAM), and associative access (content-addressable cache). (Hệ thống bộ nhớ dùng 4 phương thức truy cập: tuần tự, trực tiếp, ngẫu nhiên và kết hợp.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0380–L0387)",
+    "theory_excerpt": "+ Random access (RAM). (Truy cập ngẫu nhiên: RAM).",
     "slide_comment": "Các phương thức có thể dùng để truy cập đơn vị dữ liệu trong bộ nhớ?\nTruy cập tuần tự, truy cập trực tiếp, truy cập ngẫu nhiên, truy cập kết hợp\nBốn phương thức chuẩn của hệ thống bộ nhớ."
   },
   {
@@ -9628,8 +9628,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Main memory, CPU, I/O modules and system interconnection)\n\n📝 Dịch đề:\nCác thành phần cơ bản của một máy tính gồm:\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chính, CPU, các mô-đun I/O và hệ thống liên kết (Main memory, CPU, I/O modules, system interconnection)\n- B: Bộ nhớ chính, CPU, các mô-đun I/O và thiết bị lưu trữ\n- C: Bộ nhớ chính, CPU, thiết bị ngoại vi và thiết bị lưu trữ\n- D: Bộ nhớ chính, CPU, các mô-đun I/O và thiết bị lưu trữ\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo góc nhìn cấp cao về cấu trúc máy tính (Stallings Chương 1 & 3), máy tính gồm 4 thành phần cấu trúc chính:\n   - CPU (bộ xử lý trung tâm)\n   - Main memory (bộ nhớ chính)\n   - I/O modules (các mô-đun vào/ra giao tiếp ngoại vi)\n   - System interconnection (hệ thống bus/liên kết kết nối 3 thành phần trên)\n- Loại B, C, D vì thiếu System interconnection (thiết bị lưu trữ ngoài thuộc nhóm ngoại vi kết nối qua I/O modules).\n\n💡 Mẹo nhớ:\n4 thành phần cấp cao của máy tính: CPU + Main Memory + I/O Modules + System Interconnection (Bus).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "At the top level, a computer consists of the CPU, main memory, I/O modules, and a system interconnection (bus) that provides communication paths among them. (Ở mức tổng quan, máy tính gồm CPU, bộ nhớ chính, mô-đun I/O và hệ thống liên kết.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0230–L0237)",
+    "theory_excerpt": "- System Interconnection: Pathways that link CPU, memory, and I/O. (Liên kết hệ thống: Các đường kết nối CPU, bộ nhớ và I/O.)",
     "slide_comment": "Thành phần cơ bản của máy tính là gì?\nBộ nhớ chính, CPU, các mô-đun I/O và liên kết hệ thống\nĐây là cấu trúc nền tảng của kiến trúc máy tính hiện đại."
   },
   {
@@ -9665,7 +9665,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Magnetic Disk < SSD < Main Memory < Cache Memory)\n\n📝 Dịch đề:\nLựa chọn nào đúng khi sắp xếp theo tốc độ trung bình tăng dần của bộ nhớ?\n\n📋 Dịch đáp án:\n- A: SSD < Bộ nhớ chính < Bộ nhớ cache < Băng từ\n- B: Băng từ < SSD < Bộ nhớ cache < Bộ nhớ chính\n- C: Đĩa từ < SSD < Bộ nhớ chính < Bộ nhớ cache\n- D: Đĩa từ < Băng từ < Bộ nhớ chính < Bộ nhớ cache\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xét tốc độ truy cập tăng dần (chậm nhất → nhanh nhất):\n   - Đĩa từ (Magnetic Disk / HDD): truy cập cơ học, độ trễ cỡ mili-giây.\n   - SSD: bộ nhớ bán dẫn NAND Flash, nhanh hơn HDD nhiều lần.\n   - Bộ nhớ chính (Main Memory / DRAM): nhanh hơn SSD rất nhiều.\n   - Bộ nhớ cache (SRAM): nhanh nhất trong 4 loại.\n- Loại A vì đặt Băng từ (chậm nhất) là nhanh nhất; loại B vì đặt Cache chậm hơn Main Memory; loại D vì Magnetic Tape thực tế chậm hơn Magnetic Disk.\n\n💡 Mẹo nhớ:\nChậm → nhanh: Magnetic Tape < Magnetic Disk (HDD) < SSD < Main Memory (RAM) < Cache.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
     "theory_excerpt": "Average memory access speed increases from magnetic disk and SSD up to main memory (DRAM) and cache memory (SRAM). (Tốc độ truy cập trung bình tăng dần từ đĩa từ, SSD lên bộ nhớ chính và bộ nhớ cache.)",
     "slide_comment": "Lựa chọn đúng để sắp xếp theo tốc độ truy cập tăng dần của bộ nhớ?\nĐĩa từ < SSD < Bộ nhớ chính < Bộ nhớ cache\nCache nhanh nhất và đĩa từ chậm nhất."
   },
