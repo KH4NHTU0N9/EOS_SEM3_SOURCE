@@ -7766,8 +7766,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Memory management.)\n\n📝 Dịch đề:\nĐiều nào sau đây KHÔNG phải là một yêu cầu điển hình của một mô-đun vào/ra (I/O module)?\n\n📋 Dịch đáp án:\n- A: Giao tiếp với thiết bị (Device communication).\n- B: Phát hiện lỗi (Error detection).\n- C: Giao tiếp với bộ xử lý (Processor communication).\n- D: Quản lý bộ nhớ (Memory management).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Năm nhóm chức năng/yêu cầu chính của một I/O module theo giáo trình Stallings gồm:\n   - Control and timing (Điều khiển và định thời)\n   - Processor communication (Giao tiếp với CPU)\n   - Device communication (Giao tiếp với thiết bị ngoại vi)\n   - Data buffering (Đệm dữ liệu)\n   - Error detection (Phát hiện lỗi)\n2. **Memory management** (quản lý bộ nhớ: cấp phát trang, phân đoạn, bộ nhớ ảo) là nhiệm vụ của Hệ điều hành và MMU, không phải chức năng của I/O module.\n3. Các đáp án A, B, C đều nằm trong 5 yêu cầu chuẩn của I/O module nên bị loại.\n\n💡 Mẹo nhớ:\nNhớ 5 chức năng I/O module: Control & timing, CPU comm, Device comm, Buffering, Error detection — không có Memory management.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "An I/O module handles control and timing, processor communication, device communication, data buffering, and error detection. / I/O module đảm nhiệm điều khiển-định thời, giao tiếp CPU/thiết bị, đệm dữ liệu và phát hiện lỗi; không thực hiện quản lý bộ nhớ.",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1101–L1108)",
+    "theory_excerpt": "- DMA → I/O module moves data directly to memory. (DMA → mô-đun I/O truyền dữ liệu trực tiếp vào bộ nhớ).",
     "slide_comment": "Điều nào sau đây KHÔNG phải là yêu cầu điển hình của một I/O module?\n\nD. Memory management — Quản lý bộ nhớ.\n\nI/O module thường đảm nhiệm giao tiếp với thiết bị, giao tiếp với processor và phát hiện lỗi. Quản lý bộ nhớ chủ yếu thuộc trách nhiệm của hệ điều hành và hệ thống quản lý bộ nhớ."
   },
   {
@@ -7803,8 +7803,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: AND)\n\n📝 Dịch đề:\nCổng logic nào chỉ tạo ra đầu ra mức cao (1) khi tất cả các đầu vào của nó đều ở mức cao?\n\n📋 Dịch đáp án:\n- A: XOR\n- B: AND\n- C: OR\n- D: NOT\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Kiểm tra bảng chân trị của các cổng logic với hai đầu vào $A, B$:\n   - **AND** ($A \\cdot B$): bằng $1$ khi và chỉ khi cả $A = 1$ và $B = 1$ (tất cả đầu vào đều mức cao).\n   - **XOR** ($A \\oplus B$): bằng $1$ khi hai đầu vào khác nhau.\n   - **OR** ($A + B$): bằng $1$ khi có ít nhất một đầu vào bằng $1$.\n   - **NOT** ($\\overline{A}$): cổng 1 đầu vào, đảo giá trị đầu vào.\n2. Vậy đáp án đúng là **B (AND)**.\n\n💡 Mẹo nhớ:\nAND = 'và' (tất cả phải 1 mới ra 1); OR = 'hoặc' (chỉ cần một 1 là ra 1).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "An AND gate outputs logic 1 if and only if all of its inputs are logic 1. / Cổng AND chỉ xuất mức cao (1) khi toàn bộ đầu vào đều ở mức 1, là một trong các cổng cơ bản của đại số Boolean.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1403–L1410)",
+    "theory_excerpt": "+ Output = 1 if inputs are different. (Đầu ra = 1 nếu các đầu vào khác nhau).",
     "slide_comment": "Cổng logic nào tạo đầu ra mức cao (1) chỉ khi tất cả đầu vào đều ở mức cao?\n\nB. AND — Cổng AND.\n\nCổng AND chỉ cho kết quả 1 khi tất cả các đầu vào đều bằng 1."
   },
   {
@@ -7840,7 +7840,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Read-only memory)\n\n📝 Dịch đề:\nLoại bộ nhớ nào không thể bị thay đổi nội dung ngoại trừ bằng cách phá hủy đơn vị lưu trữ?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chỉ đọc (Read-only memory)\n- B: Bộ nhớ không khả biến (Nonvolatile memory)\n- C: Bộ nhớ có thể xóa (Erasable memory)\n- D: Bộ nhớ khả biến (Volatile memory)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo phân loại đặc tính bộ nhớ (nonerasable vs. erasable): bộ nhớ không thể xóa/thay đổi dữ liệu ngoại trừ phá hủy đơn vị lưu trữ (nonerasable memory) chính là **ROM (Read-only memory)** (ví dụ masked ROM được ghi cố định khi chế tạo).\n2. Tại sao các đáp án khác sai:\n   - **B (Nonvolatile memory):** Chỉ nói đến việc giữ dữ liệu khi mất điện (ví dụ Flash, EEPROM vẫn ghi xóa được, không nhất thiết phải phá hủy).\n   - **C (Erasable memory):** Ngược lại hoàn toàn vì có thể xóa và ghi lại.\n   - **D (Volatile memory):** Mất dữ liệu khi ngắt nguồn và thường ghi/đọc tự do (như RAM).\n\n💡 Mẹo nhớ:\nCannot be altered except by destroying the storage unit = định nghĩa của Nonerasable / Read-only memory (ROM) trong bảng đặc tính bộ nhớ.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0531–L0538)",
     "theory_excerpt": "Read-only memory (ROM) is permanent and nonerasable, meaning data is written during fabrication and cannot be altered without destroying the chip. / ROM là bộ nhớ không thể xóa ghi lại trong hoạt động bình thường, dữ liệu được cố định khi sản xuất.",
     "slide_comment": "Loại bộ nhớ nào không thể thay đổi nội dung trừ khi phá hủy đơn vị lưu trữ?\n\nA. Read-only memory — Bộ nhớ chỉ đọc (ROM).\n\nROM được thiết kế để dữ liệu không bị thay đổi trong hoạt động thông thường. Trong các lựa chọn, đây là đáp án phù hợp nhất với mô tả."
   },
