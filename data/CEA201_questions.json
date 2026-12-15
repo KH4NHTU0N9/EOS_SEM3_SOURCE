@@ -2694,7 +2694,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: A, B (A: Values are 1, 0; B: Values are true, false)\n\n📝 Dịch đề:\nTrong mọi đại số Boolean, những giá trị nào được sử dụng cho tất cả các biến và phép toán? (Chọn hai đáp án đúng)\n\n📋 Dịch đáp án:\n- A: Các giá trị là 1, 0\n- B: Các giá trị là true, false\n- C: Các giá trị là các số thập phân\n- D: Các giá trị là 1, 0, true, false và các giá trị khác\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đại số Boolean (Boolean algebra) là hệ đại số nhị trị (two-valued logic), trong đó mọi biến và kết quả phép toán chỉ nhận 1 trong 2 trạng thái logic.\n2. Hai giá trị này thường được ký hiệu là {1, 0} (A) hoặc tương đương {true, false} (B).\n3. Loại C (số thập phân có nhiều giá trị) và D (sai ở cụm 'and others' — không có giá trị thứ ba ngoài 2 trạng thái).\n\n💡 Mẹo nhớ:\nĐại số Boolean chỉ có đúng 2 giá trị logic: 1/0 hoặc True/False.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1362–L1369)",
     "theory_excerpt": "Boolean algebra operates exclusively on binary variables and logical operations whose values are restricted to two states: 1/0 or true/false. (Đại số Boolean chỉ làm việc với các biến và phép toán nhị trị thuộc 2 trạng thái: 1/0 hoặc true/false.)",
     "slide_comment": ""
   },
@@ -2732,8 +2732,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: A, D (A: It handles logical operations such as AND, OR, XOR, NOT.; D: It handles bit shifting operations like multi and div operations by powers of two.)\n\n📝 Dịch đề:\nLiên quan đến khối ALU (Arithmetic Logic Unit), ngoài các phép toán số học cơ bản, nó còn có thể thực hiện những thao tác nào? (chọn hai đáp án đúng)\n\n📋 Dịch đáp án:\n- A: Thực hiện các phép toán logic như AND, OR, XOR, NOT.\n- B: Thực hiện các lệnh truyền dữ liệu như MOVE, GO, JUMP.\n- C: Thực hiện các thao tác giải mã sau khi một lệnh được nạp.\n- D: Thực hiện các phép dịch bit (bit shifting) như nhân và chia cho lũy thừa của 2.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. ALU (Khối số học và logic) đảm nhiệm tính toán bên trong CPU, bao gồm:\n   - Phép toán số học (+, −, ...) và phép toán logic (AND, OR, XOR, NOT) → A đúng.\n   - Phép dịch bit (shift left/right) dùng để thao tác bit hoặc nhân/chia nhanh với lũy thừa của 2 → D đúng.\n2. Loại B (MOVE, JUMP là tác vụ truyền dữ liệu / điều khiển luồng do Control Unit phối hợp với bus/PC, không phải ALU) và C (giải mã lệnh là nhiệm vụ của Control Unit / Instruction Decoder).\n\n💡 Mẹo nhớ:\nALU làm 3 nhóm phép tính: Arithmetic (số học), Logic (AND/OR/XOR/NOT), và Shift (dịch bit). Giải mã và rẽ nhánh thuộc CU.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "The Arithmetic and Logic Unit (ALU) performs arithmetic, bitwise logical (AND, OR, XOR, NOT), and shift operations on binary data inside the processor. (Khối ALU thực hiện các phép toán số học, logic theo bit và dịch bit trên dữ liệu nhị phân bên trong bộ xử lý.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1955–L1962)",
+    "theory_excerpt": "- Execute: ALU ops, cache access, register update. (Thực thi: các phép toán ALU, truy cập cache, cập nhật thanh ghi).",
     "slide_comment": "Liên quan đến ALU (Arithmetic Logic Unit), ngoài các phép toán số học cơ bản, nó còn có thể thực hiện các thao tác nào? (hãy chọn hai câu trả lời đúng)\nThực hiện các phép logic như AND, OR, XOR, NOT và thực hiện các phép dịch bit như nhân và chia theo luỹ thừa của 2.\nALU ngoài tính toán số học còn thực hiện phép logic và phép dịch bit để hỗ trợ xử lý nhị phân hiệu quả."
   },
   {
@@ -2771,8 +2771,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: A, B, C (A: FIFO; B: Random; C: LRU)\n\n📝 Dịch đề:\nNhững thuật toán thay thế (replacement algorithms) nào phổ biến trong quản lý cache? (Chọn ba đáp án đúng)\n\n📋 Dịch đáp án:\n- A: FIFO (Vào trước, ra trước)\n- B: Random (Thay thế ngẫu nhiên)\n- C: LRU (Ít được sử dụng gần đây nhất)\n- D: DFS (Tìm kiếm theo chiều sâu)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khi cache đầy (trong ánh xạ kết hợp hoặc tập hợp), phần cứng cần chọn một dòng cũ để thay thế. Các thuật toán kinh điển trong Chương 4 gồm:\n   - LRU (Least Recently Used): thay dòng lâu chưa được dùng nhất → C đúng.\n   - FIFO (First-In First-Out): thay dòng được nạp vào sớm nhất → A đúng.\n   - Random: chọn ngẫu nhiên một dòng để thay → B đúng (ngoài ra còn LFU).\n2. Loại D vì DFS (Depth-First Search) là thuật toán duyệt đồ thị/cây trong cấu trúc dữ liệu, không liên quan đến thay thế cache.\n\n💡 Mẹo nhớ:\n4 thuật toán thay thế cache chuẩn Stallings Ch.4: LRU, FIFO, LFU và Random. Thấy DFS/BFS là loại ngay!",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Common hardware cache replacement algorithms include Least Recently Used (LRU), First-In First-Out (FIFO), Least Frequently Used (LFU), and Random. (Các thuật toán thay thế dòng cache phổ biến gồm LRU, FIFO, LFU và Random.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0469–L0476)",
+    "theory_excerpt": "+ LRU (Least Recently Used) – Most effective, common. (Ít được sử dụng gần đây nhất – hiệu quả nhất, thường dùng nhất).",
     "slide_comment": "Những thuật toán thay thế nào thường được sử dụng trong quản lý cache? Chọn 3 đáp án đúng.\n\nA. FIFO — Vào trước, ra trước.\nB. Random — Thay thế ngẫu nhiên.\nC. LRU — Ít được sử dụng gần đây nhất.\n\nFIFO, Random và LRU đều là các chính sách cache replacement phổ biến. DFS là thuật toán duyệt đồ thị/cây, không phải thuật toán thay thế cache."
   },
   {
