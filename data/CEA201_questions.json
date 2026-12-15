@@ -10976,8 +10976,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: NOR flash memory cells are connected in parallel, while NAND flash memory cells are connected in...)\n\n📝 Dịch đề:\nSự khác biệt chính trong kiến trúc của bộ nhớ flash NOR và NAND là gì?\n\n📋 Dịch đáp án:\n- A: Các ô nhớ flash NOR được nối nối tiếp, trong khi các ô nhớ flash NAND được nối song song.\n- B: Các ô nhớ flash NOR được nối song song, trong khi các ô nhớ flash NAND được nối nối tiếp.\n- C: Cả ô nhớ flash NOR và NAND đều được nối nối tiếp.\n- D: Cả ô nhớ flash NOR và NAND đều được nối song song.\n- E: Tất cả các phương án trên đều sai.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Flash NOR: các ô nhớ (floating-gate transistors) được mắc SONG SONG (parallel) với bit line, cho phép truy cập ngẫu nhiên theo từng byte/từ với tốc độ đọc nhanh (thường dùng lưu firmware/code thực thi trực tiếp).\n2. Flash NAND: các ô nhớ được mắc NỐI TIẾP (series) thành chuỗi, giảm diện tích dây nối để đạt mật độ lưu trữ cao hơn và giá thành rẻ hơn, truy cập theo trang/khối (dùng trong SSD, USB, thẻ nhớ).\n3. Vì vậy B là phát biểu chính xác; A đảo ngược, C/D/E sai.\n\n💡 Mẹo nhớ:\nNOR = song song (Parallel, đọc ngẫu nhiên từng byte); NAND = nối tiếp (Series, mật độ cao cho SSD/USB).",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "Flash memory uses floating-gate transistors; NOR flash connects cells in parallel for fast random byte access, whereas NAND flash connects cells in series for higher density in SSDs and storage devices. (Bộ nhớ Flash dùng transistor cổng nổi; NOR nối ô nhớ song song để truy cập ngẫu nhiên nhanh, còn NAND nối nối tiếp để đạt mật độ cao trong SSD.)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0802–L0809)",
+    "theory_excerpt": "- Wear-out problem: Flash memory becomes unusable after many writes. (Vấn đề hao mòn: Bộ nhớ Flash trở nên không dùng được sau nhiều lần ghi).",
     "slide_comment": "Khác biệt chính trong kiến trúc giữa bộ nhớ flash NOR và NAND là gì?\nCác ô nhớ NOR được nối song song còn các ô nhớ NAND được nối nối tiếp\nNOR cho phép truy cập ngẫu nhiên còn NAND tối ưu lưu trữ và tuần tự."
   },
   {
@@ -11013,8 +11013,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Complex Instruction Set Computer)\n\n📝 Dịch đề:\nCISC là viết tắt của cụm từ nào?\n\n📋 Dịch đáp án:\n- A: Complex Instruction Set Computer\n- B: Computer Instruction Set Complex\n- C: Complex Instruction Summarize Computer\n- D: Computer Instruction Summarize Complex\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. CISC là viết tắt chuẩn của Complex Instruction Set Computer (Máy tính có tập lệnh phức tạp), đối lập với RISC (Reduced Instruction Set Computer).\n2. Các đáp án B, C, D đều sắp xếp sai trật tự từ hoặc thay sai từ ('Summarize').\n\n💡 Mẹo nhớ:\nCISC = Complex Instruction Set Computer; RISC = Reduced Instruction Set Computer.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "CISC stands for Complex Instruction Set Computer, characterized by a large instruction set capable of complex multi-step operations, in contrast to RISC (Reduced Instruction Set Computer). (CISC là viết tắt của Complex Instruction Set Computer, đặc trưng bởi tập lệnh lớn thực hiện các thao tác phức tạp, đối lập với RISC.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0151–L0158)",
+    "theory_excerpt": "4.1. CISC (Complex Instruction Set Computer): Large instruction set, complex operations. (CISC (Máy tính tập lệnh phức tạp): Tập lệnh lớn, thao tác phức tạp.)",
     "slide_comment": "CISC là viết tắt của cụm từ nào?\nMáy tính có tập lệnh phức tạp (Complex Instruction Set Computer)\nCISC có nhiều lệnh, nhiều chế độ địa chỉ hơn RISC."
   },
   {
@@ -11050,8 +11050,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Moves the label's address to the EIP register)\n\n📝 Dịch đề:\nLệnh hợp ngữ x86 \"jmp label\" thường làm gì?\n\n📋 Dịch đáp án:\n- A: Nhảy tới địa chỉ bộ nhớ được lưu bên trong nhãn (label).\n- B: Nhảy tới lệnh kế tiếp ngay sau nó.\n- C: Nhảy tới nhãn nếu một điều kiện cụ thể được thỏa mãn.\n- D: Chuyển địa chỉ của nhãn (label) vào thanh ghi EIP.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hợp ngữ x86 (32-bit), `jmp label` là lệnh nhảy không điều kiện (unconditional jump).\n2. Cơ chế thực thi của CPU là nạp địa chỉ của nhãn `label` vào thanh ghi con trỏ lệnh `EIP` (Extended Instruction Pointer), khiến chu kỳ nạp lệnh tiếp theo lấy lệnh tại vị trí `label`.\n3. Loại trừ các đáp án sai:\n   - A sai vì `jmp label` nhảy trực tiếp tới địa chỉ của `label`, không phải nhảy gián tiếp tới địa chỉ chứa trong ô nhớ tại `label` (trừ khi dùng `jmp [label]`).\n   - B sai vì đó là thực thi tuần tự bình thường.\n   - C sai vì đó là nhảy có điều kiện (`je`, `jne`, `jg`...), còn `jmp` là không điều kiện.\n\n💡 Mẹo nhớ:\nTrong x86 32-bit, `jmp label` = nhảy không điều kiện = gán địa chỉ `label` vào thanh ghi `EIP`.",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "In x86 assembly language, an unconditional jump (jmp label) transfers control directly by loading the target label's address into the instruction pointer register (EIP). (Trong hợp ngữ x86, lệnh nhảy không điều kiện jmp label chuyển quyền điều khiển trực tiếp bằng cách nạp địa chỉ nhãn đích vào thanh ghi con trỏ lệnh EIP.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1790–L1797)",
+    "theory_excerpt": "- One-to-one mapping between assembly instructions and machine instructions. (Có ánh xạ 1-1 giữa lệnh assembly và lệnh máy).",
     "slide_comment": "Lệnh hợp ngữ x86 \"jmp label\" thường làm gì?\nDi chuyển địa chỉ của nhãn (label) vào thanh ghi EIP."
   },
   {
