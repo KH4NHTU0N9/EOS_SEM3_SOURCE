@@ -11313,8 +11313,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: The number of parallel lines in the data bus)\n\n📝 Dịch đề:\nYếu tố nào sau đây quyết định độ rộng bus (Bus Width)?\n\n📋 Dịch đáp án:\n- A: Tốc độ xung nhịp của CPU.\n- B: Số lượng lõi trong bộ xử lý.\n- C: Kích thước của bo mạch chủ.\n- D: Số lượng đường dây song song trong bus dữ liệu.\n- E: Số lượng thành phần kết nối vào bus.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Độ rộng của bus dữ liệu (Data Bus Width) được xác định bởi số lượng đường truyền song song (ví dụ 32 đường = 32-bit, 64 đường = 64-bit), quyết định số bit có thể truyền đồng thời trong một lần truyền.\n2. Các yếu tố như tốc độ xung nhịp (A), số lõi CPU (B), kích thước mainboard (C), hay số thiết bị gắn vào bus (E) không phải định nghĩa của Bus Width.\n\n💡 Mẹo nhớ:\nBus Width = số đường dây song song (số bit truyền cùng lúc, ví dụ 32-bit, 64-bit).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Data bus width is determined by the number of parallel lines (e.g., 32, 64, 128 bits), which dictates how many bits can be transferred simultaneously. (Độ rộng bus dữ liệu được quyết định bởi số đường dây song song, xác định số bit có thể truyền đồng thời trong một lần.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0320–L0327)",
+    "theory_excerpt": "- Width (32, 64, 128+ bits) determines how many bits are moved at once. (Độ rộng (32, 64, 128+ bit) quyết định số bit được truyền cùng lúc.)",
     "slide_comment": "Yếu tố nào quyết định độ rộng bus (Bus Width)?\nSố đường truyền song song trong bus dữ liệu\nNhiều line hơn → truyền được nhiều bit cùng lúc."
   },
   {
@@ -11350,7 +11350,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Both static and dynamic RAMs requires the supporting refresh circuitry)\n\n📝 Dịch đề:\nPhát biểu nào sau đây KHÔNG hợp lệ (sai) về RAM?\n\n📋 Dịch đáp án:\n- A: Cả RAM tĩnh và RAM động đều là bộ nhớ khả biến (volatile); tức là phải cấp nguồn liên tục để giữ giá trị bit.\n- B: Một ô nhớ động (DRAM cell) đơn giản hơn và nhỏ hơn một ô nhớ tĩnh (SRAM cell).\n- C: Cả RAM tĩnh (SRAM) và RAM động (DRAM) đều yêu cầu mạch làm tươi (refresh) hỗ trợ.\n- D: SRAM có phần nhanh hơn DRAM.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đề bài yêu cầu tìm phát biểu SAI (invalid) về RAM.\n2. DRAM lưu bit bằng tụ điện bị rò rỉ điện tích nên cần mạch làm tươi (refresh circuitry) định kỳ.\n3. SRAM lưu bit bằng mạch flip-flop (nhiều transistor hơn) nên giữ dữ liệu miễn là còn cấp điện và KHÔNG cần mạch refresh.\n4. Do đó C sai; A (cả hai đều volatile), B (DRAM 1 transistor + 1 tụ nhỏ hơn SRAM ~6 transistor), D (SRAM nhanh hơn DRAM) đều đúng.\n\n💡 Mẹo nhớ:\nChỉ DRAM (Dynamic, dùng tụ) cần refresh; SRAM (Static, dùng flip-flop) KHÔNG cần refresh.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0517–L0524)",
     "theory_excerpt": "Both SRAM and DRAM are volatile, but DRAM uses capacitors that require periodic refresh circuitry, whereas SRAM uses flip-flops, needs no refresh, and is faster. (Cả SRAM và DRAM đều khả biến, nhưng DRAM dùng tụ điện nên cần mạch làm tươi định kỳ, còn SRAM dùng flip-flop nên không cần làm tươi và nhanh hơn.)",
     "slide_comment": "Điều nào không đúng về RAM?\nCả RAM tĩnh và RAM động đều yêu cầu mạch refresh hỗ trợ\nChỉ DRAM cần refresh, SRAM thì không."
   },
@@ -11387,7 +11387,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Shared bus between the program memory and data memory)\n\n📝 Dịch đề:\nPhát biểu nào sau đây đúng đối với kiến trúc Von Neumann?\n\n📋 Dịch đáp án:\n- A: Dùng chung bus giữa bộ nhớ chương trình và bộ nhớ dữ liệu.\n- B: Dùng bus tách biệt giữa bộ nhớ chương trình và bộ nhớ dữ liệu.\n- C: Dùng bus ngoài cho bộ nhớ chương trình và bộ nhớ dữ liệu.\n- D: Chỉ dùng bus ngoài cho bộ nhớ dữ liệu.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đặc trưng của kiến trúc Von Neumann là lưu cả chương trình (lệnh) và dữ liệu trong cùng một bộ nhớ chính và sử dụng CHUNG một bus để truyền cả lệnh lẫn dữ liệu (gây ra nút thắt cổ chai Von Neumann).\n2. Ngược lại, kiến trúc Harvard sử dụng bộ nhớ và bus TÁCH BIỆT cho lệnh và dữ liệu (như đáp án B). C và D là thông tin sai lệch.\n\n💡 Mẹo nhớ:\nVon Neumann = Shared bus / chung bộ nhớ lệnh & dữ liệu; Harvard = Separate bus / tách riêng lệnh & dữ liệu.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0213–L0220)",
     "theory_excerpt": "In the von Neumann architecture, program instructions and data share a single read–write memory and a shared system bus, unlike the Harvard architecture with separate buses. (Trong kiến trúc von Neumann, lệnh chương trình và dữ liệu dùng chung một bộ nhớ đọc-ghi và chung bus hệ thống, khác với kiến trúc Harvard tách riêng bus.)",
     "slide_comment": "Điều nào đúng cho kiến trúc Von Neumann?\nBộ nhớ chương trình và bộ nhớ dữ liệu dùng chung một bus\nVon Neumann dùng chung bus nên gặp nút thắt von Neumann."
   },
