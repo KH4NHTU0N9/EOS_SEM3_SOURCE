@@ -11424,7 +11424,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Each statement must have a memory area containing the address of the next instruction)\n\n📝 Dịch đề:\nPhát biểu nào sau đây KHÔNG nằm trong nguyên lý Von Neumann?\n\n📋 Dịch đáp án:\n- A: Máy tính có thể hoạt động theo một chương trình được lưu trữ sẵn.\n- B: Máy tính sử dụng bộ đếm chương trình (PC) để chỉ vị trí của câu lệnh tiếp theo.\n- C: Bộ nhớ của máy tính có thể định địa chỉ được (addressable).\n- D: Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ của lệnh tiếp theo.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Nguyên lý Von Neumann (máy tính chương trình lưu trữ - IAS) gồm: (1) dữ liệu và lệnh lưu chung trong một bộ nhớ đọc-ghi định địa chỉ được theo vị trí (A, C); (2) thực thi tuần tự từ lệnh này sang lệnh khác nhờ thanh ghi Program Counter - PC giữ địa chỉ lệnh kế tiếp (B).\n2. Nhờ có PC tự động tăng nên bản thân mỗi câu lệnh KHÔNG cần phải mang theo vùng nhớ chứa địa chỉ của lệnh tiếp theo (trừ trường hợp lệnh nhảy).\n3. Do đó D KHÔNG thuộc nguyên lý Von Neumann.\n\n💡 Mẹo nhớ:\nVon Neumann dùng PC để trỏ lệnh kế tiếp -> từng câu lệnh KHÔNG cần chứa địa chỉ lệnh sau.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0220–L0227)",
     "theory_excerpt": "The von Neumann stored-program principle features addressable unified memory for data and instructions and sequential execution guided by a Program Counter (PC), without embedding next-instruction addresses in every instruction. (Nguyên lý chương trình lưu trữ von Neumann có bộ nhớ chung định địa chỉ được và thực thi tuần tự nhờ PC, không cần nhúng địa chỉ lệnh kế tiếp vào mọi lệnh.)",
     "slide_comment": "Trong các câu sau đây, câu nào KHÔNG phải là một phần của nguyên lý Von Neumann?\nMỗi câu lệnh phải có vùng nhớ chứa địa chỉ của lệnh kế tiếp\nPC đảm nhiệm địa chỉ lệnh kế tiếp, không lưu trong từng lệnh."
   },
@@ -11461,8 +11461,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: The computer uses a program counter to indicate the location of the next statement)\n\n📝 Dịch đề:\nPhát biểu nào sau đây nằm trong nguyên lý Von Neumann?\n\n📋 Dịch đáp án:\n- A: Máy tính sử dụng bộ đếm chương trình (PC) để chỉ vị trí của câu lệnh tiếp theo.\n- B: Máy tính có thể điều khiển mọi hoạt động chỉ bằng một chương trình duy nhất.\n- C: Bộ nhớ máy tính không thể định địa chỉ được.\n- D: Mỗi lệnh phải có một vùng nhớ chứa địa chỉ của lệnh tiếp theo.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo nguyên lý Von Neumann, các lệnh được thực thi tuần tự và máy tính sử dụng thanh ghi Bộ đếm chương trình (PC) để trỏ tới địa chỉ của lệnh kế tiếp (đáp án A).\n2. Loại trừ các đáp án sai:\n   - B sai vì máy tính có thể lưu và chạy nhiều chương trình khác nhau trong bộ nhớ.\n   - C sai vì bộ nhớ Von Neumann bắt buộc phải định địa chỉ được (addressable).\n   - D sai vì việc định vị lệnh kế tiếp do PC đảm nhiệm, không gắn trong từng lệnh.\n\n💡 Mẹo nhớ:\nNguyên lý Von Neumann: Stored program + Addressable memory + Sequential execution via PC.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "A core tenet of the von Neumann architecture is sequential execution from stored, addressable memory where the Program Counter (PC) indicates the location of the next instruction. (Một trụ cột của kiến trúc von Neumann là thực thi tuần tự từ bộ nhớ định địa chỉ được, trong đó PC chỉ ra vị trí của lệnh tiếp theo.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0211–L0218)",
+    "theory_excerpt": "+ Proposed by John von Neumann. (Được đề xuất bởi John von Neumann.)",
     "slide_comment": "Điều nào sau đây thuộc nguyên lý Von Neumann?\nMáy tính sử dụng bộ đếm chương trình để chỉ vị trí của câu lệnh tiếp theo\nPC chỉ tới lệnh kế tiếp trừ khi bị thay đổi bởi nhánh."
   },
   {
@@ -11498,8 +11498,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: The use of TLB eliminates the need for keeping a page table in memory)\n\n📝 Dịch đề:\nPhát biểu nào sau đây KHÔNG đúng về bộ đệm tra cứu địa chỉ (Translation Look-aside Buffer - TLB)?\n\n📋 Dịch đáp án:\n- A: Việc sử dụng TLB loại bỏ nhu cầu lưu giữ bảng trang (page table) trong bộ nhớ.\n- B: TLB chỉ duy trì một tập con các mục ánh xạ được lưu trong bảng trang đầy đủ ở bộ nhớ.\n- C: Khi xảy ra TLB miss, hệ thống cần truy cập vào bảng trang.\n- D: TLB là một bộ nhớ đệm lưu các ánh xạ gần đây từ địa chỉ bộ nhớ ảo sang địa chỉ bộ nhớ vật lý.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. TLB chỉ đóng vai trò bộ đệm tốc độ cao (cache) lưu giữ một phần nhỏ các mục ánh xạ địa chỉ ảo -> vật lý hay dùng gần đây (đáp án B, D đúng).\n2. Khi không tìm thấy trong TLB (TLB miss), MMU/hệ thống phải tra cứu bảng trang đầy đủ (page table) nằm trong bộ nhớ chính (đáp án C đúng).\n3. Vì vậy, TLB không thể loại bỏ bảng trang trong bộ nhớ — phát biểu A là SAI.\n\n💡 Mẹo nhớ:\nTLB hit -> dịch ngay; TLB miss -> vẫn phải tra Page Table trong RAM -> không thể bỏ Page Table.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "The TLB caches only recent page table entries to speed up virtual-to-physical address translation; it complements rather than replaces the memory-resident page table needed on a TLB miss. (TLB chỉ lưu đệm các mục bảng trang gần đây để tăng tốc dịch địa chỉ; nó bổ trợ chứ không thay thế bảng trang nằm trong RAM khi xảy ra TLB miss.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1304–L1311)",
+    "theory_excerpt": "- TLB miss → must access page table in memory. (TLB miss → phải truy cập bảng trang trong bộ nhớ chính).",
     "slide_comment": "Điều nào sau đây là không đúng về TLB?\nViệc sử dụng TLB loại bỏ nhu cầu giữ bảng trang trong bộ nhớ\nTLB tăng tốc nhưng không thay thế page table."
   },
   {
