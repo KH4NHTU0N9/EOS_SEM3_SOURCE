@@ -5739,8 +5739,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Fixed-length instructions)\n\n📝 Dịch đề:\nĐặc điểm nào của RISC giúp đơn giản hóa việc giải mã lệnh?\n\n📋 Dịch đáp án:\n- A: Định dạng lệnh có độ dài thay đổi (Variable instruction format)\n- B: Tập lệnh lớn (Large instruction set)\n- C: Các lệnh có độ dài cố định (Fixed-length instructions)\n- D: Nhiều chế độ định địa chỉ (Multiple addressing modes)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Fixed-length instructions (lệnh có độ dài cố định)** (ví dụ mọi lệnh đều dài 32 bit) và định dạng trường opcode/toán hạng nhất quán giúp bộ giải mã phần cứng tách opcode và thanh ghi chỉ trong 1 chu kỳ mà không cần quét độ dài lệnh.\n2. A, B và D đều là đặc điểm của CISC, làm mạch giải mã phức tạp hơn.\n\n💡 Mẹo nhớ:\nGiải mã nhanh & đơn giản trong RISC = **Fixed-length instructions**.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
-    "theory_excerpt": "RISC processors use fixed-length instructions with regular opcode and register fields, allowing hardwired control units to decode instructions quickly in a single cycle. (Bộ xử lý RISC dùng lệnh độ dài cố định với vị trí opcode/thanh ghi chuẩn hóa giúp giải mã nhanh bằng phần cứng.)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2062–L2069)",
+    "theory_excerpt": "- Most RISC instructions are register-to-register. (Hầu hết lệnh RISC là thanh ghi–thanh ghi).",
     "slide_comment": ""
   },
   {
@@ -5776,8 +5776,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: CPU)\n\n📝 Dịch đề:\nBộ phận nào của máy tính bao gồm ALU, khối điều khiển và các thanh ghi, được dùng để nạp và thực thi lệnh?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chính (Main memory)\n- B: Bộ xử lý trung tâm (CPU)\n- C: Nhập/Xuất (I/O)\n- D: Kết nối hệ thống (System interconnection)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **CPU** bao gồm **ALU** (tính toán), **Control Unit** (điều khiển) và **Registers** (lưu trữ nội bộ), đảm nhiệm chu kỳ nạp lệnh (fetch) và thực thi lệnh (execute).\n2. A là nơi lưu chương trình/dữ liệu; C là khối vào/ra ngoại vi; D là đường kết nối giữa các khối.\n\n💡 Mẹo nhớ:\nBộ ba **ALU + Control Unit + Registers** luôn chỉ về **CPU**.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The Central Processing Unit (CPU) consists of the ALU, control unit, registers, and internal CPU interconnection to fetch and execute instructions. (CPU gồm ALU, khối điều khiển, các thanh ghi và kết nối nội bộ để thực hiện chu kỳ nạp và thực thi lệnh.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0057–L0064)",
+    "theory_excerpt": "- Control Unit (CU): Directs CPU operations and overall computer activity. (Đơn vị điều khiển (CU): Chỉ đạo hoạt động của CPU và toàn bộ máy tính.)",
     "slide_comment": "Bộ phận nào của máy tính bao gồm một ALU, một Control Unit (đơn vị điều khiển), và các Registers (thanh ghi), được sử dụng để nạp và thực thi các lệnh?\nCPU (Bộ xử lý trung tâm) là bộ não của máy tính và được cấu tạo bởi ba thành phần chính chịu trách nhiệm cho việc thực thi lệnh:"
   },
   {
@@ -5813,8 +5813,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Direct mapping)\n\n📝 Dịch đề:\nLoại ánh xạ cache nào ánh xạ mỗi khối (block) của bộ nhớ chính vào đúng một dòng (line) duy nhất của cache?\n\n📋 Dịch đáp án:\n- A: Ánh xạ trực tiếp (Direct mapping)\n- B: Ánh xạ kết hợp theo tập (Set associative mapping)\n- C: Ánh xạ kết hợp hoàn toàn (Fully associative mapping)\n- D: Truy cập trực tiếp (Direct access)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong **Direct mapping (Ánh xạ trực tiếp)**, mỗi block ở bộ nhớ chính có công thức xác định `i = j mod m` nên chỉ có thể nằm tại **đúng một line duy nhất** trong cache.\n2. B (Set-associative) cho phép 1 block vào bất kỳ line nào trong *một tập (set)* gồm `k` line; C (Fully associative) cho phép vào *bất kỳ* line nào trong toàn cache; D (Direct access) là kiểu truy cập đĩa, không phải kỹ thuật ánh xạ cache.\n\n💡 Mẹo nhớ:\n**1 block → 1 unique line** = **Direct mapping**; vào **1 set** = Set-associative; vào **bất kỳ line nào** = Fully associative.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Direct mapping assigns each main memory block to exactly one unique cache line via i = j mod m, making lookup simple but prone to conflict misses. (Ánh xạ trực tiếp gán mỗi khối bộ nhớ chính vào đúng một dòng cache duy nhất qua công thức i = j mod m.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0463–L0470)",
+    "theory_excerpt": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts). (Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột)).",
     "slide_comment": "Phương pháp ánh xạ cache nào ánh xạ mỗi khối bộ nhớ chính vào một dòng xác định của cache?\nÁnh xạ trực tiếp (Direct mapping)\nMỗi block chỉ được lưu tại đúng một line duy nhất."
   },
   {
