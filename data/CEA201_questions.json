@@ -12320,8 +12320,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Các tín hiệu điều khiển để thực thi vi lệnh)\n\n📝 Dịch đề:\nTrong quá trình thực thi vi lệnh (microinstruction), thành phần nào sau đây được đơn vị điều khiển (control unit) tạo ra?\n\n📋 Dịch đáp án:\n- A: Địa chỉ kế tiếp cho bộ nhớ điều khiển.\n- B: Các tín hiệu điều khiển cần thiết để thực thi vi lệnh.\n- C: Các tín hiệu dữ liệu cho bus hệ thống.\n- D: Nội dung của thanh ghi lệnh (IR).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đơn vị điều khiển vi chương trình (microprogrammed control unit) giải mã các vi lệnh nằm trong bộ nhớ điều khiển (control memory).\n2. Nhiệm vụ chính khi thực thi mỗi vi lệnh là phát sinh ra tập hợp các tín hiệu điều khiển (control signals) gửi tới ALU, các thanh ghi và bus nội bộ để thực hiện các vi thao tác (micro-operations).\n3. Các phương án khác sai vì:\n   - A: Việc xác định địa chỉ kế tiếp thuộc về mạch tuần tự/sequencing logic dựa trên trường địa chỉ của vi lệnh, nhưng đầu ra phục vụ thực thi là tín hiệu điều khiển.\n   - C, D: Tín hiệu dữ liệu và việc nạp IR là kết quả của thao tác truyền dữ liệu chứ không phải tín hiệu do CU trực tiếp sinh ra làm đầu ra điều khiển.\n\n💡 Mẹo nhớ:\nControl Unit luôn có chức năng cốt lõi là phát ra CONTROL SIGNALS để điều khiển mọi vi thao tác.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "During instruction and microinstruction execution, the control unit generates control signals that govern data paths, ALU operations, and register transfers. Đơn vị điều khiển tạo ra các tín hiệu điều khiển để điều phối toàn bộ hoạt động thực thi bên trong CPU.",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1841–L1848)",
+    "theory_excerpt": "- Used by Control Unit (CU) to manage processor operation. (Được Khối Điều khiển (CU) dùng để quản lý hoạt động của bộ xử lý).",
     "slide_comment": ""
   },
   {
@@ -12357,8 +12357,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Bộ đếm chương trình (PC) được cập nhật theo địa chỉ trong toán hạng)\n\n📝 Dịch đề:\nTrong lệnh rẽ nhánh có điều kiện (conditional branch instruction), điều gì xảy ra nếu điều kiện chỉ định được thỏa mãn?\n\n📋 Dịch đáp án:\n- A: Bộ đếm chương trình (PC) được cập nhật bằng địa chỉ được chỉ định trong toán hạng.\n- B: Bộ đếm chương trình tăng lên như bình thường.\n- C: Lệnh bị bỏ qua.\n- D: Chương trình kết thúc.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Thanh ghi PC (Program Counter) luôn giữ địa chỉ của lệnh tiếp theo sẽ được nạp.\n2. Với lệnh rẽ nhánh có điều kiện (ví dụ JZ, BNE):\n   - Nếu điều kiện ĐÚNG (met): CPU nạp địa chỉ đích từ toán hạng của lệnh rẽ nhánh ghi đè vào PC, khiến luồng thực thi nhảy sang vị trí mới.\n   - Nếu điều kiện SAI: PC chỉ tăng tuần tự sang lệnh ngay kế sau (phương án B).\n3. Phương án C và D sai vì lệnh rẽ nhánh không hủy lệnh đang chạy hay tự động chấm dứt chương trình.\n\n💡 Mẹo nhớ:\nBranch thành công = ghi đè PC bằng địa chỉ đích; Branch thất bại = PC tăng tuần tự như bình thường.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "In a conditional branch instruction, if the condition holds true, the Program Counter (PC) is loaded with the branch target address specified by the operand; otherwise execution continues sequentially. Lệnh rẽ nhánh làm thay đổi giá trị PC để chuyển luồng điều khiển.",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1509–L1516)",
+    "theory_excerpt": "- 2-address instruction: one operand reused as result. (Lệnh 2 địa chỉ: một toán hạng được tái sử dụng làm kết quả).",
     "slide_comment": "Trong lệnh rẽ nhánh có điều kiện, nếu điều kiện đúng sẽ xảy ra điều gì?\nBộ đếm chương trình được cập nhật bằng địa chỉ có trong toán hạng\nChương trình nhảy đến vị trí mới thay vì tiếp tục tuần tự."
   },
   {
@@ -12394,8 +12394,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Đánh chỉ số thực hiện sau bước gián tiếp)\n\n📝 Dịch đề:\nTrong ngữ cảnh các chế độ định địa chỉ kết hợp cả định địa chỉ gián tiếp (indirect) và đánh chỉ số (indexing), postindexing là gì?\n\n📋 Dịch đáp án:\n- A: Việc đánh chỉ số được thực hiện sau bước định địa chỉ gián tiếp.\n- B: Việc đánh chỉ số được thực hiện trước bước định địa chỉ gián tiếp.\n- C: Cả việc đánh chỉ số và gián tiếp đều được bỏ qua.\n- D: Việc đánh chỉ số và gián tiếp xảy ra đồng thời.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tiền tố 'post-' nghĩa là 'sau'. Do đó postindexing nghĩa là đánh chỉ số (indexing) diễn ra SAU khi định địa chỉ gián tiếp (indirection).\n2. Công thức địa chỉ hiệu dụng (EA) của postindexing: EA = (A) + (R), tức là trước tiên lấy nội dung tại ô nhớ A làm địa chỉ cơ sở, sau đó mới cộng thêm giá trị thanh ghi chỉ số R.\n3. Ngược lại, preindexing (phương án B) có công thức EA = (A + (R)), tức là cộng chỉ số R trước rồi mới truy xuất gián tiếp. C và D sai về bản chất cơ chế.\n\n💡 Mẹo nhớ:\nPreindexing = Index TRƯỚC → gián tiếp: EA=(A+(R)); Postindexing = Gián tiếp → Index SAU: EA=(A)+(R).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "In combined indirect and indexed addressing, postindexing applies indexing after indirection, computing EA = (A) + (R), whereas preindexing computes EA = (A + (R)). Postindexing giúp duyệt các phần tử trong một cấu trúc/mảng mà địa chỉ đầu của nó nằm trong con trỏ A.",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1710–L1717)",
+    "theory_excerpt": "- Post-indexing: Indexing is performed after the indirection: EA = (A) + (R) (Đánh chỉ số sau: việc đánh chỉ số được thực hiện sau gián tiếp: EA = (A) + (R)).",
     "slide_comment": "Trong định địa chỉ gián tiếp kết hợp đánh chỉ số, postindexing là gì?\nĐánh chỉ số được thực hiện sau khi gián tiếp\nTính địa chỉ qua con trỏ rồi mới cộng chỉ số."
   },
   {
