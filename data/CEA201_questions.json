@@ -9702,8 +9702,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Control and timing, processor communication, device communication, data buffering, error detection.)\n\n📝 Dịch đề:\nCác chức năng cơ bản nhất của một mô-đun I/O là gì?\n\n📋 Dịch đáp án:\n- A: Điều khiển và định thời, giao tiếp với bộ xử lý, giao tiếp với thiết bị, đệm dữ liệu, phát hiện lỗi.\n- B: Điều khiển và định thời, giao tiếp với bộ xử lý, đệm dữ liệu, phát hiện lỗi, ghi dữ liệu vào bộ nhớ.\n- C: Điều khiển và định thời, giao tiếp với bộ xử lý, giao tiếp với thiết bị, đệm dữ liệu, khóa thiết bị.\n- D: Điều khiển và định thời, giao tiếp với bộ xử lý, giao tiếp với thiết bị, phát hiện lỗi, xử lý dữ liệu.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo giáo trình Stallings Chương 7, một I/O module đảm nhiệm đúng 5 nhóm chức năng chính:\n   (1) Control and timing (điều khiển và định thời phối hợp luồng dữ liệu)\n   (2) Processor communication (giao tiếp với CPU: giải mã lệnh, dữ liệu, báo trạng thái)\n   (3) Device communication (giao tiếp với thiết bị ngoại vi)\n   (4) Data buffering (đệm dữ liệu để cân bằng chênh lệch tốc độ giữa CPU/RAM và ngoại vi)\n   (5) Error detection (phát hiện lỗi truyền như parity)\n- Loại B thiếu device communication; loại C sai ở 'blocking device'; loại D thiếu data buffering và thêm sai 'data processing'.\n\n💡 Mẹo nhớ:\n5 chức năng chuẩn của I/O module: Control & timing, Processor comm, Device comm, Data buffering, Error detection.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "The five major functions of an I/O module are control and timing, processor communication, device communication, data buffering, and error detection. (Năm chức năng chính của mô-đun I/O là điều khiển & định thời, giao tiếp CPU, giao tiếp thiết bị, đệm dữ liệu và phát hiện lỗi.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1012–L1019)",
+    "theory_excerpt": "- Read instruction: Transfers data from I/O device to CPU. (Lệnh đọc: Chuyển dữ liệu từ thiết bị I/O vào CPU).",
     "slide_comment": "Các chức năng cơ bản nhất của mô-đun I/O là gì?\nĐiều khiển & định thời, giao tiếp CPU, giao tiếp thiết bị, đệm dữ liệu, phát hiện lỗi\nI/O module giúp kết nối CPU với thiết bị ngoại vi."
   },
   {
@@ -9739,8 +9739,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: To read an instruction from memory)\n\n📝 Dịch đề:\nMục đích chính của pha \"Nạp lệnh\" (Fetch instruction) trong hoạt động của bộ xử lý là gì?\n\n📋 Dịch đáp án:\n- A: Đọc một lệnh từ bộ nhớ\n- B: Giải mã (thông dịch) lệnh\n- C: Thực hiện các phép toán số học trên dữ liệu\n- D: Ghi dữ liệu vào bộ nhớ\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Chu kỳ lệnh cơ bản (Instruction Cycle) gồm các pha: Fetch (Nạp lệnh) → Decode (Giải mã) → Execute (Thực thi).\n2. Ở pha Fetch instruction, CPU dùng địa chỉ trong thanh ghi PC (Program Counter) đưa lên MAR để đọc mã lệnh từ bộ nhớ vào MBR và IR.\n- Loại B vì giải mã là pha Decode; loại C và D là công việc của pha Execute.\n\n💡 Mẹo nhớ:\nFetch = đọc lệnh từ bộ nhớ (theo PC); Decode = giải mã; Execute = tính toán / đọc-ghi dữ liệu.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "In the fetch stage of the instruction cycle, the processor reads an instruction from the memory location pointed to by the Program Counter (PC). (Ở pha nạp lệnh, CPU đọc lệnh từ bộ nhớ tại địa chỉ do thanh ghi PC trỏ tới.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0307–L0314)",
+    "theory_excerpt": "+ Processor ↔ Memory: Instruction fetch, data read/write. (Bộ xử lý ↔ Bộ nhớ: Lấy chỉ thị, đọc/ghi dữ liệu.)",
     "slide_comment": "Mục đích chính của pha “nạp lệnh” trong hoạt động của CPU là gì?\nĐọc một lệnh từ bộ nhớ\nLà bước đầu tiên trong chu kỳ xử lý lệnh."
   },
   {
@@ -9776,7 +9776,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: To enable application software to be ported easily to other systems that support the same API)\n\n📝 Dịch đề:\nMục đích của việc sử dụng API (Application Programming Interface) là gì?\n\n📋 Dịch đáp án:\n- A: Cho phép phần mềm ứng dụng dễ dàng chuyển đổi (port) sang các hệ thống khác cùng hỗ trợ API đó\n- B: Định nghĩa tập hợp các lệnh ngôn ngữ máy\n- C: Chuẩn hóa tính khả chuyển nhị phân (binary portability) giữa các chương trình\n- D: Quản lý tài nguyên hệ thống\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. API (Application Programming Interface) cung cấp giao diện chuẩn ở mức mã nguồn (thư viện, system call) giữa ứng dụng và hệ điều hành/nền tảng.\n2. Nhờ API, cùng một mã nguồn ứng dụng có thể biên dịch lại và chạy dễ dàng trên các hệ thống phần cứng khác nhau miễn là hệ thống đó hỗ trợ cùng API.\n- Loại B vì đó là nhiệm vụ của ISA (Instruction Set Architecture); loại C vì khả chuyển mức nhị phân (binary portability) là mục đích của ABI (Application Binary Interface); loại D là vai trò của hệ điều hành.\n\n💡 Mẹo nhớ:\nAPI = source portability (chuyển mã nguồn sang hệ thống khác); ISA = lệnh máy; ABI = binary portability.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1158–L1165)",
     "theory_excerpt": "An Application Programming Interface (API) defines a standard interface to system libraries and OS services so application software can be easily ported across platforms supporting the same API. (API chuẩn hóa giao diện lập trình giúp phần mềm dễ dàng chuyển đổi giữa các hệ thống cùng hỗ trợ API đó.)",
     "slide_comment": "Mục đích của việc sử dụng API là gì?\nCho phép phần mềm có thể chuyển sang hệ thống khác dễ dàng nếu cùng hỗ trợ API\nTăng khả năng tái sử dụng và đa nền tảng."
   },
