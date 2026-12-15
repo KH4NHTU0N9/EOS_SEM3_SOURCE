@@ -12431,8 +12431,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Điều phối và quản lý việc sử dụng đường dữ liệu và địa chỉ)\n\n📝 Dịch đề:\nTrong bus hệ thống máy tính (system bus), các đường điều khiển (control lines) chịu trách nhiệm cho việc gì?\n\n📋 Dịch đáp án:\n- A: Truyền dữ liệu nhị phân thực tế giữa các thành phần.\n- B: Chỉ định vị trí trong bộ nhớ để đọc/ghi.\n- C: Điều phối và quản lý việc sử dụng các đường dữ liệu và đường địa chỉ.\n- D: Lưu trữ các lệnh được truy cập thường xuyên.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bus hệ thống gồm 3 nhóm đường chính:\n   - Data lines (đường dữ liệu): truyền dữ liệu thực tế giữa các module (mô tả ở A).\n   - Address lines (đường địa chỉ): xác định nguồn/đích hoặc ô nhớ cần đọc/ghi (mô tả ở B).\n   - Control lines (đường điều khiển): truyền tín hiệu điều khiển và định thời (Memory Read/Write, I/O Read/Write, Bus Request/Grant, Clock...) để điều phối việc dùng chung data bus và address bus.\n2. Phương án D sai vì việc lưu trữ lệnh thường dùng là chức năng của bộ nhớ cache, không phải bus.\n\n💡 Mẹo nhớ:\n3 tuyến của System Bus: Data = chở dữ liệu, Address = chỉ địa chỉ, Control = điều phối giao thông trên hai tuyến kia.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "A system bus consists of data, address, and control lines; control lines coordinate and manage access to and use of the data and address lines via command and timing signals. Các đường điều khiển đóng vai trò phân xử, đồng bộ và ra lệnh đọc/ghi trên bus.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0318–L0325)",
+    "theory_excerpt": "- Lines used to transfer data among system modules. (Các đường truyền dùng để chuyển dữ liệu giữa các mô-đun hệ thống.)",
     "slide_comment": ""
   },
   {
@@ -12468,7 +12468,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Sự đánh đổi giữa thời gian truy cập và dung lượng cache)\n\n📝 Dịch đề:\nTrong hệ thống phân cấp bộ nhớ, yếu tố nào ảnh hưởng chính đến quyết định triển khai bộ nhớ cache nhiều mức (multi-level cache) thay vì một mức duy nhất?\n\n📋 Dịch đáp án:\n- A: Độ phức tạp của thuật toán thay thế cache.\n- B: Nhu cầu làm giảm tỷ lệ trúng cache (cache hit rate).\n- C: Sự đánh đổi giữa thời gian truy cập và dung lượng cache.\n- D: Chi phí của DRAM so với SRAM.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Một bộ nhớ cache càng lớn thì giải mã địa chỉ và đường truyền càng dài nên thời gian truy cập càng chậm; ngược lại, cache càng nhỏ thì càng nhanh nhưng tỷ lệ trượt (miss rate) lại cao.\n2. Tổ chức cache nhiều mức (L1 nhỏ và cực nhanh sát nhân CPU; L2/L3 lớn hơn nhưng chậm hơn chút) giải quyết sự đánh đổi (trade-off) giữa tốc độ truy cập và dung lượng.\n3. Các phương án khác sai vì:\n   - A: Độ phức tạp thuật toán thay thế không phải lý do chính tạo ra nhiều mức cache.\n   - B: Mục tiêu là TĂNG hit rate (giảm miss penalty), không phải giảm hit rate.\n   - D: Cả L1, L2, L3 thông thường đều dùng SRAM, không phải chọn giữa DRAM và SRAM.\n\n💡 Mẹo nhớ:\nCốt lõi của phân cấp bộ nhớ và multi-level cache luôn là bài toán đánh đổi: Tốc độ (nhỏ) vs Dung lượng (lớn).",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
     "theory_excerpt": "Multi-level caches address the fundamental trade-off between access speed and capacity: small on-chip L1 caches minimize hit time while larger L2/L3 caches capture misses before accessing main memory. Thiết kế đa mức giúp vừa giữ tốc độ truy cập cực nhanh vừa có dung lượng đệm đủ lớn.",
     "slide_comment": ""
   },
@@ -12505,8 +12505,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: CPU)\n\n📝 Dịch đề:\nTrong phương thức Programmed I/O (I/O theo chương trình), thành phần nào khởi tạo việc truyền dữ liệu?\n\n📋 Dịch đáp án:\n- A: Bộ điều khiển I/O (I/O controller).\n- B: CPU.\n- C: Bộ điều khiển DMA (DMA controller).\n- D: Hệ điều hành.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong Programmed I/O, CPU nắm quyền kiểm soát hoàn toàn: CPU phát lệnh I/O tới module I/O, sau đó liên tục thăm dò (polling) thanh ghi trạng thái cho đến khi thiết bị sẵn sàng rồi trực tiếp thực hiện việc đọc/ghi từng từ dữ liệu.\n2. Các phương án khác sai vì:\n   - A: I/O controller chỉ thực hiện theo lệnh từ CPU và báo trạng thái, không tự khởi tạo truyền trong Programmed I/O.\n   - C: DMA controller dùng cho kỹ thuật DMA (Direct Memory Access), không phải Programmed I/O.\n   - D: Hệ điều hành viết mã lệnh điều khiển, nhưng phần cứng trực tiếp khởi tạo và thực hiện giao dịch bus I/O là CPU.\n\n💡 Mẹo nhớ:\nProgrammed I/O = CPU làm mọi thứ (khởi tạo + polling chờ + chuyển từng byte/word).",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "In programmed I/O, the CPU initiates the I/O operation, polls the I/O module status register until ready, and executes every data transfer word by word. CPU phải chủ động khởi tạo và giám sát toàn bộ quá trình truyền.",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1014–L1021)",
+    "theory_excerpt": "- Programmed I/O: CPU controls and waits (inefficient). (I/O lập trình: CPU điều khiển và chờ – không hiệu quả).",
     "slide_comment": "Trong programmed I/O, ai khởi tạo việc truyền dữ liệu?\nCPU\nCPU phải kiểm tra và xử lý từng bước trong I/O."
   },
   {
