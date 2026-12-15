@@ -932,8 +932,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 100000)\n\n📝 Dịch đề:\nChuyển đổi số 64 từ hệ thập phân sang giá trị nhị phân tương đương.\n\n📋 Dịch đáp án:\n- A: 100000\n- B: 100100\n- C: 111000\n- D: 101010\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đổi 64 sang hệ nhị phân: 64 = 2^6 = 1000000_2 (gồm bit 1 và 6 chữ số 0 phía sau, tổng cộng 7 bit).\n2. Kiểm tra giá trị thực tế của các phương án trong đề:\n   - A: 100000_2 = 2^5 = 32 (thiếu 1 số 0 so với 1000000).\n   - B: 100100_2 = 32 + 4 = 36.\n   - C: 111000_2 = 32 + 16 + 8 = 56.\n   - D: 101010_2 = 32 + 8 + 2 = 42.\n3. Lưu ý lỗi đề gốc: đáp án khóa của slide chọn A (100000), thực chất bị gõ thiếu một số 0 (đúng phải là 1000000).\n\n💡 Mẹo nhớ:\nLũy thừa 2^n viết sang nhị phân gồm số 1 và đúng n chữ số 0: 64 = 2^6 = 1000000 (7 bit). Đi thi gặp câu lỗi gõ thiếu 0 này thì chọn A (100000).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Powers of two (2^n) convert to a 1 followed by n zeros in binary; thus 64 = 2^6 = 1000000_2 (whereas 100000_2 = 32). / Lũy thừa 2^n trong hệ nhị phân gồm số 1 theo sau bởi n số 0; nên 64 = 2^6 = 1000000_2.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1450–L1457)",
+    "theory_excerpt": "+ List all minterms in binary form. (Liệt kê tất cả minterm ở dạng nhị phân).",
     "slide_comment": "Lưu ý: 64 = 2^6 = 1000000_2 (6 số 0). Đáp án A (100000 = 32) trong đề gốc bị gõ thiếu 1 chữ số 0.",
     "suspect_answer": "64 trong hệ thập phân bằng 2^6 = 1000000_2 (7 bit, gồm bit 1 và 6 số 0), trong khi đáp án A ghi 100000 (5 số 0, giá trị bằng 32) và không có phương án nào là 1000000."
   },
@@ -974,8 +974,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 0101)\n\n📝 Dịch đề:\nSử dụng mã Hamming sửa 1 lỗi để lưu từ 12 bit trong bộ nhớ, từ được lưu 111001001101 gồm 8 bit dữ liệu và 4 bit kiểm tra chẵn lẻ (parity check). Các bit kiểm tra chẵn lẻ là gì?\n\n📋 Dịch đáp án:\n- A: 0110\n- B: 0111\n- C: 1110\n- D: 0101\n- E: Không có đáp án nào đúng\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo quy ước đánh vị trí bit từ phải sang trái (vị trí 12 ở bên trái đến vị trí 1 ở bên phải) trong giáo trình Stallings:\n   Vị trí: 12 11 10  9  8  7  6  5  4  3  2  1\n   Bit:     1  1  1  0  0  1  0  0  1  1  0  1\n2. Các bit kiểm tra (parity bits) luôn nằm tại các vị trí là lũy thừa của 2: vị trí 8, 4, 2, 1.\n3. Trích xuất giá trị tại các vị trí này (theo thứ tự P8, P4, P2, P1):\n   - Vị trí 8 = 0\n   - Vị trí 4 = 1\n   - Vị trí 2 = 0\n   - Vị trí 1 = 1\n   → Kết quả: 0101.\n- Loại A, B, C, E vì trích sai vị trí lũy thừa của 2 hoặc đếm ngược chiều.\n\n💡 Mẹo nhớ:\nHamming 12 bit đánh số từ PHẢI sang TRÁI (1 → 12); parity bit luôn nằm ở các vị trí 8, 4, 2, 1.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "In a 12-bit Hamming codeword indexed 12 down to 1 from left to right, the 4 parity check bits occupy power-of-two positions 8, 4, 2, and 1. / Trong từ mã Hamming 12 bit đánh số từ 12 về 1 (trái sang phải), 4 bit parity nằm tại các vị trí 8, 4, 2, 1.",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0599–L0606)",
+    "theory_excerpt": "- With ECC, data word length increases (data bits + check bits). (Với ECC, độ dài từ dữ liệu tăng lên (bit dữ liệu + bit kiểm tra)).",
     "slide_comment": "Đánh vị trí từ phải sang trái (1 → 12), lấy các bit ở vị trí lũy thừa của 2 (8, 4, 2, 1) được 0101."
   },
   {
@@ -1011,8 +1011,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 1,1,1,0)\n\n📝 Dịch đề:\nCho biểu thức Boolean AB + AB' và bảng chân lý (A, B, B', output) với các hàng (1,0,1), (1,1,0), (0,0,1), (0,1,0). Chọn phương án đúng thay cho dấu \"?\" (theo thứ tự từ trên xuống dưới).\n\n📋 Dịch đáp án:\n- A: 1, 1, 1, 0\n- B: 1, 1, 1, 1\n- C: 1, 0, 1, 0\n- D: 0, 1, 1, 0\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Rút gọn biểu thức đại số Boolean:\n   AB + AB' = A(B + B') = A · 1 = A.\n2. Tính giá trị output từ trên xuống dưới theo cột A:\n   - Hàng 1 (A=1, B=0, B'=1): 1·0 + 1·1 = 1\n   - Hàng 2 (A=1, B=1, B'=0): 1·1 + 1·0 = 1\n   - Hàng 3 (A=0, B=0, B'=1): 0·0 + 0·1 = 0\n   - Hàng 4 (A=0, B=1, B'=0): 0·1 + 0·0 = 0\n3. Kết quả đúng từ trên xuống dưới là 1, 1, 0, 0 — không khớp hoàn toàn với phương án nào trong A–D (đề gốc/key ghi A: 1,1,1,0 bị sai ở hàng 3).\n\n💡 Mẹo nhớ:\nRút gọn trước khi tính: AB + AB' = A(B + B') = A. Cẩn thận câu này trong ngân hàng đề gốc bị sai đáp án A–D.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "By the distributive and complement laws of Boolean algebra, AB + AB' = A(B + B') = A · 1 = A. / Theo luật phân phối và luật bù trong đại số Boolean, AB + AB' = A(B + B') = A.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1355–L1362)",
+    "theory_excerpt": "- Boolean expressions → simplified for implementation. (Biểu thức Boolean → được đơn giản hóa để triển khai).",
     "slide_comment": "AB + AB' = A(B + B') = A · 1 = A → Kết quả đúng là 1, 1, 0, 0 (đáp án A–D trong đề gốc không có kết quả đúng).",
     "suspect_answer": "Biểu thức AB + AB' rút gọn thành A, cho cột output từ trên xuống dưới là 1, 1, 0, 0. Cả 4 phương án A (1,1,1,0), B (1,1,1,1), C (1,0,1,0), D (0,1,1,0) đều sai."
   },
