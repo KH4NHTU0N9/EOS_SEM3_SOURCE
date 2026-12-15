@@ -8325,8 +8325,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: SRAM)\n\n📝 Dịch đề:\nLoại bộ nhớ nào có tính khả biến (volatile) và tốc độ truy cập cao, được sử dụng làm bộ nhớ bên trong máy tính?\n\n📋 Dịch đáp án:\n- A: ROM\n- B: Flash\n- C: SRAM\n- D: DRAM\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Yêu cầu của đề: (a) khả biến (volatile — mất dữ liệu khi mất điện), (b) tốc độ truy cập cao (high speed access), (c) dùng trong internal memory.\n2. Xét các đáp án:\n   - **A (ROM) & B (Flash):** Đều là bộ nhớ không khả biến (nonvolatile).\n   - **C (SRAM) & D (DRAM):** Đều là bộ nhớ khả biến (volatile) thuộc internal semiconductor memory.\n   - Tuy nhiên, **SRAM** sử dụng flip-flop nên không cần làm tươi (refresh) và có tốc độ truy cập **nhanh hơn nhiều** so với DRAM (thường dùng làm cache), nên đáp án chính xác nhất là **C (SRAM)**.\n\n💡 Mẹo nhớ:\nVolatile + tốc độ cao nhất trong RAM bán dẫn -> SRAM (dùng cho Cache); DRAM rẻ hơn, dung lượng lớn hơn nhưng chậm hơn (dùng cho Main Memory).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "SRAM is volatile semiconductor memory using flip-flops, providing faster access times than DRAM and commonly used for cache memory. / SRAM là bộ nhớ bán dẫn khả biến dùng mạch flip-flop, có tốc độ truy cập cao hơn DRAM và thường dùng làm cache.",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0637–L0644)",
+    "theory_excerpt": "- Integrates a small SRAM cache on a DRAM chip. (Tích hợp một cache SRAM nhỏ trên chip DRAM).",
     "slide_comment": "Loại bộ nhớ nào có tính khả biến (Volatile), tốc độ truy cập cao và được sử dụng trong bộ nhớ bên trong máy tính?\n\nC. SRAM (Static Random Access Memory).\n\nSRAM là bộ nhớ truy cập ngẫu nhiên tĩnh, có tốc độ truy cập cao và mất dữ liệu khi ngắt nguồn điện. SRAM thường được sử dụng làm bộ nhớ đệm (Cache) của CPU vì có tốc độ nhanh hơn DRAM."
   },
   {
@@ -8362,7 +8362,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Cache coherence)\n\n📝 Dịch đề:\nGiao thức \"MESI\" được sử dụng trong các hệ thống đa xử lý đối xứng (SMP) để giải quyết vấn đề nào?\n\n📋 Dịch đáp án:\n- A: Giải mã lệnh (Instruction decoding)\n- B: Độ trễ đĩa (Disk latency)\n- C: Phân xử bus (Bus arbitration)\n- D: Tính nhất quán bộ nhớ đệm (Cache coherence)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hệ thống SMP (Symmetric Multiprocessor), mỗi bộ xử lý có cache riêng nhưng dùng chung bộ nhớ chính (shared memory).\n2. Khi một CPU ghi vào bản sao dữ liệu trong cache của nó, dữ liệu ở các cache khác có thể bị lỗi thời. Giao thức **MESI** (Modified, Exclusive, Shared, Invalid) dùng cơ chế snooping trên bus để đảm bảo **tính nhất quán dữ liệu giữa các cache (Cache coherence)**.\n3. Các đáp án A, B, C là các bài toán khác của CPU, ổ đĩa và hệ thống bus.\n\n💡 Mẹo nhớ:\nCứ thấy MESI (hoặc snoopy protocol) trong SMP -> chọn ngay Cache coherence.",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2312–L2319)",
     "theory_excerpt": "The MESI protocol is a snoopy cache coherence protocol used in SMP systems to keep data consistent across multiple processor caches. / Giao thức MESI giải quyết bài toán nhất quán bộ nhớ đệm (cache coherence) trong các hệ thống đa xử lý đối xứng SMP.",
     "slide_comment": "Giao thức MESI được sử dụng trong các hệ thống đa xử lý đối xứng (SMP) để giải quyết vấn đề nào?\n\nD. Tính nhất quán của bộ nhớ đệm (Cache coherence).\n\nMESI giúp duy trì tính nhất quán dữ liệu giữa các bộ nhớ đệm của nhiều bộ xử lý. Giao thức này sử dụng bốn trạng thái: Modified (Đã sửa đổi), Exclusive (Độc quyền), Shared (Chia sẻ) và Invalid (Không hợp lệ)."
   },
@@ -8399,8 +8399,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Attributes visible to the programmer)\n\n📝 Dịch đề:\nĐịnh nghĩa nào sau đây mô tả chính xác nhất về kiến trúc máy tính (computer architecture)?\n\n📋 Dịch đáp án:\n- A: Các thành phần vật lý của một hệ thống máy tính\n- B: Các thuộc tính mà lập trình viên có thể nhìn thấy (Attributes visible to the programmer)\n- C: Các tín hiệu điện bên trong CPU\n- D: Thiết kế vi mạch bộ nhớ\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo định nghĩa chuẩn của Stallings: **Computer Architecture** đề cập đến những thuộc tính của hệ thống **có thể nhìn thấy bởi lập trình viên** (attributes visible to a programmer), tức là những thuộc tính ảnh hưởng trực tiếp đến việc thực thi logic của chương trình (như tập lệnh, số bit kiểu dữ liệu, cơ chế I/O, chế độ địa chỉ).\n2. Tại sao các đáp án khác sai:\n   - **A, C, D:** Đều liên quan đến hiện thực vật lý / thiết kế phần cứng thuộc Computer Organization hoặc kỹ thuật điện tử.\n\n💡 Mẹo nhớ:\nArchitecture = visible to the programmer; Organization = operational units & interconnections (hardware details).",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "Computer architecture refers to those attributes of a system visible to a programmer that have a direct impact on the logical execution of a program. / Kiến trúc máy tính là tập hợp các thuộc tính hệ thống hiển thị với lập trình viên, ảnh hưởng trực tiếp đến thực thi chương trình.",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0007–L0014)",
+    "theory_excerpt": "2.1. Computer Architecture: Attributes visible to the programmer — instruction set, data types, addressing modes, I/O mechanisms. What the computer does. (Kiến trúc máy tính: Các thuộc tính mà lập trình viên có thể thấy được — tập lệnh, kiểu dữ liệu, chế độ địa chỉ, cơ chế nhậ...",
     "slide_comment": "Phương án nào sau đây định nghĩa chính xác nhất về kiến trúc máy tính (Computer Architecture)?\n\nB. Các thuộc tính mà lập trình viên có thể nhìn thấy (Attributes visible to the programmer).\n\nKiến trúc máy tính đề cập đến những đặc điểm của hệ thống có ảnh hưởng trực tiếp đến việc thực thi chương trình, chẳng hạn như tập lệnh, kiểu dữ liệu, thanh ghi và phương pháp định địa chỉ bộ nhớ."
   },
   {
