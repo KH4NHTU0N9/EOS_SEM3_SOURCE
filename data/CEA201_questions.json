@@ -7655,7 +7655,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: The fetch data step.)\n\n📝 Dịch đề:\nXét các bước thực thi một lệnh máy, cho đoạn mã assembly: ADD EAX, V. Bước nào sẽ truy cập biến V?\n\n📋 Dịch đáp án:\n- A: Bước nạp dữ liệu (The fetch data step).\n- B: Bước nạp lệnh (The fetch instruction step).\n- C: Bước xử lý dữ liệu (The process data step).\n- D: Bước giải mã lệnh (The interpret instruction step).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Chu trình thực thi một lệnh máy gồm 5 bước cơ bản: (1) Fetch instruction (nạp lệnh) -> (2) Interpret instruction (giải mã lệnh) -> (3) Fetch data (nạp dữ liệu/toán hạng) -> (4) Process data (xử lý dữ liệu) -> (5) Write data (ghi kết quả).\n2. Trong lệnh `ADD EAX, V`, `ADD` là mã lệnh (opcode), `EAX` là thanh ghi, còn `V` là biến (toán hạng nằm trong bộ nhớ).\n3. Để cộng giá trị của `V` vào `EAX`, CPU phải đọc giá trị của biến `V` từ bộ nhớ ở bước **Fetch data**.\n4. Tại sao các đáp án khác sai:\n   - **B (Fetch instruction):** Chỉ đọc mã lệnh `ADD EAX, V` từ bộ nhớ vào IR.\n   - **D (Interpret instruction):** Giải mã opcode và xác định toán hạng cần dùng, chưa lấy giá trị của `V`.\n   - **C (Process data):** ALU thực hiện phép cộng sau khi dữ liệu đã được nạp.\n\n💡 Mẹo nhớ:\nBiến (variable) trong bộ nhớ là toán hạng (data), nên truy cập biến diễn ra ở bước Fetch data.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1882–L1889)",
     "theory_excerpt": "Instruction execution proceeds through fetch instruction, interpret instruction, fetch data, process data, and write data. / Thực thi lệnh gồm nạp lệnh, giải mã lệnh, nạp dữ liệu (đọc toán hạng như biến từ bộ nhớ), xử lý và ghi kết quả.",
     "slide_comment": "Trong các bước thực thi lệnh máy, với lệnh assembly: ADD EAX, V, bước nào sẽ truy cập biến V?\nBước nạp dữ liệu (fetch data)\nV là toán hạng nên cần đọc từ bộ nhớ ở bước fetch operand."
   },
@@ -7692,8 +7692,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Direct mapping)\n\n📝 Dịch đề:\nKỹ thuật ánh xạ nào chỉ cho phép một block của bộ nhớ chính được đặt vào đúng một cache line có thể duy nhất?\n\n📋 Dịch đáp án:\n- A: Ánh xạ trực tiếp (Direct mapping)\n- B: Ánh xạ kết hợp hoàn toàn (Fully associative mapping)\n- C: Ánh xạ kết hợp theo tập (Set-associative mapping)\n- D: Ánh xạ ngẫu nhiên (Random mapping)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong **Direct mapping**, mỗi block thứ $j$ của bộ nhớ chính chỉ được ánh xạ vào duy nhất một line cố định trong cache theo công thức $i = j \\bmod m$ (với $m$ là số cache line).\n2. Điều này giúp phần cứng đơn giản nhưng dễ xảy ra xung đột (thrashing) nếu nhiều block cùng ánh xạ vào một line được truy cập luân phiên.\n3. Tại sao các đáp án khác sai:\n   - **B (Fully associative):** Một block có thể đặt vào BẤT KỲ line nào trong cache.\n   - **C (Set-associative):** Một block ánh xạ vào một set cố định, nhưng có thể đặt ở bất kỳ line nào trong $k$ line của set đó.\n   - **D (Random mapping):** Không phải kỹ thuật ánh xạ cache chuẩn (Random là thuật toán thay thế).\n\n💡 Mẹo nhớ:\nDirect = 1 vị trí duy nhất; Set-associative = k vị trí trong 1 set; Fully associative = mọi vị trí.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Direct mapping maps each main memory block into only one possible cache line using modulo indexing. / Ánh xạ trực tiếp gắn mỗi block bộ nhớ chính vào duy nhất một cache line xác định, đơn giản nhưng dễ xung đột.",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0462–L0469)",
+    "theory_excerpt": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts). (Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột)).",
     "slide_comment": "Kỹ thuật ánh xạ nào cho phép một block của bộ nhớ chính chỉ có thể được đặt vào một cache line duy nhất?\n\nA. Direct mapping — Ánh xạ trực tiếp.\n\nTrong Direct Mapping, mỗi block của bộ nhớ chính được ánh xạ đến đúng một vị trí xác định trong cache."
   },
   {
@@ -7729,8 +7729,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: the memory cell)\n\n📝 Dịch đề:\nPhần tử cơ bản của một bộ nhớ bán dẫn (semiconductor memory) là gì?\n\n📋 Dịch đáp án:\n- A: Ô nhớ (the memory cell)\n- B: Mẫu nhớ (the memory pattern)\n- C: Từ nhớ (the memory word)\n- D: Khối nhớ (the memory block)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phần tử cơ bản nhất cấu tạo nên bộ nhớ bán dẫn là **memory cell** (ô nhớ), dùng để lưu trữ 1 bit nhị phân (0 hoặc 1).\n2. Mỗi memory cell có hai trạng thái ổn định (hoặc bán ổn định), khả năng được ghi để thiết lập trạng thái và khả năng được đọc để nhận biết trạng thái.\n3. Tại sao các đáp án khác sai:\n   - **B (memory pattern):** Không phải khái niệm phần tử cấu trúc bộ nhớ.\n   - **C (memory word) & D (memory block):** Là tập hợp của nhiều bit / nhiều ô nhớ (đơn vị logic lớn hơn).\n\n💡 Mẹo nhớ:\nMemory cell = phần tử cơ bản lưu 1 bit trong semiconductor memory (SRAM/DRAM).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "The basic element of a semiconductor memory is the memory cell, which stores one binary bit and supports read/write operations. / Phần tử cơ bản của bộ nhớ bán dẫn là ô nhớ (memory cell), lưu trữ 1 bit nhị phân với khả năng đọc và ghi.",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0510)",
+    "theory_excerpt": "- Basic element: Memory cell with three properties: (Phần tử cơ bản: Ô nhớ với ba đặc tính)",
     "slide_comment": "Phần tử cơ bản của bộ nhớ bán dẫn (semiconductor memory) là gì?\n\nA. The memory cell — Ô nhớ.\n\nMemory cell là đơn vị cơ bản dùng để lưu trữ một bit thông tin trong bộ nhớ bán dẫn."
   },
   {
