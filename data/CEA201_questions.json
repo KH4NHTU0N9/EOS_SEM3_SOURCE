@@ -8810,8 +8810,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Stores currently executing instruction)\n\n📝 Dịch đề:\nThanh ghi lệnh (Instruction Register - IR) là gì?\n\n📋 Dịch đáp án:\n- A: Lưu trữ lệnh tiếp theo\n- B: Lưu trữ lệnh hiện đang được thực thi\n- C: Lưu trữ địa chỉ bộ nhớ\n- D: Lưu trữ đầu ra\n- E: Lưu trữ dữ liệu\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong chu trình Fetch-Execute:\n   - **PC (Program Counter):** Giữ địa chỉ của lệnh *tiếp theo* cần nạp.\n   - **IR (Instruction Register):** Nhận và **lưu trữ lệnh hiện tại** vừa được nạp từ bộ nhớ để bộ giải mã (decoder) phân tích opcode và điều khiển thực thi.\n   - **MAR (Memory Address Register):** Giữ địa chỉ bộ nhớ cần đọc/ghi.\n2. Vậy đáp án đúng là **B**.\n\n💡 Mẹo nhớ:\nPhân biệt cặp đôi kinh điển: PC = địa chỉ lệnh TIẾP THEO; IR = chính lệnh HIỆN TẠI đang thực thi.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "The Instruction Register (IR) holds the instruction currently fetched from memory so the control unit can decode and execute it. / Thanh ghi lệnh IR lưu giữ lệnh hiện hành vừa nạp từ bộ nhớ để khối điều khiển giải mã và thực thi.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0240–L0247)",
+    "theory_excerpt": "- The fetched instruction is loaded into the Instruction Register (IR). (Chỉ thị vừa lấy được nạp vào thanh ghi chỉ thị (IR).)",
     "slide_comment": "Thanh ghi lệnh (Instruction Register – IR) là gì?\n\nB. Stores currently executing instruction – Lưu trữ lệnh hiện tại đang được CPU xử lý.\n\nThanh ghi IR giữ lệnh đã được nạp từ bộ nhớ để CPU giải mã và thực thi."
   },
   {
@@ -8847,8 +8847,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Data lines + Address lines + Control lines)\n\n📝 Dịch đề:\nMột bus hệ thống (system bus) bao gồm:\n\n📋 Dịch đáp án:\n- A: CPU + Bộ nhớ\n- B: Các đường dữ liệu + Các đường địa chỉ + Các đường điều khiển\n- C: Các thanh ghi + ALU\n- D: Cache + RAM\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Một bus hệ thống tiêu chuẩn gồm 3 nhóm đường truyền chức năng:\n   - **Data lines (Data bus):** Truyền dữ liệu và mã lệnh giữa các mô-đun.\n   - **Address lines (Address bus):** Chỉ định nguồn hoặc đích của dữ liệu (địa chỉ bộ nhớ / cổng I/O).\n   - **Control lines (Control bus):** Điều khiển việc truy cập và sử dụng các đường dữ liệu và địa chỉ (tín hiệu Read/Write, Clock, Interrupt...).\n2. Các đáp án A, C, D là các khối phần cứng xử lý/lưu trữ, không phải cấu tạo của bus.\n\n💡 Mẹo nhớ:\nSystem Bus = 3 loại đường: Data + Address + Control.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "A system bus consists of three functional groups of lines: data lines, address lines, and control lines. / Bus hệ thống gồm ba nhóm đường truyền: đường dữ liệu (Data), đường địa chỉ (Address) và đường điều khiển (Control).",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0317–L0324)",
+    "theory_excerpt": "- Lines used to transfer data among system modules. (Các đường truyền dùng để chuyển dữ liệu giữa các mô-đun hệ thống.)",
     "slide_comment": "Bus hệ thống bao gồm những thành phần nào?\n\nB. Data lines + Address lines + Control lines – Đường dữ liệu, đường địa chỉ và đường điều khiển.\n\nBus hệ thống gồm Data Bus truyền dữ liệu, Address Bus truyền địa chỉ và Control Bus truyền tín hiệu điều khiển."
   },
   {
@@ -8884,8 +8884,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: ABC)\n\n📝 Dịch đề:\nĐối với mạch tổ hợp (combinational circuit), những biểu thức nào sau đây là ví dụ về dạng tổng các tích (Sum of Products - SOP)?\n(A): F = AB + BC\n(B): F = A'B'C + AB'C' + ABC\n(C): F = AB\n(D): F = (A+B).(A+C)\n/A' nghĩa là NOT A/\n\n📋 Dịch đáp án:\n- A: ABC\n- B: ABD\n- C: BCD\n- D: ACD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Dạng **SOP (Sum of Products)** là biểu thức Boolean được viết dưới dạng phép OR (tổng logic `+`) của một hoặc nhiều số hạng tích (tích logic AND của các biến ở dạng thường hoặc phủ định).\n2. Kiểm tra từng biểu thức:\n   - **(A) `F = AB + BC`:** Tổng của hai tích `AB` và `BC` -> **Đúng là SOP**.\n   - **(B) `F = A'B'C + AB'C' + ABC`:** Tổng của ba tích đầy đủ (minterms) -> **Đúng là SOP** (dạng chuẩn tắc).\n   - **(C) `F = AB`:** Một số hạng tích đơn (tổng gồm 1 tích) -> **Đúng là SOP**.\n   - **(D) `F = (A+B).(A+C)`:** Tích của hai tổng `(A+B)` và `(A+C)` -> Đây là dạng **POS (Product of Sums)**, không phải SOP.\n3. Kết hợp các biểu thức đúng là (A), (B), (C) -> chọn **A (ABC)**.\n\n💡 Mẹo nhớ:\nSOP = các cụm nhân ghép lại bằng dấu `+` (AB + BC); POS = các cụm cộng ghép lại bằng dấu nhân `(A+B).(A+C)`.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Sum of Products (SOP) expresses a Boolean function as the logical OR of product (AND) terms, whereas Product of Sums (POS) is the AND of OR terms. / Dạng SOP biểu diễn hàm Boolean bằng tổng (OR) của các tích (AND), ngược với dạng POS là tích của các tổng.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1416–L1423)",
+    "theory_excerpt": "+ Example: F(A,B,C) = A′BC + AB′C + ABC. (Ví dụ: F(A,B,C) = A′BC + AB′C + ABC).",
     "slide_comment": "Đối với mạch tổ hợp, những biểu thức nào là ví dụ của dạng tổng các tích (Sum of Products – SOP)? Ký hiệu A' có nghĩa là phủ định của A.\n\nA. ABC – Các biểu thức (A), (B) và (C).\n\nSOP là dạng tổng của các tích logic AND. Các biểu thức AB + BC, A'B'C + AB'C' + ABC và AB đều thuộc dạng SOP. Biểu thức (D) là dạng POS."
   },
   {
