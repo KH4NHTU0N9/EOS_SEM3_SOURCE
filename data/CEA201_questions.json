@@ -3799,8 +3799,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: MAR)\n\n📝 Dịch đề:\nThanh ghi nào có thể tương tác với bộ nhớ lưu trữ thứ cấp (secondary storage)?\n\n📋 Dịch đáp án:\n- A: MAR\n- B: PC\n- C: IR\n- D: R0\n- E: Tất cả các phương án trên\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong bộ câu hỏi trắc nghiệm kiến trúc máy tính (CEA201):\n  + MAR (Memory Address Register - A) là thanh ghi chuyên giữ địa chỉ giao tiếp ra bus địa chỉ để truy xuất bộ nhớ (kể cả truyền dữ liệu qua bộ nhớ đệm từ lưu trữ thứ cấp).\n  + PC (B) giữ địa chỉ lệnh kế tiếp và IR (C) giữ lệnh đang giải mã — chỉ dùng trong chu trình nạp/thực thi lệnh từ bộ nhớ chính.\n  + R0 (D) là thanh ghi đa dụng bên trong CPU, không trực tiếp tương tác với bộ nhớ phụ.\n  + Do đó E (Tất cả) sai và A (MAR) là đáp án chuẩn.\n\n💡 Mẹo nhớ:\nTrong các thanh ghi liệt kê (MAR, PC, IR, R0), chỉ có MAR làm nhiệm vụ định địa chỉ giao tiếp ra bên ngoài CPU (bộ nhớ/lưu trữ).",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "Among internal CPU registers, the Memory Address Register (MAR) interfaces directly with the address lines to coordinate memory and storage data transfers. (Trong các thanh ghi CPU, MAR giao tiếp trực tiếp với đường địa chỉ để điều phối việc truyền dữ liệu với bộ nhớ và lưu trữ.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1862–L1869)",
+    "theory_excerpt": "+ Memory Address Register (MAR): memory location being accessed. (Thanh ghi địa chỉ bộ nhớ (MAR): vị trí bộ nhớ đang được truy cập).",
     "slide_comment": "Thanh ghi nào có thể tương tác với bộ nhớ lưu trữ phụ?\nMAR gửi địa chỉ truy cập đến bộ nhớ thứ cấp"
   },
   {
@@ -3836,8 +3836,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Execution speed)\n\n📝 Dịch đề:\nYếu tố nào sau đây KHÔNG phải là đặc trưng của tập lệnh (instruction set)?\n\n📋 Dịch đáp án:\n- A: Kích thước (Size)\n- B: Độ phức tạp (Complexity)\n- C: Tốc độ thực thi (Execution speed)\n- D: Định dạng mã lệnh (Op-code format)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Tập lệnh (Instruction Set Architecture - ISA) là đặc tả tĩnh ở mức kiến trúc, bao gồm:\n  + Kích thước lệnh / số lượng lệnh (Size - A), độ phức tạp của lệnh (Complexity - B), và định dạng mã thao tác (Op-code format - D).\n  + Tốc độ thực thi (Execution speed - C) phụ thuộc vào tổ chức phần cứng (tần số xung nhịp, pipeline, cache, công nghệ bán dẫn) chứ không phải thuộc tính cố hữu của bản thân tập lệnh.\n\n💡 Mẹo nhớ:\nPhân biệt Architecture vs Organization: ISA định nghĩa kích thước, độ phức tạp, opcode; còn tốc độ thực thi thuộc phần cứng (Organization/Implementation).",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "Instruction set design characterizes operation repertoire, data types, instruction size, complexity, and opcode/operand formats, whereas execution speed depends on hardware implementation. (Thiết kế tập lệnh mô tả tập thao tác, kích thước, độ phức tạp và định dạng mã lệnh, còn tốc độ thực thi phụ thuộc phần cứng.)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1484)",
+    "theory_excerpt": "Chapter 12. Instruction Sets: Characteristics and Functions:",
     "slide_comment": ""
   },
   {
@@ -3873,8 +3873,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Partitioning)\n\n📝 Dịch đề:\nKỹ thuật nào chia bộ nhớ vật lý thành các khối có kích thước cố định hoặc thay đổi để cấp phát bộ nhớ cho các tiến trình?\n\n📋 Dịch đáp án:\n- A: Phân vùng (Partitioning)\n- B: Hoán đổi (Swapping)\n- C: Phân trang (Paging)\n- D: Bộ đệm dịch địa chỉ (Translation Lookaside Buffer - TLB)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong quản lý bộ nhớ của hệ điều hành (Chương 8):\n  + Partitioning (Phân vùng - A): Chia bộ nhớ chính thành các phân vùng kích thước cố định (fixed-size) hoặc biến đổi (variable-size) để nạp tiến trình vào.\n  + Swapping (B): Di chuyển toàn bộ tiến trình giữa bộ nhớ chính và đĩa cứng.\n  + Paging (C): Chia bộ nhớ thành các khung (frames) và trang (pages) kích thước ĐỀU NHAU (chỉ cố định, nhỏ), không có dạng variable-size blocks.\n  + TLB (D): Bộ nhớ cache tốc độ cao lưu bảng ánh xạ trang ảo-vật lý.\n\n💡 Mẹo nhớ:\nThấy cụm 'fixed-size or variable-size blocks' → từ khóa đặc trưng của Partitioning (phân vùng cố định và phân vùng động).",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "Memory partitioning divides main memory into either fixed-size or variable-size partitions to allocate space for active processes, unlike paging which uses equal-size frames. (Phân vùng bộ nhớ chia bộ nhớ chính thành các vùng cố định hoặc thay đổi kích thước để cấp phát cho tiến trình.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1263–L1270)",
+    "theory_excerpt": "- Fixed partitions: memory divided into fixed-size blocks. (Phân vùng cố định: bộ nhớ chia thành khối kích thước cố định).",
     "slide_comment": ""
   },
   {
