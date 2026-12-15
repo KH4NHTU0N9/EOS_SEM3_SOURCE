@@ -9480,8 +9480,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Đáp án A)\n\n📝 Dịch đề:\nRAID 0 sử dụng kỹ thuật striping để tăng tốc độ đọc/ghi. Dữ liệu được chia thành các stripes và ghi đồng thời lên cả hai ổ đĩa.\n\n📋 Dịch đáp án:\n- A: Đáp án A (xác nhận đúng đặc điểm RAID 0 striping)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hệ thống RAID, RAID 0 (Non-redundant / Striping) phân chia dữ liệu thành các dải (strips/stripes) và phân bố đều qua các ổ đĩa vật lý.\n2. Nhờ đọc/ghi song song trên nhiều ổ cùng lúc, RAID 0 tối đa hóa băng thông I/O và tận dụng 100% dung lượng, nhưng không có khả năng chịu lỗi (không parity/mirroring).\n3. Câu hỏi và đáp án A phản ánh đúng bản chất của RAID 0 (các lựa chọn B, C, D là placeholder do thiếu ảnh slide gốc).\n\n💡 Mẹo nhớ:\nRAID 0 = Striping (chia dải để tăng tốc, không dự phòng); RAID 1 = Mirroring (sao chép dự phòng).",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "RAID Level 0 uses data striping across multiple disks to maximize I/O transfer speed without redundancy. (RAID 0 dùng kỹ thuật chia dải dữ liệu trên nhiều đĩa để tăng tốc độ truyền I/O nhưng không có dự phòng.)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0697–L0704)",
+    "theory_excerpt": "(RAID = Tập hợp nhiều đĩa vật lý → hiển thị như một ổ đĩa logic duy nhất).",
     "slide_comment": "RAID 0 sử dụng kỹ thuật striping để tăng tốc độ đọc/ghi. Dữ liệu được chia thành các stripes và ghi đồng thời lên cả hai ổ đĩa."
   },
   {
@@ -9517,7 +9517,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Data processing, Data storage, Data movement, Control)\n\n📝 Dịch đề:\nNhững chức năng nào sau đây là bốn chức năng cơ bản mà một máy tính thực hiện?\n\n📋 Dịch đáp án:\n- A: Xử lý dữ liệu, Lưu trữ dữ liệu, Di chuyển dữ liệu, Điều khiển\n- B: Xử lý dữ liệu, Lưu trữ dữ liệu, Di chuyển dữ liệu, Ngắt\n- C: Xử lý dữ liệu, Lưu trữ dữ liệu, Ngắt, Điều khiển\n- D: Xử lý dữ liệu, Ngắt, Di chuyển dữ liệu, Điều khiển\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo mô hình tổng quan của Stallings (Chương 1), bất kỳ máy tính nào cũng chỉ thực hiện 4 chức năng cơ bản:\n   - Data processing (Xử lý dữ liệu)\n   - Data storage (Lưu trữ dữ liệu)\n   - Data movement (Di chuyển dữ liệu / I/O & truyền thông)\n   - Control (Điều khiển các chức năng trên)\n- Loại B, C, D vì 'Interrupt' (Ngắt) là một cơ chế điều khiển/I/O cụ thể, không phải 1 trong 4 chức năng cơ bản.\n\n💡 Mẹo nhớ:\n4 chức năng cơ bản của máy tính: Processing, Storage, Movement, Control (không có Interrupt).",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0037–L0044)",
     "theory_excerpt": "A computer performs four basic functions: data processing, data storage, data movement, and control. (Một máy tính thực hiện bốn chức năng cơ bản: xử lý dữ liệu, lưu trữ dữ liệu, di chuyển dữ liệu và điều khiển.)",
     "slide_comment": "Bốn chức năng cơ bản mà một máy tính thực hiện là gì?\nXử lý dữ liệu, lưu trữ dữ liệu, di chuyển dữ liệu, điều khiển\nĐây là mô hình chuẩn theo kiến trúc Von Neumann."
   },
@@ -9554,8 +9554,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Program's instructions and data must be loaded to the computer's main memory.)\n\n📝 Dịch đề:\nKhi một chương trình được thực thi, bước đầu tiên do hệ điều hành thực hiện là gì?\n\n📋 Dịch đáp án:\n- A: Các lệnh và dữ liệu của chương trình phải được nạp vào bộ nhớ chính (main memory) của máy tính.\n- B: Các lệnh và dữ liệu của chương trình phải được nạp vào bộ nhớ giám sát của hệ điều hành.\n- C: Các lệnh và dữ liệu của chương trình phải được chia thành các frame và nạp vào bộ nhớ cache L1.\n- D: Các lệnh và dữ liệu của chương trình phải được đưa vào hàng đợi dài hạn (long-term queue).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo kiến trúc lưu trữ chương trình (stored-program / von Neumann), CPU chỉ có thể trực tiếp nạp lệnh (fetch) và đọc dữ liệu từ bộ nhớ chính (RAM).\n2. Do đó, khi chạy một chương trình từ ổ đĩa, bước đầu tiên là hệ điều hành nạp các lệnh và dữ liệu của chương trình vào bộ nhớ chính.\n- Loại B vì không có 'monitor memory' riêng để chứa toàn bộ chương trình người dùng; loại C vì việc nạp lên L1 cache do phần cứng quản lý tự động khi CPU truy xuất từ RAM; loại D vì hàng đợi dài hạn dùng cho lập lịch tiến trình (scheduling), không trực tiếp thực thi lệnh.\n\n💡 Mẹo nhớ:\nMuốn chạy chương trình thì bước đầu tiên OS luôn phải load lệnh và dữ liệu từ đĩa vào Main Memory (RAM).",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "Before a program can execute, the operating system must load its instructions and data into main memory, often using paging and virtual memory management. (Trước khi thực thi, hệ điều hành phải nạp lệnh và dữ liệu của chương trình vào bộ nhớ chính.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1252–L1259)",
+    "theory_excerpt": "- Multiple processes must share memory. (Nhiều tiến trình phải chia sẻ bộ nhớ).",
     "slide_comment": ""
   },
   {
