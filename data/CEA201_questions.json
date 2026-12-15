@@ -1862,8 +1862,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 256)\n\n📝 Dịch đề:\nTrong một hệ thống có bus địa chỉ (address bus) 8-bit, có thể định địa chỉ tối đa bao nhiêu vị trí bộ nhớ duy nhất?\n\n📋 Dịch đáp án:\n- A: 64\n- B: 128\n- C: 256\n- D: 512\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Một address bus rộng n bit có thể biểu diễn 2^n địa chỉ nhị phân phân biệt (từ 0 đến 2^n − 1).\n2. Với n = 8 bit: 2^8 = 256 vị trí bộ nhớ duy nhất.\n3. Loại A (2^6 = 64), B (2^7 = 128), D (2^9 = 512).\n\n💡 Mẹo nhớ:\nĐộ rộng address bus = k bit → không gian địa chỉ tối đa = 2^k ô nhớ.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "The width of the address bus (k bits) determines the maximum possible memory capacity of the system, equal to 2^k addressable locations. (Độ rộng của bus địa chỉ k bit quyết định không gian nhớ tối đa mà hệ thống có thể định địa chỉ là 2^k vị trí.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0320–L0327)",
+    "theory_excerpt": "- Wider bus = higher overall system performance. (Bus rộng hơn = hiệu năng tổng thể cao hơn.)",
     "slide_comment": "Trong một hệ thống có address bus 8-bit, có thể định địa chỉ bao nhiêu vị trí bộ nhớ duy nhất?\n\nC. 256\n→ 256 vị trí bộ nhớ.\n\nVới n bit địa chỉ, số địa chỉ duy nhất là 2ⁿ. Vì vậy với 8 bit: 2⁸ = 256 vị trí."
   },
   {
@@ -1899,7 +1899,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 4-8 KB)\n\n📝 Dịch đề:\nKích thước điển hình của một trang (page) trong bộ nhớ ảo (virtual memory) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 1–2 KB\n- B: 4–8 KB\n- C: 16–32 KB\n- D: 64–128 KB\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong bộ nhớ ảo dùng phân trang (paging), kích thước trang (page size) phải cân bằng giữa phân mảnh nội (page quá lớn gây lãng phí) và kích thước bảng trang (page quá nhỏ làm bảng trang quá lớn).\n2. Kích thước page điển hình ở các hệ thống hiện đại là 4 KB đến 8 KB (phổ biến nhất là 4 KB).\n3. Loại A (quá nhỏ, làm phình page table), C và D (gây phân mảnh nội lớn, thường chỉ dùng cho huge pages chuyên biệt).\n\n💡 Mẹo nhớ:\nKích thước page chuẩn trong CEA201 / HĐH kinh điển luôn rơi vào 4–8 KB (mặc định x86 là 4 KB).",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1290–L1297)",
     "theory_excerpt": "Virtual memory divides address space into fixed-size pages, typically 4 KB to 8 KB in modern systems, balancing page table size and internal fragmentation. (Bộ nhớ ảo chia không gian địa chỉ thành các trang cố định, điển hình 4–8 KB để cân bằng giữa kích thước bảng trang và phân mảnh nội.)",
     "slide_comment": "Kích thước điển hình của một page trong bộ nhớ ảo (virtual memory) là bao nhiêu?\n\nB. 4–8 KB\n→ 4–8 KB.\n\nPage size phổ biến thường nằm trong khoảng 4 KB đến 8 KB, trong đó 4 KB là kích thước rất thường gặp trong các hệ thống hiện đại."
   },
@@ -1936,7 +1936,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 5 check bits)\n\n📝 Dịch đề:\nTheo mã Hamming trong trường hợp sửa một lỗi đơn (Single-Error Correction - SEC), cần bao nhiêu bit kiểm tra (check bits) cho 20 bit dữ liệu?\n\n📋 Dịch đáp án:\n- A: 3 bit kiểm tra\n- B: 4 bit kiểm tra\n- C: 5 bit kiểm tra\n- D: 6 bit kiểm tra\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bất đẳng thức Hamming cho mã SEC (sửa 1 lỗi): 2^r ≥ m + r + 1, với m là số bit dữ liệu và r là số bit kiểm tra.\n2. Với m = 20:\n   - Thử r = 3: 2^3 = 8 < 20 + 3 + 1 = 24 (không đủ).\n   - Thử r = 4: 2^4 = 16 < 20 + 4 + 1 = 25 (không đủ).\n   - Thử r = 5: 2^5 = 32 ≥ 20 + 5 + 1 = 26 (thỏa mãn!).\n3. Vậy cần tối thiểu 5 bit kiểm tra → Chọn C. A, B không đủ; D (6 bit) dư thừa.\n\n💡 Mẹo nhớ:\nThuộc lòng bất đẳng thức Hamming SEC: 2^r ≥ m + r + 1 (nhớ cộng thêm 1 cho trạng thái 'không lỗi').",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0585–L0592)",
     "theory_excerpt": "For Single-Error Correction (SEC) on M data bits, the number of check bits K must satisfy 2^K ≥ M + K + 1. (Với mã sửa 1 lỗi đơn SEC trên M bit dữ liệu, số bit kiểm tra K phải thỏa mãn 2^K ≥ M + K + 1.)",
     "slide_comment": "Theo Hamming Code trong trường hợp Single-Error Correction (SEC), cần bao nhiêu check bit cho 20 data bit?\n\nC. 5 check bits\n→ 5 bit kiểm tra.\n\nSố check bit r phải thỏa mãn:\n\n2ʳ ≥ m + r + 1\n\nVới m = 20:\nr = 4: 16 < 20 + 4 + 1 = 25 → không đủ.\nr = 5: 32 ≥ 20 + 5 + 1 = 26 → đủ."
   },
