@@ -4958,8 +4958,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: System Interconnection)\n\n📝 Dịch đề:\nCơ chế nào cho phép giao tiếp giữa CPU, bộ nhớ chính và I/O trong một hệ thống máy tính?\n\n📋 Dịch đáp án:\n- A: Cổng USB (USB Port)\n- B: Bộ đệm (Buffer)\n- C: Kết nối hệ thống (System Interconnection)\n- D: Bus dữ liệu (Data Bus)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong 4 thành phần cấu trúc bậc cao của máy tính (CPU, Main Memory, I/O, **System Interconnection**), **System Interconnection** là cơ chế kết nối và truyền thông giữa CPU, bộ nhớ chính và các mô-đun I/O (thường triển khai qua bus hệ thống).\n2. D (**Data Bus**) chỉ là một phần của system bus (chỉ truyền dữ liệu, thiếu đường địa chỉ và điều khiển); A (USB Port) chỉ dùng cho ngoại vi ngoài; B (Buffer) chỉ dùng lưu tạm.\n\n💡 Mẹo nhớ:\nCứ thấy bộ ba **CPU – Main Memory – I/O** giao tiếp với nhau → chọn ngay **System Interconnection**.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "A computer has four top-level structural components: CPU, Main Memory, I/O, and System Interconnection, where System Interconnection provides communication among CPU, main memory, and I/O. (Máy tính có 4 thành phần cấu trúc chính: CPU, bộ nhớ chính, I/O và System Interconnection giúp kết nối truyền thông giữa ba thành phần còn lại.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0050–L0057)",
+    "theory_excerpt": "- System Interconnection: The communication pathways linking CPU, memory, and I/O. (Liên kết hệ thống: Các đường truyền thông tin kết nối CPU, bộ nhớ và I/O.)",
     "slide_comment": ""
   },
   {
@@ -4999,7 +4999,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Magnetic tape)\n\n📝 Dịch đề:\nThiết bị nhớ nào sau đây có tốc độ truy xuất thấp nhất?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chỉ đọc (ROM)\n- B: Bộ nhớ Flash (Flash memory)\n- C: Băng từ (Magnetic tape)\n- D: Ổ đĩa cứng (HDD)\n- E: Bộ nhớ đệm (Cache)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo tháp phân cấp bộ nhớ (Memory Hierarchy), từ nhanh nhất đến chậm nhất: Registers → **Cache** → Main Memory (RAM/ROM) → **Flash/SSD** → **HDD** (đĩa từ) → **Magnetic tape** (băng từ).\n2. **Băng từ (Magnetic tape)** truy cập theo kiểu tuần tự (sequential access) nên có thời gian truy xuất chậm nhất, chủ yếu dùng để sao lưu lưu trữ lâu dài.\n\n💡 Mẹo nhớ:\nĐáy tháp bộ nhớ chậm nhất nhưng rẻ nhất trên mỗi bit luôn là **Magnetic tape (băng từ)**.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0380–L0387)",
     "theory_excerpt": "In the memory hierarchy, access speed decreases and capacity increases down the pyramid from registers and cache through main memory and magnetic disk down to magnetic tape at the slowest bottom tier. (Trong phân cấp bộ nhớ, tốc độ truy xuất giảm dần từ thanh ghi, cache, bộ nhớ chính, đĩa từ xuống đến băng từ chậm nhất ở đáy.)",
     "slide_comment": "Thiết bị nhớ nào sau đây có tốc độ truy xuất chậm nhất?\nBăng từ (Magnetic tape)\nDo truy cập tuần tự nên tốc độ thấp nhất."
   },
@@ -5036,8 +5036,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: CPU)\n\n📝 Dịch đề:\nBộ phận nào của máy tính bao gồm ALU, khối điều khiển và các thanh ghi, được dùng để nạp và thực thi lệnh?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chính (Main memory)\n- B: Bộ xử lý trung tâm (CPU)\n- C: Nhập/Xuất (I/O)\n- D: Kết nối hệ thống (System interconnection)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **CPU** (Central Processing Unit) là thành phần chịu trách nhiệm nạp (fetch) và thực thi (execute) các lệnh chương trình.\n2. Cấu tạo cốt lõi của CPU gồm **ALU** (tính toán số học/logic), **Control Unit** (điều khiển hoạt động) và **Registers** (lưu trữ tạm thời tốc độ cao bên trong).\n3. A chỉ lưu trữ dữ liệu/chương trình; C giao tiếp với ngoại vi; D truyền dữ liệu/tín hiệu giữa các thành phần.\n\n💡 Mẹo nhớ:\nBộ ba kinh điển **ALU + Control Unit + Registers** = **CPU**.",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "The Central Processing Unit (CPU) controls computer operation and performs data processing using its core internal components: ALU, Control Unit, and Registers. (CPU điều khiển hoạt động máy tính và xử lý dữ liệu thông qua các thành phần cốt lõi gồm ALU, khối điều khiển và thanh ghi.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0057–L0064)",
+    "theory_excerpt": "- Control Unit (CU): Directs CPU operations and overall computer activity. (Đơn vị điều khiển (CU): Chỉ đạo hoạt động của CPU và toàn bộ máy tính.)",
     "slide_comment": "Phần nào của máy tính bao gồm ALU, bộ điều khiển và các thanh ghi, dùng để nạp và thực thi lệnh?\nCPU đảm nhiệm xử lý và điều khiển thực thi lệnh."
   },
   {
