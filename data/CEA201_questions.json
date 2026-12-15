@@ -5850,8 +5850,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: The rotational speed of the disk)\n\n📝 Dịch đề:\nYếu tố nào có tác động lớn nhất đến thời gian truy xuất trung bình của ổ đĩa từ?\n\n📋 Dịch đáp án:\n- A: Tốc độ quay của đĩa (The rotational speed of the disk)\n- B: Kích thước đĩa từ (The size of the disk platter)\n- C: Loại hệ thống tệp được sử dụng (The type of file system used)\n- D: Thành phần vật liệu bề mặt đĩa (The material composition of the disk surface)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Thời gian truy xuất trung bình của đĩa từ gồm: `Seek time + Rotational delay + Transfer time`.\n2. Trong các lựa chọn được đưa ra, **tốc độ quay của đĩa (RPM - rotational speed)** quyết định trực tiếp **độ trễ quay trung bình** (`1 / (2 × RPM)`) lẫn tốc độ truyền dữ liệu (`Transfer time`), do đó ảnh hưởng lớn nhất đến thời gian truy xuất trung bình.\n3. B, C, D không phải yếu tố vật lý trực tiếp quyết định tốc độ độ trễ quay và băng thông đọc/ghi cơ học như RPM.\n\n💡 Mẹo nhớ:\nTrong các thông số ổ HDD cơ học, **RPM (tốc độ quay)** quyết định trực tiếp rotational delay và transfer rate.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "Magnetic disk average access time depends on seek time, rotational delay (inversely proportional to rotational speed RPM), and transfer time. (Thời gian truy xuất trung bình của đĩa từ phụ thuộc vào thời gian tìm track, độ trễ quay tỉ lệ nghịch với tốc độ quay RPM và thời gian truyền.)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0687–L0694)",
+    "theory_excerpt": "- Access time = Seek time + Rotational delay. (Thời gian truy cập = Thời gian tìm kiếm + Độ trễ quay).",
     "slide_comment": ""
   },
   {
@@ -5887,8 +5887,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Program)\n\n📝 Dịch đề:\nLoại ngắt nào được minh họa bởi \"chia cho 0, cố gắng thực thi một lệnh máy không hợp lệ\"?\n\n📋 Dịch đáp án:\n- A: Ngắt chương trình (Program)\n- B: Ngắt định thời (Timer)\n- C: Ngắt vào/ra (I/O)\n- D: Ngắt lỗi phần cứng (Hardware failure)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Các lỗi như **chia cho 0**, tràn số học, hoặc **thực thi lệnh máy không hợp lệ** xảy ra do chính câu lệnh của chương trình đang chạy → thuộc nhóm **Program interrupt**.\n2. B (Timer) do đồng hồ hệ thống; C (I/O) do mô-đun ngoại vi; D (Hardware failure) do sự cố phần cứng như mất điện hoặc lỗi RAM.\n\n💡 Mẹo nhớ:\nLỗi sinh ra ngay trong quá trình thực thi code (chia 0, sai lệnh) = **Program interrupt**.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Program interrupts occur as a result of instruction execution anomalies such as division by zero, arithmetic overflow, or illegal opcodes. (Ngắt chương trình xảy ra do các bất thường khi thực thi lệnh như chia cho 0, tràn số học hoặc mã lệnh không hợp lệ.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0283–L0290)",
+    "theory_excerpt": "- Short I/O wait: Interrupt service quickly, then return to program. (Chờ I/O ngắn: Xử lý ngắt nhanh rồi quay lại chương trình.)",
     "slide_comment": "Loại ngắt nào được minh họa bởi “chia cho 0, thực thi lệnh máy không hợp lệ”?\nNgắt chương trình (Program interrupt)\nNgắt xảy ra do lỗi trong chương trình hoặc lệnh bất hợp lệ."
   },
   {
@@ -5924,8 +5924,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Signal lines)\n\n📝 Dịch đề:\nLoại nào sau đây không phải là một đường bus kết nối hệ thống (Interconnection bus)?\n\n📋 Dịch đáp án:\n- A: Đường dữ liệu (Data lines)\n- B: Đường điều khiển (Control lines)\n- C: Đường tín hiệu (Signal lines)\n- D: Đường địa chỉ (Address lines)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Một bus hệ thống (System/Interconnection bus) chuẩn được chia thành đúng 3 nhóm đường chức năng: **Data lines** (Data bus), **Address lines** (Address bus) và **Control lines** (Control bus).\n2. **Signal lines** (C) không phải là một trong 3 phân loại bus kết nối chuẩn theo kiến trúc Stallings.\n\n💡 Mẹo nhớ:\nNhớ bộ 3 kinh điển của System Bus: **Data – Address – Control** (không có Signal lines).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "A system interconnection bus consists of three functional line groups: Data lines (carry data), Address lines (specify source/destination), and Control lines (manage access and timing). (Bus kết nối hệ thống gồm 3 nhóm đường chức năng chuẩn: Data lines, Address lines và Control lines.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0339–L0346)",
+    "theory_excerpt": "- Synchronous Bus: Single clock, only one device transmits at a time. (Bus đồng bộ: Một xung nhịp chung, chỉ một thiết bị truyền tại một thời điểm.)",
     "slide_comment": "Loại nào sau đây không phải là bus liên kết?\nĐường tín hiệu (Signal lines)\nData, Address, Control là ba loại bus chính; Signal lines không phải là một loại bus interconnection chuẩn."
   },
   {
