@@ -8695,8 +8695,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: System Bus)\n\n📝 Dịch đề:\nTrong bối cảnh cấu trúc bên trong của máy tính, thành phần nào chịu trách nhiệm giao tiếp giữa CPU, bộ nhớ chính và các thiết bị vào/ra (I/O)?\n\n📋 Dịch đáp án:\n- A: Đơn vị điều khiển (Control Unit)\n- B: Bus hệ thống (System Bus)\n- C: Đơn vị số học và logic (Arithmetic Logic Unit - ALU)\n- D: Các thanh ghi (Registers)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Các thành phần cấp cao của máy tính gồm CPU, Main Memory và I/O được kết nối và trao đổi thông tin với nhau thông qua cấu trúc liên kết gọi là **System Bus (Bus hệ thống)**.\n2. Tại sao các đáp án khác sai:\n   - **A (Control Unit), C (ALU), D (Registers):** Đều là các thành phần nằm *bên trong* CPU, không phải cầu nối giao tiếp ở cấp độ toàn hệ thống giữa CPU, RAM và I/O.\n\n💡 Mẹo nhớ:\nKết nối giữa 3 khối lớn (CPU <-> Main Memory <-> I/O) luôn là System Bus.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "The system bus is the interconnection structure that provides communication paths among the CPU, main memory, and I/O modules. / Bus hệ thống là cấu trúc liên kết đảm nhiệm việc truyền thông giữa CPU, bộ nhớ chính và các mô-đun I/O.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0230–L0237)",
+    "theory_excerpt": "- System Interconnection: Pathways that link CPU, memory, and I/O. (Liên kết hệ thống: Các đường kết nối CPU, bộ nhớ và I/O.)",
     "slide_comment": "Trong cấu trúc bên trong máy tính, thành phần nào chịu trách nhiệm giao tiếp giữa CPU, bộ nhớ chính và các thiết bị vào/ra?\n\nB. System Bus – Bus hệ thống.\n\nBus hệ thống truyền dữ liệu, địa chỉ và tín hiệu điều khiển giữa CPU, bộ nhớ chính và các thiết bị I/O."
   },
   {
@@ -8732,8 +8732,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Displacement addressing)\n\n📝 Dịch đề:\nĐịnh địa chỉ \"tương đối theo PC\" (PC-relative addressing) là một dạng của:\n\n📋 Dịch đáp án:\n- A: Định địa chỉ tức thì (Immediate addressing)\n- B: Định địa chỉ gián tiếp (Indirect addressing)\n- C: Định địa chỉ dịch chuyển (Displacement addressing)\n- D: Định địa chỉ ngăn xếp (Stack addressing)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Công thức tổng quát của **Displacement addressing** là $EA = A + (R)$, tức cộng phần địa chỉ/độ dời $A$ với nội dung của một thanh ghi $R$.\n2. Có 3 dạng phổ biến của Displacement addressing:\n   - **Relative (PC-relative) addressing:** $R$ chính là thanh ghi đếm chương trình $PC$, nên $EA = A + (PC)$.\n   - **Base-register addressing:** $R$ là thanh ghi cơ sở (base register).\n   - **Indexing:** $R$ là thanh ghi chỉ số (index register).\n3. Tại sao các đáp án khác sai: Immediate lấy trực tiếp giá trị trong lệnh; Indirect dùng con trỏ bộ nhớ; Stack dùng đỉnh ngăn xếp ngầm định.\n\n💡 Mẹo nhớ:\n3 anh em nhà Displacement addressing: Relative (PC), Base-register, Indexed — đều dùng công thức EA = A + (R).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "Displacement addressing (EA = A + (R)) encompasses relative (PC-relative), base-register, and indexed addressing modes. / Định địa chỉ dịch chuyển gồm 3 dạng chính: tương đối PC (PC-relative), thanh ghi cơ sở và chỉ số, với công thức EA = A + (R).",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1694–L1701)",
+    "theory_excerpt": "- Displacement treated as two’s complement. (Độ dời được xem như dạng bù 2).",
     "slide_comment": "Chế độ định địa chỉ tương đối với bộ đếm chương trình (PC-relative addressing) thuộc loại định địa chỉ nào?\n\nC. Displacement addressing – Định địa chỉ dịch chuyển.\n\nĐịa chỉ đích được tính bằng cách cộng giá trị của thanh ghi PC với một độ lệch (Displacement)."
   },
   {
@@ -8769,8 +8769,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: CPI)\n\n📝 Dịch đề:\nChỉ số hiệu năng nào được định nghĩa là số chu kỳ xung nhịp trung bình cần thiết để thực thi một lệnh?\n\n📋 Dịch đáp án:\n- A: MIPS (Triệu lệnh mỗi giây)\n- B: GHZ (Gigahertz - tần số xung nhịp)\n- C: CPI (Số chu kỳ trên mỗi lệnh)\n- D: Throughput (Thông lượng)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **CPI (Cycles Per Instruction)** được định nghĩa chính xác là số chu kỳ xung nhịp trung bình (clock cycles) cần để thực thi một lệnh: $\\text{CPI} = \\frac{\\sum (\\text{CPI}_i \\times I_i)}{I_c}$.\n2. Tại sao các đáp án khác sai:\n   - **A (MIPS):** Millions of Instructions Per Second — tốc độ thực thi lệnh theo giây.\n   - **B (GHZ):** Đơn vị đo tần số xung nhịp (clock rate), không phải số chu kỳ trên lệnh.\n   - **D (Throughput):** Tổng khối lượng công việc hoàn thành trong một đơn vị thời gian.\n\n💡 Mẹo nhớ:\nAverage number of clock cycles per instruction = viết tắt từng chữ là C-P-I (Cycles Per Instruction).",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "CPI (Cycles Per Instruction) measures the average number of processor clock cycles required to execute each machine instruction. / CPI là chỉ số đo số chu kỳ xung nhịp trung bình cần thiết để thực thi một lệnh máy.",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0163–L0170)",
+    "theory_excerpt": "- Higher clock rate → higher performance. (Tốc độ xung nhịp cao hơn → hiệu năng cao hơn.)",
     "slide_comment": "Chỉ số hiệu năng nào được định nghĩa là số chu kỳ xung nhịp trung bình cần thiết để thực thi một lệnh?\n\nC. CPI – Cycles Per Instruction (Số chu kỳ xung nhịp trên mỗi lệnh).\n\nCPI được tính bằng tổng số chu kỳ xung nhịp chia cho tổng số lệnh đã thực thi."
   },
   {
