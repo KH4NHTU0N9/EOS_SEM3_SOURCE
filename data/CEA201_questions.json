@@ -2854,8 +2854,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: RAID)\n\n📝 Dịch đề:\n__________ là một tập hợp các ổ đĩa vật lý được hệ điều hành nhìn nhận như một ổ đĩa logic duy nhất.\n\n📋 Dịch đáp án:\n- A: CLV (Vận tốc dài không đổi)\n- B: SSD (Ổ cứng thể rắn)\n- C: RAID (Mảng đĩa độc lập dự phòng)\n- D: CAV (Vận tốc góc không đổi)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo định nghĩa chính thức trong Chương 6 (Stallings), RAID (Redundant Array of Independent Disks) là tập hợp nhiều ổ đĩa vật lý được hệ điều hành coi như một ổ đĩa logic duy nhất.\n2. Dữ liệu được phân tán trên nhiều ổ để tăng hiệu năng (striping) hoặc tăng độ tin cậy (mirroring/parity) → Chọn C.\n3. Loại A (CLV) và D (CAV) là chế độ quay đĩa quang/từ, còn B (SSD) là loại thiết bị lưu trữ flash đơn lẻ.\n\n💡 Mẹo nhớ:\nThấy cụm 'set of physical disk drives viewed by the OS as a single logical drive' → chốt ngay RAID.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "RAID (Redundant Array of Independent Disks) is a set of physical disk drives viewed by the operating system as a single logical drive, providing higher performance and/or fault tolerance. (RAID là tập hợp các ổ đĩa vật lý được hệ điều hành xem như một ổ đĩa logic duy nhất để tăng hiệu năng và/hoặc dự phòng lỗi.)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0694–L0701)",
+    "theory_excerpt": "- RAID = Group of physical disks → appears as one logical drive. (RAID = Tập hợp nhiều đĩa vật lý → hiển thị như một ổ đĩa logic duy nhất).",
     "slide_comment": "__________ là tập hợp các ổ đĩa vật lý được hệ điều hành xem như một ổ đĩa logic duy nhất.\nRAID\nRAID kết hợp nhiều ổ đĩa vật lý thành một ổ đĩa logic để tăng tốc độ, dung lượng hoặc khả năng dự phòng."
   },
   {
@@ -2891,8 +2891,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Superscalar)\n\n📝 Dịch đề:\n__________: có nhiều đơn vị chức năng, mỗi đơn vị được triển khai như một đường ống lệnh (pipeline).\n\n📋 Dịch đáp án:\n- A: Scalar (Bộ xử lý vô hướng)\n- B: Superpipelined (Siêu đường ống)\n- C: Superscalar (Siêu vô hướng)\n- D: Vector (Bộ xử lý vector)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Kiến trúc Superscalar sử dụng nhiều đơn vị chức năng (functional units) song song, và mỗi đơn vị này lại được thiết kế theo cấu trúc pipeline để có thể phát hành và thực thi đồng thời nhiều lệnh trong một chu kỳ xung nhịp → Chọn C.\n2. Loại A (Scalar chỉ có 1 luồng thực thi lệnh tuần tự/1 pipeline đơn), B (Superpipelined chỉ chia nhỏ các tầng pipeline thành sâu hơn trên một đường ống đơn), D (Vector xử lý đồng thời một mảng dữ liệu bằng lệnh vector).\n\n💡 Mẹo nhớ:\nPhân biệt: Superpipelined = 1 pipeline chia nhiều tầng sâu hơn; Superscalar = NHIỀU đơn vị chức năng/pipeline chạy song song.",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
-    "theory_excerpt": "In a superscalar organization, multiple independent functional units—each implemented as a pipeline—allow multiple instructions to be issued and executed in parallel. (Trong tổ chức superscalar, nhiều đơn vị chức năng độc lập—mỗi đơn vị là một pipeline—cho phép phát hành và thực thi song song nhiều lệnh.)",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2131)",
+    "theory_excerpt": "- Superscalar: multiple instructions issued & executed in parallel. (Superscalar: nhiều lệnh được phát hành và thực thi song song).",
     "slide_comment": "__________ có nhiều đơn vị chức năng, mỗi đơn vị được triển khai theo một đường ống lệnh (pipeline).\nSuperscalar\nSuperscalar cho phép nhiều lệnh được xử lý song song."
   },
   {
@@ -2928,8 +2928,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Computer organization)\n\n📝 Dịch đề:\n__________ đề cập đến các đơn vị vận hành và sự kết nối giữa chúng nhằm hiện thực hóa các đặc tả kiến trúc.\n\n📋 Dịch đáp án:\n- A: Kiến trúc máy tính (Computer architecture)\n- B: Chức năng máy tính (Computer function)\n- C: Tổ chức máy tính (Computer organization)\n- D: Kiến trúc tập lệnh (Instruction set architecture)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đây là định nghĩa nguyên văn của Computer Organization trong Stallings Chương 1: 'Computer organization refers to the operational units and their interconnections that realize the architectural specifications' → Chọn C.\n2. Loại A và D (Architecture/ISA nói về các thuộc tính mà lập trình viên nhìn thấy, không phải các đơn vị phần cứng kết nối), B (Function là 4 chức năng hoạt động cơ bản của máy tính).\n\n💡 Mẹo nhớ:\nTừ khóa nhận diện Computer Organization: 'operational units and their interconnections' (đơn vị vận hành và kết nối hiện thực hóa kiến trúc).",
-    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0001–L0065)",
-    "theory_excerpt": "Computer organization refers to the operational units and their interconnections that realize the architectural specifications. (Tổ chức máy tính đề cập đến các đơn vị vận hành và các kết nối giữa chúng để hiện thực hóa đặc tả kiến trúc.)",
+    "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0007–L0014)",
+    "theory_excerpt": "2.2. Computer Organization: The operational units and interconnections that implement the architecture — control signals, interfaces, memory technology. How it is built. (Tổ chức máy tính: Các đơn vị vận hành và kết nối triển khai kiến trúc — tín hiệu điều khiển, giao diện, cô...",
     "slide_comment": "__________ đề cập đến các đơn vị vận hành và sự kết nối giữa chúng để hiện thực hóa các đặc tả kiến trúc.\nComputer organization\nNó mô tả cách phần cứng được tổ chức và kết nối để thực thi kiến trúc."
   },
   {
