@@ -4621,7 +4621,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Complex Instruction Set Computer)\n\n📝 Dịch đề:\nCISC là viết tắt của cụm từ nào?\n\n📋 Dịch đáp án:\n- A: Complex Instruction Set Computer (Máy tính có tập lệnh phức tạp)\n- B: Computer Instruction Set Complex\n- C: Complex Instruction Summarize Computer\n- D: Computer Instruction Summarize Complex\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. CISC là từ viết tắt chuẩn trong kiến trúc máy tính của **Complex Instruction Set Computer** (Máy tính tập lệnh phức tạp), đặc trưng bởi tập lệnh lớn, nhiều chế độ định địa chỉ và lệnh có độ dài thay đổi (ví dụ: x86).\n2. Các phương án B, C, D đều sắp xếp sai thứ tự từ hoặc thay bằng từ sai nghĩa (\"Summarize\" không phải \"Set\").\n\n💡 Mẹo nhớ:\nNhớ cặp đối lập kinh điển: **CISC** = *Complex* Instruction Set Computer, **RISC** = *Reduced* Instruction Set Computer.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2099–L2106)",
     "theory_excerpt": "CISC (Complex Instruction Set Computer) emphasizes rich, multi-cycle instructions and many addressing modes, whereas RISC focuses on a small set of simple, fixed-length instructions. (CISC nhấn mạnh tập lệnh phong phú nhiều chu kỳ và nhiều chế độ định địa chỉ, trong khi RISC tập trung vào tập lệnh nhỏ, đơn giản, độ dài cố định.)",
     "slide_comment": "CISC là viết tắt của cụm từ nào?\nMáy tính có tập lệnh phức tạp (Complex Instruction Set Computer)\nĐây là kiến trúc CPU có tập lệnh lớn và đa chức năng."
   },
@@ -4658,8 +4658,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Register addressing)\n\n📝 Dịch đề:\nLoại định địa chỉ nào được sử dụng chủ yếu bởi hầu hết các lệnh RISC?\n\n📋 Dịch đáp án:\n- A: Định địa chỉ tức thì (Immediate addressing)\n- B: Định địa chỉ thanh ghi (Register addressing)\n- C: Định địa chỉ gián tiếp (Indirect addressing)\n- D: Định địa chỉ trực tiếp (Direct addressing)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Kiến trúc RISC áp dụng mô hình **load/store**: chỉ có hai lệnh `LOAD` và `STORE` truy xuất bộ nhớ, còn hầu hết các lệnh tính toán đều thao tác trực tiếp trên thanh ghi.\n2. Nhờ vậy, hầu hết các lệnh RISC sử dụng **Register addressing** (định địa chỉ thanh ghi) để đạt tốc độ cao và tối ưu pipeline.\n3. Các chế độ A (Immediate dùng cho hằng số), C (Indirect) và D (Direct truy xuất bộ nhớ) ít được dùng làm chế độ chính cho các lệnh xử lý thông thường trong RISC.\n\n💡 Mẹo nhớ:\nGắn từ khóa **RISC** với **Load/Store** và **Register-to-Register** → đáp án là Register addressing.",
-    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L1966–L2123)",
-    "theory_excerpt": "RISC architectures use a load/store design with register-to-register operations, minimizing memory accesses and relying primarily on register addressing. (Kiến trúc RISC dùng thiết kế load/store với các phép toán thanh ghi-sang-thanh ghi, giảm thiểu truy xuất bộ nhớ và chủ yếu dùng định địa chỉ thanh ghi.)",
+    "theory_citation": "CEA201 Theory — Chapter 15. Reduced Instruction Set Computers (RISC) (L2063–L2070)",
+    "theory_excerpt": "- Most RISC instructions are register-to-register. (Hầu hết lệnh RISC là thanh ghi–thanh ghi).",
     "slide_comment": "Kiểu định địa chỉ nào được sử dụng chủ yếu trong hầu hết các lệnh của RISC?\nĐịnh địa chỉ theo thanh ghi (Register addressing)\nRISC thao tác trực tiếp trong thanh ghi để tối ưu tốc độ."
   },
   {
@@ -4695,7 +4695,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Redundant Array of Independent Disks.)\n\n📝 Dịch đề:\nTrong bối cảnh hệ thống lưu trữ đĩa, RAID là viết tắt của cụm từ nào?\n\n📋 Dịch đáp án:\n- A: Redundant Array of Independent Disks (Mảng dự phòng các đĩa độc lập)\n- B: Reliable Array of Integrated Drives\n- C: Random Access Integrated Database\n- D: Redundant Access Independent Database\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **RAID** là viết tắt chuẩn của **Redundant Array of Independent Disks** (trước đây từng gọi là Inexpensive Disks), là kỹ thuật kết hợp nhiều ổ đĩa vật lý thành một đơn vị logic để tăng hiệu năng (striping) và/hoặc độ tin cậy (mirroring, parity).\n2. Các phương án B, C, D đều dùng sai từ khóa (Reliable/Integrated/Random/Database).\n\n💡 Mẹo nhớ:\nNhớ 4 chữ cái **R-A-I-D**: *Redundant* (dự phòng) – *Array* (mảng) – *Independent* (độc lập) – *Disks* (đĩa).",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0696–L0703)",
     "theory_excerpt": "RAID (Redundant Array of Independent Disks) combines multiple physical disk drives into a single logical unit to improve performance via data striping and fault tolerance via parity or mirroring. (RAID kết hợp nhiều ổ đĩa vật lý thành một đơn vị logic duy nhất để tăng hiệu năng qua phân dải dữ liệu và tăng khả năng chịu lỗi qua parity hoặc nhân bản.)",
     "slide_comment": ""
   },
