@@ -706,8 +706,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 10101001)\n\n📝 Dịch đề:\nCho (R1) = 01110110, (R2) = 11011111, kết quả của (R1) XOR (R2) là:\n\n📋 Dịch đáp án:\n- A: 11011011\n- B: 00010110\n- C: 10101001\n- D: 11001101\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Áp dụng quy tắc XOR (khác = 1, giống = 0) cho từng vị trí bit:\n   R1 = 0111 0110\n   R2 = 1101 1111\n   -------------\n   KQ = 1010 1001\n2. Kiểm tra từng nibble: 0111⊕1101 = 1010; 0110⊕1111 = 1001.\n- Loại A, B, D vì tính sai các bit khi XOR hai thanh ghi.\n\n💡 Mẹo nhớ:\nTách 8 bit thành 2 nhóm 4 bit rồi XOR từng nhóm sẽ tránh nhầm cột.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "CPU logical instructions perform bitwise operations (AND, OR, NOT, XOR) between register operands on a bit-by-bit basis. / Các lệnh logic của CPU thực hiện phép toán từng bit (AND, OR, NOT, XOR) trên nội dung các thanh ghi.",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1580–L1587)",
+    "theory_excerpt": "- Bitwise operations: AND, OR, XOR, NOT. (Phép toán trên bit: AND, OR, XOR, NOT).",
     "slide_comment": ""
   },
   {
@@ -747,8 +747,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 11010110)\n\n📝 Dịch đề:\nKết quả của phép xoay trái (left rotate) chuỗi bit 10110101 đi 2 bit là gì?\n\n📋 Dịch đáp án:\n- A: 01101011\n- B: 10101101\n- C: 01101101\n- D: 11010110\n- E: 11010100\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phép xoay trái (left rotate / circular shift left) dịch toàn bộ dãy bit sang trái 2 vị trí, đồng thời đưa 2 bit bị đẩy ra ở bên trái vòng về điền vào bên phải.\n2. Với dãy 10110101:\n   - 2 bit đầu bên trái là '10', phần còn lại là '110101'.\n   - Đưa '10' xuống cuối ta được: 110101 + 10 = 11010110.\n- Loại E (11010100) vì đó là phép dịch trái logic (chèn 00 thay vì xoay 10); loại A, B, C vì sai vị trí bit.\n\n💡 Mẹo nhớ:\nLeft Rotate (xoay vòng) KHÔNG làm mất bit: cắt k bit đầu gắn thẳng vào đuôi.",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
-    "theory_excerpt": "A rotate (cyclic shift) instruction preserves all bits by wrapping bits shifted out of one end back into the opposite end. / Lệnh xoay bit (rotate) bảo toàn toàn bộ các bit bằng cách đưa các bit đẩy ra ở đầu này vòng sang đầu kia.",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1547–L1554)",
+    "theory_excerpt": "- n-bit unit (bit, byte, word…). (Đơn vị n-bit (bit, byte, word…)).",
     "slide_comment": "Dịch xoay trái 2 bit: 2 bit đầu (10) được đưa về cuối dãy → 11010110."
   },
   {
@@ -784,7 +784,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 00101100)\n\n📝 Dịch đề:\nKết quả của phép dịch phải logic (logical right shift) chuỗi bit 10110000 đi 2 bit là gì?\n\n📋 Dịch đáp án:\n- A: 00101100\n- B: 01011000\n- C: 01001100\n- D: 00110000\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phép dịch phải logic (logical right shift) dịch tất cả các bit sang phải 2 vị trí, bỏ 2 bit ngoài cùng bên phải và điền 2 bit 0 vào đầu bên trái.\n2. Thực hiện trên 10110000:\n   - Bỏ 2 bit cuối '00', phần còn lại '101100' trượt sang phải.\n   - Thêm '00' vào đầu bên trái → 00101100.\n- Loại B (chỉ dịch 1 bit), C và D (sai giá trị bit sau khi dịch).\n\n💡 Mẹo nhớ:\nLogical shift luôn chèn bit 0 vào chỗ trống (khác với Arithmetic right shift giữ nguyên bit dấu bên trái).",
-    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1477–L1625)",
+    "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1546–L1553)",
     "theory_excerpt": "A logical right shift moves bits toward the least significant position, discarding shifted-out bits and filling the vacant MSBs with zeros. / Phép dịch phải logic đẩy các bit về phía phải, loại bỏ bit tràn và điền bit 0 vào bên trái.",
     "slide_comment": ""
   },
