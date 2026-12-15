@@ -595,8 +595,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 1111 1010)\n\n📝 Dịch đề:\nXét biểu thức: 1000 0000 OR 1111 1010. Kết quả của biểu thức này là gì?\n\n📋 Dịch đáp án:\n- A: 1000 0000\n- B: 1111 1010\n- C: 1001 1010\n- D: 1001 0101\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phép toán OR từng bit (bitwise OR): kết quả bằng 1 nếu có ít nhất một bit là 1, chỉ bằng 0 khi cả hai bit cùng bằng 0.\n2. Tính từng nibble:\n   - Nửa cao: 1000 OR 1111 = 1111\n   - Nửa thấp: 0000 OR 1010 = 1010\n3. Kết quả: 1111 1010.\n- Loại A (đây là kết quả phép AND), C và D (sai các bit ở cả hai nửa).\n\n💡 Mẹo nhớ:\nBitwise OR với 0 giữ nguyên bit kia (X OR 0 = X), OR với 1 luôn ra 1 (X OR 1 = 1).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Bitwise OR outputs 1 whenever at least one corresponding input bit is 1, and 0 only when both input bits are 0. / Phép OR theo bit cho kết quả 1 nếu có ít nhất một bit bằng 1 và chỉ bằng 0 khi cả hai đều là 0.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1340–L1347)",
+    "theory_excerpt": "+ AND (·): result = 1 only if both operands = 1. (AND (·): kết quả = 1 chỉ khi cả hai toán hạng = 1).",
     "slide_comment": ""
   },
   {
@@ -632,8 +632,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 1000 0000)\n\n📝 Dịch đề:\n(Chọn 1 đáp án) Xét biểu thức: 1000 0000 AND 1111 1010. Kết quả của biểu thức này là gì?\n\n📋 Dịch đáp án:\n- A: 1000 0000\n- B: 1111 0000\n- C: 1001 1010\n- D: 1001 0101\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Phép toán AND từng bit (bitwise AND): kết quả chỉ bằng 1 khi cả hai bit tương ứng cùng bằng 1.\n2. Tính từng nibble:\n   - Nửa cao: 1000 AND 1111 = 1000\n   - Nửa thấp: 0000 AND 1010 = 0000\n3. Kết quả: 1000 0000.\n- Loại B, C, D vì mọi vị trí có bit 0 đều phải cho ra 0 sau phép AND.\n\n💡 Mẹo nhớ:\nBitwise AND với 0 luôn cho ra 0 (mặt nạ xóa bit), chỉ giữ lại vị trí nào cả hai số đều là 1.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Bitwise AND outputs 1 only when both corresponding input bits are 1; ANDing with 0 masks the bit to 0. / Phép AND theo bit chỉ cho kết quả 1 khi cả hai bit tương ứng cùng bằng 1.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1340–L1347)",
+    "theory_excerpt": "+ AND (·): result = 1 only if both operands = 1. (AND (·): kết quả = 1 chỉ khi cả hai toán hạng = 1).",
     "slide_comment": ""
   },
   {
@@ -669,8 +669,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 01101100)\n\n📝 Dịch đề:\nKết quả của phép toán 10100101 XOR 11001001 là gì?\n\n📋 Dịch đáp án:\n- A: 11101101\n- B: 10000001\n- C: 01101100\n- D: 10101100\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Quy tắc phép XOR (⊕): hai bit giống nhau cho 0 (0⊕0=0, 1⊕1=0), hai bit khác nhau cho 1 (0⊕1=1, 1⊕0=1).\n2. Tính từng bit từ trái sang phải:\n   1010 0101\n   1100 1001\n   ---------\n   0110 1100\n   (Bit 7..4: 1⊕1=0, 0⊕1=1, 1⊕0=1, 0⊕0=0; Bit 3..0: 0⊕1=1, 1⊕0=1, 0⊕0=0, 1⊕1=0).\n- Loại A, B, D vì tính sai ở bit đầu tiên (1⊕1 phải bằng 0, không phải 1).\n\n💡 Mẹo nhớ:\nXOR nhanh: Giống nhau = 0, Khác nhau = 1. Hai bit đầu đều là 1 nên kết quả chắc chắn bắt đầu bằng 0.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "The exclusive-OR (XOR) gate outputs 1 when the two input bits differ and 0 when they are identical. / Cổng XOR cho đầu ra 1 khi hai bit đầu vào khác nhau và 0 khi hai bit giống nhau.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1345–L1352)",
+    "theory_excerpt": "- Other operators: NAND, NOR, XOR (exclusive OR). (Các toán tử khác: NAND, NOR, XOR (OR loại trừ)).",
     "slide_comment": "Nguyên tắc XOR: 0⊕0=0, 0⊕1=1, 1⊕0=1, 1⊕1=0 (A⊕A=0, A⊕0=A)."
   },
   {
