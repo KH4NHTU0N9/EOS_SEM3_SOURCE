@@ -9813,8 +9813,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Low cost and low power consumption)\n\n📝 Dịch đề:\nLợi ích chính của việc sử dụng bộ xử lý ARM so với các bộ xử lý khác là gì?\n\n📋 Dịch đáp án:\n- A: Chi phí thấp và tiêu thụ điện năng thấp\n- B: Mức độ đa nhiệm cao hơn\n- C: Ít lỗi hoặc trục trặc hơn\n- D: Quản lý bộ nhớ hiệu quả\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. ARM là kiến trúc RISC được thiết kế tối giản phần cứng giải mã lệnh và kích thước chip nhỏ gọn.\n2. Nhờ thiết kế đơn giản đó, chip ARM có giá thành sản xuất thấp (low cost) và tiêu thụ rất ít điện năng (low power consumption), trở thành lựa chọn hàng đầu cho điện thoại di động và hệ thống nhúng.\n- Loại B, C, D vì đây không phải ưu thế cốt lõi đặc trưng của kiến trúc ARM so với x86 hay các CPU máy chủ khác.\n\n💡 Mẹo nhớ:\nNhắc đến ARM trong CEA201: RISC + nhúng/di động → Low cost & Low power consumption.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "ARM processors leverage a streamlined RISC design optimized for low cost and low power consumption, making them dominant in embedded systems and mobile devices. (Bộ xử lý ARM tối ưu thiết kế RISC để đạt chi phí thấp và tiết kiệm điện năng cho thiết bị nhúng và di động.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0156–L0163)",
+    "theory_excerpt": "4.3. ARM (Advanced RISC Machine): Widely used in embedded and mobile systems. (ARM (Máy RISC tiên tiến): Được sử dụng rộng rãi trong hệ thống nhúng và di động.)",
     "slide_comment": "Lợi ích chính của việc dùng bộ xử lý ARM so với bộ xử lý khác là gì?\nChi phí thấp và tiêu thụ điện năng thấp\nTối ưu cho thiết bị di động và nhúng."
   },
   {
@@ -9850,8 +9850,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Part of memory which contains the addresses of interrupt handlers)\n\n📝 Dịch đề:\nInterrupt vector (vector ngắt) là gì?\n\n📋 Dịch đáp án:\n- A: Một phần của bộ nhớ chứa địa chỉ của các trình xử lý ngắt (interrupt handlers)\n- B: Tín hiệu mà một thiết bị I/O gửi tới CPU\n- C: Tín hiệu mà phần mềm I/O gửi tới CPU\n- D: Không có phương án nào đúng\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khi xảy ra ngắt (interrupt), CPU cần biết ngay địa chỉ của chương trình con phục vụ ngắt (ISR / Interrupt Handler) tương ứng.\n2. Bảng vector ngắt (Interrupt Vector Table) là một vùng nhớ đặc biệt lưu danh sách địa chỉ bắt đầu của các trình xử lý ngắt.\n- Loại B và C vì tín hiệu gửi tới CPU gọi là yêu cầu ngắt (IRQ / Interrupt Request signal), không phải interrupt vector.\n\n💡 Mẹo nhớ:\nInterrupt signal = tín hiệu báo ngắt; Interrupt vector = vùng nhớ chứa địa chỉ hàm xử lý ngắt.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "An interrupt vector is a memory structure holding the starting addresses of interrupt service routines (handlers) so the CPU can jump directly to the appropriate handler. (Vector ngắt là vùng nhớ chứa địa chỉ các trình phục vụ ngắt giúp CPU nhảy đúng đến hàm xử lý.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1048–L1055)",
+    "theory_excerpt": "+ Vectored interrupt: device provides vector (address of service routine) → fast, efficient. (Ngắt véc-tơ: thiết bị cung cấp địa chỉ trình phục vụ → nhanh, hiệu quả).",
     "slide_comment": "Interrupt vector là gì?\nMột phần của bộ nhớ chứa địa chỉ của các trình xử lý ngắt\nGiúp CPU nhảy đúng đến hàm xử lý ngắt."
   },
   {
@@ -9887,8 +9887,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: They consist of homogeneous general-purpose processors on a single chip.)\n\n📝 Dịch đề:\nĐặc điểm của chip MIC (Many Integrated Core) là gì?\n\n📋 Dịch đáp án:\n- A: Chúng chỉ bao gồm các lõi chuyên biệt cho các tác vụ cụ thể.\n- B: Chúng bao gồm các bộ xử lý đa mục đích đồng nhất trên một chip duy nhất.\n- C: Chúng được thiết kế để loại bỏ nhu cầu sử dụng GPU trong các ứng dụng hiệu năng cao.\n- D: Chúng có khả năng mở rộng hạn chế, không vượt quá 4 lõi trên mỗi chip.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. MIC (Many Integrated Core, ví dụ Intel Xeon Phi) là kiến trúc tích hợp rất nhiều (hàng chục) lõi xử lý đa mục đích đơn giản và giống hệt nhau (homogeneous general-purpose cores) trên một chip.\n2. Mục tiêu của MIC là đạt mức độ xử lý song song cực lớn (massive parallelism) cho tính toán hiệu năng cao.\n- Loại A vì lõi chuyên biệt là đặc trưng của bộ tăng tốc đặc thù hoặc GPU; loại C vì MIC cạnh tranh/bổ trợ chứ không loại bỏ hoàn toàn GPU; loại D vì MIC có hàng chục lõi (>> 4).\n\n💡 Mẹo nhớ:\nMIC (Many Integrated Core) = tập hợp ĐỒNG NHẤT (homogeneous) rất nhiều lõi đa mục đích trên một chip.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "Many Integrated Core (MIC) chips combine a large homogeneous collection of relatively simple general-purpose processor cores on a single die to support massive parallelism. (Chip MIC tích hợp số lượng lớn các lõi đa dụng đồng nhất trên một chip để xử lý song song quy mô lớn.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0145–L0152)",
+    "theory_excerpt": "3.2. MIC (Many Integrated Core): Homogeneous collection of many simple cores for massive parallelism. (CPU đa lõi: Nhiều lõi trên một chip, chạy song song.)",
     "slide_comment": "Đặc điểm của chip MIC (Many Integrated Core) là gì?\nGồm các bộ xử lý đa mục đích đồng nhất trên một chip\nMIC hỗ trợ xử lý song song hiệu quả."
   },
   {
