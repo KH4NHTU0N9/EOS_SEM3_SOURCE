@@ -10154,7 +10154,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: It speeds up data access and improves system performance.)\n\n📝 Dịch đề:\nLợi ích của bộ nhớ cache đối với hiệu năng máy tính là gì?\n\n📋 Dịch đáp án:\n- A: Nó làm giảm mức tiêu thụ điện năng của máy tính.\n- B: Nó tăng tốc độ truy cập dữ liệu và cải thiện hiệu năng hệ thống.\n- C: Nó làm tăng dung lượng lưu trữ của máy tính.\n- D: Nó đóng vai trò là bộ nhớ sao lưu cho các tệp quan trọng.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. CPU hoạt động nhanh hơn nhiều lần so với bộ nhớ chính DRAM, tạo ra nút thắt cổ chai về tốc độ truy xuất bộ nhớ.\n2. Cache lưu sẵn các lệnh/dữ liệu hay dùng (theo nguyên lý cục bộ - locality) trong SRAM tốc độ cao gần CPU, giúp giảm thời gian truy cập trung bình và cải thiện hiệu năng hệ thống (B).\n- Loại A, C, D vì cache không tăng dung lượng lưu trữ dài hạn và cũng không dùng để sao lưu tệp.\n\n💡 Mẹo nhớ:\nVai trò chính của Cache: thu hẹp khoảng cách tốc độ CPU–RAM → tăng tốc truy cập dữ liệu & hiệu năng.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0420–L0427)",
     "theory_excerpt": "Cache memory exploits temporal and spatial locality to supply frequently accessed data at near-CPU speed, significantly improving overall system performance. (Bộ nhớ cache tận dụng tính cục bộ để tăng tốc độ truy cập dữ liệu và cải thiện hiệu năng hệ thống.)",
     "slide_comment": "Lợi ích của bộ nhớ cache đối với hiệu năng máy tính là gì?\nNó tăng tốc độ truy cập dữ liệu và cải thiện hiệu năng hệ thống\nCache gần CPU hơn nên giảm độ trễ khi truy xuất dữ liệu."
   },
@@ -10191,8 +10191,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: The occurrence of events on the bus is determined by a clock)\n\n📝 Dịch đề:\nĐặc điểm quan trọng nhất của bus đồng bộ (Synchronous Bus) là gì?\n\n📋 Dịch đáp án:\n- A: Dữ liệu được truyền tại cùng một thời điểm\n- B: Sự kiện trên bus xảy ra nối tiếp và phụ thuộc vào sự kiện trước đó\n- C: Thời điểm xảy ra các sự kiện trên bus được xác định bởi một xung nhịp (clock)\n- D: Không có tín hiệu xung nhịp chung điều khiển hoạt động\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trên bus đồng bộ (Synchronous Bus), mọi thiết bị kết nối đều dùng chung một tín hiệu xung nhịp (clock).\n2. Mọi giao dịch (đặt địa chỉ, đọc/ghi dữ liệu, xác nhận) đều được định thời và đồng bộ theo các chu kỳ của xung nhịp này (C).\n- Loại B và D vì phụ thuộc sự kiện trước qua cơ chế bắt tay (handshaking) và không có clock chung là đặc điểm của **bus bất đồng bộ (Asynchronous Bus)**; loại A diễn đạt sai ý nghĩa đồng bộ xung nhịp.\n\n💡 Mẹo nhớ:\nSynchronous Bus = điều khiển bởi xung nhịp (clock); Asynchronous Bus = bắt tay (handshake), không clock chung.",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "In a synchronous bus, the occurrence of events on the bus is determined by a shared clock signal, whereas an asynchronous bus relies on handshaking without a common clock. (Trên bus đồng bộ, các sự kiện được định thời bởi một tín hiệu xung nhịp chung.)",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0339–L0346)",
+    "theory_excerpt": "- Synchronous Bus: Single clock, only one device transmits at a time. (Bus đồng bộ: Một xung nhịp chung, chỉ một thiết bị truyền tại một thời điểm.)",
     "slide_comment": "Đặc điểm quan trọng nhất của bus đồng bộ là gì?\nViệc xảy ra các sự kiện trên bus được xác định bởi xung nhịp\nTín hiệu đồng bộ dùng clock để điều phối khi truyền dữ liệu."
   },
   {
@@ -10228,8 +10228,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: NUMA provides each processor with its own local memory, reducing memory access times)\n\n📝 Dịch đề:\nMột ưu điểm của Truy cập Bộ nhớ Không đồng nhất (NUMA) so với Truy cập Bộ nhớ Đồng nhất (UMA) là gì?\n\n📋 Dịch đáp án:\n- A: NUMA cung cấp cho mỗi bộ xử lý bộ nhớ cục bộ riêng, giúp giảm thời gian truy cập bộ nhớ\n- B: NUMA cho phép tất cả bộ xử lý truy cập cùng một vị trí bộ nhớ đồng thời\n- C: NUMA dễ triển khai hơn UMA\n- D: NUMA cung cấp dung lượng bộ nhớ hạn chế\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hệ thống UMA (như SMP truyền thống), mọi CPU chia sẻ chung một bus/bộ nhớ với thời gian truy cập như nhau, dễ bị nghẽn bus khi tăng số CPU.\n2. Trong kiến trúc NUMA (Nonuniform Memory Access), mỗi bộ xử lý/nút có cụm bộ nhớ cục bộ (local memory) gắn trực tiếp với nó. Truy cập vào bộ nhớ cục bộ nhanh hơn nhiều so với truy cập qua liên kết sang nút khác, giúp giảm độ trễ và mở rộng tốt hơn.\n- Loại B, C, D vì NUMA phức tạp hơn UMA và hỗ trợ mở rộng dung lượng bộ nhớ lớn hơn.\n\n💡 Mẹo nhớ:\nNUMA = mỗi CPU có local memory riêng → truy cập gần nhanh hơn, mở rộng nhiều CPU tốt hơn UMA.",
-    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2246–L2424)",
-    "theory_excerpt": "In NUMA architectures, each processor has fast local memory while still sharing a single address space, reducing average memory access latency and avoiding the bus bottleneck of UMA. (Kiến trúc NUMA cấp bộ nhớ cục bộ cho từng bộ xử lý, giảm thời gian truy cập và tránh nghẽn bus của UMA.)",
+    "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2260–L2267)",
+    "theory_excerpt": "- Examples: SMPs, clusters, NUMA systems. (Ví dụ: SMP, cụm máy (clusters), hệ thống NUMA).",
     "slide_comment": "Ưu điểm của kiến trúc NUMA so với UMA là gì?\nNUMA cung cấp bộ nhớ cục bộ cho từng bộ xử lý giúp giảm thời gian truy cập bộ nhớ\nNUMA giảm độ trễ truy cập bằng cách dùng bộ nhớ gần CPU hơn."
   },
   {
