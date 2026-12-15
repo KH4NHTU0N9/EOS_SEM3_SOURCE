@@ -9369,8 +9369,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Registers > Cache > RAM > SSD)\n\n📝 Dịch đề:\nThứ tự đúng về tốc độ truy cập bộ nhớ từ nhanh nhất đến chậm nhất là gì?\n\n📋 Dịch đáp án:\n- A: Thanh ghi > Cache > RAM > SSD\n- B: Cache > Thanh ghi > RAM > SSD\n- C: Thanh ghi > Cache > SSD > RAM\n- D: Cache > Thanh ghi > SSD > RAM\n- E: Tất cả các phương án trên đều sai\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo tháp phân cấp bộ nhớ (Memory Hierarchy), càng gần CPU thì tốc độ truy cập càng nhanh nhưng dung lượng càng nhỏ và giá thành càng cao.\n2. Thứ tự từ trong ra ngoài (nhanh → chậm): Registers (trong nhân CPU, ~1 chu kỳ) > Cache (SRAM trên/gần chip) > RAM (DRAM bộ nhớ chính) > SSD (bộ nhớ phụ NAND Flash).\n- Loại B, D vì đặt Cache nhanh hơn Registers; loại C vì đặt SSD nhanh hơn RAM; loại E vì A đã đúng.\n\n💡 Mẹo nhớ:\nNhanh → chậm (từ CPU đi ra): Registers > Cache > RAM > SSD > HDD.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "In the memory hierarchy, access speed decreases as distance from the CPU increases: registers are fastest, followed by cache (SRAM), main memory (DRAM), and secondary storage (SSD/HDD). (Trong phân cấp bộ nhớ, tốc độ giảm dần từ thanh ghi, cache, RAM đến bộ nhớ ngoài.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0384–L0391)",
+    "theory_excerpt": "+ Random access (RAM). (Truy cập ngẫu nhiên: RAM).",
     "slide_comment": "Thứ tự đúng về tốc độ truy cập bộ nhớ từ nhanh nhất đến chậm nhất là gì?\nThanh ghi > Cache > RAM > SSD\nThanh ghi nằm trong CPU, cache gần CPU, RAM chậm hơn và SSD chậm nhất."
   },
   {
@@ -9406,8 +9406,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: HDD - Main Memory - L2 cache - L1 cache)\n\n📝 Dịch đề:\nSắp xếp các loại bộ nhớ sau theo thứ tự tăng dần về tốc độ truy cập:\n\n📋 Dịch đáp án:\n- A: HDD - Bộ nhớ chính - L2 cache - L1 cache\n- B: HDD - Bộ nhớ chính - L1 cache - L2 cache\n- C: HDD - L2 cache - L1 cache - Bộ nhớ chính\n- D: Bộ nhớ chính - L2 cache - L1 cache - HDD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đề bài yêu cầu sắp xếp TĂNG DẦN (từ chậm nhất đến nhanh nhất).\n2. HDD là ổ đĩa cơ học nên chậm nhất; tiếp theo là Bộ nhớ chính (DRAM); nhanh hơn nữa là Cache L2; và nhanh nhất là Cache L1 (nhỏ nhất, nằm sát lõi CPU).\n3. Vậy thứ tự tăng dần tốc độ là: HDD → Main Memory → L2 cache → L1 cache.\n- Loại B vì L1 nhanh hơn L2; loại C vì Main Memory chậm hơn cache; loại D vì HDD không thể nhanh nhất.\n\n💡 Mẹo nhớ:\nChú ý từ khóa 'ascending' (tăng dần = chậm → nhanh): HDD → RAM → L2 → L1.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Moving up the memory hierarchy from slow magnetic disks (HDD) through main memory (DRAM) to L2 and L1 caches yields progressively lower access latency. (Từ HDD đến RAM, L2 rồi L1 cache, tốc độ truy cập tăng dần và độ trễ giảm dần.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0418–L0425)",
+    "theory_excerpt": "- Levels: L0 (inside CPU), L1, L2, L3. (Các cấp độ: L0 (bên trong CPU), L1, L2, L3).",
     "slide_comment": "Sắp xếp các loại bộ nhớ sau theo thứ tự tăng dần theo tốc độ truy cập:\nHDD – Bộ nhớ chính – Cache L2 – Cache L1\nHDD chậm nhất và Cache L1 nhanh nhất vì nằm sát CPU."
   },
   {
@@ -9443,8 +9443,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Hard Disk - NAND Flash - DRAM - SRAM)\n\n📝 Dịch đề:\nThứ tự nào đúng về sự tăng dần hiệu năng và độ bền?\n\n📋 Dịch đáp án:\n- A: Đĩa cứng - DRAM - NAND Flash - SRAM\n- B: Đĩa cứng - NAND Flash - DRAM - SRAM\n- C: NAND Flash - Đĩa cứng - SRAM - DRAM\n- D: Đĩa cứng - DRAM - SRAM - NAND Flash\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xét về hiệu năng (tốc độ) và độ bền ghi/xóa (endurance):\n   - Hard Disk (HDD): cơ học, chậm nhất, dễ hỏng cơ.\n   - NAND Flash (SSD): bán dẫn không bay hơi, nhanh hơn HDD nhiều nhưng có giới hạn số chu kỳ ghi/xóa (P/E cycles).\n   - DRAM (RAM chính): tốc độ truy cập tính bằng nanosecond, không bị giới hạn chu kỳ ghi như Flash.\n   - SRAM (Cache): nhanh nhất và bền bỉ nhất (dùng flip-flop, không cần làm tươi).\n2. Thứ tự tăng dần là: Hard Disk → NAND Flash → DRAM → SRAM.\n- Loại A, C, D vì đặt sai vị trí giữa NAND Flash, DRAM và SRAM.\n\n💡 Mẹo nhớ:\nTăng dần tốc độ & độ bền: HDD < NAND Flash (SSD) < DRAM (RAM) < SRAM (Cache).",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "SRAM offers the highest speed and endurance among semiconductor memories, outperforming DRAM and NAND Flash (which has limited write-erase cycles) as well as mechanical hard disks. (SRAM nhanh và bền hơn DRAM, NAND Flash và đĩa cứng cơ học.)",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0636–L0643)",
+    "theory_excerpt": "- Integrates a small SRAM cache on a DRAM chip. (Tích hợp một cache SRAM nhỏ trên chip DRAM).",
     "slide_comment": "Điều nào đúng về tăng hiệu năng và độ bền?\nỔ cứng – NAND Flash – DRAM – SRAM\nSRAM nhanh và bền nhất, HDD chậm và kém bền hơn."
   },
   {
