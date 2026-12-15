@@ -369,8 +369,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 8 Mbits)\n\n📝 Dịch đề:\nMột chip EPROM có 20 đường địa chỉ (address lines) và 8 đường dữ liệu (data lines), dung lượng bộ nhớ tối đa của chip này là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 1 Mbits\n- B: 2 Mbits\n- C: 4 Mbits\n- D: 8 Mbits\n- E: 16 Mbits\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Với 20 đường địa chỉ, chip có tối đa 2^20 = 1M ô nhớ (locations).\n2. Với 8 đường dữ liệu, mỗi ô nhớ lưu trữ được 8 bit (1 byte).\n3. Tổng dung lượng chip = 2^20 × 8 bit = 8 Mbits (tương đương 1 MByte).\n- Loại A (1 Mbits) vì nhầm đơn vị MBytes với Mbits; loại B, C, E vì nhân sai độ rộng dữ liệu.\n\n💡 Mẹo nhớ:\nDung lượng chip (tính theo bit) = 2^(số chân địa chỉ) × (số chân dữ liệu) = 2^20 × 8 = 8 Mbits.",
-    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0644)",
-    "theory_excerpt": "A memory chip with A address pins and D data pins stores 2^A words of D bits each, giving a total capacity of 2^A × D bits. / Một chip nhớ có A đường địa chỉ và D đường dữ liệu chứa 2^A từ, tổng dung lượng là 2^A × D bit.",
+    "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0533–L0540)",
+    "theory_excerpt": "+ EPROM: Erasable by UV light, rewritable. (EPROM: Xóa bằng tia cực tím, ghi lại được).",
     "slide_comment": ""
   },
   {
@@ -410,7 +410,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 800 GBytes)\n\n📝 Dịch đề:\nXét một mảng đĩa RAID gồm 5 ổ đĩa, mỗi ổ có dung lượng 200 GByte. Dung lượng lưu trữ dữ liệu khả dụng đối với RAID cấp 5 (RAID 5) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 200 GBytes\n- B: 400 GBytes\n- C: 600 GBytes\n- D: 800 GBytes\n- E: Không có đáp án nào đúng\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. RAID 5 sử dụng kỹ thuật block-level striping với thông tin chẵn lẻ phân tán (distributed parity), tiêu tốn tương đương dung lượng của 1 ổ đĩa cho parity.\n2. Công thức dung lượng khả dụng của RAID 5 với N ổ đĩa, mỗi ổ dung lượng C:\n   Capacity = (N - 1) × C = (5 - 1) × 200 = 4 × 200 = 800 GBytes.\n- Loại A (200 GB = 1 đĩa), B (400 GB = 2 đĩa), C (600 GB = RAID 6 mất 2 đĩa parity), E vì đã có đáp án đúng là D.\n\n💡 Mẹo nhớ:\nRAID 5 mất đúng 1 ổ cho parity → Dung lượng = (N - 1) × Dung lượng 1 ổ.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0698–L0705)",
     "theory_excerpt": "RAID 5 distributes parity across all N disks, yielding an effective data storage capacity of (N - 1) × disk_capacity. / RAID 5 phân tán dữ liệu kiểm tra (parity) trên cả N đĩa, cho dung lượng khả dụng là (N - 1) × dung lượng mỗi đĩa.",
     "slide_comment": "Dung lượng khả dụng RAID 5 = (N - 1) × 200 = (5 - 1) × 200 = 800 GB."
   },
@@ -447,7 +447,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 400 GBytes)\n\n📝 Dịch đề:\nXét một mảng đĩa RAID gồm 5 ổ đĩa, mỗi ổ có dung lượng 100 GByte. Dung lượng lưu trữ dữ liệu khả dụng đối với RAID cấp 5 (RAID 5) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 400 GBytes\n- B: 200 GBytes\n- C: 300 GBytes\n- D: 500 GBytes\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Với RAID 5 gồm N = 5 ổ đĩa và dung lượng mỗi ổ C = 100 GBytes:\n   Dung lượng lưu trữ khả dụng = (N - 1) × C = (5 - 1) × 100 = 400 GBytes.\n2. 100 GBytes còn lại tương đương phần dung lượng dành cho parity phân tán trên 5 ổ.\n- Loại B (200 GB), C (300 GB = RAID 6), D (500 GB = RAID 0 không có parity).\n\n💡 Mẹo nhớ:\nRAID 0 = N×C, RAID 1 (mirror) = C (hoặc N/2 × C), RAID 5 = (N-1)×C, RAID 6 = (N-2)×C.",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0698–L0705)",
     "theory_excerpt": "RAID 5 requires at least three disks and provides (N - 1) disks worth of usable capacity due to single distributed parity. / RAID 5 dùng một phần dung lượng tương đương 1 đĩa cho parity phân tán nên khả dụng đạt (N - 1) đĩa.",
     "slide_comment": ""
   },
