@@ -6767,8 +6767,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Channel I/O)\n\n📝 Dịch đề:\nTrong kỹ thuật I/O nào, một kênh I/O (I/O channel) hoặc bộ xử lý I/O quản lý việc truyền dữ liệu, nhờ đó giải phóng CPU?\n\n📋 Dịch đáp án:\n- A: I/O theo chương trình (Programmed I/O)\n- B: I/O điều khiển bằng ngắt (Interrupt-driven I/O)\n- C: I/O qua kênh (Channel I/O)\n- D: I/O ánh xạ bộ nhớ (Memory-mapped I/O)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đề bài nhắc trực tiếp tới 'I/O channel or processor' — đây là mô hình tiến hóa cao nhất của DMA, sử dụng một bộ xử lý I/O chuyên dụng (I/O channel/processor) tự thực thi chương trình I/O và điều khiển truyền khối dữ liệu mà không cần CPU can thiệp liên tục → Chọn C (Channel I/O).\n2. Các phương án khác: Programmed I/O (A) bắt CPU chờ bận (busy wait) kiểm tra trạng thái; Interrupt-driven I/O (B) vẫn cần CPU xử lý truyền từng word mỗi lần có ngắt; Memory-mapped I/O (D) là cách đánh địa chỉ thanh ghi I/O chung với không gian nhớ chứ không phải kỹ thuật giải phóng CPU bằng I/O processor.\n\n💡 Mẹo nhớ:\nThấy nhắc 'I/O channel or processor' → chọn ngay Channel I/O (tiến hóa của DMA).",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "I/O channels (or I/O processors) represent an evolutionary extension of DMA that execute their own I/O instructions and manage data transfers independently, freeing the CPU. (Channel I/O là bước phát triển từ DMA dùng bộ xử lý I/O riêng để truyền dữ liệu và giải phóng CPU.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1016–L1023)",
+    "theory_excerpt": "- Write instruction: Transfers data from CPU to I/O device. (Lệnh ghi: Chuyển dữ liệu từ CPU sang thiết bị I/O).",
     "slide_comment": "Trong phương pháp I/O nào, kênh hoặc bộ xử lý I/O quản lý truyền dữ liệu và giải phóng CPU?\nCPU không phải quản lý trực tiếp quá trình truyền dữ liệu."
   },
   {
@@ -6804,8 +6804,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Direct mapping)\n\n📝 Dịch đề:\nNếu địa chỉ nhận được khi truy cập bộ nhớ cache bao gồm các trường Tag, Line, Word thì hệ thống đang sử dụng kỹ thuật ánh xạ nào?\n\n📋 Dịch đáp án:\n- A: Ánh xạ trực tiếp (Direct mapping)\n- B: Ánh xạ trực tiếp theo tập (Set-direct mapping)\n- C: Ánh xạ liên kết hoàn toàn (Associative mapping)\n- D: Ánh xạ liên kết theo tập (Set-associative mapping)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Cấu trúc chia bit địa chỉ của 3 kỹ thuật ánh xạ cache chuẩn:\n   - Direct mapping: | Tag | Line | Word | (mỗi block bộ nhớ chỉ vào đúng 1 line cố định).\n   - Associative mapping: | Tag | Word | (không có trường Line hay Set).\n   - Set-associative mapping: | Tag | Set | Word | (dùng trường Set thay cho Line).\n2. Vì địa chỉ gồm Tag, Line, Word → Chọn A (Direct mapping).\n3. Set-direct mapping (B) là tên gọi nhiễu, không tồn tại trong chuẩn kiến trúc cache.\n\n💡 Mẹo nhớ:\nNhớ nhanh 3 bộ ba trường địa chỉ: Direct = Tag-Line-Word; Set-Assoc = Tag-Set-Word; Fully Assoc = Tag-Word.",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "Direct mapping divides a main memory address into three fields: Tag, Line, and Word; associative uses Tag and Word; set-associative uses Tag, Set, and Word. (Ánh xạ trực tiếp chia địa chỉ thành Tag, Line, Word; liên kết hoàn toàn dùng Tag, Word; liên kết tập dùng Tag, Set, Word.)",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0462–L0469)",
+    "theory_excerpt": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts). (Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột)).",
     "slide_comment": "Nếu địa chỉ cache gồm Tag, Line, Word thì hệ thống đang dùng kiểu ánh xạ nào?\nÁnh xạ trực tiếp (Direct mapping)\nDirect mapping chia địa chỉ thành 3 phần Tag–Line–Word."
   },
   {
@@ -6841,8 +6841,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Channel I/O)\n\n📝 Dịch đề:\nTrong kỹ thuật I/O nào, một kênh I/O (I/O channel) hoặc bộ xử lý I/O quản lý việc truyền dữ liệu, nhờ đó giải phóng CPU?\n\n📋 Dịch đáp án:\n- A: I/O theo chương trình (Programmed I/O)\n- B: I/O điều khiển bằng ngắt (Interrupt-driven I/O)\n- C: I/O qua kênh (Channel I/O)\n- D: I/O ánh xạ bộ nhớ (Memory-mapped I/O)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kỹ thuật Channel I/O, một kênh hoặc bộ xử lý I/O chuyên dụng (I/O Channel / I/O Processor) đứng ra điều khiển trực tiếp các thao tác truyền dữ liệu giữa bộ nhớ và ngoại vi, giúp giải phóng CPU cho các tác vụ tính toán khác → Chọn C.\n2. Các phương án khác: Programmed I/O (A) làm CPU bị bận chờ; Interrupt-driven I/O (B) vẫn bắt CPU tham gia truyền từng đơn vị dữ liệu khi xảy ra ngắt; Memory-mapped I/O (D) chỉ là phương thức gán không gian địa chỉ cho thanh ghi I/O.\n\n💡 Mẹo nhớ:\nCâu hỏi có thể lặp trong ngân hàng đề: 'I/O channel/processor' → chọn Channel I/O.",
-    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L0895–L1130)",
-    "theory_excerpt": "I/O channels act as specialized I/O processors capable of executing channel programs to control data transfers independently of the main CPU. (Kênh I/O đóng vai trò bộ xử lý I/O chuyên dụng giúp quản lý truyền dữ liệu độc lập với CPU chính.)",
+    "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1016–L1023)",
+    "theory_excerpt": "- Write instruction: Transfers data from CPU to I/O device. (Lệnh ghi: Chuyển dữ liệu từ CPU sang thiết bị I/O).",
     "slide_comment": "Trong kỹ thuật I/O nào, một kênh I/O (I/O channel) hoặc bộ xử lý I/O quản lý việc truyền dữ liệu, nhờ đó giải phóng CPU?\nĐây là kỹ thuật tiên tiến nhất. Nó sử dụng một bộ xử lý I/O chuyên dụng (gọi là I/O Channel hoặc DMA controller)."
   },
   {
