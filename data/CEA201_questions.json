@@ -3647,8 +3647,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: PDP-8)\n\n📝 Dịch đề:\nMáy tính nào thuộc dòng PDP sau đây nổi tiếng với việc sử dụng tập lệnh 12-bit và chỉ có một thanh ghi đa dụng duy nhất là thanh ghi tích lũy (accumulator)?\n\n📋 Dịch đáp án:\n- A: PDP-8\n- B: PDP-10\n- C: PDP-11\n- D: PDP-6\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Đặc trưng kiến trúc các dòng máy tính mini DEC PDP:\n  + PDP-8 (A): Nổi tiếng là máy tính 12-bit nhỏ gọn, sử dụng từ lệnh 12-bit và một thanh ghi đa dụng duy nhất là Accumulator (AC) với chỉ 8 mã lệnh cơ bản (3 bit opcode).\n  + PDP-10 (B) và PDP-6 (D) sử dụng kiến trúc từ 36-bit với nhiều thanh ghi.\n  + PDP-11 (C) là máy tính 16-bit có 8 thanh ghi đa dụng và định dạng lệnh biến đổi.\n\n💡 Mẹo nhớ:\nNhớ mốc dòng PDP: PDP-8 = 12-bit + 1 Accumulator (minicomputer kinh điển); PDP-11 = 16-bit.",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "The DEC PDP-8 uses a simple fixed 12-bit instruction format with a single general-purpose register (the accumulator), contrasting with the larger PDP-10 and 16-bit PDP-11. (DEC PDP-8 sử dụng định dạng lệnh 12-bit cố định đơn giản cùng một thanh ghi đa dụng duy nhất là accumulator.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1760–L1767)",
+    "theory_excerpt": "- PDP-8: simple fixed format. (PDP-8: định dạng cố định đơn giản).",
     "slide_comment": "Máy tính dòng PDP nào được biết đến với lệnh 12-bit và một thanh ghi duy nhất là accumulator?\nPDP-8 nổi tiếng với kiến trúc 12-bit dùng accumulator"
   },
   {
@@ -3684,8 +3684,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: RAID 3)\n\n📝 Dịch đề:\nCấp độ RAID nào sử dụng kỹ thuật chia dải (striping) với tối thiểu 3 ổ đĩa và cung cấp khả năng chịu lỗi thông qua việc dùng bit chẵn lẻ (parity)?\n\n📋 Dịch đáp án:\n- A: RAID 0\n- B: RAID 1\n- C: RAID 2\n- D: RAID 3\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Đối chiếu đặc điểm các cấp độ RAID (Chương 6):\n  + RAID 3 (D): Dùng kỹ thuật chia dải ở mức bit (bit-interleaved striping) kết hợp 1 ổ đĩa riêng lưu bit parity cho tất cả các ổ dữ liệu, cần tối thiểu 3 ổ đĩa (2 ổ dữ liệu + 1 ổ parity) để có thể phục hồi khi hỏng 1 ổ.\n  + RAID 0 (A): Chỉ dùng striping, không có parity và không có khả năng chịu lỗi.\n  + RAID 1 (B): Dùng sao chép gương (mirroring), không dùng striping hay parity.\n  + RAID 2 (C): Dùng mã sửa lỗi Hamming (ECC) trên nhiều ổ parity chứ không dùng 1 bit parity đơn.\n\n💡 Mẹo nhớ:\nRAID 0 = no fault tolerance; RAID 1 = mirroring; RAID 2 = Hamming ECC; RAID 3 = bit-level striping + dedicated parity disk (min 3 disks).",
-    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0645–L0894)",
-    "theory_excerpt": "RAID 3 uses parallel access with bit-interleaved striping across data disks and a single dedicated parity disk, requiring at least 3 disks for single-disk fault tolerance. (RAID 3 truy cập song song với striping mức bit và một đĩa parity chuyên dụng, cần tối thiểu 3 đĩa để chịu lỗi 1 đĩa.)",
+    "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0708–L0715)",
+    "theory_excerpt": "+ Data split across disks, no fault tolerance. (Dữ liệu được chia trên nhiều đĩa, không có khả năng chịu lỗi).",
     "slide_comment": "Cấp RAID nào dùng kỹ thuật striping với tối thiểu 3 ổ đĩa và cung cấp khả năng chịu lỗi bằng parity?\nRAID 3 dùng striping kèm parity tập trung"
   },
   {
@@ -3758,8 +3758,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: MAR)\n\n📝 Dịch đề:\nThanh ghi nào là thanh ghi địa chỉ bộ nhớ (Memory Address Register)?\n\n📋 Dịch đáp án:\n- A: MAR\n- B: MBR\n- C: IR\n- D: PC\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Đối chiếu tên viết tắt các thanh ghi điều khiển và trạng thái của CPU:\n  + MAR (Memory Address Register - A): Thanh ghi địa chỉ bộ nhớ, chứa địa chỉ ô nhớ cần đọc hoặc ghi.\n  + MBR (Memory Buffer Register - B): Thanh ghi đệm bộ nhớ, chứa từ dữ liệu đang được đọc từ hoặc ghi vào bộ nhớ.\n  + IR (Instruction Register - C): Thanh ghi lệnh, chứa lệnh vừa nạp gần nhất.\n  + PC (Program Counter - D): Bộ đếm chương trình, chứa địa chỉ của lệnh kế tiếp.\n\n💡 Mẹo nhớ:\nGhép chữ cái đầu: Memory Address Register = MAR; Memory Buffer Register = MBR.",
-    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1817–L1965)",
-    "theory_excerpt": "The Memory Address Register (MAR) specifies the memory location for a read or write, while MBR buffers the data word, PC holds the next instruction address, and IR holds the fetched instruction. (MAR chỉ định địa chỉ ô nhớ cần đọc/ghi, MBR đệm từ dữ liệu, PC giữ địa chỉ lệnh kế tiếp và IR giữ lệnh vừa nạp.)",
+    "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1863–L1870)",
+    "theory_excerpt": "+ Memory Address Register (MAR): memory location being accessed. (Thanh ghi địa chỉ bộ nhớ (MAR): vị trí bộ nhớ đang được truy cập).",
     "slide_comment": "Thanh ghi nào là thanh ghi địa chỉ bộ nhớ?\nMAR lưu địa chỉ bộ nhớ cần truy cập"
   },
   {
