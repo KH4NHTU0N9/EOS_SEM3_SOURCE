@@ -250,8 +250,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 16 MB)\n\n📝 Dịch đề:\nBộ nhớ tối đa có thể đánh địa chỉ của một bộ vi xử lý 32-bit có địa chỉ 24-bit là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 16 GB\n- B: 16 MB\n- C: 16 Gbits\n- D: 16 Mbits\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Không gian địa chỉ tối đa phụ thuộc hoàn toàn vào số bit địa chỉ (24 bit), KHÔNG phụ thuộc vào độ rộng bus dữ liệu hay thanh ghi (32 bit).\n2. Với bộ xử lý đánh địa chỉ theo byte tiêu chuẩn và 24 bit địa chỉ: dung lượng tối đa = 2^24 byte = 16 MB.\n- Loại A vì 16 GB cần tới 34 bit địa chỉ.\n- Loại C, D vì đơn vị tính không gian địa chỉ bộ nhớ hệ thống là Byte (MB), không phải bit (Mbits/Gbits).\n\n💡 Mẹo nhớ:\nĐừng bị bẫy bởi cụm '32-bit microprocessor': dung lượng bộ nhớ tối đa chỉ tính theo số bit ĐỊA CHỈ (2^24 bytes = 16 MB).",
-    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0203–L0364)",
-    "theory_excerpt": "Maximum addressable memory capacity is governed by the address bus width (2^A addressable bytes), independent of the processor's data word width. / Dung lượng bộ nhớ tối đa do độ rộng địa chỉ quyết định (2^A byte), không phụ thuộc độ rộng từ dữ liệu.",
+    "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0251–L0258)",
+    "theory_excerpt": "- Instructions structured with Opcode (4 bits → 16 actions) and address field. (Chỉ thị được cấu trúc với Opcode (4 bit → 16 hành động) và trường địa chỉ.)",
     "slide_comment": ""
   },
   {
@@ -291,8 +291,8 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 8)\n\n📝 Dịch đề:\nMột bộ nhớ cache kết hợp tập 2 đường (2-way set-associative) có kích thước mỗi line là 16 byte và tổng dung lượng 8 Kbyte. Bộ nhớ chính 64 Mbyte đánh địa chỉ theo byte. Trường Set trong địa chỉ cache có bao nhiêu bit?\n\n📋 Dịch đáp án:\n- A: 5\n- B: 6\n- C: 7\n- D: 8\n- E: 9\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Tính tổng số line trong cache:\n   Tổng kích thước cache = 8 KB = 8 × 1024 = 8192 byte = 2^13 byte.\n   Kích thước mỗi line = 16 byte = 2^4 byte.\n   Số line = 8192 / 16 = 512 lines = 2^9 lines.\n2. Vì là cache 2-way set-associative (mỗi set chứa k = 2 lines):\n   Số set (v) = 512 / 2 = 256 sets = 2^8 sets.\n3. Số bit trường Set = log2(256) = 8 bit.\n- Loại E (9) vì đó là số bit của ánh xạ trực tiếp (quên chia cho k = 2); loại A, B, C vì tính sai số set.\n\n💡 Mẹo nhớ:\nSet-associative: Số set = (Tổng byte cache / Byte mỗi line) / Số way; số bit Set = log2(Số set).",
-    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0365–L0502)",
-    "theory_excerpt": "In a k-way set-associative cache of m lines, the number of sets is v = m / k, requiring log2(v) bits for the Set field. / Trong cache kết hợp tập k đường gồm m line, số tập là v = m / k và trường Set cần log2(v) bit.",
+    "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0463–L0470)",
+    "theory_excerpt": "- Set-Associative Mapping: Compromise; cache is divided into sets, block maps to any line in a set. (Ánh xạ tập hợp kết hợp: giải pháp thỏa hiệp; cache được chia thành các tập hợp, khối có thể ánh xạ vào bất kỳ dòng nào trong một tập).",
     "slide_comment": ""
   },
   {
@@ -328,8 +328,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 1024)\n\n📝 Dịch đề:\nGiả sử một tập lệnh sử dụng độ dài lệnh cố định 16 bit. Bộ chỉ định toán hạng (operand specifier) dài 6 bit. Số lượng lệnh 1 toán hạng (one-operand) tối đa có thể hỗ trợ là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 256\n- B: 512\n- C: 1024\n- D: 2048\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Độ dài cố định của mỗi lệnh là 16 bit.\n2. Lệnh 1 toán hạng chỉ sử dụng 1 trường operand specifier dài 6 bit.\n3. Số bit còn lại dành cho mã lệnh (opcode) là: 16 - 6 = 10 bit.\n4. Số lượng opcode tối đa cho lệnh 1 toán hạng (khi toàn bộ không gian opcode 10 bit được dùng cho dạng này) là: 2^10 = 1024.\n- Loại A (2^8), B (2^9), D (2^11) vì tính sai số bit opcode còn lại.\n\n💡 Mẹo nhớ:\nLệnh 1 toán hạng: Bit opcode = Tổng bit lệnh - Bit 1 toán hạng = 16 - 6 = 10 → tối đa 2^10 = 1024 lệnh.",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "With fixed-length L-bit instructions and a single A-bit operand field, up to 2^(L - A) distinct one-operand opcodes can be encoded. / Với lệnh cố định L bit và 1 trường toán hạng A bit, có thể mã hóa tối đa 2^(L - A) mã lệnh 1 toán hạng.",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1732–L1739)",
+    "theory_excerpt": "+ A multiple of fixed-point number length. (Bội số của độ dài số cố định).",
     "slide_comment": ""
   },
   {
