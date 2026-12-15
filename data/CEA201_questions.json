@@ -3536,8 +3536,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: NOT gate)\n\n📝 Dịch đề:\n(Chọn 1 đáp án)\nCổng logic nào được sử dụng để tạo ra đầu ra đảo ngược của một tín hiệu đầu vào trong mạch logic số?\n\n📋 Dịch đáp án:\n- A: Cổng NOT\n- B: Cổng OR\n- C: Cổng AND\n- D: Cổng XOR\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong mạch logic số:\n  + Cổng NOT (Inverter - A) nhận 1 tín hiệu đầu vào và xuất ra giá trị đảo ngược (0 → 1, 1 → 0).\n  + Các cổng OR (B), AND (C), XOR (D) đều là cổng 2+ đầu vào thực hiện phép cộng, nhân hoặc cộng loại trừ chứ không phải cổng đảo đơn thuần.\n\n💡 Mẹo nhớ:\nInverted output (đầu ra đảo bit) = bộ đảo (Inverter) = cổng NOT.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "A NOT gate (inverter) accepts a single binary input and produces its logical complement as the inverted output. (Cổng NOT nhận một đầu vào nhị phân và tạo ra giá trị bù đảo ngược ở đầu ra.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1362–L1369)",
+    "theory_excerpt": "- Input and output values = binary (0 or 1). (Giá trị đầu vào và đầu ra = nhị phân (0 hoặc 1)).",
     "slide_comment": "Cổng logic nào có thể được dùng để tạo đầu ra đảo của một tín hiệu đầu vào trong mạch logic số?\nNOT tạo ra giá trị nghịch đảo so với đầu vào"
   },
   {
@@ -3573,8 +3573,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: autoindexing)\n\n📝 Dịch đề:\nĐịa chỉ hiệu dụng của phương thức ______ là:\nEA = A + (R)\n(R) = (R) + 1\n\n📋 Dịch đáp án:\n- A: Định địa chỉ tương đối (relative addressing)\n- B: Định địa chỉ tự động tăng chỉ số (autoindexing)\n- C: Định địa chỉ chỉ số sau gián tiếp (postindexing)\n- D: Định địa chỉ chỉ số trước gián tiếp (preindexing)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- So sánh công thức các chế độ đánh chỉ số (Indexing) trong Chương 13:\n  + Autoindexing (B): Tính EA = A + (R) rồi tự động tăng (hoặc giảm) thanh ghi chỉ số: (R) ← (R) + 1, rất tiện khi duyệt mảng tuần tự.\n  + Relative addressing (A): Cộng với thanh ghi PC: EA = A + (PC).\n  + Postindexing (C): Lấy gián tiếp A trước rồi mới cộng (R): EA = (A) + (R).\n  + Preindexing (D): Cộng trước rồi mới lấy gián tiếp: EA = (A + (R)).\n\n💡 Mẹo nhớ:\nThấy dòng cập nhật '(R) = (R) + 1' đi kèm EA = A + (R) → có chữ 'tự động tăng' = Autoindexing.",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "Autoindexing computes the effective address EA = A + (R) and automatically increments or decrements the index register after each reference: (R) ← (R) + 1. (Autoindexing tính EA = A + (R) và tự động tăng/giảm thanh ghi chỉ số sau mỗi lần tham chiếu.)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1709–L1716)",
+    "theory_excerpt": "- Autoindexing: register updated automatically: EA = A + (R) ; (R) ← (R) + 1. (Đánh chỉ số tự động: thanh ghi được cập nhật tự động: EA = A + (R); (R) ← (R) + 1).",
     "slide_comment": "+ Autoindexing\nAutomatically increment or decrement the index register after each reference to it\nEA = A + (R)\n(R) (R) + 1\n+ Postindexing\nIndexing is performed after the indirection\nEA = (A) + (R)\n+ Preindexing\nIndexing is performed before the indirection\nEA = (A + (R))"
   },
   {
@@ -3610,8 +3610,8 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: EA = (R))\n\n📝 Dịch đề:\nĐịa chỉ hiệu dụng của chế độ định địa chỉ gián tiếp qua thanh ghi (Register indirect addressing) là ______.\n\n📋 Dịch đáp án:\n- A: EA = R\n- B: EA = (R)\n- C: EA = (R) + A\n- D: EA = (R) + (A)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong ký hiệu tính địa chỉ của Stallings, dấu ngoặc đơn `(...)` biểu thị nội dung chứa trong thanh ghi/ô nhớ:\n  + Register indirect addressing (B): Thanh ghi R chứa địa chỉ của toán hạng trong bộ nhớ, nên địa chỉ hiệu dụng EA = (R).\n  + EA = R (A) là chế độ thanh ghi trực tiếp (Register addressing), toán hạng nằm ngay trong R.\n  + EA = (R) + A (C) là chế độ dịch chuyển / chỉ số (Displacement / Indexed addressing).\n  + D không phải công thức của chế độ cơ bản này.\n\n💡 Mẹo nhớ:\nCó chữ 'Register indirect' → thanh ghi R giữ ĐỊA CHỈ → phải lấy giá trị bên trong R làm EA ⇒ EA = (R).",
-    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1626–L1816)",
-    "theory_excerpt": "In register indirect addressing, the address field refers to a register whose contents equal the effective address of the operand in memory: EA = (R). (Trong định địa chỉ gián tiếp thanh ghi, nội dung của thanh ghi R chính là địa chỉ hiệu dụng EA = (R).)",
+    "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1711–L1718)",
+    "theory_excerpt": "- Autoindexing: register updated automatically: EA = A + (R) ; (R) ← (R) + 1. (Đánh chỉ số tự động: thanh ghi được cập nhật tự động: EA = A + (R); (R) ← (R) + 1).",
     "slide_comment": "Địa chỉ hiệu dụng của phương thức định địa chỉ gián tiếp qua thanh ghi là ______\nThanh ghi chứa địa chỉ thật của toán hạng"
   },
   {
