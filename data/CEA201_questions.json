@@ -14322,7 +14322,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: The degree to which the instructions of a program can be evaluated and executed simultaneously in parallel independent execution units.)\n\n📝 Dịch đề:\nTrong bối cảnh bộ xử lý siêu vô hướng (superscalar), khái niệm 'Song song cấp độ lệnh' (Instruction-Level Parallelism - ILP) đề cập đến điều gì?\n\n📋 Dịch đáp án:\n- A: Quá trình vật lý kết nối mạng nhiều máy tính để bàn riêng lẻ lại với nhau để kết xuất đồ họa 3D.\n- B: Mức độ mà các lệnh của một chương trình có thể được đánh giá và thực thi đồng thời, song song trong các đơn vị thực thi độc lập.\n- C: Khả năng của hệ điều hành chạy trình duyệt web và trình phát nhạc cùng lúc.\n- D: Yêu cầu tất cả các lệnh phải có độ dài nhị phân hoàn toàn bằng nhau.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Instruction-Level Parallelism (ILP) là mức độ các lệnh máy trong một chương trình độc lập với nhau, cho phép phần cứng (như bộ xử lý superscalar) đánh giá và thực thi chúng đồng thời trên nhiều đơn vị thực thi độc lập (ALU, FPU...).\n2. Loại các đáp án sai:\n   - A: Mô tả hệ thống tính toán phân tán/cụm máy (cluster).\n   - C: Mô tả đa nhiệm của hệ điều hành (OS multitasking / process-level).\n   - D: Mô tả đặc điểm định dạng lệnh cố định (thường thấy ở RISC), không phải định nghĩa ILP.\n\n💡 Mẹo nhớ:\nILP = song song ở mức từng câu lệnh (instruction) trong các execution units độc lập của CPU.",
-    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2124–L2245)",
+    "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2127–L2134)",
     "theory_excerpt": "Instruction-Level Parallelism (ILP) measures simultaneous instruction execution across independent units and is fundamentally constrained by true data and control dependencies; super-pipelining subdivides pipeline stages for finer, partially overlapping execution. / ILP cho phép thực thi đồng thời nhiều lệnh nhưng bị giới hạn bởi phụ thuộc dữ liệu và điều khiển; super-pipelining chia nhỏ tầng ống lệnh để thực thi chồng lấp mịn hơn.",
     "slide_comment": "Song song cấp độ lệnh (Instruction-Level Parallelism – ILP) đề cập đến điều gì trong bộ xử lý siêu vô hướng (Superscalar)?\n\nB. Mức độ mà các lệnh của một chương trình có thể được đánh giá và thực thi đồng thời, song song trong các đơn vị thực thi độc lập.\n\nILP cho phép bộ xử lý thực thi nhiều lệnh độc lập đồng thời bằng cách sử dụng nhiều đơn vị thực thi, từ đó tăng số lượng lệnh được xử lý trong mỗi chu kỳ xung nhịp."
   },
@@ -14359,8 +14359,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: A + B')\n\n📝 Dịch đề:\nTối giản biểu thức Boolean sau: AB + A'B' + AB'\n\n📋 Dịch đáp án:\n- A: A + B'\n- B: A' + B'\n- C: A + B\n- D: A' + B\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Nhóm hai số hạng đầu và cuối có chung nhân tử A:\n   F = (AB + AB') + A'B' = A(B + B') + A'B'\n2. Áp dụng luật bù (B + B' = 1):\n   F = A·1 + A'B' = A + A'B'\n3. Áp dụng luật hấp thụ/phân phối (X + X'Y = X + Y):\n   A + A'B' = (A + A')(A + B') = 1·(A + B') = A + B'\n4. Kiểm chứng bảng chân trị (A,B): 00->1, 01->0, 10->1, 11->1. Biểu thức A + B' cũng cho 0 duy nhất khi A=0, B=1 -> khớp hoàn toàn với A.\n   Các đáp án B, C, D cho kết quả 0 ở các tổ hợp khác (ví dụ B cho 0 tại 11; C cho 0 tại 00; D cho 0 tại 10).\n\n💡 Mẹo nhớ:\nThấy X + X'Y -> rút thẳng thành X + Y! Đây là công thức rút gọn hay gặp nhất trong bài tập đại số Boolean.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1416–L1423)",
+    "theory_excerpt": "+ Example: F(A,B,C) = A′BC + AB′C + ABC. (Ví dụ: F(A,B,C) = A′BC + AB′C + ABC).",
     "slide_comment": "Biến đổi: AB + AB' = A, rồi A + A'B' = A + B' nên kết quả là A + B'."
   },
   {
@@ -14396,8 +14396,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: F = A + B'C')\n\n📝 Dịch đề:\nBiểu thức Boolean nào sau đây tương đương với F = (A + B')(C' + A + B)?\n\n📋 Dịch đáp án:\n- A: F = A + B'C'\n- B: F = A' + BC\n- C: F = A + BC\n- D: F = A' + B'C'\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Sắp xếp lại thứ tự biến trong ngoặc thứ hai:\n   F = (A + B')(A + B + C')\n2. Áp dụng luật phân phối (X + Y)(X + Z) = X + YZ với X = A, Y = B', Z = (B + C'):\n   F = A + B'(B + C')\n3. Nhân phân phối và rút gọn B'B = 0:\n   F = A + B'B + B'C' = A + 0 + B'C' = A + B'C'\n4. So sánh: đáp án A khớp hoàn toàn; B, C, D đều sai (ví dụ tại A=1, F luôn bằng 1 nên B và D loại ngay vì có A').\n\n💡 Mẹo nhớ:\nDùng luật (X + Y)(X + Z) = X + YZ để gộp cực nhanh biểu thức dạng tích hai tổng có chung biến X.",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "Boolean algebra identities, SOP-to-POS conversion (complementing minterm indices into maxterms), Karnaugh maps (K-maps), and combinational gate tracing simplify and verify digital logic circuits. / Các định luật đại số Boolean, chuyển đổi SOP sang POS qua tập maxterm bù, bìa Karnaugh và truy vết cổng logic giúp tối giản và xác minh mạch số.",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1361–L1368)",
+    "theory_excerpt": "- Boolean expressions → simplified for implementation. (Biểu thức Boolean → được đơn giản hóa để triển khai).",
     "slide_comment": "Phân tích: (A + B')(A + B + C') = A + B'(B + C') = A + B'C'."
   },
   {
