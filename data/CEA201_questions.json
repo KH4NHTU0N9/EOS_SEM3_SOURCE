@@ -9136,13 +9136,13 @@
       },
       {
         "key": "D",
-        "text": "ABCD + ABC'D = ABC'D"
+        "text": "ABCD + ABC'D = ABC'D'"
       }
     ],
     "answers": [
       "A"
     ],
-    "explanation": "🎯 Đáp án đúng: A (A: ABCD + ABC'D = ABD)\n\n📝 Dịch đề:\nXét đại số Boolean và ký hiệu X' là phủ định của X. Chọn phương án chứa hai biểu thức tương đương.\n\n📋 Dịch đáp án:\n- A: ABCD + ABC'D = ABD\n- B: ABCD + ABC'D = BCD\n- C: ABCD + ABC'D = ABC'D\n- D: ABCD + ABC'D = ABC'D\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xét vế trái: ABCD + ABC'D.\n2. Áp dụng luật phân phối, đặt nhân tử chung ABD ra ngoài:\n   ABCD + ABC'D = ABD · (C + C')\n3. Áp dụng luật bù trong đại số Boolean: C + C' = 1.\n4. Áp dụng luật đơn vị: ABD · 1 = ABD.\n- Loại B vì mất biến A sai quy tắc; loại C và D vì lược bỏ sai số hạng ABCD.\n\n💡 Mẹo nhớ:\nThấy hai tích chỉ khác nhau đúng 1 biến bù (C và C') thì gộp lại và bỏ biến đó đi: X·Y + X·Y' = X.",
+    "explanation": "🎯 Đáp án đúng: A (A: ABCD + ABC'D = ABD)\n\n📝 Dịch đề:\nXét đại số Boolean và ký hiệu X' là phủ định của X. Chọn phương án chứa hai biểu thức tương đương.\n\n📋 Dịch đáp án:\n- A: ABCD + ABC'D = ABD\n- B: ABCD + ABC'D = BCD\n- C: ABCD + ABC'D = ABC'D\n- D: ABCD + ABC'D = ABC'D'\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Xét vế trái: ABCD + ABC'D.\n2. Áp dụng luật phân phối, đặt nhân tử chung ABD ra ngoài:\n   ABCD + ABC'D = ABD · (C + C')\n3. Áp dụng luật bù trong đại số Boolean: C + C' = 1.\n4. Áp dụng luật đơn vị: ABD · 1 = ABD.\n- Loại B vì mất biến A sai quy tắc; loại C và D vì rút gọn sai (lược bỏ sai số hạng ABCD, và ở D còn đổi nhầm D thành D').\n\n💡 Mẹo nhớ:\nThấy hai tích chỉ khác nhau đúng 1 biến bù (C và C') thì gộp lại và bỏ biến đó đi: X·Y + X·Y' = X.",
     "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
     "theory_excerpt": "Boolean algebra identities such as distributivity and the complement law (C + C' = 1) simplify combinational logic expressions by eliminating complementary literals. (Các định luật phân phối và luật bù trong đại số Boolean giúp rút gọn biểu thức logic bằng cách triệt tiêu biến bù.)",
     "slide_comment": "Trong đại số Boolean, gọi X’ là phủ định của X. Hãy chọn phương án chứa hai biểu thức tương đương.\n\nA. ABCD + ABC’D = ABD.\n\nÁp dụng tính chất phân phối và tính chất bù trong đại số Boolean:\n\nABCD + ABC’D\n\n= ABD(C + C’)\n\n= ABD × 1\n\n= ABD."
