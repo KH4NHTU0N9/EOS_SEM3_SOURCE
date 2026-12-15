@@ -4288,8 +4288,8 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Thế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC)\n\n📝 Dịch đề:\nChọn công nghệ chính cho từng thế hệ: 1: thế hệ 1, 2: thế hệ 2, 3: thế hệ 3 (Câu hỏi gốc đã bằng tiếng Việt)\n\n📋 Dịch đáp án:\n- A: Phương án A (xem ghi chú slide gốc)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Thế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Ba thế hệ máy tính điện tử đầu tiên theo lịch sử phát triển phần cứng (Chương 2):\n  + Thế hệ 1 (1946–1957): Đèn điện tử chân không (Vacuum tubes) — ví dụ ENIAC, IAS.\n  + Thế hệ 2 (1958–1964): Bóng bán dẫn (Transistors) — nhỏ hơn, tỏa nhiệt ít hơn.\n  + Thế hệ 3 (1965–1971): Mạch tích hợp (Integrated Circuits - IC) — ví dụ IBM System/360, PDP-8.\n- Vì vậy C ghép đúng hoàn toàn.\n\n💡 Mẹo nhớ:\nThứ tự 4 thế hệ phần cứng: 1. Vacuum Tube (Đèn) → 2. Transistor → 3. IC (Mạch tích hợp) → 4. VLSI/Microprocessor.",
-    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0066–L0202)",
-    "theory_excerpt": "Computer hardware evolved through Vacuum Tubes (1st generation), Transistors (2nd generation), and Integrated Circuits / IC (3rd generation). (Phần cứng máy tính phát triển qua thế hệ 1 dùng đèn chân không, thế hệ 2 dùng transistor và thế hệ 3 dùng mạch tích hợp IC.)",
+    "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0099–L0106)",
+    "theory_excerpt": "(Định luật Moore: Số lượng transistor tăng gấp đôi sau mỗi 18–24 tháng.)",
     "slide_comment": "Chọn công nghệ chính cho từng thế hệ: 1: thế hệ 1, 2: thế hệ 2, 3: thế hệ 3\nThế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC"
   },
   {
@@ -4325,8 +4325,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: F = NOT (A + B))\n\n📝 Dịch đề:\nXét bảng chân trị:\nA B F\n0 0 1\n0 1 0\n1 0 0\n1 1 0\nChọn hàm đại số đúng khớp với bảng chân trị đã cho.\n\n📋 Dịch đáp án:\n- A: F = NOT (A + B)\n- B: F = A XOR B\n- C: F = A AND NOT B\n- D: F = NOT A AND B\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Kiểm tra từng hàng của bảng chân trị (chỉ có F = 1 khi A = 0 và B = 0, ba trường hợp còn lại F = 0):\n  + Với A: `F = NOT (A + B)` (cổng NOR): tại (0,0) cho NOT(0+0) = 1; tại (0,1), (1,0), (1,1) đều cho NOT(1) = 0 → khớp chính xác.\n  + Với B (`A XOR B`): cho 1 tại (0,1) và (1,0), cho 0 tại (0,0) → sai.\n  + Với C (`A AND NOT B`): chỉ cho 1 tại (1,0) → sai.\n  + Với D (`NOT A AND B`): chỉ cho 1 tại (0,1) → sai.\n\n💡 Mẹo nhớ:\nChỉ bằng 1 duy nhất ở hàng (0,0) → đó là hàm NOR = NOT(A + B) = (NOT A) AND (NOT B).",
-    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1327–L1476)",
-    "theory_excerpt": "The NOR function F = NOT(A + B) evaluates to 1 only when both inputs A and B are 0, and 0 otherwise. (Hàm NOR F = NOT(A + B) chỉ cho giá trị 1 khi cả hai đầu vào A và B đều bằng 0.)",
+    "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1393–L1400)",
+    "theory_excerpt": "+ Truth table = inverse of AND. (Bảng chân trị = đảo của AND).",
     "slide_comment": ""
   },
   {
@@ -4362,8 +4362,8 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: New)\n\n📝 Dịch đề:\nTrạng thái ban đầu của một tiến trình khi vừa được bộ lập lịch cấp cao (high-level scheduler) tiếp nhận, nhưng chưa sẵn sàng thực thi là gì?\n\n📋 Dịch đáp án:\n- A: Mới tạo (New)\n- B: Sẵn sàng (Ready)\n- C: Đang chạy (Running)\n- D: Tạm dừng / Kết thúc (Halted)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong mô hình 5 trạng thái tiến trình của hệ điều hành (Chương 8):\n  + New (A): Tiến trình vừa được tạo/tiếp nhận bởi bộ lập lịch cấp cao, đang chờ cấp phát tài nguyên và chưa sẵn sàng chạy.\n  + Ready (B): Tiến trình đã sẵn sàng thực thi, chỉ chờ CPU cấp phát lượt chạy.\n  + Running (C): Tiến trình đang thực sự được CPU thực thi.\n  + Halted (D): Tiến trình đã hoàn tất hoặc bị dừng hẳn.\n\n💡 Mẹo nhớ:\nChú ý cụm 'initial state... not yet ready to execute' = trạng thái đầu tiên trước Ready → chính là New.",
-    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1131–L1323)",
-    "theory_excerpt": "In the 5-state process model, a newly admitted process starts in the New state before transitioning to Ready once prepared for execution. (Trong mô hình 5 trạng thái tiến trình, tiến trình mới được tiếp nhận bắt đầu ở trạng thái New trước khi chuyển sang Ready.)",
+    "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1226–L1233)",
+    "theory_excerpt": "+ New → Ready → Running → Blocked (Waiting) → Exit. (Mới → Sẵn sàng → Đang chạy → Bị chặn (chờ) → Kết thúc).",
     "slide_comment": "Trạng thái ban đầu của tiến trình khi được nạp bởi high-level scheduler nhưng chưa sẵn sàng chạy là gì?\nĐây là trạng thái của một tiến trình vừa được tạo ra."
   },
   {
