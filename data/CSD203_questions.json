@@ -8161,7 +8161,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Binary search)\n\n📝 Dịch đề:\nThuật toán nào sau đây có độ phức tạp thời gian chạy theo hàm lô-ga-rít (logarithmic runtime complexity)?\n\n📋 Dịch đáp án:\n- A: Binary search\n- B: Linear search\n- C: Merge sort\n- D: Selection sort\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nSo sánh độ phức tạp thời gian của 4 thuật toán:\n1. **Binary search (Tìm kiếm nhị phân):** Sau mỗi bước so sánh ở vị trí giữa (`mid`), không gian tìm kiếm giảm đi một nửa ($n \\to n/2 \\to n/4 \\dots \\to 1$), nên có độ phức tạp lô-ga-rít $O(\\log n)$ (Đáp án A).\n2. **Linear search:** Duyệt tuần tự tốn $O(n)$.\n3. **Merge sort:** Sắp xếp chia để trị tốn $O(n \\log n)$.\n4. **Selection sort:** Hai vòng lặp lồng nhau tốn $O(n^2)$.\n\n💡 Mẹo nhớ: Binary Search chia đôi mảng sau mỗi bước → Độ phức tạp lô-ga-rít O(log n).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0084–L0091)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Thuật toán nào sau đây có độ phức tạp thời gian (Time Complexity) chạy logarit?"
