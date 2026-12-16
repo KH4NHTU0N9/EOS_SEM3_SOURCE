@@ -10195,7 +10195,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 4)\n\n📝 Dịch đề:\nMột bản đồ/từ điển (Map/Dictionary) được tạo và các cặp khóa-giá trị (key-value) được thêm tuần tự theo thứ tự sau: (\"a\": 2), (\"b\": 3), (\"a\": 4), (\"c\": 5). Giá trị liên kết với khóa \"a\" là bao nhiêu?\n\nA. 2\nB. 3\nC. 4\nD. Báo lỗi (There's an error)\n\n📋 Dịch đáp án:\n- C: 4\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nNguyên tắc hoạt động của Bản đồ/Từ điển (Map/Dictionary):\n1. Khóa (Key) trong Map là duy nhất (unique).\n2. Khi thêm một cặp key-value có khóa đã tồn tại trong Map, giá trị mới sẽ ghi đè (overwrite/update) lên giá trị cũ tương ứng với khóa đó.\n3. Ban đầu: `\"a\" -> 2`.\n4. Sau đó thao tác thêm `(\"a\": 4)` ghi đè giá trị của khóa `\"a\"` từ `2` thành `4`.\nVì vậy giá trị gắn liền với khóa `\"a\"` là `4` (Đáp án C).\n\n💡 Mẹo nhớ: Trong Dictionary, khóa trùng lặp sẽ bị ghi đè giá trị mới nhất -> 'a' nhận giá trị 4.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §10.1 (Maps) & §10.5 (Sets) & Python 3 Official Documentation (dict, set)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0151–L0158)",
     "theory_excerpt": "Maps/Dictionaries store unique keys mapped to values (re-inserting an existing key overwrites its value; dict.get(k, default) handles counting). Sets disallow duplicates and support discard(e) safely without raising KeyError.",
     "slide_comment": "",
     "question_translation": "Một bản đồ/từ điển (Map/Dictionary) được tạo và các cặp khóa-giá trị (key-value) được thêm tuần tự theo thứ tự sau: (\"a\": 2), (\"b\": 3), (\"a\": 4), (\"c\": 5). Giá trị liên kết với khóa \"a\" là bao nhiêu?\n\nA. 2\nB. 3\nC. 4\nD. Báo lỗi (There's an error)",
