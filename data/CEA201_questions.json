@@ -6999,7 +6999,7 @@
     "slide_num": 205,
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "Which concept describes a computer system with multiple similar processors sharing a common main memory where memory access time is approximately the same for each processor?",
     "question_translation": "Khái niệm nào mô tả một hệ thống máy tính gồm nhiều bộ xử lý tương tự nhau chia sẻ chung bộ nhớ chính với thời gian truy cập gần như giống nhau đối với từng bộ xử lý?",
     "type": "single",
