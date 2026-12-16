@@ -3385,7 +3385,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 5)\n\n📝 Dịch đề:\nCho một mảng [6, 1, 5, 3, 7]. Số phép so sánh khóa được thực hiện để kiểm tra xem giá trị 9 có trong mảng hay không bằng tìm kiếm tuyến tính là bao nhiêu?\n\nA. 0\nB. 1\nC. 5\nD. 6\n\n📋 Dịch đáp án:\n- C: 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích thuật toán Tìm kiếm tuyến tính (Linear Search):\n1. Mảng gồm 5 phần tử: `[6, 1, 5, 3, 7]`.\n2. Giá trị cần tìm là `9`, không tồn tại trong mảng.\n3. Thuật toán phải duyệt và so sánh lần lượt với từng phần tử trong mảng:\n   - So sánh 1: `6 == 9` (Sai)\n   - So sánh 2: `1 == 9` (Sai)\n   - So sánh 3: `5 == 9` (Sai)\n   - So sánh 4: `3 == 9` (Sai)\n   - So sánh 5: `7 == 9` (Sai)\n4. Hết mảng, tổng cộng đã thực hiện đúng `5` phép so sánh khóa (Đáp án C).\n\n💡 Mẹo nhớ: Phần tử không có trong mảng n phần tử -> Linear search phải so sánh hết n phần tử (5 lần).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Cho một mảng [6, 1, 5, 3, 7]. Số phép so sánh khóa được thực hiện để kiểm tra xem giá trị 9 có trong mảng hay không bằng tìm kiếm tuyến tính là bao nhiêu?\n\nA. 0\nB. 1\nC. 5\nD. 6",
