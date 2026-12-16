@@ -934,7 +934,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: [1, 3])\n\n📝 Dịch đề:\nKết quả in ra của đoạn code Python dưới đây là gì?\n\n```python\nQ = []\nQ.append(1)\nQ.append(2)\nQ.append(3)\nQ.pop(1)\nprint(Q)\n```\n\n📋 Dịch đáp án:\n- A: [1, 3]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước thực thi đoạn code:\n1. Khởi tạo danh sách `Q = []`.\n2. Thực hiện 3 lệnh `append`: `Q.append(1)`, `Q.append(2)`, `Q.append(3)` → `Q = [1, 2, 3]` (với các chỉ số: `index 0` là `1`, `index 1` là `2`, `index 2` là `3`).\n3. Lệnh `Q.pop(1)` xóa và trả về phần tử ở vị trí chỉ số `1` (tức là phần tử `2`).\n4. Danh sách `Q` còn lại `[1, 3]`. Lệnh `print(Q)` in ra `[1, 3]` (Đáp án A).\n\n💡 Mẹo nhớ: Danh sách `Q` còn lại `[1, 3]`. Lệnh `print(Q)` in ra `[1, 3]` (Đáp án A). → Chốt đáp án A ([1, 3]).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code Python dưới đây là gì?\n\n```python\nQ = []\nQ.append(1)\nQ.append(2)\nQ.append(3)\nQ.pop(1)\nprint(Q)\n```",
