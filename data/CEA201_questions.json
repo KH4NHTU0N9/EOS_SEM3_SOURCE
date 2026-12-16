@@ -3998,7 +3998,7 @@
     "slide_num": 122,
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "Which basic CPU registers enable the processor to interface with I/O devices?",
     "question_translation": "Những thanh ghi cơ bản nào giúp CPU kết nối và giao tiếp với các thiết bị I/O?",
     "type": "single",
