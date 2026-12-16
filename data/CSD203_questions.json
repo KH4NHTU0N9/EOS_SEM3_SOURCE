@@ -10933,7 +10933,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Replace the value)\n\n📝 Dịch đề:\nTrong kiểu dữ liệu trừu tượng Ánh xạ (Map ADT), điều gì xảy ra nếu bạn chèn một khóa (key) đã tồn tại sẵn trong Map?\n\n📋 Dịch đáp án:\n- A: Ignore the insertion (Bỏ qua thao tác chèn)\n- B: Replace the value (Thay thế giá trị cũ bằng giá trị mới (Replace the value))\n- C: Raise an error (Ném ra lỗi (Raise an error))\n- D: Insert duplicate keys (Chèn thêm khóa trùng lặp)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo đặc tả của **Map Abstract Data Type** (và `dict` trong Python — Goodrich & Tamassia §10.1.1):\n1. Trong một Map, mỗi khóa (`key`) là **duy nhất** (không cho phép tồn tại hai mục có cùng khóa).\n2. Khi thực hiện thao tác `M[k] = v` (hoặc `put(k, v)`), nếu khóa `k` chưa tồn tại thì cặp `(k, v)` mới được thêm vào; nếu khóa `k` **đã tồn tại**, Map sẽ giữ nguyên khóa `k` và **ghi đè / thay thế giá trị cũ bằng giá trị mới `v` (`Replace the value`)** (Đáp án B).\n\n💡 Mẹo nhớ: Trong Map / Python dict, các khóa là duy nhất: chèn khóa đã tồn tại sẽ cập nhật/thay thế giá trị cũ (Replace the value).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §10.1 (Maps) & §10.5 (Sets) & Python 3 Official Documentation (dict, set)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0151–L0158)",
     "theory_excerpt": "Maps/Dictionaries store unique keys mapped to values (re-inserting an existing key overwrites its value; dict.get(k, default) handles counting). Sets disallow duplicates and support discard(e) safely without raising KeyError.",
     "slide_comment": "",
     "question_translation": "Trong Kiểu dữ liệu trừu tượng bản đồ, điều gì xảy ra nếu bạn cố gắng chèn một khóa đã tồn tại?"
