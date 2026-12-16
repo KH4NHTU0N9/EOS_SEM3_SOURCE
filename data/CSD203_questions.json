@@ -14138,7 +14138,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Return the index starting the leftmost occurrence of pattern; else -1)\n\n📝 Dịch đề:\nPhương thức chuỗi s.find(pattern) trong Python thực hiện chức năng gì?\n\n📋 Dịch đáp án:\n- A: Trả về chỉ số bắt đầu của lần xuất hiện đầu tiên bên trái nhất của pattern; nếu không tìm thấy trả về -1\n- B: Trả về chỉ số bắt đầu của lần xuất hiện cuối cùng bên phải nhất của pattern; nếu không tìm thấy trả về -1\n- C: Trả về 1 nếu xuất hiện pattern; nếu không trả về -1\n- D: Trả về độ dài của pattern\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo tài liệu chuẩn Python 3 (`str.find(sub)`):\n1. Phương thức `s.find(pattern)` quét chuỗi `s` từ trái sang phải để tìm chuỗi con `pattern`.\n2. Trả về vị trí chỉ số bắt đầu thấp nhất (leftmost) nơi `pattern` được tìm thấy.\n3. Nếu không tìm thấy bất kỳ lần xuất hiện nào, phương thức trả về `-1`.\nDo đó, phương án đúng là A.\n\n💡 Mẹo nhớ: s.find() trả về vị trí xuất hiện đầu tiên bên trái (leftmost), không thấy trả về -1.",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Hàm s.find(pattern) làm gì?"
