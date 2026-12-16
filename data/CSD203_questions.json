@@ -6932,7 +6932,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: O(n + k))\n\n📝 Dịch đề:\nĐộ phức tạp không gian bộ nhớ (space complexity) của thuật toán Radix Sort là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(n + k)\n- B: O(n2)\n- C: O(log n)\n- D: O(n)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích độ phức tạp không gian của **Radix Sort** (CLRS §8.3):\n1. Radix Sort sắp xếp các số theo từng chữ số (từ hàng đơn vị lên hàng cao nhất) bằng cách sử dụng một thuật toán sắp xếp ổn định làm bước phụ — thông thường là **Counting Sort** hoặc phân phối vào $k$ thùng (*buckets*, với $k$ là cơ số/phạm vi giá trị chữ số).\n2. Ở mỗi lượt phân phối chữ số, thuật toán cần:\n   - Mảng đếm / các bucket kích thước $O(k)$ để lưu tần số của $k$ giá trị chữ số.\n   - Mảng phụ kích thước $O(n)$ để chứa $n$ phần tử sau khi sắp xếp theo chữ số hiện tại.\n3. Do đó, tổng độ phức tạp không gian phụ trợ của Radix Sort là $O(n + k)$ (Đáp án A).\n\n💡 Mẹo nhớ: Radix Sort dùng mảng tạm O(n) và mảng đếm cơ số O(k) → Không gian bộ nhớ: O(n + k).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0084–L0091)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Độ phức tạp về không gian của Radix Sort là gì?"
