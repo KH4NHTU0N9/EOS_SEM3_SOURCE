@@ -4495,7 +4495,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 4)\n\n📝 Dịch đề:\nSố lần hoán đổi (swappings) cần thiết để sắp xếp dãy số `2, 7, 8, 9, 1` theo thứ tự tăng dần bằng thuật toán Bubble Sort là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 4\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nSố phép hoán đổi (swaps) trong thuật toán Bubble Sort bằng đúng số cặp nghịch thế (inversions) trong dãy `2, 7, 8, 9, 1`:\n- Các phần tử `2, 7, 8, 9` đã theo thứ tự tăng dần.\n- Chỉ có số `1` ở cuối nhỏ hơn cả 4 số đứng trước nó (`9 > 1`, `8 > 1`, `7 > 1`, `2 > 1`).\n- Do đó cần đúng 4 lần hoán đổi để đưa `1` về đầu dãy thành `1, 2, 7, 8, 9` (Đáp án A).\n\n💡 Mẹo nhớ: Do đó cần đúng 4 lần hoán đổi để đưa `1` về đầu dãy thành `1, 2, 7, 8, 9` (Đáp án A). → Chốt đáp án A (4).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0086–L0093)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Số lần hoán đổi (swappings) cần thiết để sắp xếp dãy số `2, 7, 8, 9, 1` theo thứ tự tăng dần bằng thuật toán Bubble Sort là bao nhiêu?",
