@@ -7147,7 +7147,7 @@
     "slide_num": 209,
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "Which component did the first generation of computers use for digital logic circuits and memory?",
     "question_translation": "Thế hệ máy tính đầu tiên đã sử dụng thành phần nào cho các mạch logic số và bộ nhớ?",
     "type": "single",
