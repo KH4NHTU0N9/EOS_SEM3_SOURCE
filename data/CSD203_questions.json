@@ -449,7 +449,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: True)\n\n📝 Dịch đề:\nKết quả in ra của đoạn code dưới đây là gì?\n\n```python\ntxt = \"Company12\"\nx = txt.isalnum()\nprint(x)\n```\n\n📋 Dịch đáp án:\n- A: True\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhương thức `str.isalnum()` kiểm tra xem mọi ký tự trong chuỗi (không rỗng) có phải đều là chữ cái hoặc chữ số (alphanumeric) hay không.\n- Chuỗi `\"Company12\"` chỉ gồm các chữ cái `'C','o','m','p','a','n','y'` và chữ số `'1','2'`, không có khoảng trắng hay ký tự đặc biệt.\n- Do đó `txt.isalnum()` trả về `True` (Đáp án A).\n\n💡 Mẹo nhớ: Do đó `txt.isalnum()` trả về `True` (Đáp án A). → Chốt đáp án A (True).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code dưới đây là gì?\n\n```python\ntxt = \"Company12\"\nx = txt.isalnum()\nprint(x)\n```",
