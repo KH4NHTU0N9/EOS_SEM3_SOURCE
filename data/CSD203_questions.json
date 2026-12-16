@@ -7617,7 +7617,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: O(m+n))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian của thuật toán KMP (Knuth-Morris-Pratt), với $m$ là độ dài chuỗi con (pattern) và $n$ là độ dài chuỗi chính (text), là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(m*n)\n- B: O(n)\n- C: O(m+n)\n- D: O(m)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích độ phức tạp của thuật toán **Knuth-Morris-Pratt (KMP)** (CLRS §32.4 / Goodrich §13.2.3):\n1. **Giai đoạn tiền xử lý (Preprocessing):** Xây dựng bảng hàm thất bại / mảng tiền tố dài nhất trùng hậu tố (`LPS` / `failure function`) cho chuỗi mẫu độ dài $m$ tốn thời gian $O(m)$.\n2. **Giai đoạn so khớp (Matching):** Duyệt văn bản độ dài $n$ mà không bao giờ phải lùi con trỏ văn bản nhờ sử dụng bảng `LPS`, tốn thời gian $O(n)$.\n3. Tổng độ phức tạp thời gian của thuật toán KMP là $O(m + n)$ (Đáp án C).\n\n💡 Mẹo nhớ: KMP = O(m) tạo bảng LPS + O(n) duyệt chuỗi chính → Tổng thời gian tuyến tính O(m + n).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0182–L0189)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Độ phức tạp về thời gian của thuật toán KMP trong đó m là độ dài chuỗi con và n là chuỗi chính\nchiều dài?"
