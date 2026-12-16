@@ -7256,7 +7256,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: O(1))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian để truy cập một phần tử theo chỉ số trong Mảng (Arrays) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(n)\n- B: O(1)\n- C: O(n*n)\n- D: O(n+1)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích cơ chế cấp phát bộ nhớ của **Mảng (Array)**:\n1. Các phần tử của mảng được lưu trữ liên tiếp nhau trong bộ nhớ (*contiguous memory allocation*).\n2. Địa chỉ ô nhớ của phần tử thứ $i$ (`A[i]`) được tính trực tiếp bằng một phép toán số học từ địa chỉ cơ sở (`base_address`):\n   $$\\text{Address}(A[i]) = \\text{base\\_address} + i \\times \\text{size\\_of\\_element}$$\n3. Vì không cần duyệt qua các phần tử đứng trước, thao tác truy cập phần tử theo chỉ số luôn thực hiện trong thời gian hằng số $O(1)$ (Đáp án B).\n\n💡 Mẹo nhớ: Mảng lưu trữ liên tiếp trong bộ nhớ → truy cập ngẫu nhiên theo chỉ số A[i] luôn tốn O(1).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0367–L0374)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Độ phức tạp về thời gian để truy cập một phần tử trong Mảng là bao nhiêu?"
