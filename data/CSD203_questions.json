@@ -3200,7 +3200,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 1, 7)\n\n📝 Dịch đề:\nCho chuỗi S = \"ABCDEFABCD\" và mẫu P = \"BC\". Thuật toán đối sánh mẫu Brute-force trả về kết quả gì? (chuỗi đánh chỉ số từ 0)\n\nA. 0\nB. 1\nC. 7\nD. 1, 7\n\n📋 Dịch đáp án:\n- D: 1, 7\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích chuỗi `S = \"ABCDEFABCD\"` (độ dài 10, chỉ số 0..9) và mẫu `P = \"BC\"`:\n1. Vị trí chỉ số: `0:A, 1:B, 2:C, 3:D, 4:E, 5:F, 6:A, 7:B, 8:C, 9:D`.\n2. Mẫu `P = \"BC\"` khớp tại:\n   - Vị trí bắt đầu thứ nhất: chỉ số 1 (`S[1:3] == \"BC\"`).\n   - Vị trí bắt đầu thứ hai: chỉ số 7 (`S[7:9] == \"BC\"`).\n3. Thuật toán trả về danh sách toàn bộ các vị trí xuất hiện của mẫu: `1, 7` (Đáp án D).\n\n💡 Mẹo nhớ: Chuỗi 'ABCDEFABCD' chứa 'BC' tại hai vị trí index 1 và 7 -> Kết quả là 1, 7.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0009–L0016)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Cho chuỗi S = \"ABCDEFABCD\" và mẫu P = \"BC\". Thuật toán đối sánh mẫu Brute-force trả về kết quả gì? (chuỗi đánh chỉ số từ 0)\n\nA. 0\nB. 1\nC. 7\nD. 1, 7",
