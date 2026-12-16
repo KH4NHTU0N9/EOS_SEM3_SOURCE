@@ -12857,7 +12857,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: key=)\n\n📝 Dịch đề:\nTham số từ khóa (keyword argument) nào trong hàm `sorted()` của Python cho phép định nghĩa quy tắc sắp xếp tùy chỉnh?\n\n📋 Dịch đáp án:\n- A: key=\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích cú pháp hàm `sorted()` trong Python 3:\n1. Cú pháp chuẩn: `sorted(iterable, key=None, reverse=False)`.\n2. Tham số `key=` nhận vào một hàm (ví dụ `key=len` hoặc `key=lambda x: x[1]`) để trích xuất khóa so sánh cho từng phần tử trước khi sắp xếp (tham số `cmp=` đã bị loại bỏ từ Python 3).\n3. Vậy đáp án đúng là `key=` (Đáp án A).\n\n💡 Mẹo nhớ: Vậy đáp án đúng là `key=` (Đáp án A). → Chốt đáp án A (key=).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0373–L0380)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "Từ khóa nào của Python cho phép định nghĩa quy tắc sắp xếp tùy chỉnh trong hàm sorted()? A. key= → Tham số key=. key= nhận một hàm dùng để xác định giá trị được sử dụng khi so sánh và sắp xếp các phần tử.",
     "question_translation": "Tham số từ khóa (keyword argument) nào trong hàm `sorted()` của Python cho phép định nghĩa quy tắc sắp xếp tùy chỉnh?",
