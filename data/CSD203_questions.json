@@ -264,7 +264,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: False)\n\n📝 Dịch đề:\nKết quả in ra của chương trình dưới đây là gì?\n\n```python\ntxt = \"50800a\"\nx = txt.isdigit()\nprint(x)\n```\n\n📋 Dịch đáp án:\n- D: False\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhương thức `str.isdigit()` trong Python trả về `True` nếu tất cả các ký tự trong chuỗi đều là chữ số (và chuỗi không rỗng), ngược lại trả về `False`.\n- Chuỗi `txt = \"50800a\"` có chứa ký tự chữ cái `'a'` ở cuối nên không phải mọi ký tự đều là chữ số.\n- Do đó `txt.isdigit()` trả về `False` (Đáp án D).\n\n💡 Mẹo nhớ: Do đó `txt.isdigit()` trả về `False` (Đáp án D). → Chốt đáp án D (False).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của chương trình dưới đây là gì?\n\n```python\ntxt = \"50800a\"\nx = txt.isdigit()\nprint(x)\n```",
