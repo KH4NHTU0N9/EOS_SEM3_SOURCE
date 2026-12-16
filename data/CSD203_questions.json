@@ -3866,7 +3866,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 6)\n\n📝 Dịch đề:\nCho tỷ lệ nén dữ liệu (data compression rate) là `0.25` và độ dài dữ liệu đầu vào (input data) là `8`. Độ dài dữ liệu đầu ra (output data) là bao nhiêu?\n\n📋 Dịch đáp án:\n- B: 6\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích công thức tính độ dài dữ liệu đầu ra khi biết tỷ lệ nén `Compression Rate = 0.25` và `Input = 8`:\n1. Theo công thức tỷ lệ nén trong giáo trình CSD203:\n   - `Compression Rate = (Input - Output) / Input`\n2. Thay `Compression Rate = 0.25` và `Input = 8` vào công thức:\n   - `0.25 = (8 - Output) / 8`\n   - `8 - Output = 8 * 0.25 = 2`\n   - `Output = 8 - 2 = 6` (Đáp án B).\n\n💡 Mẹo nhớ: `Output = 8 - 2 = 6` (Đáp án B). → Chốt đáp án B (6).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.4 (Huffman Coding & Text Compression) & David Salomon, Data Compression §1.1",
+    "theory_citation": "CSD203 Theory — Heap trong Cấu trúc Dữ liệu & Giải thuật Java (L0417–L0424)",
     "theory_excerpt": "Huffman coding builds an optimal prefix-free binary code tree greedily using a min-priority queue of character frequencies. LZW dynamically builds a substring dictionary. Space Savings Compression Rate = (Input - Output) / Input.",
     "slide_comment": "8-0.25*8=6;",
     "question_translation": "Cho tỷ lệ nén dữ liệu (data compression rate) là `0.25` và độ dài dữ liệu đầu vào (input data) là `8`. Độ dài dữ liệu đầu ra (output data) là bao nhiêu?",
