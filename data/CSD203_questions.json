@@ -5235,7 +5235,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 3)\n\n📝 Dịch đề:\nDựa vào đồ thị trong hình, bậc (degree) của đỉnh V là bao nhiêu?\n\n📋 Dịch đáp án:\n- D: 3\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích bậc (degree) của đỉnh `V` trong đồ thị vô hướng:\n1. Bậc của một đỉnh bằng số cạnh liên thuộc với đỉnh đó (mỗi khuyên tính 2 lần).\n2. Đỉnh `V` có 3 cạnh nối trực tiếp với nó là cạnh `a` (tới `U`), cạnh `d` (tới `W`), và cạnh `b` (tới `X`).\n3. Vậy bậc của đỉnh `V` là `deg(V) = 3` (Đáp án D).\n\n💡 Mẹo nhớ: Vậy bậc của đỉnh `V` là `deg(V) = 3` (Đáp án D). → Chốt đáp án D (3).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0351–L0358)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Dựa vào đồ thị trong hình, bậc (degree) của đỉnh V là bao nhiêu?",
