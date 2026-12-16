@@ -4643,7 +4643,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 49)\n\n📝 Dịch đề:\nSố lượng phần tử trong ma trận kề (adjacency matrix) của một đồ thị có 7 đỉnh là bao nhiêu?\n\nA. 7\nB. 14\nC. 36\nD. 49\n\n📋 Dịch đáp án:\n- D: 49\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nĐịnh nghĩa Ma trận kề (Adjacency Matrix) của đồ thị:\n1. Ma trận kề của đồ thị có `V` đỉnh là một ma trận vuông kích thước `V × V`.\n2. Mỗi hàng biểu diễn một đỉnh và mỗi cột biểu diễn một đỉnh.\n3. Với đồ thị có `V = 7` đỉnh, ma trận kề có kích thước `7 × 7`.\n4. Tổng số lượng phần tử (ô) trong ma trận là: `7 × 7 = 49` phần tử (Đáp án D).\n\n💡 Mẹo nhớ: Ma trận kề có kích thước V × V -> 7 × 7 = 49 phần tử.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0349–L0356)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Số lượng phần tử trong ma trận kề (adjacency matrix) của một đồ thị có 7 đỉnh là bao nhiêu?\n\nA. 7\nB. 14\nC. 36\nD. 49",
