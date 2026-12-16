@@ -8885,7 +8885,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: No duplicates)\n\n📝 Dịch đề:\nThuộc tính bắt buộc nào mà một cấu trúc tập hợp (Set) phải có?\n\n📋 Dịch đáp án:\n- A: Duplicate elements allowed (Cho phép phần tử trùng lặp)\n- B: Ordered elements (Các phần tử có thứ tự cố định)\n- C: No duplicates (Không có phần tử trùng lặp)\n- D: Key-value storage (Lưu trữ theo cặp khóa - giá trị)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo định nghĩa toán học và khoa học máy tính:\n   - **Tập hợp (Set):** Là tập hợp các phần tử không có thứ tự và hoàn toàn không chứa phần tử trùng lặp (No duplicates).\n2. Khi thêm một phần tử đã tồn tại vào Set, thao tác đó sẽ bị bỏ qua và kích thước của Set không đổi.\n3. Các lựa chọn khác:\n   - `Duplicate elements allowed`: Thuộc tính của Multiset / List.\n   - `Ordered elements`: Thuộc tính của List / Array.\n   - `Key-value storage`: Thuộc tính của Map / Dictionary.\nDo đó, thuộc tính cốt lõi của Set là không chứa phần tử trùng lặp (Đáp án C).\n\n💡 Mẹo nhớ: Tập hợp (Set) luôn luôn không cho phép phần tử trùng lặp (No duplicates).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §10.1 (Maps) & §10.5 (Sets) & Python 3 Official Documentation (dict, set)",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0079–L0086)",
     "theory_excerpt": "Maps/Dictionaries store unique keys mapped to values (re-inserting an existing key overwrites its value; dict.get(k, default) handles counting). Sets disallow duplicates and support discard(e) safely without raising KeyError.",
     "slide_comment": "",
     "question_translation": "Một tập hợp phải có thuộc tính nào?"
