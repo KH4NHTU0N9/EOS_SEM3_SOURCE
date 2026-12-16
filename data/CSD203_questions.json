@@ -9137,7 +9137,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Radix sort)\n\n📝 Dịch đề:\nThuật toán sắp xếp nào không dựa trên phép so sánh (not comparison-based) và sắp xếp các phần tử bằng cách phân phối chúng vào các thùng (buckets) dựa trên từng chữ số?\n\n📋 Dịch đáp án:\n- A: Quick sort\n- B: Merge sort\n- C: Heap sort\n- D: Radix sort\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích các thuật toán sắp xếp (CLRS §8.3):\n1. **Radix sort (Sắp xếp theo cơ số — Đáp án D):** Không so sánh trực tiếp hai phần tử với nhau mà phân phối các phần tử vào các thùng (*buckets*, ví dụ 10 thùng từ `0` đến `9` cho hệ thập phân) dựa trên giá trị của từng hàng chữ số (từ chữ số có trọng số thấp nhất LSD đến cao nhất MSD).\n2. Quick sort, Merge sort và Heap sort đều là các thuật toán sắp xếp dựa trên phép so sánh (*comparison-based sorting*).\n\n💡 Mẹo nhớ: Không dùng phép so sánh + phân phối vào các thùng theo từng chữ số (digits) = Radix Sort.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0085–L0092)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Thuật toán sắp xếp nào không dựa trên so sánh và sắp xếp các phần tử bằng cách phân phối chúng vào nhóm dựa trên\ntrên chữ số của họ?"
