@@ -11773,7 +11773,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: KMP)\n\n📝 Dịch đề:\nKhái niệm tiền tố (Prefix) và hậu tố (Suffix) được sử dụng trong thuật toán nào sau đây?\n\n📋 Dịch đáp án:\n- A: KMP (Knuth-Morris-Pratt)\n- B: Boyer-Moore\n- C: Brute Force\n- D: Advanced Brute Force\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Thuật toán Knuth-Morris-Pratt (KMP) xây dựng bảng tiền xử lý $\\pi$ (LPS - Longest Proper Prefix which is also Suffix).\n2. Bảng này xác định tiền tố thực sự dài nhất khớp với hậu tố của đoạn chuỗi con vừa so khớp, giúp thuật toán trượt mẫu tìm kiếm sang phải một cách thông minh mà không cần quay lui trên văn bản nguồn.\nDo đó, thuật toán ứng dụng là KMP (Đáp án A).\n\n💡 Mẹo nhớ: Khái niệm Prefix và Suffix dùng trong thuật toán so khớp chuỗi KMP.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0152–L0159)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Khái niệm tiền tố, hậu tố được sử dụng trong thuật toán nào sau đây?"
