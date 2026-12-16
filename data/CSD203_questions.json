@@ -2599,7 +2599,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: \"A\")\n\n📝 Dịch đề:\nTiền tố thực sự (proper prefix) dài nhất đồng thời cũng là hậu tố (suffix) của chuỗi \"ABCA\" là gì?\n\nA. \"ABC\"\nB. \"ABCA\"\nC. \"A\"\nD. \"AB\"\n\n📋 Dịch đáp án:\n- C: \"A\"\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích tiền tố thực sự (proper prefix) và hậu tố (suffix) của chuỗi `S = \"ABCA\"` (độ dài 4):\n1. **Các tiền tố thực sự (Proper prefixes - không gồm toàn bộ chuỗi):** `{\"A\", \"AB\", \"ABC\"}`.\n2. **Các hậu tố thực sự (Suffixes):** `{\"A\", \"CA\", \"BCA\"}`.\n3. Giao của hai tập hợp: `{\"A\"}`.\n4. Chuỗi con vừa là proper prefix vừa là suffix dài nhất là `\"A\"` (độ dài 1). Đáp án là **C**.\n\n💡 Mẹo nhớ: ABCA: Proper prefixes {A, AB, ABC}, Suffixes {A, CA, BCA} -> Giao chung dài nhất là 'A'.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0152–L0159)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Tiền tố thực sự (proper prefix) dài nhất đồng thời cũng là hậu tố (suffix) của chuỗi \"ABCA\" là gì?\n\nA. \"ABC\"\nB. \"ABCA\"\nC. \"A\"\nD. \"AB\"",
