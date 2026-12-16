@@ -1896,7 +1896,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: good)\n\n📝 Dịch đề:\nKết quả in ra của đoạn code dưới đây là gì?\n\n```python\ndef fact(n):\n    if n == 0:\n        return \"good\"\n    else:\n        return fact(n - 4)\n\nprint(fact(16))\n```\n\n📋 Dịch đáp án:\n- B: good\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo dõi chuỗi lời gọi đệ quy đuôi (tail recursion):\n- `fact(16)` trả về kết quả của `fact(12)`\n- `fact(12)` trả về kết quả của `fact(8)`\n- `fact(8)` trả về kết quả của `fact(4)`\n- `fact(4)` trả về kết quả của `fact(0)`\n- Khi `n == 0`, `fact(0)` trả về chuỗi `\"good\"`.\n- Vì không có phép nối chuỗi nào ở bước đệ quy, kết quả cuối cùng được trả về là `\"good\"` (Đáp án B).\n\n💡 Mẹo nhớ: Vì không có phép nối chuỗi nào ở bước đệ quy, kết quả cuối cùng được trả về là `\"good\"` (Đáp án B). → Chốt đáp án B (good).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code dưới đây là gì?\n\n```python\ndef fact(n):\n    if n == 0:\n        return \"good\"\n    else:\n        return fact(n - 4)\n\nprint(fact(16))\n```",
