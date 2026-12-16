@@ -6604,7 +6604,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: BADCE)\n\n📝 Dịch đề:\nCho đồ thị như hình vẽ. Kết quả duyệt theo chiều sâu (DFS) bắt đầu từ đỉnh B (ưu tiên thăm theo thứ tự ABC) là gì?\n\n📋 Dịch đáp án:\n- C: BADCE\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước duyệt theo chiều sâu DFS bắt đầu từ đỉnh `B`:\n1. Tại `B`: Kề với `A` và `C`. Chọn `A` trước theo thứ tự ABC (`B → A`).\n2. Tại `A`: Kề với `B, D, E`. Chọn `D` trước (`B → A → D`).\n3. Tại `D`: Kề với `A, C, E`. Chọn `C` trước (`B → A → D → C`).\n4. Tại `C`: Kề với `B, D` (đã thăm) → quay lui về `D` và đi sang `E` (`B → A → D → C → E`).\n5. Kết quả duyệt DFS là `BADCE` (Đáp án C).\n\n💡 Mẹo nhớ: Kết quả duyệt DFS là `BADCE` (Đáp án C). → Chốt đáp án C (BADCE).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0232–L0239)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cho đồ thị như hình vẽ. Kết quả duyệt theo chiều sâu (DFS) bắt đầu từ đỉnh B (ưu tiên thăm theo thứ tự ABC) là gì?",
