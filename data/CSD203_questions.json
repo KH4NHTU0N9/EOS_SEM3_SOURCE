@@ -4458,7 +4458,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: del A[2])\n\n📝 Dịch đề:\nDanh sách A được định nghĩa là `A = [1, 2, 3, 4, 5]`. Chọn phương án chứa các câu lệnh xóa phần tử ở giữa `3` khỏi A để A trở thành `[1, 2, 4, 5]`:\n\n📋 Dịch đáp án:\n- A: del A[2]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Lệnh `del A[2]` xóa phần tử tại chỉ số `2` (giá trị `3`) khỏi danh sách `A`, kết quả thu được `[1, 2, 4, 5]`.\n- Lưu ý: `A[2:2] = []` là phép gán slice rỗng tại vị trí 2 nên không xóa phần tử nào (phải viết `A[2:3] = []` mới xóa được `A[2]`).\n- Vậy đáp án đúng là A (`del A[2]`).\n\n💡 Mẹo nhớ: Vậy đáp án đúng là A (`del A[2]`). → Chốt đáp án A (del A[2]).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0013–L0020)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Danh sách A được định nghĩa là `A = [1, 2, 3, 4, 5]`. Chọn phương án chứa các câu lệnh xóa phần tử ở giữa `3` khỏi A để A trở thành `[1, 2, 4, 5]`:",
