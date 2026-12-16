@@ -3061,7 +3061,7 @@
     "slide_num": 95,
     "section": "Điền Khuyết (Fill-in-the-Blank)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "__________ determines the address of the next instruction to be executed. Usually, this involves adding a fixed number to the address of the previous instruction.",
     "question_translation": "__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường, bước này liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.",
     "type": "single",
