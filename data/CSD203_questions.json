@@ -3126,7 +3126,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 0, 5)\n\n📝 Dịch đề:\nCho chuỗi văn bản `S = \"1234512345\"` và mẫu `P = \"123\"`. Thuật toán đối sánh chuỗi vét cạn (Brute-force) trả về vị trí nào (chuỗi đánh chỉ số từ 0)?\n\n📋 Dịch đáp án:\n- D: 0, 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nThuật toán đối sánh chuỗi Brute-Force kiểm tra mẫu `P = \"123\"` tại mọi vị trí bắt đầu i từ `0` đến `len(S) - len(P) = 10 - 3 = 7`:\n- Tại chỉ số `i = 0`: `S[0:3] = \"123\"` khớp với `P`.\n- Tại chỉ số `i = 5`: `S[5:8] = \"123\"` khớp với `P`.\n- Vậy các vị trí xuất hiện của mẫu `P` trong `S` là `0, 5` (Đáp án D).\n\n💡 Mẹo nhớ: Vậy các vị trí xuất hiện của mẫu `P` trong `S` là `0, 5` (Đáp án D). → Chốt đáp án D (0, 5).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0184–L0191)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Cho chuỗi văn bản `S = \"1234512345\"` và mẫu `P = \"123\"`. Thuật toán đối sánh chuỗi vét cạn (Brute-force) trả về vị trí nào (chuỗi đánh chỉ số từ 0)?",
