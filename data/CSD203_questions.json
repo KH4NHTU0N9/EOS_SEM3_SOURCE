@@ -5753,7 +5753,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: C, A, B, D, F, E, G)\n\n📝 Dịch đề:\nCho đồ thị như hình vẽ. Kết quả duyệt theo chiều rộng (BFS) bắt đầu từ đỉnh C (theo thứ tự ABC) là gì?\n\n📋 Dịch đáp án:\n- C: C, A, B, D, F, E, G\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước duyệt theo chiều rộng BFS từ đỉnh `C`:\n1. Mức 0 (Đỉnh xuất phát): Thăm `C`.\n2. Mức 1 (Các đỉnh kề trực tiếp với `C` theo thứ tự chữ cái): Đỉnh `C` nối trực tiếp với `A, B, D, F` → thăm lần lượt `A, B, D, F`.\n3. Mức 2 (Các đỉnh kề chưa thăm của `A, B, D, F`):\n   - Từ `B` thăm đỉnh kề chưa thăm là `E`.\n   - Từ `D` thăm đỉnh kề chưa thăm là `G`.\n4. Thứ tự duyệt BFS là: `C, A, B, D, F, E, G` (Đáp án C).\n\n💡 Mẹo nhớ: Thứ tự duyệt BFS là: `C, A, B, D, F, E, G` (Đáp án C). → Chốt đáp án C (C, A, B, D, F, E, G).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0238–L0245)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cho đồ thị như hình vẽ. Kết quả duyệt theo chiều rộng (BFS) bắt đầu từ đỉnh C (theo thứ tự ABC) là gì?",
