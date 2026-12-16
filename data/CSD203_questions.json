@@ -2340,7 +2340,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 0xc)\n\n📝 Dịch đề:\nKết quả in ra của đoạn code chuyển đổi hệ cơ số 16 (Hexadecimal) dưới đây là gì?\n\n```python\nx = hex(12);\nprint(x)\n```\n\n📋 Dịch đáp án:\n- C: 0xc\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích hàm tích hợp `hex()` trong Python:\n1. Hàm `hex(n)` chuyển một số nguyên hệ thập phân sang chuỗi biểu diễn hệ thập lục phân (cơ số 16) có tiền tố `'0x'`.\n2. Trong hệ cơ số 16: `10 = a`, `11 = b`, `12 = c`, `13 = d`, `14 = e`, `15 = f`.\n3. Do đó `hex(12)` trả về chuỗi `'0xc'` (Đáp án C).\n\n💡 Mẹo nhớ: Do đó `hex(12)` trả về chuỗi `'0xc'` (Đáp án C). → Chốt đáp án C (0xc).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code chuyển đổi hệ cơ số 16 (Hexadecimal) dưới đây là gì?\n\n```python\nx = hex(12);\nprint(x)\n```",
