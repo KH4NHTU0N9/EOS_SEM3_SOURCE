@@ -3015,7 +3015,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: NonTail-Recursion)\n\n📝 Dịch đề:\nCho định nghĩa sau: \"Một hàm đệ quy trong đó câu lệnh đầu tiên là lời gọi đệ quy và sau đó các thao tác khác mới được thực hiện\". Đây là loại đệ quy gì?\n\n📋 Dịch đáp án:\n- B: NonTail-Recursion\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân biệt Tail-Recursion (Đệ quy đuôi) và NonTail-Recursion (Đệ quy phi đuôi):\n- Tail-Recursion: Lời gọi đệ quy là thao tác cuối cùng trong hàm, không còn phép tính nào phải thực hiện sau khi lời gọi đệ quy quay về.\n- NonTail-Recursion (hoặc Head Recursion): Lời gọi đệ quy được thực hiện trước, và sau khi lời gọi đệ quy trả về vẫn còn các thao tác/phép toán khác cần thực hiện.\n- Do đó định nghĩa trên mô tả NonTail-Recursion (Đáp án B).\n\n💡 Mẹo nhớ: Do đó định nghĩa trên mô tả NonTail-Recursion (Đáp án B). → Chốt đáp án B (NonTail-Recursion).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Stack Data Structure (L0029–L0036)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Cho định nghĩa sau: \"Một hàm đệ quy trong đó câu lệnh đầu tiên là lời gọi đệ quy và sau đó các thao tác khác mới được thực hiện\". Đây là loại đệ quy gì?",
