@@ -1008,7 +1008,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 4)\n\n📝 Dịch đề:\nKết quả xuất ra của đoạn mã sau là gì?\n\n```python\nlist = [1, 2, 3]\nlist.append([4, 5])\nprint(len(list))\n```\n\n📋 Dịch đáp án:\n- B: 4\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích phương thức `append()` của danh sách trong Python:\n1. Danh sách ban đầu `list = [1, 2, 3]` có 3 phần tử (`len = 3`).\n2. Phương thức `append(x)` thêm toàn bộ đối tượng `x` làm một phần tử duy nhất vào cuối danh sách.\n3. `list.append([4, 5])` thêm danh sách con `[4, 5]` như một phần tử thứ tư: `list = [1, 2, 3, [4, 5]]`.\n4. Vì vậy độ dài của `list` là `4` (Đáp án B).\nLưu ý: Chỉ khi dùng `extend([4, 5])` thì độ dài mới bằng 5.\n\n💡 Mẹo nhớ: append([4, 5]) thêm cả list con như 1 phần tử -> độ dài tăng từ 3 lên 4.",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của đoạn mã sau là gì?\n\n```python\nlist = [1, 2, 3]\nlist.append([4, 5])\nprint(len(list))\n```",
