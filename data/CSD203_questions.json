@@ -5531,7 +5531,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 2, 1, 0, 4, 3)\n\n📝 Dịch đề:\nCho đồ thị như hình vẽ. Kết quả duyệt theo chiều sâu (DFS - Depth First Traversal) bắt đầu từ đỉnh 2 (ưu tiên thứ tự tăng dần 1, 2, 3...) là gì?\n\n📋 Dịch đáp án:\n- D: 2, 1, 0, 4, 3\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nThực hiện duyệt theo chiều sâu DFS (Depth-First Search) bắt đầu từ đỉnh `2` (ưu tiên thăm đỉnh kề chưa thăm có nhãn số nhỏ trước):\n1. Xuất phát tại đỉnh `2`. Các đỉnh kề của `2` là `{1, 3}` → chọn đỉnh nhỏ hơn là `1`.\n2. Tại đỉnh `1`, các đỉnh kề chưa thăm là `{0, 3, 4}` → chọn đỉnh nhỏ nhất là `0`.\n3. Tại đỉnh `0`, các đỉnh kề là `{1, 4}`, trong đó `1` đã thăm → đi tiếp sang `4`.\n4. Tại đỉnh `4`, các đỉnh kề là `{0, 1, 3}`, trong đó `0` và `1` đã thăm → đi tiếp sang `3`.\n5. Tất cả 5 đỉnh đều đã được thăm. Thứ tự duyệt DFS là: `2, 1, 0, 4, 3` (Đáp án D).\n\n💡 Mẹo nhớ: Tất cả 5 đỉnh đều đã được thăm. Thứ tự duyệt DFS là: `2, 1, 0, 4, 3` (Đáp án D). → Chốt đáp án D (2, 1, 0, 4, 3).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0232–L0239)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cho đồ thị như hình vẽ. Kết quả duyệt theo chiều sâu (DFS - Depth First Traversal) bắt đầu từ đỉnh 2 (ưu tiên thứ tự tăng dần 1, 2, 3...) là gì?",
