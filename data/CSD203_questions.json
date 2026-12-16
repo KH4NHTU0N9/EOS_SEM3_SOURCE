@@ -9425,7 +9425,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Bubble sort)\n\n📝 Dịch đề:\nTrong thuật toán sắp xếp nào, các cặp phần tử kề nhau liên tiếp (consecutive adjacent pairs) trong mảng được đem so sánh với nhau?\n\n📋 Dịch đáp án:\n- A: Bubble sort\n- B: Selection sort\n- C: Merge sort\n- D: Quick sort\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích cơ chế hoạt động của **Bubble Sort (Sắp xếp nổi bọt)**:\n1. Bubble Sort duyệt qua mảng nhiều lượt; trong mỗi lượt, thuật toán liên tục **so sánh từng cặp phần tử đứng kề nhau (`A[j]` và `A[j + 1]`)** và hoán đổi chúng nếu chúng ngược thứ tự.\n2. Qua mỗi lượt, phần tử lớn nhất (hoặc nhỏ nhất) sẽ \"nổi\" dần về cuối mảng như bọt nước (Đáp án A).\n\n💡 Mẹo nhớ: So sánh và đổi chỗ các cặp phần tử kề nhau liên tiếp (consecutive adjacent pairs) = Bubble Sort.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0085–L0092)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Trong cách sắp xếp nào, các cặp phần tử liền kề nhau trong mảng được so sánh với nhau?"
