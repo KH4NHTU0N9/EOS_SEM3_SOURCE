@@ -10861,7 +10861,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 30)\n\n📝 Dịch đề:\nNếu chúng ta có 3 nút {A; B; C}, có thể tạo ra bao nhiêu cây nhị phân (Binary Tree) duy nhất?\n\n📋 Dịch đáp án:\n- A: 18\n- B: 15\n- C: 30\n- D: 6\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nCông thức đếm số cây nhị phân phân biệt với $n$ nút có nhãn khác nhau (Labeled Binary Trees):\n1. Số hình dạng cấu trúc cây nhị phân không nhãn khác nhau với $n$ nút được tính bằng số Catalan thứ $n$:\n   $$C_n = \\frac{1}{n+1} \\binom{2n}{n}$$\n   Với $n = 3$:\n   $$C_3 = \\frac{1}{3+1} \\binom{6}{3} = \\frac{20}{4} = 5 \\text{ cấu trúc hình dạng khác nhau.}$$\n2. Với mỗi cấu trúc hình dạng, vì 3 nút {A, B, C} là các phần tử phân biệt (labeled nodes), có $3! = 6$ cách gán các nhãn A, B, C vào 3 vị trí nút.\n3. Tổng số cây nhị phân duy nhất tạo được là:\n   $$\\text{Tổng số cây} = C_3 \\times 3! = 5 \\times 6 = 30 \\text{ cây (Đáp án C).}$$\n\n💡 Mẹo nhớ: Số cây nhị phân có nhãn = Catalan(n) * n! = 5 * 6 = 30 cây.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Nếu chúng ta có 3 nút {A; B; C), có thể tạo được bao nhiêu cây nhị phân (Binary Tree) duy nhất?"
