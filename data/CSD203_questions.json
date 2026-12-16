@@ -4051,7 +4051,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 2, 8)\n\n📝 Dịch đề:\nCho chuỗi `S = \"ABCDEFABCD\"` và chuỗi mẫu `P = \"CD\"`. Thuật toán đối sánh chuỗi KMP trả về vị trí nào (chuỗi đánh chỉ số từ 0)?\n\n📋 Dịch đáp án:\n- D: 2, 8\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nThuật toán đối sánh chuỗi KMP (Knuth-Morris-Pratt) tìm tất cả các vị trí xuất hiện của mẫu `P = \"CD\"` trong chuỗi `S = \"ABCDEFABCD\"` (đánh chỉ số từ `0`):\n- `S[0..1] = \"AB\"`\n- `S[2..3] = \"CD\"` → Khớp lần 1 tại chỉ số `2`.\n- `S[4..7] = \"EFAB\"`\n- `S[8..9] = \"CD\"` → Khớp lần 2 tại chỉ số `8`.\nVậy kết quả trả về là `2, 8` (Đáp án D).\n\n💡 Mẹo nhớ: Vậy kết quả trả về là `2, 8` (Đáp án D). → Chốt đáp án D (2, 8).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0184–L0191)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Cho chuỗi `S = \"ABCDEFABCD\"` và chuỗi mẫu `P = \"CD\"`. Thuật toán đối sánh chuỗi KMP trả về vị trí nào (chuỗi đánh chỉ số từ 0)?",
