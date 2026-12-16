@@ -12171,7 +12171,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: h + 1)\n\n📝 Dịch đề:\nSố lượng nút tối thiểu trong một cây nhị phân có chiều cao $h$ là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: h - 1\n- B: h + 1\n- C: h\n- D: 2^h - 1\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích số lượng nút tối thiểu của cây nhị phân chiều cao $h$ (với chiều cao $h$ tính bằng số cạnh trên đường đi dài nhất từ gốc tới lá, gốc ở mức $0$ — Goodrich & Tamassia §8.1.3):\n1. Để đạt chiều cao $h$ với ít nút nhất, mỗi mức từ mức $0$ đến mức $h$ chỉ cần chứa đúng **1 nút duy nhất** (cây suy biến thành một đường thẳng gồm $h$ cạnh nối tiếp nhau).\n2. Một đường đi đơn có $h$ cạnh sẽ đi qua đúng **$h + 1$ nút** (từ mức $0, 1, 2, \\dots, h$).\nDo đó, số lượng nút tối thiểu trong cây nhị phân chiều cao $h$ là $h + 1$ (Đáp án B).\n\n💡 Mẹo nhớ: Cây nhị phân chiều cao h (tính theo số cạnh): tối thiểu có h + 1 nút (cây lệch thẳng); tối đa có 2^(h+1) - 1 nút.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "Số nút tối thiểu trong một cây nhị phân có chiều cao h là bao nhiêu? B. h + 1. Nếu chiều cao được tính bằng số cạnh từ gốc đến nút lá sâu nhất, cây tối thiểu chỉ cần một nút ở mỗi mức, nên có tổng cộng h + 1 nút.",
     "question_translation": "Số nút tối thiểu trong cây nhị phân (Binary Tree) có chiều cao h là bao nhiêu?"
