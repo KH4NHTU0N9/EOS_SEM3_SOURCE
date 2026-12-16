@@ -4261,7 +4261,7 @@
     "slide_num": 129,
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "Choose the primary technology corresponding to each computer generation: (1) First generation, (2) Second generation, (3) Third generation.",
     "question_translation": "Chọn công nghệ chính tương ứng cho từng thế hệ máy tính: (1) Thế hệ thứ 1, (2) Thế hệ thứ 2, (3) Thế hệ thứ 3.",
     "type": "single",
