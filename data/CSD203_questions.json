@@ -1711,7 +1711,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 5)\n\n📝 Dịch đề:\nKết quả in ra của hàm đệ quy dưới đây khi truyền vào `n = 10` là gì?\n\n```python\ndef func(n):\n    if n < 2:\n        return 0\n    if n % 2 == 0:\n        return 1 + func(n - 1)\n    return func(n - 1)\n\nprint(func(10))\n```\n\n📋 Dịch đáp án:\n- B: 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích hàm đệ quy `func(n)`:\n- Điều kiện dừng: khi `n < 2` (tức `n = 1`) thì trả về `0`.\n- Với mỗi giá trị `n` từ `10` giảm về `2`: nếu `n` là số chẵn (`n % 2 == 0`) thì cộng thêm `1` vào kết quả đệ quy `func(n - 1)`, nếu `n` lẻ thì giữ nguyên `func(n - 1)`.\n- Như vậy hàm đếm số lượng các số chẵn trong đoạn `[2, 10]`, bao gồm `{2, 4, 6, 8, 10}` → có tất cả 5 số chẵn.\n- Kết quả in ra là `5` (Đáp án B).\n\n💡 Mẹo nhớ: Kết quả in ra là `5` (Đáp án B). → Chốt đáp án B (5).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của hàm đệ quy dưới đây khi truyền vào `n = 10` là gì?\n\n```python\ndef func(n):\n    if n < 2:\n        return 0\n    if n % 2 == 0:\n        return 1 + func(n - 1)\n    return func(n - 1)\n\nprint(func(10))\n```",
