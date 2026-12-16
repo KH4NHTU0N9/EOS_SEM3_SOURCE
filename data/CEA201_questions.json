@@ -10090,7 +10090,7 @@
     "slide_num": 290,
     "section": "Câu Hỏi Dài (Single Choice)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "What is the main benefit of a superscalar organization compared to a scalar organization?",
     "question_translation": "Lợi ích chính của tổ chức siêu vô hướng (superscalar) so với tổ chức vô hướng (scalar) là gì?",
     "type": "single",
