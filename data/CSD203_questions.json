@@ -9173,7 +9173,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Merge Sort)\n\n📝 Dịch đề:\nThuật toán sắp xếp nào chia mảng thành hai nửa một cách đệ quy ở vị trí giữa và sau đó trộn (merges) các nửa đã sắp xếp lại với nhau?\n\n📋 Dịch đáp án:\n- A: Quick Sort\n- B: Merge Sort\n- C: Heap Sort\n- D: Bubble Sort\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo quy trình Chia để trị của **Merge Sort** (CLRS §2.3.1):\n1. **Chia (Divide):** Chia mảng gồm $n$ phần tử tại điểm giữa thành hai nửa con, mỗi nửa có kích thước $\\approx n/2$.\n2. **Trị (Conquer):** Gọi đệ quy Merge Sort để sắp xếp từng nửa.\n3. **Kết hợp (Combine / Merge):** Trộn hai nửa đã được sắp xếp thành một mảng duy nhất có thứ tự (Đáp án B).\n\n💡 Mẹo nhớ: Chia đôi mảng ở chính giữa đệ quy rồi trộn (merge) hai nửa lại = Merge Sort.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0315–L0322)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Thuật toán sắp xếp nào chia mảng thành hai nửa theo cách đệ quy và sau đó hợp nhất chúng bằng cách sắp xếp từng nửa trong\ngiữa?"
