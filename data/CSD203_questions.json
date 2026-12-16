@@ -1748,7 +1748,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 8)\n\n📝 Dịch đề:\nKết quả in ra của đoạn code dưới đây là gì?\n\n```python\ndef rec(n):\n    if (n <= 0):\n        return n\n    else:\n        return n + rec(n - 2)\n\nprint(rec(5))\n```\n\n📋 Dịch đáp án:\n- C: 8\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nLần theo từng lời gọi đệ quy của `rec(5)` (chú ý trường hợp cơ sở trả về `n` chứ không phải `0`):\n- `rec(5) = 5 + rec(3)`\n- `rec(3) = 3 + rec(1)`\n- `rec(1) = 1 + rec(-1)`\n- `rec(-1)`: Vì `-1 <= 0` nên hàm trả về `n = -1`!\n- Thay ngược lên: `rec(5) = 5 + 3 + 1 + (-1) = 8` (Đáp án C).\n\n💡 Mẹo nhớ: Thay ngược lên: `rec(5) = 5 + 3 + 1 + (-1) = 8` (Đáp án C). → Chốt đáp án C (8).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code dưới đây là gì?\n\n```python\ndef rec(n):\n    if (n <= 0):\n        return n\n    else:\n        return n + rec(n - 2)\n\nprint(rec(5))\n```",
