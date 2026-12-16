@@ -3718,7 +3718,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 0.5)\n\n📝 Dịch đề:\nCho độ dài dữ liệu đầu vào (input) là 8 và độ dài dữ liệu đầu ra sau khi nén (output) là 4. Tỷ lệ nén dữ liệu (data compression rate) trong trường hợp này là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 8\n- B: 4\n- C: 1\n- D: 0.5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích công thức tính tỷ lệ nén dữ liệu (*Data Compression Rate / Ratio*) trong môn CSD203:\n1. Với kích thước ban đầu $\\text{Input} = 8$ và kích thước sau nén $\\text{Output} = 4$:\n   - Tỉ số dung lượng sau nén so với ban đầu (*Compression Ratio*): $\\frac{\\text{Output}}{\\text{Input}} = \\frac{4}{8} = 0.5$.\n   - Tỉ lệ dung lượng tiết kiệm được (*Space Savings / Compression Rate* theo Drozdek): $\\frac{\\text{Input} - \\text{Output}}{\\text{Input}} = \\frac{8 - 4}{8} = 0.5$.\n2. Cả hai cách định nghĩa đều cho kết quả chính xác là `0.5` (tương đương 50% — Đáp án D).\n\n💡 Mẹo nhớ: Input = 8, Output = 4 → Tỷ lệ nén = 4 / 8 = (8 - 4) / 8 = 0.5.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.4 (Huffman Coding & Text Compression) & David Salomon, Data Compression §1.1",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0011–L0018)",
     "theory_excerpt": "Huffman coding builds an optimal prefix-free binary code tree greedily using a min-priority queue of character frequencies. LZW dynamically builds a substring dictionary. Space Savings Compression Rate = (Input - Output) / Input.",
     "slide_comment": "",
     "question_translation": "Cho độ dài dữ liệu đầu vào (input data) là 8 và độ dài dữ liệu đầu ra (output data) sau khi nén là 4. Tỷ lệ nén dữ liệu (data compression rate) trong trường hợp này là bao nhiêu?",
