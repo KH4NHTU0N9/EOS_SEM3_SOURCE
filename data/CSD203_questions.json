@@ -1378,7 +1378,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 2)\n\n📝 Dịch đề:\nKết quả xuất ra của đoạn mã sau là gì?\n\n```python\nx = [1, 2, 2, 3, 4, 3, 5]\ny = x.count(3)\nprint(y)\n```\n\n📋 Dịch đáp án:\n- C: 2\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích phương thức `count()` của danh sách trong Python:\n1. Phương thức `list.count(value)` đếm số lần xuất hiện của `value` trong danh sách.\n2. Trong danh sách `x = [1, 2, 2, 3, 4, 3, 5]`, giá trị `3` xuất hiện tại chỉ số 3 và chỉ số 5 (tổng cộng 2 lần).\n3. Do đó `x.count(3)` trả về `2`. Lệnh `print(y)` in ra `2` (Đáp án C).\n\n💡 Mẹo nhớ: x.count(3) đếm số lần số 3 xuất hiện trong list -> 2 lần.",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của đoạn mã sau là gì?\n\n```python\nx = [1, 2, 2, 3, 4, 3, 5]\ny = x.count(3)\nprint(y)\n```",
