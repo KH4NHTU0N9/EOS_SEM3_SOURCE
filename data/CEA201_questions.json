@@ -4150,7 +4150,7 @@
     "slide_num": 126,
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "Consider the Boolean expression: A + (B · C). Which of the following expressions is equivalent to the given expression?",
     "question_translation": "Xét biểu thức Boolean: A + (B · C). Biểu thức nào sau đây tương đương với biểu thức đã cho?",
     "type": "single",
