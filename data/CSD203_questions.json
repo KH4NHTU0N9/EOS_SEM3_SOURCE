@@ -11191,7 +11191,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: A, C (A: list | C: tuple)\n\n📝 Dịch đề:\nTrong Python, những kiểu dữ liệu tích hợp (built-in types) nào sử dụng mảng (array) ở bên trong cấu trúc cài đặt? Chọn 2 đáp án đúng.\n\n📋 Dịch đáp án:\n- A: list (Danh sách)\n- B: dict (Từ điển)\n- C: tuple (Bộ dữ liệu không đổi)\n- D: set (Tập hợp)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích cấu trúc dữ liệu nội bộ trong CPython:\n1. **list:** Được cài đặt bằng một mảng con trỏ động (`dynamic array` - mảng các con trỏ trỏ tới các đối tượng Python). Cho phép truy xuất ngẫu nhiên theo chỉ số với thời gian $O(1)$ (Đáp án A).\n2. **tuple:** Được cài đặt bằng một mảng con trỏ có kích thước cố định (`fixed-size array`). Cho phép truy xuất phần tử theo chỉ số với thời gian $O(1)$ (Đáp án C).\n3. **dict** và **set:** Được cài đặt dựa trên cấu trúc bảng băm (Hash Table) với mảng bucket và cơ chế thăm dò mở (Open Addressing).\nDo đó, hai kiểu dữ liệu tích hợp sử dụng mảng nội bộ là `list` và `tuple`.\n\n💡 Mẹo nhớ: Trong Python, list (mảng động) và tuple (mảng cố định) là 2 kiểu dữ liệu dùng mảng nội bộ (array).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Trong Python, loại tích hợp nào sử dụng mảng bên trong? Chọn 2 câu trả lời đúng.",
