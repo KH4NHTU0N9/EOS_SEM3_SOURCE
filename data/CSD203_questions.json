@@ -13004,7 +13004,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: To ensure the algorithm always terminates.)\n\n📝 Dịch đề:\nVai trò của trường hợp cơ sở (base case) trong phương pháp đệ quy là gì? Chọn câu trả lời hợp lý nhất:\n\n📋 Dịch đáp án:\n- C: To ensure the algorithm always terminates.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích vai trò của điều kiện dừng / trường hợp cơ sở (Base case) trong đệ quy:\n1. Một hàm đệ quy gồm 2 phần: Base case (trường hợp cơ sở) và Recursive step (bước đệ quy).\n2. Nếu thiếu Base case, hàm sẽ tự gọi lại chính nó vô hạn lần dẫn đến lỗi tràn bộ nhớ ngăn xếp (`StackOverflowError` / `RecursionError`).\n3. Do đó, vai trò cốt lõi của Base case là đảm bảo thuật toán đệ quy luôn dừng lại (terminates) (Đáp án C).\n\n💡 Mẹo nhớ: Do đó, vai trò cốt lõi của Base case là đảm bảo thuật toán đệ quy luôn dừng lại (terminates) (Đáp án C). → Chốt đáp án C (To ensure the algorithm always terminates.).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0315–L0322)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Vai trò của trường hợp cơ sở (base case) trong phương pháp đệ quy là gì? Chọn câu trả lời hợp lý nhất:",
