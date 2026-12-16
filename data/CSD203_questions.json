@@ -1267,7 +1267,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: [3, 4])\n\n📝 Dịch đề:\nKết quả in ra của đoạn code cắt lát với chỉ số âm dưới đây là gì?\n\n```python\nb = [1, 2, 3, 4, 5]\nprint(b[-3:-1])\n```\n\n📋 Dịch đáp án:\n- C: [3, 4]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước phép cắt lát với chỉ số âm `b[-3:-1]`:\n1. Trong Python, danh sách `b = [1, 2, 3, 4, 5]` có các chỉ số âm tính từ cuối về đầu:\n   - `b[-5] = 1`, `b[-4] = 2`, `b[-3] = 3`, `b[-2] = 4`, `b[-1] = 5`.\n2. Cú pháp `b[-3:-1]` lấy các phần tử từ chỉ số `-3` đến trước chỉ số `-1` (tức chỉ lấy tại `-3` và `-2`, không bao gồm `b[-1]`):\n   - `b[-3] = 3` và `b[-2] = 4`.\n3. Kết quả in ra là `[3, 4]` (Đáp án C).\n\n💡 Mẹo nhớ: Kết quả in ra là `[3, 4]` (Đáp án C). → Chốt đáp án C ([3, 4]).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code cắt lát với chỉ số âm dưới đây là gì?\n\n```python\nb = [1, 2, 3, 4, 5]\nprint(b[-3:-1])\n```",
