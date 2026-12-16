@@ -10643,7 +10643,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 2^(n(n - 1) / 2))\n\n📝 Dịch đề:\nCho tập đỉnh `V = {v1, v2, ..., vn}` gồm `n` đỉnh phân biệt. Có bao nhiêu đồ thị đơn vô hướng (không nhất thiết liên thông) có thể được tạo thành từ tập đỉnh `V`?\n\n📋 Dịch đáp án:\n- D: 2^(n(n - 1) / 2)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích tổ hợp số lượng đồ thị đơn vô hướng trên `n` đỉnh:\n1. Với `n` đỉnh phân biệt, số lượng cặp đỉnh tối đa (số cạnh tối đa có thể có của đồ thị đầy đủ `K_n`) là:\n   - `E_max = C(n, 2) = n(n - 1) / 2`.\n2. Mỗi cạnh tiềm năng trong `n(n - 1) / 2` cặp đỉnh có 2 trạng thái độc lập: hoặc xuất hiện trong đồ thị, hoặc không xuất hiện.\n3. Do đó, tổng số đồ thị vô hướng có thể tạo thành là `2^(n(n - 1) / 2)` (Đáp án D).\n\n💡 Mẹo nhớ: Do đó, tổng số đồ thị vô hướng có thể tạo thành là `2^(n(n - 1) / 2)` (Đáp án D). → Chốt đáp án D (2^(n(n - 1) / 2)).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Dijkstra's Algorithm to find Shortest Paths from a Source to all (L0210–L0217)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cho tập đỉnh `V = {v1, v2, ..., vn}` gồm `n` đỉnh phân biệt. Có bao nhiêu đồ thị đơn vô hướng (không nhất thiết liên thông) có thể được tạo thành từ tập đỉnh `V`?",
