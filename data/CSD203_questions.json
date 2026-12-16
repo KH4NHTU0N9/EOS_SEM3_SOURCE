@@ -4606,7 +4606,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 64)\n\n📝 Dịch đề:\nSố lượng phần tử trong ma trận trọng số (weighted matrix) của một đồ thị có 8 đỉnh là bao nhiêu?\n\n📋 Dịch đáp án:\n- D: 64\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nVới đồ thị có V = 8 đỉnh, ma trận trọng số có kích thước 8 × 8 = 64 phần tử (Đáp án D).\n\n💡 Mẹo nhớ: Với đồ thị có V = 8 đỉnh, ma trận trọng số có kích thước 8 × 8 = 64 phần tử (Đáp án D). → Chốt đáp án D (64).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0349–L0356)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Số lượng phần tử trong ma trận trọng số (weighted matrix) của một đồ thị có 8 đỉnh là bao nhiêu?",
