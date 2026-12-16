@@ -11521,7 +11521,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: KMP)\n\n📝 Dịch đề:\nKhái niệm tiền tố (Prefix) và hậu tố (Suffix) được sử dụng làm nền tảng trong thuật toán so khớp chuỗi nào sau đây?\n\n📋 Dịch đáp án:\n- A: KMP (Knuth-Morris-Pratt)\n- B: Boyer-Moore\n- C: Brute Force (Vét cạn)\n- D: Advanced Brute Force\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Thuật toán KMP (Knuth-Morris-Pratt):** Sử dụng mảng tiền tố (Prefix Table hay hàm $\\pi$ / LPS array - Longest Prefix Suffix).\n2. Mảng LPS tính toán trước độ dài của tiền tố thực sự dài nhất đồng thời cũng là hậu tố của mẫu tìm kiếm. Khi xảy ra không khớp (mismatch), KMP sử dụng thông tin này để dịch chuyển con trỏ mẫu mà không bao giờ cần phải lùi con trỏ trên văn bản.\n3. Boyer-Moore ngược lại dựa trên quy tắc ký tự xấu (Bad Character) và hậu tố tốt (Good Suffix), duyệt chuỗi từ phải sang trái.\nDo đó, thuật toán dựa trên tiền tố và hậu tố là KMP (Đáp án A).\n\n💡 Mẹo nhớ: KMP sử dụng bảng tiền tố và hậu tố (Longest Prefix Suffix - LPS) để tránh lùi con trỏ.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0152–L0159)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Khái niệm tiền tố, hậu tố được sử dụng trong thuật toán nào sau đây?"
