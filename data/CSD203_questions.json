@@ -8741,7 +8741,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Priority Queue)\n\n📝 Dịch đề:\nCấu trúc dữ liệu nào đóng vai trò then chốt để xây dựng cây mã hóa Huffman (Huffman tree)?\n\n📋 Dịch đáp án:\n- A: Stack\n- B: Queue\n- C: Priority Queue\n- D: Trie\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích thuật toán xây dựng **Cây Huffman** (CLRS §16.3 / Goodrich §13.4):\n1. Tại mỗi bước, thuật toán Huffman cần trích xuất nhanh **2 nút có tần số xuất hiện nhỏ nhất** (`extract_min` 2 lần), gộp chúng thành một nút cha mới có tần số bằng tổng hai tần số con, rồi chèn nút cha đó trở lại tập hợp.\n2. Cấu trúc dữ liệu chuyên dụng hỗ trợ lấy phần tử có độ ưu tiên (tần số) nhỏ nhất và chèn phần tử mới trong thời gian $O(\\log n)$ chính là **Hàng đợi ưu tiên (Priority Queue / Min-Heap)** (Đáp án C).\n\n💡 Mẹo nhớ: Xây dựng cây Huffman cần liên tục lấy ra 2 nút có tần số nhỏ nhất → dùng Priority Queue (Min-Heap).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.4 (Huffman Coding & Text Compression) & David Salomon, Data Compression §1.1",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0015–L0022)",
     "theory_excerpt": "Huffman coding builds an optimal prefix-free binary code tree greedily using a min-priority queue of character frequencies. LZW dynamically builds a substring dictionary. Space Savings Compression Rate = (Input - Output) / Input.",
     "slide_comment": "",
     "question_translation": "Cấu trúc dữ liệu nào là quan trọng để xây dựng cây Huffman?"
