@@ -8413,7 +8413,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Linear search)\n\n📝 Dịch đề:\nThuật toán nào sau đây KHÔNG chia danh sách thành các phần nhỏ hơn trong quá trình thực thi?\n\n📋 Dịch đáp án:\n- A: Merge Sort (Sắp xếp trộn)\n- B: Binary search (Tìm kiếm nhị phân)\n- C: Quick Sort (Sắp xếp nhanh)\n- D: Linear search (Tìm kiếm tuyến tính)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Linear search (Tìm kiếm tuyến tính):** Quét tuần tự từng phần tử từ vị trí $0$ đến $n-1$ trên danh sách ban đầu cho đến khi tìm thấy khóa hoặc hết mảng. Thuật toán hoàn toàn không phân chia danh sách thành các mảng con (does not divide the list).\n2. Các thuật toán còn lại đều thuộc nhóm phân chia danh sách:\n   - `Merge Sort`: Chia mảng thành 2 nửa bằng nhau rồi đệ quy sắp xếp.\n   - `Quick Sort`: Phân hoạch mảng quanh pivot thành 2 phần (nhỏ hơn và lớn hơn).\n   - `Binary Search`: Chia đôi phạm vi tìm kiếm tại mỗi bước.\nDo đó, đáp án đúng là D: Linear search.\n\n💡 Mẹo nhớ: Linear search duyệt tuần tự, không phân chia danh sách (does not divide the list).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — LinkList (L0365–L0372)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Thuật toán nào sau đây không chia danh sách?"
