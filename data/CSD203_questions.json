@@ -10534,7 +10534,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: get())\n\n📝 Dịch đề:\nXét bài toán đếm số lần xuất hiện của các từ trong một tài liệu văn bản. Thao tác bản đồ (Map / Dictionary operation) nào nên được sử dụng để kiểm tra và lấy tần suất hiện tại của một từ?\n\n📋 Dịch đáp án:\n- A: get()\n- B: keys()\n- C: popitem()\n- D: value()\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khi đếm tần suất từ vựng bằng Map/Dictionary, với mỗi từ `word`, ta cần kiểm tra xem từ đó đã có trong từ điển chưa:\n   - Nếu đã có, lấy số lần xuất hiện hiện tại và cộng thêm 1.\n   - Nếu chưa có, trả về giá trị mặc định là 0.\n2. Phương thức `map.get(key, default)` (trong Python là `dict.get(word, 0) + 1`):\n   - Cho phép tra cứu giá trị an toàn mà không gây ra ngoại lệ `KeyError` nếu từ đó chưa từng xuất hiện.\n3. Các thao tác khác:\n   - `keys()`: Trả về danh sách tất cả các khóa.\n   - `popitem()`: Xóa và trả về một cặp khóa-giá trị ngẫu nhiên.\nDo đó, thao tác trọng tâm cần dùng là `get()` (Đáp án A).\n\n💡 Mẹo nhớ: Đếm tần suất từ trong tài liệu luôn dùng map.get(word, 0) + 1.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §10.1 (Maps) & §10.5 (Sets) & Python 3 Official Documentation (dict, set)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0348–L0355)",
     "theory_excerpt": "Maps/Dictionaries store unique keys mapped to values (re-inserting an existing key overwrites its value; dict.get(k, default) handles counting). Sets disallow duplicates and support discard(e) safely without raising KeyError.",
     "slide_comment": "",
     "question_translation": "Hãy xem xét vấn đề đếm số lần xuất hiện của các từ trong tài liệu. Hoạt động bản đồ gì\nnên sử dụng?"
