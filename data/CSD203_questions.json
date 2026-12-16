@@ -12387,7 +12387,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: N- 1)\n\n📝 Dịch đề:\nNếu một cây nhị phân (hoặc cây bất kỳ) có $N$ nút, thì nó có bao nhiêu cạnh (edges)?\n\n📋 Dịch đáp án:\n- A: N- 1\n- B: N\n- C: N+1\n- D: 2N\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo tính chất cơ bản của mọi **Cây (Tree)** trong lý thuyết đồ thị (Goodrich & Tamassia, *DSAP* Proposition 8.3 / CLRS Theorem B.2):\n1. Mọi nút trong cây — ngoại trừ duy nhất **nút gốc (`root`)** — đều có đúng **1 cạnh đi lên nối nó với nút cha** của mình.\n2. Vì có $N$ nút và chỉ có $1$ nút gốc không có cha, tổng số cạnh trong cây luôn bằng đúng:\n   $$E = N - 1$$\nDo đó, cây có $N$ nút luôn có `N - 1` cạnh (Đáp án A).\n\n💡 Mẹo nhớ: Định lý cơ bản về Cây: Một cây liên thông có N nút luôn có đúng N - 1 cạnh.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "Nếu một cây nhị phân có N nút thì cây đó có bao nhiêu cạnh? A. N - 1. Mọi cây có N nút đều có đúng N - 1 cạnh vì mỗi nút, ngoại trừ nút gốc, có một cạnh nối với nút cha.",
     "question_translation": "Nếu cây nhị phân (Binary Tree) có N nút thì nó có bao nhiêu cạnh?"
