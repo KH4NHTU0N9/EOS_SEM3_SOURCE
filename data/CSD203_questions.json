@@ -12603,7 +12603,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 4)\n\n📝 Dịch đề:\nTrong một cây (2,4) (hay cây 2-3-4), mỗi nút trong (internal node) có thể có tối đa bao nhiêu nút con?\n\n📋 Dịch đáp án:\n- A: 2\n- B: 3\n- C: 4\n- D: 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa cấu trúc **Cây tìm kiếm đa nhánh (2,4) Tree / 2-3-4 Tree** (Goodrich & Tamassia §11.5):\n1. Trong cây $(2, 4)$, mọi nút trong (*internal node*) được phép lưu trữ từ $1$ đến $3$ khóa (*keys*).\n2. Tương ứng với số khóa đó, mỗi nút trong phải có số nút con $c$ thỏa mãn:\n   $$2 \\le c \\le 4$$\n   (tức mỗi nút trong là nút 2-con, 3-con, hoặc 4-con).\nDo đó, số lượng nút con **tối đa** của một nút trong là `4` (Đáp án C).\n\n💡 Mẹo nhớ: Cây (2,4) (hay 2-3-4 tree): mỗi nút trong có tối thiểu 2 con và tối đa 4 con (chứa tối đa 3 khóa).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §10.4 (Skip Lists), §11.5 ((2,4) Trees), §11.6 (Red-Black Trees) & CLRS Ch. 13",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0078–L0085)",
     "theory_excerpt": "Red-Black Trees (root always Black) and AVL Trees guarantee O(log n) worst-case search (Splay Trees offer O(log n) amortized). (2,4) Trees have internal nodes with 2 to 4 children. Skip lists scan forward while x > key(curr).",
     "slide_comment": "Trong cây (2,4), một internal node có thể có tối đa bao nhiêu node con? C. 4 → Tối đa 4 node con. Cây (2,4) cho phép mỗi internal node có từ 2 đến 4 children.",
     "question_translation": "Trong cây (2,4), một nút trong có thể có tối đa bao nhiêu nút con?"
