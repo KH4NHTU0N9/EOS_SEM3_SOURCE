@@ -1452,7 +1452,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: [1, 1, 1, 1, 1])\n\n📝 Dịch đề:\nKết quả in ra của đoạn code nhân bản danh sách trong Python dưới đây là gì?\n\n```python\nb = [1] * 5\nprint(b)\n```\n\n📋 Dịch đáp án:\n- A: [1, 1, 1, 1, 1]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước thực thi:\n1. Trong Python, toán tử `*` áp dụng lên một list `[1] * 5` sẽ lặp lại phần tử trong list đó `5` lần (list replication), chứ không phải nhân giá trị số học.\n2. Do đó `b` trở thành danh sách gồm 5 số 1: `[1, 1, 1, 1, 1]`.\n3. Kết quả `print(b)` là `[1, 1, 1, 1, 1]` (Đáp án A).\n\n💡 Mẹo nhớ: Kết quả `print(b)` là `[1, 1, 1, 1, 1]` (Đáp án A). → Chốt đáp án A ([1, 1, 1, 1, 1]).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code nhân bản danh sách trong Python dưới đây là gì?\n\n```python\nb = [1] * 5\nprint(b)\n```",
