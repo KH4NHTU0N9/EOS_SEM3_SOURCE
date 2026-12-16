@@ -11593,7 +11593,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: O(log n))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian của thuật toán Tìm kiếm nhị phân (Binary search) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(n)\n- B: O(log n)\n- C: O(n2)\n- D: O(n log n)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích độ phức tạp của **Binary Search** (CLRS Ex. 2.3-5):\n1. Trên mảng đã sắp xếp có $n$ phần tử, mỗi bước so sánh với phần tử giữa (`mid`) giúp loại bỏ một nửa không gian tìm kiếm còn lại ($n \\to n/2 \\to n/4 \\dots \\to 1$).\n2. Số bước tối đa cần thực hiện là $\\lfloor \\log_2 n \\rfloor + 1$, nên độ phức tạp thời gian là $O(\\log n)$ (Đáp án B).\n\n💡 Mẹo nhớ: Binary Search chia đôi không gian tìm kiếm sau mỗi lần so sánh → O(log n).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Độ phức tạp của thuật toán tìm kiếm nhị phân là"
