@@ -6896,7 +6896,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: O(n))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian để tìm độ sâu (depth) của một nút trong cây tổng quát (general tree) có $n$ nút là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(1)\n- B: O(logn)\n- C: O(n)\n- D: O(nlogn)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích độ phức tạp tìm độ sâu của một nút `p` trong cây tổng quát (Goodrich & Tamassia, *DSAP* §8.1.3):\n1. Độ sâu (`depth`) của nút `p` là số tổ tiên của `p` (không tính chính `p`), được tính bằng cách đi ngược từ `p` qua con trỏ `parent` lên tới gốc `root` (hoặc tìm nút `p` từ gốc).\n2. Trong trường hợp xấu nhất, cây tổng quát có thể bị suy biến thành một chuỗi thẳng dạng danh sách liên kết có chiều cao $h = n - 1$.\n3. Khi đó, số bước đi từ nút lá sâu nhất lên gốc (hoặc duyệt tìm nút) tỉ lệ tuyến tính với tổng số nút $n$, dẫn đến độ phức tạp thời gian trường hợp xấu nhất là $O(n)$ (Đáp án C).\n\n💡 Mẹo nhớ: Cây tổng quát không đảm bảo cân bằng nên chiều cao tối đa là O(n) → tìm độ sâu của nút tốn O(n).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0080–L0087)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Độ phức tạp về thời gian để tìm độ sâu của một nút trong cây tổng quát là bao nhiêu?"
