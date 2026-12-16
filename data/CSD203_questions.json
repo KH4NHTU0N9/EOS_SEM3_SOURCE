@@ -13956,7 +13956,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Recursive calls are expensive (inefficient) as they take up a lot of memory and time)\n\n📝 Dịch đề:\nNhược điểm lớn nhất của việc sử dụng đệ quy (Recursion) là gì?\n\n📋 Dịch đáp án:\n- A: Recursive calls are expensive (inefficient) as they take up a lot of memory and time\n- B: Sequence generation is more difficult with recursion than using some nested iteration.\n- C: A complex task can not be broken down into simpler sub-problems using recursion.\n- D: None of these\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nChi phí của đệ quy: Mỗi lời gọi đệ quy đều đòi hỏi tài nguyên bộ nhớ để duy trì khung ngăn xếp (Stack Frame) và chi phí chuyển đổi ngữ cảnh hàm. Do đó lời gọi đệ quy tốn kém tài nguyên bộ nhớ và thời gian so với vòng lặp (Đáp án A).\n\n💡 Mẹo nhớ: Nhược điểm của đệ quy: Chi phí gọi hàm đắt đỏ (expensive in time & memory).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0315–L0322)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Nhược điểm của đệ quy là gì?"
