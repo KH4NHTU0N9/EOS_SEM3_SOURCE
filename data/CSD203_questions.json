@@ -16151,7 +16151,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: The pattern is longer than text)\n\n📝 Dịch đề:\nGiả định nào sau đây KHÔNG phải là một giả định hợp lệ để áp dụng thuật toán so khớp chuỗi Rabin-Karp?\n\n📋 Dịch đáp án:\n- A: Text and pattern are strings (Văn bản và mẫu tìm kiếm là các chuỗi ký tự)\n- B: A fast hash function is available (Có sẵn một hàm băm cuộn rolling hash tính toán nhanh)\n- C: Only lowercase characters are used (Giả định về bảng ký tự)\n- D: The pattern is longer than text (Mẫu tìm kiếm dài hơn văn bản cần tìm)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Thuật toán Rabin-Karp:** Tìm kiếm mẫu $P$ có độ dài $m$ bên trong văn bản $T$ có độ dài $n$.\n2. Điều kiện tiên quyết hợp lệ là độ dài của mẫu phải nhỏ hơn hoặc bằng độ dài của văn bản ($m \\le n$). Nếu mẫu dài hơn văn bản ($m > n$), mẫu chắc chắn không thể xuất hiện trong văn bản, thuật toán không có ý nghĩa để áp dụng.\n3. Do đó, giả định mẫu dài hơn văn bản (\"The pattern is longer than text\") là hoàn toàn không hợp lệ (Đáp án D).\n\n💡 Mẹo nhớ: Mẫu tìm kiếm không thể dài hơn văn bản nguồn (pattern cannot be longer than text).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0155–L0162)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Giả định nào sau đây không phải là giả định hợp lệ để áp dụng thuật toán Rabin-Karp?"
