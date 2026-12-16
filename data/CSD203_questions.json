@@ -13992,7 +13992,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: All of the others)\n\n📝 Dịch đề:\nNhững đặc tính nào sau đây là đặc tính chuẩn của cấu trúc dữ liệu cây (Tree)?\n\n📋 Dịch đáp án:\n- A: One node is marked as Root node (Có một nút đặc biệt được chỉ định làm nút Gốc)\n- B: Every node other than the root is associated with one parent node (Mỗi nút ngoại trừ nút gốc đều liên kết với đúng một nút cha)\n- C: Each node can have an arbitrary number of child nodes (Mỗi nút có thể có số lượng nút con tùy ý)\n- D: All of the others (Tất cả các đặc tính trên)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa chuẩn của Cây tổng quát (General Tree):\n1. Luôn tồn tại một nút gốc duy nhất (Root node) không có nút cha (Mệnh đề A đúng).\n2. Mọi nút khác nút gốc đều có duy nhất đúng một nút cha (Unique parent - Mệnh đề B đúng).\n3. Mỗi nút có thể có 0, 1 hoặc nhiều nút con tùy ý (Mệnh đề C đúng).\nVì cả A, B, C đều là những đặc tính nền tảng cấu thành nên cấu trúc cây, đáp án đúng là D: All of the others.\n\n💡 Mẹo nhớ: Cây có 1 gốc, các nút khác có đúng 1 cha, và có thể có nhiều con -> Chọn All of the others.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Cây có đặc tính gì"
