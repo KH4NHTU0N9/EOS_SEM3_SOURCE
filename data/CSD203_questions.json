@@ -7184,7 +7184,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: A node with no children.)\n\n📝 Dịch đề:\nNút lá (leaf node) trong một cây tổng quát là gì?\n\n📋 Dịch đáp án:\n- A: A node with only one child. (Nút chỉ có một nút con)\n- B: A node with no children. (Nút không có nút con nào)\n- C: A node with more than two children. (Nút có nhiều hơn hai nút con)\n- D: A node with exactly two children. (Nút có đúng hai nút con)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa chuẩn về cấu trúc dữ liệu Cây (Goodrich & Tamassia, *DSAP* §8.1.1):\n1. **Nút lá (Leaf node / External node):** Là nút **không có bất kỳ nút con nào** (số lượng con bằng `0`).\n2. **Nút trong (Internal node):** Là nút có ít nhất một nút con ($\\ge 1$ con).\nDo đó, nút lá là nút không có nút con nào (Đáp án B).\n\n💡 Mẹo nhớ: Leaf node (External node) = nút ở tận cùng nhánh, không có nút con nào (0 children).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0081–L0088)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Nút lá trong cây tổng quát là gì?"
