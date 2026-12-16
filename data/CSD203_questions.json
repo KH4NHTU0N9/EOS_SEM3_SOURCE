@@ -12063,7 +12063,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Black)\n\n📝 Dịch đề:\nTrong cây Đỏ-Đen (Red-Black tree), màu của nút gốc (root) luôn là màu gì?\n\n📋 Dịch đáp án:\n- A: Red (Đỏ (Red))\n- B: Black (Đen (Black))\n- C: Either Red or Black (Đỏ hoặc Đen đều được)\n- D: Leaf color depends (Phụ thuộc vào màu nút lá)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo 5 tính chất bất biến của **Cây Đỏ-Đen (Red-Black Tree)** (CLRS §13.1 / Goodrich §11.6):\n1. Mỗi nút có màu Đỏ (`Red`) hoặc Đen (`Black`).\n2. **Tính chất gốc (Root Property):** **Nút gốc (`root`) bắt buộc luôn phải có màu Đen (`Black`)**.\n3. Các nút lá `NIL` có màu Đen; con của một nút Đỏ phải có màu Đen; và mọi đường đi từ một nút xuống các lá hậu duệ có cùng số lượng nút Đen (*black-height*) (Đáp án B).\n\n💡 Mẹo nhớ: Quy tắc bất biến của Red-Black Tree: Nút gốc (Root) luôn luôn có màu Đen (Black).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §10.4 (Skip Lists), §11.5 ((2,4) Trees), §11.6 (Red-Black Trees) & CLRS Ch. 13",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0080–L0087)",
     "theory_excerpt": "Red-Black Trees (root always Black) and AVL Trees guarantee O(log n) worst-case search (Splay Trees offer O(log n) amortized). (2,4) Trees have internal nodes with 2 to 4 children. Skip lists scan forward while x > key(curr).",
     "slide_comment": "Trong cây Đỏ-Đen (Red-Black Tree), nút gốc có màu gì? B. Màu đen (Black). Theo tính chất của Red-Black Tree, nút gốc luôn phải có màu đen để duy trì sự cân bằng của cây.",
     "question_translation": "Ở cây đỏ đen, rễ có màu gì?"
