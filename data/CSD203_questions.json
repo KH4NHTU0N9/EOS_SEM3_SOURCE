@@ -13667,7 +13667,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: The array should be sorted)\n\n📝 Dịch đề:\nĐiều kiện tiên quyết để áp dụng thuật toán tìm kiếm nhị phân (binary search) trên một mảng là gì?\n\n📋 Dịch đáp án:\n- A: The array should not be too long (Mảng không được quá dài)\n- B: The array should not be short long (Mảng không được quá ngắn)\n- C: The array should be sorted (Mảng phải được sắp xếp sẵn (The array should be sorted))\n- D: The array should not be sorted (Mảng không được sắp xếp)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích điều kiện của **Binary Search**:\n1. Tìm kiếm nhị phân dựa vào thứ tự tăng/giảm của các phần tử để quyết định rẽ sang nửa trái hay nửa phải sau khi so sánh với phần tử giữa `A[mid]`.\n2. Do đó, điều kiện bắt buộc để áp dụng Binary Search là **mảng phải được sắp xếp sẵn (`The array should be sorted`)** (Đáp án C).\n\n💡 Mẹo nhớ: Binary Search chỉ hoạt động chính xác trên mảng đã được sắp xếp (The array should be sorted).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Điều kiện áp dụng tìm kiếm nhị phân trong mảng là gì?"
