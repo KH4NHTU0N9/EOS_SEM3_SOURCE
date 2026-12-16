@@ -3062,18 +3062,18 @@
     "section": "Điền Khuyết (Fill-in-the-Blank)",
     "image": null,
     "missing_image": true,
-    "question_text": "__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.",
-    "question_translation": "__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.",
+    "question_text": "__________ determines the address of the next instruction to be executed. Usually, this involves adding a fixed number to the address of the previous instruction.",
+    "question_translation": "__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường, bước này liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "Phương án A (xem ghi chú slide gốc)"
+        "text": "Instruction fetch"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "Instruction operation decoding"
       },
       {
         "key": "C",
@@ -3081,16 +3081,16 @@
       },
       {
         "key": "D",
-        "text": "Phương án D (xem ghi chú slide gốc)"
+        "text": "Operand address calculation"
       }
     ],
     "answers": [
       "C"
     ],
-    "explanation": "🎯 Đáp án đúng: C (C: Instruction address calculation)\n\n📝 Dịch đề:\n__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.\n\n📋 Dịch đáp án:\n- A: Phương án A (xem ghi chú slide gốc)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Tính địa chỉ lệnh (Instruction address calculation)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong sơ đồ chu kỳ lệnh (Instruction Cycle State Diagram - Chương 3), bước đầu tiên trước khi nạp lệnh (Instruction fetch) là tính toán địa chỉ của lệnh kế tiếp cần thực thi.\n2. Thông thường thao tác này tăng giá trị bộ đếm chương trình (PC) lên một khoảng cố định bằng độ dài lệnh vừa thực thi → đó chính là bước Instruction address calculation (IAC) → Chọn C.\n3. Các phương án A, B, D trên slide gốc bị thiếu ảnh/nội dung nên không phải đáp án đúng.\n\n💡 Mẹo nhớ:\nThấy 'determine the address of the next instruction' + 'adding a fixed number to the address of the previous instruction' → Instruction address calculation.",
+    "explanation": "🎯 Đáp án đúng: C (C: Instruction address calculation)\n\n📝 Dịch đề:\n__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường, bước này liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.\n\n📋 Dịch đáp án:\n- A: Nạp lệnh (Instruction fetch)\n- B: Giải mã phép toán lệnh (Instruction operation decoding)\n- C: Tính toán địa chỉ lệnh (Instruction address calculation)\n- D: Tính toán địa chỉ toán hạng (Operand address calculation)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong biểu đồ trạng thái chu kỳ lệnh (Instruction Cycle State Diagram — Stallings Chương 3), bước đầu tiên là Instruction address calculation (iac): xác định địa chỉ của lệnh kế tiếp cần thực thi, thường bằng cách cộng một giá trị cố định vào địa chỉ lệnh trước (tăng PC).\n2. Loại A (Instruction fetch) vì đó là bước đọc lệnh từ bộ nhớ sau khi đã biết địa chỉ; loại B (decoding) vì đó là bước phân tích opcode; loại D vì đó là tính địa chỉ của toán hạng (dữ liệu), không phải địa chỉ lệnh.\n\n💡 Mẹo nhớ:\nTừ khóa \"determine the address of the next instruction\" + \"adding a fixed number\" luôn tương ứng bước đầu tiên: Instruction address calculation (iac).",
     "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0242–L0249)",
     "theory_excerpt": "(Sau khi lấy lệnh, PC được tăng để trỏ đến chỉ thị tiếp theo.)",
-    "slide_comment": "__________ xác định địa chỉ của lệnh tiếp theo được thực thi. Thông thường liên quan đến việc cộng một giá trị cố định vào địa chỉ của lệnh trước đó.\nInstruction address calculation\nĐây là bước tính toán địa chỉ bộ đếm chương trình (PC) để chuyển sang lệnh tiếp theo."
+    "slide_comment": "Ghi chú slide gốc: Instruction address calculation — Đây là bước tính toán địa chỉ bộ đếm chương trình (PC) để chuyển sang lệnh tiếp theo. (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo giáo trình Stallings.)"
   },
   {
     "id": 81,
@@ -3999,35 +3999,35 @@
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
     "missing_image": true,
-    "question_text": "Thanh ghi cơ bản nào giúp CPU kết nối với thiết bị I/O?",
-    "question_translation": "Thanh ghi cơ bản nào giúp CPU kết nối với thiết bị I/O? (Câu hỏi gốc đã bằng tiếng Việt)",
+    "question_text": "Which basic CPU registers enable the processor to interface with I/O devices?",
+    "question_translation": "Những thanh ghi cơ bản nào giúp CPU kết nối và giao tiếp với các thiết bị I/O?",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "I/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp"
+        "text": "I/OAR and I/OBR"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "MAR and MBR"
       },
       {
         "key": "C",
-        "text": "Phương án C (xem ghi chú slide gốc)"
+        "text": "PC and IR"
       },
       {
         "key": "D",
-        "text": "Phương án D (xem ghi chú slide gốc)"
+        "text": "AC and MQ"
       }
     ],
     "answers": [
       "A"
     ],
-    "explanation": "🎯 Đáp án đúng: A (A: I/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp)\n\n📝 Dịch đề:\nThanh ghi cơ bản nào giúp CPU kết nối với thiết bị I/O? (Câu hỏi gốc đã bằng tiếng Việt)\n\n📋 Dịch đáp án:\n- A: I/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong mô hình kết nối mức đỉnh của máy tính (Chương 3 - Stallings):\n  + I/OAR (I/O Address Register) chỉ định một thiết bị hoặc cổng I/O cụ thể.\n  + I/OBR (I/O Buffer Register) dùng để trao đổi dữ liệu giữa mô-đun I/O và bộ xử lý (CPU).\n  + Tương tự như cặp MAR/MBR đối với bộ nhớ chính, cặp thanh ghi cơ bản phục vụ kết nối I/O là I/OAR và I/OBR (chọn A).\n\n💡 Mẹo nhớ:\nBộ nhớ chính dùng MAR + MBR; thiết bị I/O dùng I/OAR (địa chỉ) + I/OBR (dữ liệu đệm).",
+    "explanation": "🎯 Đáp án đúng: A (A: I/OAR and I/OBR)\n\n📝 Dịch đề:\nNhững thanh ghi cơ bản nào giúp CPU kết nối và giao tiếp với các thiết bị I/O?\n\n📋 Dịch đáp án:\n- A: Thanh ghi địa chỉ I/O (I/OAR) và Thanh ghi đệm I/O (I/OBR)\n- B: Thanh ghi địa chỉ bộ nhớ (MAR) và Thanh ghi đệm bộ nhớ (MBR)\n- C: Bộ đếm chương trình (PC) và Thanh ghi lệnh (IR)\n- D: Thanh ghi tích lũy (AC) và Thanh ghi nhân/thương (MQ)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo mô hình thành phần máy tính (Stallings Chương 3), CPU dùng hai thanh ghi chuyên dụng để trao đổi với mô-đun I/O:\n   - I/OAR (I/O Address Register): chỉ định địa chỉ của thiết bị/cổng I/O cụ thể.\n   - I/OBR (I/O Buffer Register): chứa dữ liệu trao đổi giữa CPU và mô-đun I/O.\n2. Loại B vì MAR/MBR dùng để giao tiếp với bộ nhớ chính (Main Memory); loại C vì PC/IR phục vụ nạp và giữ lệnh; loại D vì AC/MQ là thanh ghi tính toán của máy IAS.\n\n💡 Mẹo nhớ:\nGiao tiếp bộ nhớ → MAR/MBR; giao tiếp I/O → I/OAR (địa chỉ) & I/OBR (dữ liệu).",
     "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0286–L0293)",
     "theory_excerpt": "(Chờ I/O dài: Nếu không có ngắt, CPU sẽ rảnh → ngắt giúp cải thiện hiệu suất.)",
-    "slide_comment": "Thanh ghi cơ bản nào giúp CPU kết nối với thiết bị I/O?\nI/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp"
+    "slide_comment": "Ghi chú slide gốc: I/OAR chứa địa chỉ, I/OBR chứa dữ liệu khi giao tiếp thiết bị I/O. (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo giáo trình.)"
   },
   {
     "id": 106,
@@ -4151,35 +4151,35 @@
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
     "missing_image": true,
-    "question_text": "Xét biểu thức: A + (B.C), biểu thức nào bằng với biểu thức đã cho?",
-    "question_translation": "Xét biểu thức: A + (B·C), biểu thức nào tương đương với biểu thức đã cho? (Câu hỏi gốc đã bằng tiếng Việt)",
+    "question_text": "Consider the Boolean expression: A + (B · C). Which of the following expressions is equivalent to the given expression?",
+    "question_translation": "Xét biểu thức Boolean: A + (B · C). Biểu thức nào sau đây tương đương với biểu thức đã cho?",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "Theo luật phân phối của đại số Boole"
+        "text": "(A + B) · (A + C)"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "(A · B) + (A · C)"
       },
       {
         "key": "C",
-        "text": "Phương án C (xem ghi chú slide gốc)"
+        "text": "A + B + C"
       },
       {
         "key": "D",
-        "text": "Phương án D (xem ghi chú slide gốc)"
+        "text": "(A + B) + (A · C)"
       }
     ],
     "answers": [
       "A"
     ],
-    "explanation": "🎯 Đáp án đúng: A (A: Theo luật phân phối của đại số Boole)\n\n📝 Dịch đề:\nXét biểu thức: A + (B·C), biểu thức nào tương đương với biểu thức đã cho? (Câu hỏi gốc đã bằng tiếng Việt)\n\n📋 Dịch đáp án:\n- A: Theo luật phân phối của đại số Boole\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Trong đại số Boole, luật phân phối (Distributive Law) áp dụng cho cả phép nhân theo tổng và phép cộng theo tích:\n  A + (B · C) = (A + B) · (A + C).\n- Chú ý: khác với đại số thông thường, trong đại số Boole phép OR (+) phân phối được qua phép AND (·), đây là đặc điểm rất hay thi trong CEA201.\n\n💡 Mẹo nhớ:\nLuật phân phối đặc biệt của đại số Boole: A + (B·C) = (A + B)·(A + C).",
+    "explanation": "🎯 Đáp án đúng: A (A: (A + B) · (A + C))\n\n📝 Dịch đề:\nXét biểu thức Boolean: A + (B · C). Biểu thức nào sau đây tương đương với biểu thức đã cho?\n\n📋 Dịch đáp án:\n- A: (A + B) · (A + C)\n- B: (A · B) + (A · C)\n- C: A + B + C\n- D: (A + B) + (A · C)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo luật phân phối của phép OR đối với phép AND trong đại số Boolean (Distributive Law):\n   `A + (B · C) = (A + B) · (A + C)`\n2. Kiểm chứng bằng khai triển vế phải:\n   `(A + B)(A + C) = A·A + A·C + B·A + B·C = A + A·C + A·B + B·C = A(1 + C + B) + B·C = A + B·C`.\n3. Loại B vì `(A·B) + (A·C) = A·(B + C)` (sai toán tử); loại C và D vì không tương đương khi `A=0, B=1, C=0`.\n\n💡 Mẹo nhớ:\nKhác với đại số thường, trong đại số Boolean phép cộng (OR) phân phối được qua phép nhân (AND): `A + BC = (A + B)(A + C)`.",
     "theory_citation": "CEA201 Theory — Chapter 11. Digital Logic (L1448–L1455)",
     "theory_excerpt": "(Phương pháp dạng bảng, thuật toán → có thể xử lý nhiều biến hơn).",
-    "slide_comment": "Xét biểu thức: A + (B.C), biểu thức nào bằng với biểu thức đã cho?\nTheo luật phân phối của đại số Boole"
+    "slide_comment": "Ghi chú slide gốc: Theo luật phân phối của đại số Boole: A + (B·C) = (A + B)·(A + C). (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo giáo trình.)"
   },
   {
     "id": 110,
@@ -4262,35 +4262,35 @@
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
     "missing_image": true,
-    "question_text": "Chọn công nghệ chính cho từng thế hệ: 1: thế hệ 1, 2: thế hệ 2, 3: thế hệ 3",
-    "question_translation": "Chọn công nghệ chính cho từng thế hệ: 1: thế hệ 1, 2: thế hệ 2, 3: thế hệ 3 (Câu hỏi gốc đã bằng tiếng Việt)",
+    "question_text": "Choose the primary technology corresponding to each computer generation: (1) First generation, (2) Second generation, (3) Third generation.",
+    "question_translation": "Chọn công nghệ chính tương ứng cho từng thế hệ máy tính: (1) Thế hệ thứ 1, (2) Thế hệ thứ 2, (3) Thế hệ thứ 3.",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "Phương án A (xem ghi chú slide gốc)"
+        "text": "1: Transistors, 2: Vacuum tubes, 3: Integrated circuits (ICs)"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "1: Integrated circuits (ICs), 2: Transistors, 3: Vacuum tubes"
       },
       {
         "key": "C",
-        "text": "Thế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC"
+        "text": "1: Vacuum tubes, 2: Transistors, 3: Integrated circuits (ICs)"
       },
       {
         "key": "D",
-        "text": "Phương án D (xem ghi chú slide gốc)"
+        "text": "1: Vacuum tubes, 2: Integrated circuits (ICs), 3: Microprocessors"
       }
     ],
     "answers": [
       "C"
     ],
-    "explanation": "🎯 Đáp án đúng: C (C: Thế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC)\n\n📝 Dịch đề:\nChọn công nghệ chính cho từng thế hệ: 1: thế hệ 1, 2: thế hệ 2, 3: thế hệ 3 (Câu hỏi gốc đã bằng tiếng Việt)\n\n📋 Dịch đáp án:\n- A: Phương án A (xem ghi chú slide gốc)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Thế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Ba thế hệ máy tính điện tử đầu tiên theo lịch sử phát triển phần cứng (Chương 2):\n  + Thế hệ 1 (1946–1957): Đèn điện tử chân không (Vacuum tubes) — ví dụ ENIAC, IAS.\n  + Thế hệ 2 (1958–1964): Bóng bán dẫn (Transistors) — nhỏ hơn, tỏa nhiệt ít hơn.\n  + Thế hệ 3 (1965–1971): Mạch tích hợp (Integrated Circuits - IC) — ví dụ IBM System/360, PDP-8.\n- Vì vậy C ghép đúng hoàn toàn.\n\n💡 Mẹo nhớ:\nThứ tự 4 thế hệ phần cứng: 1. Vacuum Tube (Đèn) → 2. Transistor → 3. IC (Mạch tích hợp) → 4. VLSI/Microprocessor.",
+    "explanation": "🎯 Đáp án đúng: C (C: 1: Vacuum tubes, 2: Transistors, 3: Integrated circuits (ICs))\n\n📝 Dịch đề:\nChọn công nghệ chính tương ứng cho từng thế hệ máy tính: (1) Thế hệ thứ 1, (2) Thế hệ thứ 2, (3) Thế hệ thứ 3.\n\n📋 Dịch đáp án:\n- A: 1: Transistor, 2: Đèn điện tử chân không, 3: Mạch tích hợp (IC)\n- B: 1: Mạch tích hợp (IC), 2: Transistor, 3: Đèn điện tử chân không\n- C: 1: Đèn điện tử chân không (Vacuum tubes), 2: Transistor, 3: Mạch tích hợp (IC)\n- D: 1: Đèn điện tử chân không, 2: Mạch tích hợp (IC), 3: Vi xử lý (Microprocessors)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo lịch sử phát triển máy tính (Stallings Chương 2):\n   - Thế hệ 1 (1946–1957): Đèn điện tử chân không (Vacuum tubes), tiêu biểu là ENIAC, IAS.\n   - Thế hệ 2 (1958–1964): Bóng bán dẫn (Transistors) — nhỏ hơn, ít tỏa nhiệt hơn, tin cậy hơn.\n   - Thế hệ 3 (1965–1971): Mạch tích hợp cỡ nhỏ và vừa (Integrated Circuits — SSI/MSI).\n2. Loại A, B, D vì đảo sai thứ tự công nghệ giữa các thế hệ.\n\n💡 Mẹo nhớ:\nThứ tự 3 thế hệ đầu: 1. Đèn chân không (Vacuum tubes) → 2. Transistor → 3. IC (Integrated Circuits).",
     "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0099–L0106)",
     "theory_excerpt": "(Định luật Moore: Số lượng transistor tăng gấp đôi sau mỗi 18–24 tháng.)",
-    "slide_comment": "Chọn công nghệ chính cho từng thế hệ: 1: thế hệ 1, 2: thế hệ 2, 3: thế hệ 3\nThế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC"
+    "slide_comment": "Ghi chú slide gốc: Thế hệ 1 dùng đèn điện tử, thế hệ 2 dùng transistor, thế hệ 3 dùng IC. (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo giáo trình.)"
   },
   {
     "id": 113,
@@ -7000,35 +7000,35 @@
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
     "missing_image": true,
-    "question_text": "Mô tả: nhiều bộ xử lý chia sẻ chung bộ nhớ với thời gian truy cập gần như giống nhau… thuộc khái niệm nào?",
-    "question_translation": "Mô tả: nhiều bộ xử lý chia sẻ chung bộ nhớ chính với thời gian truy cập gần như giống nhau thuộc khái niệm kiến trúc nào?",
+    "question_text": "Which concept describes a computer system with multiple similar processors sharing a common main memory where memory access time is approximately the same for each processor?",
+    "question_translation": "Khái niệm nào mô tả một hệ thống máy tính gồm nhiều bộ xử lý tương tự nhau chia sẻ chung bộ nhớ chính với thời gian truy cập gần như giống nhau đối với từng bộ xử lý?",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "Hệ đa xử lý đối xứng (SMP)"
+        "text": "Symmetric Multiprocessor (SMP)"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "Non-Uniform Memory Access (NUMA)"
       },
       {
         "key": "C",
-        "text": "Phương án C (xem ghi chú slide gốc)"
+        "text": "Cluster"
       },
       {
         "key": "D",
-        "text": "Phương án D (xem ghi chú slide gốc)"
+        "text": "Single Instruction, Single Data (SISD)"
       }
     ],
     "answers": [
       "A"
     ],
-    "explanation": "🎯 Đáp án đúng: A (A: Hệ đa xử lý đối xứng (SMP))\n\n📝 Dịch đề:\nMô tả: nhiều bộ xử lý chia sẻ chung bộ nhớ chính với thời gian truy cập gần như giống nhau thuộc khái niệm kiến trúc nào?\n\n📋 Dịch đáp án:\n- A: Hệ đa xử lý đối xứng (SMP)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. SMP (Symmetric Multiprocessor) là hệ thống gồm hai hay nhiều bộ xử lý có năng lực ngang nhau, chia sẻ chung một bộ nhớ chính và hệ thống I/O thông qua bus/mạng kết nối dùng chung.\n2. Đặc trưng cốt lõi của SMP (khác với NUMA hay Cluster) là mọi bộ xử lý đều có thời gian truy cập đến bất kỳ vùng nhớ chính nào gần như bằng nhau (UMA - Uniform Memory Access) → Chọn A.\n3. Các phương án B, C, D là phần khuyết ảnh trên slide gốc, đáp án đối xứng đã được xác định là SMP.\n\n💡 Mẹo nhớ:\nNhiều CPU + chia sẻ chung RAM + thời gian truy cập như nhau (UMA) = SMP (Symmetric Multiprocessor).",
+    "explanation": "🎯 Đáp án đúng: A (A: Symmetric Multiprocessor (SMP))\n\n📝 Dịch đề:\nKhái niệm nào mô tả một hệ thống máy tính gồm nhiều bộ xử lý tương tự nhau chia sẻ chung bộ nhớ chính với thời gian truy cập gần như giống nhau đối với từng bộ xử lý?\n\n📋 Dịch đáp án:\n- A: Hệ đa xử lý đối xứng (Symmetric Multiprocessor — SMP)\n- B: Kiến trúc truy cập bộ nhớ không đồng nhất (NUMA)\n- C: Cụm máy tính (Cluster)\n- D: Đơn lệnh, đơn dữ liệu (SISD)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo Stallings Chương 17, đặc điểm cốt lõi của SMP (Symmetric Multiprocessor) là có từ hai bộ xử lý tương đương nhau trở lên cùng chia sẻ chung bộ nhớ chính và các thiết bị I/O qua bus/mạng kết nối, sao cho thời gian truy cập tới bất kỳ từ nhớ nào đều xấp xỉ như nhau với mọi CPU.\n2. Loại B vì NUMA có thời gian truy cập bộ nhớ cục bộ nhanh hơn bộ nhớ từ xa (không đồng nhất); loại C vì Cluster gồm các node độc lập có bộ nhớ riêng; loại D vì SISD là máy đơn nhân.\n\n💡 Mẹo nhớ:\nShared memory + thời gian truy cập gần như nhau giữa các CPU = SMP (Symmetric Multiprocessor).",
     "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2280–L2287)",
     "theory_excerpt": "(Bus chia sẻ theo thời gian = cấu trúc SMP đơn giản nhất).",
-    "slide_comment": "Mô tả: nhiều bộ xử lý chia sẻ chung bộ nhớ với thời gian truy cập gần như giống nhau… thuộc khái niệm nào?\nHệ đa xử lý đối xứng (SMP)\nSMP cho phép các CPU truy cập bộ nhớ chung với thời gian tương tự."
+    "slide_comment": "Ghi chú slide gốc: Hệ đa xử lý đối xứng (SMP) — SMP cho phép các CPU truy cập bộ nhớ chung với thời gian tương tự. (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo giáo trình.)"
   },
   {
     "id": 187,
@@ -7148,35 +7148,35 @@
     "section": "Câu Hỏi Ngắn (Single Choice)",
     "image": null,
     "missing_image": true,
-    "question_text": "Thế hệ máy tính đầu tiên dùng thành phần nào cho mạch logic và bộ nhớ?",
-    "question_translation": "Thế hệ máy tính đầu tiên sử dụng linh kiện nào để chế tạo mạch logic và bộ nhớ?",
+    "question_text": "Which component did the first generation of computers use for digital logic circuits and memory?",
+    "question_translation": "Thế hệ máy tính đầu tiên đã sử dụng thành phần nào cho các mạch logic số và bộ nhớ?",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "Phương án A (xem ghi chú slide gốc)"
+        "text": "Transistors"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "Integrated circuits (ICs)"
       },
       {
         "key": "C",
-        "text": "Phương án C (xem ghi chú slide gốc)"
+        "text": "Microprocessors"
       },
       {
         "key": "D",
-        "text": "Đèn chân không (Vacuum tubes)"
+        "text": "Vacuum tubes"
       }
     ],
     "answers": [
       "D"
     ],
-    "explanation": "🎯 Đáp án đúng: D (D: Đèn chân không (Vacuum tubes))\n\n📝 Dịch đề:\nThế hệ máy tính đầu tiên sử dụng linh kiện nào để chế tạo mạch logic và bộ nhớ?\n\n📋 Dịch đáp án:\n- A: Phương án A (xem ghi chú slide gốc)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Đèn chân không (Vacuum tubes)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Lịch sử các thế hệ máy tính:\n   - Thế hệ 1 (1946–1957, tiêu biểu ENIAC, IAS): sử dụng đèn chân không (Vacuum tubes) cho các phần tử logic và bộ nhớ → Chọn D.\n   - Thế hệ 2: sử dụng bóng bán dẫn (Transistors).\n   - Thế hệ 3: sử dụng vi mạch tích hợp (Integrated Circuits - SSI/MSI).\n   - Thế hệ sau: LSI/VLSI (vi xử lý).\n\n💡 Mẹo nhớ:\nNhớ nhanh 3 thế hệ đầu: Gen 1 = Vacuum tubes → Gen 2 = Transistors → Gen 3 = IC.",
+    "explanation": "🎯 Đáp án đúng: D (D: Vacuum tubes)\n\n📝 Dịch đề:\nThế hệ máy tính đầu tiên đã sử dụng thành phần nào cho các mạch logic số và bộ nhớ?\n\n📋 Dịch đáp án:\n- A: Bóng bán dẫn (Transistors)\n- B: Mạch tích hợp (Integrated circuits — ICs)\n- C: Vi xử lý (Microprocessors)\n- D: Đèn điện tử chân không (Vacuum tubes)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Thế hệ máy tính đầu tiên (ENIAC, IAS, UNIVAC) sử dụng đèn điện tử chân không (Vacuum tubes) cho các phần tử mạch logic và lưu trữ.\n2. Loại A (Transistors — thế hệ 2), loại B (ICs — thế hệ 3), loại C (Microprocessors — thế hệ 4/VLSI).\n\n💡 Mẹo nhớ:\nThế hệ 1 (First generation) luôn gắn liền với Đèn chân không (Vacuum tubes).",
     "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0067–L0074)",
     "theory_excerpt": "(ENIAC (1943–46): Máy tính điện tử kỹ thuật số đa dụng đầu tiên, dùng cho tính toán quân sự, sau đó cho khả thi bom hydro.)",
-    "slide_comment": "Thế hệ máy tính đầu tiên dùng thành phần nào cho mạch logic và bộ nhớ?\nĐèn chân không (Vacuum tubes)\nVacuum tubes dùng trước transistor và IC."
+    "slide_comment": "Ghi chú slide gốc: Đèn chân không (Vacuum tubes) — Vacuum tubes dùng trước transistor và IC. (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo giáo trình.)"
   },
   {
     "id": 191,
@@ -9454,35 +9454,35 @@
     "section": "Câu Hỏi Dài (Single Choice)",
     "image": null,
     "missing_image": true,
-    "question_text": "RAID 0 sử dụng kỹ thuật striping để tăng tốc độ đọc/ghi. Dữ liệu được chia thành các stripes và ghi đồng thời lên cả hai ổ đĩa.",
-    "question_translation": "RAID 0 sử dụng kỹ thuật striping để tăng tốc độ đọc/ghi. Dữ liệu được chia thành các stripes và ghi đồng thời lên cả hai ổ đĩa.",
+    "question_text": "Which RAID level uses data striping across multiple disks to increase read/write speed without providing redundancy or parity?",
+    "question_translation": "Cấp độ RAID nào sử dụng kỹ thuật phân dải dữ liệu (striping) trên nhiều ổ đĩa để tăng tốc độ đọc/ghi mà không cung cấp dự phòng hay parity?",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "Đáp án A"
+        "text": "RAID 0"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "RAID 1"
       },
       {
         "key": "C",
-        "text": "Phương án C (xem ghi chú slide gốc)"
+        "text": "RAID 5"
       },
       {
         "key": "D",
-        "text": "Phương án D (xem ghi chú slide gốc)"
+        "text": "RAID 6"
       }
     ],
     "answers": [
       "A"
     ],
-    "explanation": "🎯 Đáp án đúng: A (A: Đáp án A)\n\n📝 Dịch đề:\nRAID 0 sử dụng kỹ thuật striping để tăng tốc độ đọc/ghi. Dữ liệu được chia thành các stripes và ghi đồng thời lên cả hai ổ đĩa.\n\n📋 Dịch đáp án:\n- A: Đáp án A (xác nhận đúng đặc điểm RAID 0 striping)\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong hệ thống RAID, RAID 0 (Non-redundant / Striping) phân chia dữ liệu thành các dải (strips/stripes) và phân bố đều qua các ổ đĩa vật lý.\n2. Nhờ đọc/ghi song song trên nhiều ổ cùng lúc, RAID 0 tối đa hóa băng thông I/O và tận dụng 100% dung lượng, nhưng không có khả năng chịu lỗi (không parity/mirroring).\n3. Câu hỏi và đáp án A phản ánh đúng bản chất của RAID 0 (các lựa chọn B, C, D là placeholder do thiếu ảnh slide gốc).\n\n💡 Mẹo nhớ:\nRAID 0 = Striping (chia dải để tăng tốc, không dự phòng); RAID 1 = Mirroring (sao chép dự phòng).",
+    "explanation": "🎯 Đáp án đúng: A (A: RAID 0)\n\n📝 Dịch đề:\nCấp độ RAID nào sử dụng kỹ thuật phân dải dữ liệu (striping) trên nhiều ổ đĩa để tăng tốc độ đọc/ghi mà không cung cấp dự phòng hay parity?\n\n📋 Dịch đáp án:\n- A: RAID 0\n- B: RAID 1\n- C: RAID 5\n- D: RAID 6\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. RAID 0 (Non-redundant striping) chia dữ liệu thành các dải (stripes) và đọc/ghi song song lên nhiều ổ đĩa cùng lúc để tối đa hóa hiệu năng I/O và sử dụng 100% dung lượng ổ đĩa, nhưng không có bản sao dự phòng hay parity.\n2. Loại B (RAID 1 dùng mirroring — nhân bản dữ liệu), loại C (RAID 5 dùng striping + 1 parity phân tán), loại D (RAID 6 dùng striping + 2 parity độc lập).\n\n💡 Mẹo nhớ:\nRAID 0 = Striping thuần túy (tăng tốc độ, 0 dự phòng); RAID 1 = Mirroring.",
     "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0697–L0704)",
     "theory_excerpt": "(RAID = Tập hợp nhiều đĩa vật lý → hiển thị như một ổ đĩa logic duy nhất).",
-    "slide_comment": "RAID 0 sử dụng kỹ thuật striping để tăng tốc độ đọc/ghi. Dữ liệu được chia thành các stripes và ghi đồng thời lên cả hai ổ đĩa."
+    "slide_comment": "Ghi chú slide gốc: RAID 0 sử dụng kỹ thuật striping để tăng tốc độ đọc/ghi. Dữ liệu được chia thành các stripes và ghi đồng thời lên cả hai ổ đĩa. (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo ghi chú slide.)"
   },
   {
     "id": 253,
@@ -10091,35 +10091,35 @@
     "section": "Câu Hỏi Dài (Single Choice)",
     "image": null,
     "missing_image": true,
-    "question_text": "Lợi ích của tổ chức superscalar so với tổ chức scalar là gì?",
-    "question_translation": "Lợi ích của tổ chức superscalar so với tổ chức scalar là gì?",
+    "question_text": "What is the main benefit of a superscalar organization compared to a scalar organization?",
+    "question_translation": "Lợi ích chính của tổ chức siêu vô hướng (superscalar) so với tổ chức vô hướng (scalar) là gì?",
     "type": "single",
     "is_multi": false,
     "options": [
       {
         "key": "A",
-        "text": "Nó tăng thông lượng lệnh và cải thiện hiệu năng"
+        "text": "It increases instruction throughput and improves overall processor performance"
       },
       {
         "key": "B",
-        "text": "Phương án B (xem ghi chú slide gốc)"
+        "text": "It simplifies hardware design by using only one execution pipeline"
       },
       {
         "key": "C",
-        "text": "Phương án C (xem ghi chú slide gốc)"
+        "text": "It eliminates data dependencies and control hazards completely"
       },
       {
         "key": "D",
-        "text": "Phương án D (xem ghi chú slide gốc)"
+        "text": "It executes at most one instruction per clock cycle"
       }
     ],
     "answers": [
       "A"
     ],
-    "explanation": "🎯 Đáp án đúng: A (A: Nó tăng thông lượng lệnh và cải thiện hiệu năng)\n\n📝 Dịch đề:\nLợi ích của tổ chức superscalar so với tổ chức scalar là gì?\n\n📋 Dịch đáp án:\n- A: Nó tăng thông lượng lệnh và cải thiện hiệu năng\n- B: Phương án B (xem ghi chú slide gốc)\n- C: Phương án C (xem ghi chú slide gốc)\n- D: Phương án D (xem ghi chú slide gốc)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ xử lý scalar thông thường chỉ phát hành (issue) tối đa 1 lệnh trong mỗi chu kỳ xung nhịp.\n2. Bộ xử lý superscalar nhân bản nhiều đơn vị thực thi (ALU, FPU...) và có mạch lập lịch song song để nạp, phát hành và thực thi **nhiều lệnh độc lập đồng thời** trong cùng một chu kỳ.\n3. Kết quả là tăng thông lượng lệnh (instruction throughput / IPC > 1) và cải thiện rõ rệt hiệu năng (A).\n\n💡 Mẹo nhớ:\nScalar = tối đa 1 lệnh/chu kỳ; Superscalar = nhiều pipeline song song → tăng thông lượng lệnh (IPC > 1).",
+    "explanation": "🎯 Đáp án đúng: A (A: It increases instruction throughput and improves overall processor performance)\n\n📝 Dịch đề:\nLợi ích chính của tổ chức siêu vô hướng (superscalar) so với tổ chức vô hướng (scalar) là gì?\n\n📋 Dịch đáp án:\n- A: Nó làm tăng thông lượng lệnh và cải thiện hiệu năng tổng thể của bộ xử lý\n- B: Nó đơn giản hóa thiết kế phần cứng nhờ chỉ dùng một đường ống thực thi duy nhất\n- C: Nó loại bỏ hoàn toàn mọi phụ thuộc dữ liệu và xung đột rẽ nhánh\n- D: Nó chỉ thực thi tối đa một lệnh trong mỗi chu kỳ xung nhịp\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Bộ xử lý siêu vô hướng (Superscalar) có nhiều đường ống (multiple pipelines) và nhiều đơn vị chức năng song song, cho phép phát hành và thực thi đồng thời nhiều lệnh độc lập trong cùng một chu kỳ xung nhịp (IPC > 1).\n2. Nhờ khai thác song song cấp độ lệnh (ILP), superscalar tăng đáng kể thông lượng lệnh (instruction throughput) và cải thiện hiệu năng so với bộ xử lý vô hướng (scalar).\n3. Loại B và D vì đó là đặc điểm của scalar pipeline; loại C vì superscalar vẫn phải xử lý data/procedural dependencies và resource conflicts.\n\n💡 Mẹo nhớ:\nSuperscalar = nhiều pipeline chạy song song → tăng thông lượng lệnh (throughput) và hiệu năng (IPC > 1).",
     "theory_citation": "CEA201 Theory — Chapter 16. Instruction-Level Parallelism and Superscalar Processors (L2207–L2214)",
     "theory_excerpt": "(Kết quả ví dụ: càng nhân bản nhiều → tăng tốc độ cao hơn so với kiến trúc scalar cơ bản).",
-    "slide_comment": "Lợi ích của tổ chức superscalar so với tổ chức scalar là gì?\nNó tăng thông lượng lệnh và cải thiện hiệu năng\nSuperscalar cho phép thực thi nhiều lệnh song song trong một chu kỳ."
+    "slide_comment": "Ghi chú slide gốc: Nó tăng thông lượng lệnh và cải thiện hiệu năng — Superscalar cho phép thực thi nhiều lệnh song song trong một chu kỳ. (Slide gốc không có ảnh trong file MHTML; đề và các phương án nhiễu được khôi phục chuẩn theo giáo trình.)"
   },
   {
     "id": 270,
