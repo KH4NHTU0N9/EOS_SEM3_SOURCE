@@ -8921,7 +8921,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Breadth-First Search)\n\n📝 Dịch đề:\nThuật toán duyệt đồ thị nào khám phá các đỉnh lân cận theo từng cấp độ (level-by-level)?\n\n📋 Dịch đáp án:\n- A: Depth-First Search (Tìm kiếm theo chiều sâu - DFS)\n- B: Breadth-First Search (Tìm kiếm theo chiều rộng - BFS)\n- C: Topological Sort (Sắp xếp topo)\n- D: Prim's Algorithm (Thuật toán Prim)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Tìm kiếm theo chiều rộng (BFS - Breadth-First Search):**\n   - Sử dụng cấu trúc hàng đợi (Queue - FIFO).\n   - Duyệt tất cả các đỉnh láng giềng kề trực tiếp với đỉnh nguồn (cấp độ 1), sau đó duyệt tiếp đến tất cả các đỉnh cách nguồn khoảng cách 2 (cấp độ 2), và cứ tiếp tục lan tỏa theo từng cấp độ (level-by-level).\n2. Trong khi đó:\n   - **DFS:** Đi sâu vào một nhánh cho đến khi gặp nút lá hoặc bế tắc rồi mới quay lui.\nDo đó, thuật toán khám phá level-by-level là BFS (Đáp án B).\n\n💡 Mẹo nhớ: Duyệt theo từng tầng/mức (level-by-level) luôn là BFS (Breadth-First Search).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0238–L0245)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Quá trình truyền tải nào khám phá hàng xóm theo từng cấp độ?"
