@@ -9209,7 +9209,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Quick Sort)\n\n📝 Dịch đề:\nThuật toán sắp xếp nào trong các phương án sau sử dụng phương pháp Chia để trị (divide-and-conquer)?\n\n📋 Dịch đáp án:\n- A: Quick Sort\n- B: Insertion Sort\n- C: Bubble Sort\n- D: Selection Sort\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân loại chiến lược thiết kế thuật toán:\n1. **Quick Sort (Đáp án A):** Áp dụng chiến lược **Chia để trị (Divide-and-Conquer)**: chọn một phần tử làm chốt (`pivot`), phân hoạch mảng thành hai mảng con (nhỏ hơn pivot và lớn hơn pivot), sau đó gọi đệ quy để sắp xếp từng mảng con.\n2. **Insertion Sort, Bubble Sort, Selection Sort:** Đều là các thuật toán lặp gia tăng (*incremental / iterative*) có độ phức tạp $O(n^2)$, không dùng Chia để trị.\n\n💡 Mẹo nhớ: Hai thuật toán sắp xếp Chia để trị (Divide-and-Conquer) kinh điển là Merge Sort và Quick Sort.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0085–L0092)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Thuật toán sắp xếp nào sử dụng phương pháp chia để trị?"
