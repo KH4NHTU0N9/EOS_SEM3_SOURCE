@@ -2978,7 +2978,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: num * fact(num - 1))\n\n📝 Dịch đề:\nHàm dưới đây được dùng để tính giai thừa của `n`. Dòng lệnh còn thiếu tại `#missing line` là gì?\n\n```python\ndef fact(num):\n    if num == 0:\n        return 1\n    else:\n        return ....\n```\n\n📋 Dịch đáp án:\n- A: num * fact(num - 1)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa giai thừa đệ quy: n! = n × (n - 1)! với 0! = 1.\n- Do đó dòng còn thiếu sau `return` là `num * fact(num - 1)` (Đáp án A).\n\n💡 Mẹo nhớ: Do đó dòng còn thiếu sau `return` là `num * fact(num - 1)` (Đáp án A). → Chốt đáp án A (num * fact(num - 1)).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Hàm dưới đây được dùng để tính giai thừa của `n`. Dòng lệnh còn thiếu tại `#missing line` là gì?\n\n```python\ndef fact(num):\n    if num == 0:\n        return 1\n    else:\n        return ....\n```",
