@@ -4384,7 +4384,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: del A[2])\n\n📝 Dịch đề:\nDanh sách A được định nghĩa là `A = [1, 2, 3, 4, 5]`. Chọn phương án chứa các câu lệnh xóa phần tử ở giữa `3` khỏi A để A trở thành `[1, 2, 4, 5]`:\n\n📋 Dịch đáp án:\n- C: del A[2]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhần tử ở giữa có giá trị `3` nằm tại chỉ số `2` (`A[2] = 3`).\n- `del A[2]`: Xóa phần tử tại chỉ số `2` khỏi danh sách `A`, giúp `A` trở thành `[1, 2, 4, 5]`.\n- `A[2] = []` sẽ thay thế số `3` bằng một danh sách rỗng `[1, 2, [], 4, 5]`.\n- `A[2].remove()` gây lỗi `AttributeError` vì `A[2]` là số nguyên `int`.\n- Do đó đáp án đúng là C (`del A[2]`).\n\n💡 Mẹo nhớ: Do đó đáp án đúng là C (`del A[2]`). → Chốt đáp án C (del A[2]).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0013–L0020)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Danh sách A được định nghĩa là `A = [1, 2, 3, 4, 5]`. Chọn phương án chứa các câu lệnh xóa phần tử ở giữa `3` khỏi A để A trở thành `[1, 2, 4, 5]`:",
