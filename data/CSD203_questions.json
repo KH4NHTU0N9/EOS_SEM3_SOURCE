@@ -7004,7 +7004,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Data compression)\n\n📝 Dịch đề:\nMục đích chính của thuật toán mã hóa Huffman (Huffman encoding) là gì?\n\n📋 Dịch đáp án:\n- A: Data encryption (Mã hóa bảo mật dữ liệu)\n- B: Data compression (Nén dữ liệu)\n- C: Data sorting (Sắp xếp dữ liệu)\n- D: Data transmission (Truyền tải dữ liệu)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Mã hóa Huffman (Huffman Coding):** Là thuật toán nén dữ liệu không mất mát (lossless data compression) dựa trên tần suất xuất hiện của các ký tự.\n2. Thuật toán gán các chuỗi bit ngắn hơn cho những ký tự xuất hiện nhiều lần và chuỗi bit dài hơn cho các ký tự ít xuất hiện, từ đó giảm thiểu đáng kể tổng dung lượng lưu trữ của tệp tin.\n3. Cần phân biệt:\n   - `Data compression` (Nén dữ liệu): Mục đích của Huffman.\n   - `Data encryption` (Mã hóa bảo mật / mật mã học như RSA, AES): Hoàn toàn khác với mã hóa nén dữ liệu.\nDo đó, mục đích chính là nén dữ liệu (Đáp án B).\n\n💡 Mẹo nhớ: Thuật toán Huffman dùng cây nhị phân để nén dữ liệu (Data compression) không mất mát.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.4 (Huffman Coding & Text Compression) & David Salomon, Data Compression §1.1",
+    "theory_citation": "CSD203 Theory — LinkList (L0365–L0372)",
     "theory_excerpt": "Huffman coding builds an optimal prefix-free binary code tree greedily using a min-priority queue of character frequencies. LZW dynamically builds a substring dictionary. Space Savings Compression Rate = (Input - Output) / Input.",
     "slide_comment": "",
     "question_translation": "Mục đích chính của mã hóa Huffman là gì?"
