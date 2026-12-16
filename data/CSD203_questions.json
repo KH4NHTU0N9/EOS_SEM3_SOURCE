@@ -4915,7 +4915,7 @@
     "section": "Câu Hỏi Đơn (Single Choice)",
     "image": "images/CSD203/slide_149.png",
     "missing_image": false,
-    "question_text": "Đầu ra của hàm đệ quy (recursive function) sau sẽ là gì khi `n = 6`?\n\n```python\ndef func(n):\n    if n <= 0:\n        return 0\n    if n % 2 == 0:\n        return n + func(n - 2)\n    return func(n - 1)\n\nprint(func(6))\n```",
+    "question_text": "What will be the output of the following recursive function when `n = 6`?\n\n```python\ndef func(n):\n    if n <= 0:\n        return 0\n    if n % 2 == 0:\n        return n + func(n - 2)\n    return func(n - 1)\n\nprint(func(6))\n```",
     "type": "single",
     "options": [
       {
