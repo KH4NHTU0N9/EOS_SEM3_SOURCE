@@ -4199,7 +4199,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Recursive calls)\n\n📝 Dịch đề:\nCho hàm đệ quy dưới đây:\n\n```python\ndef rec(n):\n    if (n == 0):\n        return n\n    else:\n        return n + rec(n - 1)\n```\n\nCâu lệnh `\"return n + rec(n-1)\"` được gọi là thành phần gì trong thuật toán đệ quy?\n\n📋 Dịch đáp án:\n- B: Recursive calls\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- Câu lệnh `if (n == 0): return n` là trường hợp cơ sở (*Base case* / *Anchor case*).\n- Câu lệnh `return n + rec(n - 1)` gọi lại chính hàm `rec` với đầu vào nhỏ hơn `n - 1`, được gọi là Lời gọi đệ quy (Recursive calls / Recursive step) (Đáp án B).\n\n💡 Mẹo nhớ: Câu lệnh `return n + rec(n - 1)` gọi lại chính hàm `rec` với đầu vào nhỏ hơn `n - 1`, được gọi là Lời gọi đệ quy (Recursive calls / Recursive step) (Đáp án B). → Chốt đáp án B (Recursive calls).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Cho hàm đệ quy dưới đây:\n\n```python\ndef rec(n):\n    if (n == 0):\n        return n\n    else:\n        return n + rec(n - 1)\n```\n\nCâu lệnh `\"return n + rec(n-1)\"` được gọi là thành phần gì trong thuật toán đệ quy?",
