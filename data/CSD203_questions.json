@@ -5975,7 +5975,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 5, 10, 30, 35)\n\n📝 Dịch đề:\nCho cây nhị phân tìm kiếm như hình vẽ. Các nút hậu duệ (descendants) của nút `25` trong cây là gì?\n\n📋 Dịch đáp án:\n- A: 5, 10, 30, 35\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích các nút hậu duệ (descendants) của nút `25`:\n1. Hậu duệ (Descendants) của nút `25` là toàn bộ các nút nằm trong cây con dưới nút `25` (bao gồm cả con trực tiếp và các cháu):\n   - Con trực tiếp của `25`: `10` (con trái) và `35` (con phải).\n   - Con của `10`: `5`.\n   - Con của `35`: `30`.\n2. Vậy tất cả các hậu duệ của nút `25` là `5, 10, 30, 35` (Đáp án A).\n\n💡 Mẹo nhớ: Vậy tất cả các hậu duệ của nút `25` là `5, 10, 30, 35` (Đáp án A). → Chốt đáp án A (5, 10, 30, 35).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Cho cây nhị phân tìm kiếm như hình vẽ. Các nút hậu duệ (descendants) của nút `25` trong cây là gì?",
