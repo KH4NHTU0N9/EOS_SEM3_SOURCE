@@ -5642,7 +5642,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: C, A, B, D, F, E, G)\n\n📝 Dịch đề:\nCho đồ thị như hình vẽ. Kết quả duyệt theo chiều rộng (BFS - Breadth First Traversal) bắt đầu từ đỉnh C (ưu tiên thứ tự bảng chữ cái ABC) là gì?\n\n📋 Dịch đáp án:\n- C: C, A, B, D, F, E, G\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước duyệt theo chiều rộng BFS từ đỉnh `C` (sử dụng Queue theo thứ tự ABC):\n1. Khởi đầu từ `C`: Thăm `C`. Các đỉnh kề trực tiếp với `C` trên hình là `A, B, D, F`. Đẩy vào hàng đợi theo thứ tự ABC → `Queue = [A, B, D, F]`. Thứ tự đã thăm: `C, A, B, D, F`.\n2. Xét tiếp các đỉnh trong Queue:\n   - Đỉnh `A`: kề với `B, C` (đều đã thăm).\n   - Đỉnh `B`: kề với `A, C, E, F`, trong đó `E` chưa thăm → thêm `E` vào Queue.\n   - Đỉnh `D`: kề với `C, G`, trong đó `G` chưa thăm → thêm `G` vào Queue.\n3. Kết quả duyệt BFS hoàn chỉnh là: `C, A, B, D, F, E, G` (Đáp án C).\n\n💡 Mẹo nhớ: Kết quả duyệt BFS hoàn chỉnh là: `C, A, B, D, F, E, G` (Đáp án C). → Chốt đáp án C (C, A, B, D, F, E, G).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0238–L0245)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cho đồ thị như hình vẽ. Kết quả duyệt theo chiều rộng (BFS - Breadth First Traversal) bắt đầu từ đỉnh C (ưu tiên thứ tự bảng chữ cái ABC) là gì?",
