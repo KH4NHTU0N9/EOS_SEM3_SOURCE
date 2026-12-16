@@ -8197,7 +8197,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Binary search)\n\n📝 Dịch đề:\nThuật toán nào sau đây chia đôi danh sách trong quá trình thực thi?\n\n📋 Dịch đáp án:\n- A: Linear search (Tìm kiếm tuyến tính)\n- B: Binary search (Tìm kiếm nhị phân)\n- C: Binary tree building (Xây dựng cây nhị phân)\n- D: Heap Sort (Sắp xếp vun đống)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Tìm kiếm nhị phân (Binary search):** Áp dụng chiến lược Chia để trị (Divide and Conquer). Tại mỗi bước so sánh khóa tìm kiếm với phần tử ở vị trí giữa (`mid`), thuật toán loại bỏ một nửa danh sách và tiếp tục tìm kiếm trên nửa còn lại.\n2. Nhờ liên tục chia đôi không gian tìm kiếm, độ phức tạp thời gian được giảm xuống $O(\\log n)$.\n3. Trong khi đó, Linear search duyệt tuần tự từng phần tử từ đầu đến cuối mà không chia đôi danh sách.\nDo đó, thuật toán chia đôi danh sách là Binary search (Đáp án B).\n\n💡 Mẹo nhớ: Binary Search liên tục chia đôi không gian tìm kiếm (divide the list) -> thời gian O(log n).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Thuật toán nào sau đây chia danh sách?"
