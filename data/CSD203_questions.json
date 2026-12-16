@@ -8269,7 +8269,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Huffman coding)\n\n📝 Dịch đề:\nKỹ thuật nào sau đây thường được sử dụng phổ biến nhất cho việc nén văn bản không mất dữ liệu (lossless text compression)?\n\n📋 Dịch đáp án:\n- A: Huffman coding (Mã hóa Huffman)\n- B: Run-length encoding (Mã hóa độ dài loạt)\n- C: Burrows-Wheeler transform (Biến đổi Burrows-Wheeler)\n- D: Lempel-Ziv-Welch compression (Nén LZW)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Huffman coding:** Là thuật toán nền tảng kinh điển nhất trong giáo trình CSD203 chuyên dùng để nén dữ liệu dạng văn bản không mất mát (Lossless Compression). Thuật toán xây dựng cây mã hóa tiền tố tối ưu dựa trên tần suất xuất hiện của từng ký tự trong văn bản.\n2. Mặc dù LZW và RLE cũng là nén không mất dữ liệu, trong chương trình học CSD203 câu hỏi này tập trung vào thuật toán Huffman coding như phương pháp tiêu biểu nhất.\n\n💡 Mẹo nhớ: Nén văn bản lossless trong giáo trình CSD203 luôn gắn liền với thuật toán Huffman Coding.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.4 (Huffman Coding & Text Compression) & David Salomon, Data Compression §1.1",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0229–L0236)",
     "theory_excerpt": "Huffman coding builds an optimal prefix-free binary code tree greedily using a min-priority queue of character frequencies. LZW dynamically builds a substring dictionary. Space Savings Compression Rate = (Input - Output) / Input.",
     "slide_comment": "",
     "question_translation": "Kỹ thuật nào sau đây thường được sử dụng để nén văn bản không mất dữ liệu?"
