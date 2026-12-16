@@ -11701,7 +11701,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: O(n*m))\n\n📝 Dịch đề:\nThuật toán đối sánh mẫu vét cạn (brute-force pattern matching) so sánh chuỗi mẫu gồm $n$ ký tự với văn bản gồm $m$ ký tự. Độ phức tạp thời gian trường hợp xấu nhất của nó là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(n*m)\n- B: O(n+m)\n- C: O(n)\n- D: O(m)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích thuật toán **Brute-Force Pattern Matching** (Goodrich & Tamassia §13.2.1):\n1. Có tối đa $m - n + 1$ vị trí bắt đầu khả dĩ của chuỗi mẫu trong văn bản.\n2. Tại mỗi vị trí bắt đầu, trong trường hợp xấu nhất thuật toán phải so khớp tối đa $n$ ký tự của chuỗi mẫu trước khi phát hiện sai khác.\n3. Vì vậy, tổng số phép so sánh ký tự trong trường hợp xấu nhất là $O((m - n + 1) \\times n) = O(n \\times m)$ (Đáp án A).\n\n💡 Mẹo nhớ: Brute-force pattern matching: thử mọi vị trí trên chuỗi chính nhân với độ dài chuỗi mẫu → O(n * m).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0182–L0189)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Thuật toán so khớp mẫu brute-torce so sánh mẫu chứa các ký tự với văn bản\nchứa m ký tự. độ phức tạp thời gian (Time Complexity) của nó là gì?"
