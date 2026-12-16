@@ -15222,7 +15222,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: A function that calls itself)\n\n📝 Dịch đề:\nMột hàm đệ quy (recursive function) là:\n\nA. Một hàm gọi các hàm khác\nB. Một hàm tự gọi lại chính nó (calls itself)\nC. Một hàm có các đối số đầu vào\nD. Không có phương án nào đúng\n\n📋 Dịch đáp án:\n- B: A function that calls itself\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nĐịnh nghĩa Hàm đệ quy (Recursive Function):\n1. Trong khoa học máy tính và lập trình, một hàm được gọi là hàm đệ quy khi trong thân hàm của nó có chứa ít nhất một lời gọi trực tiếp hoặc gián tiếp đến chính hàm đó.\n2. Do đó phát biểu chính xác là **A function that calls itself** (Đáp án B).\n\n💡 Mẹo nhớ: Đệ quy = Hàm tự gọi lại chính nó (calls itself).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0080–L0087)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Một hàm đệ quy (recursive function) là:\n\nA. Một hàm gọi các hàm khác\nB. Một hàm tự gọi lại chính nó (calls itself)\nC. Một hàm có các đối số đầu vào\nD. Không có phương án nào đúng",
