@@ -3422,7 +3422,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 4)\n\n📝 Dịch đề:\nCho mảng `[6, 1, 5, 3, 7]`. Cần thực hiện bao nhiêu phép so sánh khóa (key comparisons) để kiểm tra phần tử `3` có trong mảng hay không bằng thuật toán tìm kiếm tuần tự (Linear Search)?\n\n📋 Dịch đáp án:\n- D: 4\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước thuật toán Tìm kiếm tuần tự (Linear Search) tìm `x = 3` trên mảng `A = [6, 1, 5, 3, 7]`:\n1. Lần so sánh 1 (`i = 0`): So sánh `A[0] = 6` với `3` → `6 != 3` (tiếp tục).\n2. Lần so sánh 2 (`i = 1`): So sánh `A[1] = 1` với `3` → `1 != 3` (tiếp tục).\n3. Lần so sánh 3 (`i = 2`): So sánh `A[2] = 5` với `3` → `5 != 3` (tiếp tục).\n4. Lần so sánh 4 (`i = 3`): So sánh `A[3] = 3` với `3` → `3 == 3` (Tìm thấy và dừng thuật toán!).\n5. Tổng cộng có 4 phép so sánh khóa được thực hiện (Đáp án D).\n\n💡 Mẹo nhớ: Tổng cộng có 4 phép so sánh khóa được thực hiện (Đáp án D). → Chốt đáp án D (4).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Cho mảng `[6, 1, 5, 3, 7]`. Cần thực hiện bao nhiêu phép so sánh khóa (key comparisons) để kiểm tra phần tử `3` có trong mảng hay không bằng thuật toán tìm kiếm tuần tự (Linear Search)?",
