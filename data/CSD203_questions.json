@@ -6860,7 +6860,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: O(V + E))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian của thuật toán tìm kiếm theo chiều rộng (BFS) trên đồ thị có $V$ đỉnh và $E$ cạnh là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(V + E)\n- B: O(V^2)\n- C: O(E log V)\n- D: O(V log V)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích độ phức tạp của thuật toán **Breadth-First Search (BFS)** biểu diễn bằng danh sách kề (CLRS §22.2):\n1. **Duyệt đỉnh:** Mỗi đỉnh trong $V$ đỉnh được đưa vào hàng đợi (`enqueue`) tối đa 1 lần và lấy ra (`dequeue`) tối đa 1 lần → tốn $O(V)$ thao tác.\n2. **Duyệt cạnh:** Khi một đỉnh được lấy ra khỏi hàng đợi, thuật toán duyệt qua danh sách kề của nó. Tổng độ dài tất cả các danh sách kề là $O(E)$ → tốn $O(E)$ thao tác.\n3. Tổng thời gian thực thi của BFS là $O(V + E)$ (Đáp án A).\n\n💡 Mẹo nhớ: BFS và DFS trên danh sách kề đều thăm mỗi đỉnh và mỗi cạnh một số hằng lần → O(V + E).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Kruskal’s Minimum Spanning Tree (MST) Algorithm (L0197–L0204)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Độ phức tạp về thời gian của BFS trong đồ thị có đỉnh V và cạnh E là bao nhiêu?"
