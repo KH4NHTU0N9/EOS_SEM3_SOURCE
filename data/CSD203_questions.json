@@ -10416,7 +10416,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: O(1))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian trường hợp tốt nhất (Best Case Time Complexity) của Tìm kiếm tuyến tính (Linear Search) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(1)\n- B: O(n)\n- C: O(n*n)\n- D: O(nlogn)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích trường hợp tốt nhất của **Linear Search**:\n1. Trường hợp tốt nhất xảy ra khi phần tử cần tìm nằm ngay tại vị trí đầu tiên của danh sách (`index 0`).\n2. Thuật toán chỉ cần thực hiện đúng **1 phép so sánh** là tìm thấy phần tử và kết thúc ngay lập tức, không phụ thuộc vào kích thước $n$ của mảng.\n3. Do đó, độ phức tạp thời gian trường hợp tốt nhất là $O(1)$ (Đáp án A).\n\n💡 Mẹo nhớ: Best Case của Linear Search (phần tử nằm ngay đầu mảng) chỉ tốn 1 phép so sánh → O(1).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0080–L0087)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Độ phức tạp về thời gian trong trường hợp tốt nhất của tìm kiếm tuyến tính là"
