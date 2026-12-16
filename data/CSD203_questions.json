@@ -6456,7 +6456,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: [[0, 5, 0, 40], [0, 0, 10, 0], [0, 10, 0, 10], [0, 0, 0, 0]])\n\n📝 Dịch đề:\nCho đồ thị có trọng số như hình vẽ (4 đỉnh A, B, C, D). Ma trận trọng số (weighted matrix) của đồ thị theo thứ tự đỉnh A, B, C, D là gì?\n\n📋 Dịch đáp án:\n- A: [[0, 5, 0, 40], [0, 0, 10, 0], [0, 10, 0, 10], [0, 0, 0, 0]]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng hàng của ma trận trọng số trên đồ thị 4 đỉnh `A, B, C, D`:\n1. Từ đỉnh `A` (Hàng 1): Có cung có hướng `A → B` (trọng số `5`) và `A → D` (trọng số `40`) ⇒ `[0, 5, 0, 40]`.\n2. Từ đỉnh `B` (Hàng 2): Nối với `C` (trọng số `10`) ⇒ `[0, 0, 10, 0]`.\n3. Từ đỉnh `C` (Hàng 3): Nối với `B` (trọng số `10`) và có cung `C → D` (trọng số `10`) ⇒ `[0, 10, 0, 10]`.\n4. Từ đỉnh `D` (Hàng 4): Không có cung nào đi ra từ `D` ⇒ `[0, 0, 0, 0]`.\n5. Kết quả khớp hoàn toàn với phương án A.\n\n💡 Mẹo nhớ: Kết quả khớp hoàn toàn với phương án A. → Chốt đáp án A ([[0, 5, 0, 40], [0, 0, 10, 0], [0, 10, 0, 10], [0, 0, 0, 0]]).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0232–L0239)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cho đồ thị có trọng số như hình vẽ (4 đỉnh A, B, C, D). Ma trận trọng số (weighted matrix) của đồ thị theo thứ tự đỉnh A, B, C, D là gì?",
