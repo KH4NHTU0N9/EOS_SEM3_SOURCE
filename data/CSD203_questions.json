@@ -6968,7 +6968,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 2^(h+1) - 1)\n\n📝 Dịch đề:\nSố lượng nút tối đa trong một cây nhị phân có chiều cao $h$ là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 2^(h+1) - 1\n- B: 2^h - 1\n- C: h * 2^h\n- D: 2^(h - 1) - 1\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo quy ước chiều cao cây $h$ tính bằng số cạnh trên đường đi dài nhất từ gốc tới lá (nút gốc ở mức $0$, mức thứ $i$ có tối đa $2^i$ nút — Goodrich & Tamassia, *DSAP* §8.1.3):\n1. Một cây nhị phân có chiều cao $h$ bao gồm các mức từ $0, 1, 2, \\dots, h$.\n2. Số lượng nút tối đa đạt được khi cây là **cây nhị phân hoàn hảo (Perfect Binary Tree)**, tức mọi mức đều đầy đủ số nút tối đa:\n   $$N_{\\max} = 2^0 + 2^1 + 2^2 + \\dots + 2^h = \\sum_{i=0}^{h} 2^i = 2^{h+1} - 1$$\nDo đó, đáp án đúng là `2^(h+1) - 1` (Đáp án A).\n\n💡 Mẹo nhớ: Cây nhị phân chiều cao h (gốc ở mức 0) có tối đa 2^0 + 2^1 + ... + 2^h = 2^(h+1) - 1 nút.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Số nút tối đa trong cây nhị phân (Binary Tree) có chiều cao h là bao nhiêu?"
