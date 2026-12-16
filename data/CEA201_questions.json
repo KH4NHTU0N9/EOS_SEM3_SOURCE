@@ -9453,7 +9453,7 @@
     "slide_num": 272,
     "section": "Câu Hỏi Dài (Single Choice)",
     "image": null,
-    "missing_image": true,
+    "missing_image": false,
     "question_text": "Which RAID level uses data striping across multiple disks to increase read/write speed without providing redundancy or parity?",
     "question_translation": "Cấp độ RAID nào sử dụng kỹ thuật phân dải dữ liệu (striping) trên nhiều ổ đĩa để tăng tốc độ đọc/ghi mà không cung cấp dự phòng hay parity?",
     "type": "single",
