@@ -1230,7 +1230,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: [1, 5, 8])\n\n📝 Dịch đề:\nKết quả xuất ra của đoạn mã sau là gì?\n\n```python\nb = [1] + [5, 8]\nprint(b)\n```\n\n📋 Dịch đáp án:\n- C: [1, 5, 8]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích toán tử cộng `+` giữa hai danh sách trong Python:\n1. Toán tử `+` thực hiện phép nối danh sách (list concatenation).\n2. Nối danh sách `[1]` với danh sách `[5, 8]` tạo ra danh sách mới chứa tuần tự tất cả các phần tử: `[1, 5, 8]`.\n3. Lệnh `print(b)` in ra `[1, 5, 8]` (Đáp án C).\n\n💡 Mẹo nhớ: Toán tử + giữa 2 list là phép nối: [1] + [5, 8] = [1, 5, 8].",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của đoạn mã sau là gì?\n\n```python\nb = [1] + [5, 8]\nprint(b)\n```",
