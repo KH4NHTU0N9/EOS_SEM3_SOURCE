@@ -11413,7 +11413,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Degree)\n\n📝 Dịch đề:\nTổng số cạnh kết nối trực tiếp với một nút (đỉnh) u trong đồ thị được gọi là gì?\n\n📋 Dịch đáp án:\n- A: Order (Bậc của đồ thị)\n- B: Out-degree (Bán bậc ra)\n- C: In-degree (Bán bậc vào)\n- D: Degree (Bậc của đỉnh)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo lý thuyết đồ thị chuẩn (CLRS Section 22.1):\n1. **Bậc của một đỉnh (Degree of a vertex u):** Là tổng số cạnh kề trực tiếp (incident edges) kết nối với đỉnh $u$.\n2. Trong đồ thị có hướng:\n   - `In-degree` (Bán bậc vào): Số lượng cung đi vào đỉnh $u$.\n   - `Out-degree` (Bán bậc ra): Số lượng cung đi ra khỏi đỉnh $u$.\n   - Bậc tổng quát `Degree` = In-degree + Out-degree.\n3. Trong đồ thị vô hướng: `Degree` đơn giản là tổng số cạnh gắn vào đỉnh $u$.\nDo đó, thuật ngữ biểu thị tổng số cạnh kết nối với nút $u$ là `Degree` (Đáp án D).\n\n💡 Mẹo nhớ: Số cạnh gắn vào một đỉnh u trong đồ thị gọi là Bậc (Degree) của đỉnh đó.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0348–L0355)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Tổng số cạnh kết nối với nút u được gọi là"
