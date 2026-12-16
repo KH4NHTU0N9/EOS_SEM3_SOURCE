@@ -2229,7 +2229,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: -1)\n\n📝 Dịch đề:\nKết quả xuất ra của đoạn mã sau là gì?\n\n```python\ndef f(n):\n    if (n < 10):\n        return n - 5\n    return f(n + 1)\n\nprint(f(4))\n```\n\n📋 Dịch đáp án:\n- B: -1\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích lời gọi hàm `f(4)`:\n1. Đầu vào `n = 4`.\n2. Kiểm tra điều kiện `if (n < 10)`: Do `4 < 10` là `True`, hàm thực hiện nhánh if ngay lập tức.\n3. Trả về `n - 5 = 4 - 5 = -1`.\n4. Hàm không cần gọi đệ quy tiếp theo. Kết quả in ra là `-1` (Đáp án B).\n\n💡 Mẹo nhớ: f(4): 4 < 10 là True -> return 4 - 5 = -1.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của đoạn mã sau là gì?\n\n```python\ndef f(n):\n    if (n < 10):\n        return n - 5\n    return f(n + 1)\n\nprint(f(4))\n```",
