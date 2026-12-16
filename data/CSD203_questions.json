@@ -338,7 +338,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: Hello-Python)\n\n📝 Dịch đề:\nKết quả in ra của đoạn code dưới đây là gì?\n\n```python\nmy_list = [\"Hello\", \"Python\"]\nprint(\"-\".join(my_list))\n```\n\n📋 Dịch đáp án:\n- B: Hello-Python\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhương thức `str.join(iterable)` nối các chuỗi phần tử trong `iterable` lại với nhau, ngăn cách giữa các phần tử bởi chuỗi phân tách (`\"-\"`).\n- `\"-\".join([\"Hello\", \"Python\"])` tạo ra chuỗi `\"Hello-Python\"` (Đáp án B).\n\n💡 Mẹo nhớ: `\"-\".join([\"Hello\", \"Python\"])` tạo ra chuỗi `\"Hello-Python\"` (Đáp án B). → Chốt đáp án B (Hello-Python).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code dưới đây là gì?\n\n```python\nmy_list = [\"Hello\", \"Python\"]\nprint(\"-\".join(my_list))\n```",
