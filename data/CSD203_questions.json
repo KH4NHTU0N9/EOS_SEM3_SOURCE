@@ -10570,7 +10570,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Floyd's algorithm.)\n\n📝 Dịch đề:\nTrong bài toán tìm đường đi ngắn nhất (Shortest Path), thuật toán nào dưới đây được sử dụng để tìm đường đi ngắn nhất giữa **mọi cặp đỉnh (all pairs of vertices)**?\n\n📋 Dịch đáp án:\n- C: Floyd's algorithm.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân biệt mục đích của 4 thuật toán đồ thị kinh điển:\n1. Kruskal & Prim (A, B): Tìm Cây khung nhỏ nhất (Minimum Spanning Tree - MST).\n2. Dijkstra (D): Tìm đường đi ngắn nhất từ một đỉnh nguồn duy nhất (Single-Source Shortest Path) trên đồ thị trọng số không âm.\n3. Floyd-Warshall / Floyd's algorithm (C): Quy hoạch động độ phức tạp `O(V^3)` tìm đường đi ngắn nhất giữa mọi cặp đỉnh (All-Pairs Shortest Path) (Đáp án C).\n\n💡 Mẹo nhớ: Floyd-Warshall / Floyd's algorithm (C): Quy hoạch động độ phức tạp `O(V^3)` tìm đường đi ngắn nhất giữa mọi cặp đỉnh (All-Pairs Shortest Path) (Đáp án C). → Chốt đáp án C (Floyd's algorithm.).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, §23.2 (Prim's MST) & §25.2 (Floyd-Warshall All-Pairs Shortest Paths)",
+    "theory_citation": "CSD203 Theory — Kruskal’s Minimum Spanning Tree (MST) Algorithm (L0196–L0203)",
     "theory_excerpt": "Prim's algorithm grows an MST greedily by selecting the minimum-weight edge connecting a tree vertex to a non-tree vertex; Floyd-Warshall computes all-pairs shortest paths in weighted graphs.",
     "slide_comment": "",
     "question_translation": "Trong bài toán tìm đường đi ngắn nhất (Shortest Path), thuật toán nào dưới đây được sử dụng để tìm đường đi ngắn nhất giữa **mọi cặp đỉnh (all pairs of vertices)**?",
