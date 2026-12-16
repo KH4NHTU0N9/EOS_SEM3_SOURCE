@@ -14682,7 +14682,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: A function that calls another execution instance of the same function.)\n\n📝 Dịch đề:\nĐịnh nghĩa nào sau đây là chính xác nhất cho Đệ quy (Recursion)?\n\n📋 Dịch đáp án:\n- A: An in-built method that is automatically called. (Một phương thức dựng sẵn được gọi tự động)\n- B: A function that calls another execution instance of the same function. (Một hàm gọi một phiên bản thực thi khác của chính hàm đó)\n- C: A class method that calls another class method (Một phương thức của lớp gọi một phương thức khác của lớp)\n- D: A function that calls another function. (Một hàm gọi một hàm khác bất kỳ)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa chuẩn về **Đệ quy (Recursion)** (Goodrich & Tamassia §4.1):\n1. Một hàm đệ quy là hàm có chứa lời gọi tới chính nó, qua đó kích hoạt **một phiên bản thực thi khác (`another execution instance`) của cùng hàm đó** với bộ tham số tiến dần về điều kiện dừng (*base case*).\n2. Do đó, đáp án đúng là **B**.\n\n💡 Mẹo nhớ: Đệ quy (Recursion) = một hàm gọi một phiên bản thực thi khác của chính hàm đó.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0168–L0175)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Định nghĩa nào phù hợp nhất cho đệ quy?"
