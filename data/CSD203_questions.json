@@ -5346,7 +5346,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 3)\n\n📝 Dịch đề:\nCho cây nhị phân tìm kiếm như hình vẽ. Mức tối đa (Maximum level) của cây (với quy ước nút gốc 40 ở level 1) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 3\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng mức (level) của cây nhị phân trong hình khi đề bài quy ước Root 40 là Level 1:\n1. Level 1: Nút gốc `40`.\n2. Level 2: Các nút con của gốc gồm `30` và `50`.\n3. Level 3: Các nút lá gồm `25, 35, 45, 60`.\n4. Vậy mức lớn nhất (Maximum level) của cây là 3 (Đáp án A).\n\n💡 Mẹo nhớ: Vậy mức lớn nhất (Maximum level) của cây là 3 (Đáp án A). → Chốt đáp án A (3).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Cho cây nhị phân tìm kiếm như hình vẽ. Mức tối đa (Maximum level) của cây (với quy ước nút gốc 40 ở level 1) là bao nhiêu?",
