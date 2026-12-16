@@ -9497,7 +9497,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: For compression)\n\n📝 Dịch đề:\nKhi nào chúng ta nên sử dụng thuật toán Mã hóa Huffman (Huffman Coding)?\n\n📋 Dịch đáp án:\n- A: For compression (Để nén dữ liệu)\n- B: For encoding data (Để mã hóa bảo mật)\n- C: For decoding data (Để giải mã dữ liệu)\n- D: For searching data (Để tìm kiếm dữ liệu)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Thuật toán Huffman (Huffman Coding):** Là thuật toán nén dữ liệu dạng văn bản không mất mát (Lossless Compression).\n2. Mục đích cốt lõi khi sử dụng mã hóa Huffman là tối ưu hóa dung lượng lưu trữ (compression) bằng cách gán mã nhị phân có độ dài thay đổi dựa trên tần suất xuất hiện của các ký tự.\n3. Cần phân biệt rõ:\n   - `For compression` (Nén dung lượng): Mục đích chính xác của thuật toán Huffman (Đáp án A).\n   - `For encoding data` (Mã hóa bảo mật thông tin): Là lĩnh vực mật mã học (Cryptography), không phải mục đích của Huffman.\n\n💡 Mẹo nhớ: Mã hóa Huffman luôn được dùng để nén dữ liệu (For compression).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.4 (Huffman Coding & Text Compression) & David Salomon, Data Compression §1.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "Huffman coding builds an optimal prefix-free binary code tree greedily using a min-priority queue of character frequencies. LZW dynamically builds a substring dictionary. Space Savings Compression Rate = (Input - Output) / Input.",
     "slide_comment": "",
     "question_translation": "Khi nào chúng ta nên sử dụng Mã hóa Huffman?"
