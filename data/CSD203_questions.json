@@ -10607,7 +10607,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 3)\n\n📝 Dịch đề:\nĐối với một cây nhị phân đầy đủ (full / proper binary tree) có kết quả duyệt tiền thứ tự (pre-order) là `A B C D E F J`, có bao nhiêu nút trong (internal nodes) trong cây?\n\n📋 Dịch đáp án:\n- A: 4\n- B: 3\n- C: 2\n- D: 5\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nÁp dụng định lý về **Cây nhị phân đầy đủ (Full / Proper Binary Tree)** (Goodrich & Tamassia, *DSAP* Proposition 8.6):\n1. Trong một cây nhị phân đầy đủ (*full binary tree*, mỗi nút chỉ có $0$ hoặc $2$ con), nếu tổng số nút của cây là $N$, số nút trong (*internal nodes*) là $I$ và số nút lá (*leaves*) là $L$, ta luôn có hệ thức:\n   $$L = I + 1 \\quad \\text{và} \\quad N = I + L = 2I + 1$$\n2. Dãy duyệt Pre-order `A B C D E F J` có tổng cộng $N = 7$ nút.\n3. Thay $N = 7$ vào công thức:\n   $$2I + 1 = 7 \\implies I = \\frac{7 - 1}{2} = 3$$\nVậy cây có đúng **3 nút trong** (và $4$ nút lá — Đáp án B).\n\n💡 Mẹo nhớ: Cây nhị phân đầy đủ (Full Binary Tree) có N nút luôn có đúng I = (N - 1) / 2 nút trong → (7 - 1) / 2 = 3.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Đối với một cây nhị phân (Binary Tree) đầy đủ với phép duyệt theo thứ tự trước A B C D E F J, có bao nhiêu nút bên trong cây?"
