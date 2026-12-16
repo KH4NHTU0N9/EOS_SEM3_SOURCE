@@ -116,7 +116,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 10)\n\n📝 Dịch đề:\nKết quả của lời gọi hàm đệ quy `recursiveFunction(4)` dưới đây là gì?\n\n```python\ndef recursiveFunction(n):\n    if n <= 0:\n        return 0\n    else:\n        return n + recursiveFunction(n - 1)\n```\n\n📋 Dịch đáp án:\n- C: 10\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nHàm đệ quy `recursiveFunction(n)` tính tổng các số nguyên dương từ `1` đến `n`:\n- `recursiveFunction(4) = 4 + recursiveFunction(3)`\n- `recursiveFunction(3) = 3 + recursiveFunction(2)`\n- `recursiveFunction(2) = 2 + recursiveFunction(1)`\n- `recursiveFunction(1) = 1 + recursiveFunction(0)`\n- `recursiveFunction(0) = 0` (trường hợp cơ sở `n <= 0`).\n- Cộng ngược lên: `4 + 3 + 2 + 1 + 0 = 10` (Đáp án C).\n\n💡 Mẹo nhớ: Cộng ngược lên: `4 + 3 + 2 + 1 + 0 = 10` (Đáp án C). → Chốt đáp án C (10).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Heap trong Cấu trúc Dữ liệu & Giải thuật Java (L0428–L0435)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Kết quả của lời gọi hàm đệ quy `recursiveFunction(4)` dưới đây là gì?\n\n```python\ndef recursiveFunction(n):\n    if n <= 0:\n        return 0\n    else:\n        return n + recursiveFunction(n - 1)\n```",
