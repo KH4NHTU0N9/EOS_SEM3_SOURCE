@@ -3459,7 +3459,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 1)\n\n📝 Dịch đề:\nCho mảng đã sắp xếp: `[1, 3, 4, 5, 6, 8, 9]`. Cần thực hiện bao nhiêu phép so sánh khóa để tìm thấy phần tử `5` bằng thuật toán tìm kiếm nhị phân (Binary Search)?\n\n📋 Dịch đáp án:\n- A: 1\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước thuật toán Tìm kiếm nhị phân (Binary Search) tìm `x = 5` trên mảng `A = [1, 3, 4, 5, 6, 8, 9]` (7 phần tử, chỉ số từ `0` đến `6`):\n1. Khởi tạo biên trái `low = 0` và biên phải `high = 6`.\n2. Tính chỉ số chính giữa: `mid = (low + high) // 2 = (0 + 6) // 2 = 3`.\n3. Phép so sánh thứ 1: So sánh phần tử ở giữa `A[3] = 5` với khóa cần tìm `x = 5` → trùng khớp ngay ở lần đầu tiên (`A[3] == 5`)!\n4. Vậy chỉ cần đúng 1 phép so sánh khóa (Đáp án A).\n\n💡 Mẹo nhớ: Vậy chỉ cần đúng 1 phép so sánh khóa (Đáp án A). → Chốt đáp án A (1).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Cho mảng đã sắp xếp: `[1, 3, 4, 5, 6, 8, 9]`. Cần thực hiện bao nhiêu phép so sánh khóa để tìm thấy phần tử `5` bằng thuật toán tìm kiếm nhị phân (Binary Search)?",
