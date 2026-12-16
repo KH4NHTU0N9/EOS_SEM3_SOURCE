@@ -4569,7 +4569,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 25)\n\n📝 Dịch đề:\nSố lượng phần tử trong ma trận trọng số (weighted matrix) của một đồ thị có 5 đỉnh là bao nhiêu?\n\n📋 Dịch đáp án:\n- C: 25\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nMa trận trọng số (weighted matrix / adjacency matrix) của một đồ thị có V đỉnh là ma trận vuông kích thước V × V, chứa tổng cộng V^2 phần tử.\n- Với V = 5 đỉnh, số phần tử trong ma trận là 5 × 5 = 25 (Đáp án C).\n\n💡 Mẹo nhớ: Với V = 5 đỉnh, số phần tử trong ma trận là 5 × 5 = 25 (Đáp án C). → Chốt đáp án C (25).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0349–L0356)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Số lượng phần tử trong ma trận trọng số (weighted matrix) của một đồ thị có 5 đỉnh là bao nhiêu?",
