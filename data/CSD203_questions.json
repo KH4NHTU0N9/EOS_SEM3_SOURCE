@@ -1415,7 +1415,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: [3, 4])\n\n📝 Dịch đề:\nKết quả xuất ra của đoạn mã sau là gì?\n\n```python\na = [1, 2, 3, 4, 5]\nb = a[2:4]\nprint(b)\n```\n\n📋 Dịch đáp án:\n- D: [3, 4]\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích cú pháp cắt lát danh sách (list slicing) trong Python `a[start:stop]`:\n1. Danh sách `a = [1, 2, 3, 4, 5]` có các phần tử tại các chỉ số:\n   `a[0]=1, a[1]=2, a[2]=3, a[3]=4, a[4]=5`.\n2. Cắt lát `a[2:4]` lấy các phần tử từ chỉ số 2 đến chỉ số 3 (không gồm chỉ số 4):\n   - Lấy `a[2] = 3` và `a[3] = 4`.\n3. Kết quả in ra là `[3, 4]` (Đáp án D).\n\n💡 Mẹo nhớ: Slicing [2:4] lấy phần tử tại index 2 và 3 -> [3, 4].",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của đoạn mã sau là gì?\n\n```python\na = [1, 2, 3, 4, 5]\nb = a[2:4]\nprint(b)\n```",
