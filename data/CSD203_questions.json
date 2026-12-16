@@ -8813,7 +8813,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Indexing an element)\n\n📝 Dịch đề:\nThao tác nào trên mảng (Array) có độ phức tạp thời gian là $O(1)$?\n\n📋 Dịch đáp án:\n- A: Inserting at the front (Chèn phần tử vào đầu mảng)\n- B: Removing an element (Xóa một phần tử bất kỳ)\n- C: Indexing an element (Truy cập phần tử theo chỉ số (Indexing an element))\n- D: Growing the array (Mở rộng kích thước mảng)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nSo sánh độ phức tạp các thao tác trên **Mảng (Array)** kích thước $n$:\n1. **Indexing an element (`A[i]` — Đáp án C):** Nhờ các phần tử nằm liên tiếp trong bộ nhớ, địa chỉ của `A[i]` được tính trực tiếp bằng phép cộng địa chỉ cơ sở trong thời gian hằng số $O(1)$.\n2. **Chèn vào đầu mảng (A)** hoặc **xóa phần tử (B):** Phải dịch chuyển $O(n)$ phần tử phía sau.\n3. **Mở rộng mảng (D):** Phải cấp phát vùng nhớ mới và sao chép toàn bộ $n$ phần tử sang vùng mới nên tốn $O(n)$.\n\n💡 Mẹo nhớ: Truy cập phần tử theo chỉ số (Indexing A[i]) trên mảng luôn đạt O(1); chèn đầu/xóa/mở rộng mảng tốn O(n).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0375–L0382)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Hoạt động mảng nào có độ phức tạp về thời gian O(1)?"
