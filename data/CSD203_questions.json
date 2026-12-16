@@ -7112,7 +7112,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: n)\n\n📝 Dịch đề:\nSố lượng nút con tối đa mà một nút có thể chứa trong cây $n$-phân (n-ary tree) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: n\n- B: 2\n- C: 1\n- D: n- 1\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa cấu trúc dữ liệu cây $n$-phân (*n-ary tree* / *m-ary tree*):\n1. Cây $n$-phân là cây có thứ tự trong đó mỗi nút có thể có **tối đa $n$ nút con** (từ $0$ đến $n$ con).\n2. Ví dụ: Cây nhị phân (*Binary tree*, $n = 2$) có tối đa 2 con mỗi nút; cây tam phân (*Ternary tree*, $n = 3$) có tối đa 3 con mỗi nút.\nDo đó, mỗi nút trong cây $n$-phân chứa tối đa `n` nút con (Đáp án A).\n\n💡 Mẹo nhớ: Cây n-ary (n-phân) cho phép mỗi nút có tối đa n nút con.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0081–L0088)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Số nút con tối đa mà một nút có thể chứa trong cây n-ary là bao nhiêu?"
