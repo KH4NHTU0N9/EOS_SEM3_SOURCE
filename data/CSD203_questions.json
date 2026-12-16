@@ -6160,7 +6160,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: E, F, G, H)\n\n📝 Dịch đề:\nCho cây nhị phân như hình vẽ (Gốc A -> B, C; B -> D -> G, H; C -> E, F). Các nút lá (leaves) của cây là gì?\n\n📋 Dịch đáp án:\n- C: E, F, G, H\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích các nút lá (leaf nodes) trên hình vẽ:\n1. Nút lá (Leaf node) là nút có bậc ra bằng 0 (không có mũi tên trỏ xuống nút con nào).\n2. Kiểm tra từng nút trên cây:\n   - `A` có con `B, C` (nút trong)\n   - `B` có con `D` (nút trong)\n   - `D` có con `G, H` (nút trong)\n   - `C` có con `E, F` (nút trong)\n   - Các nút không có con nào bên dưới là: `E, F, G, H`.\n3. Vậy các nút lá của cây là `E, F, G, H` (Đáp án C).\n\n💡 Mẹo nhớ: Vậy các nút lá của cây là `E, F, G, H` (Đáp án C). → Chốt đáp án C (E, F, G, H).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 8 (§8.1–8.2 Binary Trees) & CLRS §B.5",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0082–L0089)",
     "theory_excerpt": "A tree with N nodes has N - 1 edges. Using edge-based height h, a binary tree has minimum h + 1 nodes and maximum 2^(h+1) - 1 nodes (general m-ary tree: (m^(h+1) - 1)/(m - 1)). A full/proper binary tree has n = 2i + 1 nodes (odd); Perfect ⊂ (Full ∩ Complete).",
     "slide_comment": "",
     "question_translation": "Cho cây nhị phân như hình vẽ (Gốc A -> B, C; B -> D -> G, H; C -> E, F). Các nút lá (leaves) của cây là gì?",
