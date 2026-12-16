@@ -8667,7 +8667,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Social networks)\n\n📝 Dịch đề:\nỨng dụng nào sau đây là một ví dụ điển hình trong thế giới thực của cấu trúc dữ liệu đồ thị (Graph)?\n\n📋 Dịch đáp án:\n- A: Text processing (Xử lý văn bản)\n- B: Database management (Quản lý cơ sở dữ liệu quan hệ)\n- C: Social networks (Mạng xã hội)\n- D: Arithmetic operations (Các phép toán số học)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **Mạng xã hội (Social Networks như Facebook, LinkedIn):**\n   - Mỗi người dùng được mô hình hóa tự nhiên thành một đỉnh (Vertex/Node).\n   - Mối quan hệ bạn bè hoặc kết nối giữa hai người được mô hình hóa thành một cạnh (Edge).\n2. Cấu trúc đồ thị cho phép thực hiện hiệu quả các thuật toán như tìm bạn chung (chung láng giềng), gợi ý kết nối (khoảng cách ngắn nhất BFS), tìm cộng đồng (thuật toán phân cụm đồ thị).\nDo đó, Social networks là ứng dụng đồ thị kinh điển nhất trong thực tế (Đáp án C).\n\n💡 Mẹo nhớ: Mạng xã hội: người dùng là đỉnh, quan hệ bạn bè là cạnh -> Cấu trúc đồ thị (Graph).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0348–L0355)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Điều nào sau đây là ví dụ về ứng dụng đồ thị trong thế giới thực?"
