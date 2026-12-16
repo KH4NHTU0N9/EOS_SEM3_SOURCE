@@ -15380,7 +15380,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: There is an edge from vertex i to vertex j.)\n\n📝 Dịch đề:\nTrong một đồ thị có hướng được biểu diễn bằng ma trận kề M, giá trị 1 tại phần tử ma trận M[i][j] có ý nghĩa gì?\n\n📋 Dịch đáp án:\n- A: Có một cạnh có hướng từ đỉnh i đến đỉnh j.\n- B: Có một cạnh có hướng từ đỉnh j đến đỉnh i.\n- C: Không có cạnh nối giữa đỉnh i và đỉnh j.\n- D: Đồ thị là vô hướng.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo quy ước chuẩn của ma trận kề biểu diễn đồ thị có hướng:\n1. Hàng $i$ biểu thị đỉnh nguồn (source vertex) và cột $j$ biểu thị đỉnh đích (destination vertex).\n2. Phần tử $M[i][j] = 1$ nghĩa là tồn tại một cung (cạnh có hướng) đi từ đỉnh $i$ đến đỉnh $j$ ($i \\rightarrow j$).\n3. Ngược lại, nếu $M[i][j] = 0$, nghĩa là không có cạnh trực tiếp từ $i$ đến $j$.\nDo đó, đáp án chính xác là A.\n\n💡 Mẹo nhớ: Ma trận kề đồ thị có hướng: M[i][j] = 1 nghĩa là có cạnh đi từ hàng i đến cột j (i -> j).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0351–L0358)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Trong một đồ thị có hướng được biểu diễn bằng ma trận kề M, giá trị 1 tại phần tử ma trận M[i][j] có ý nghĩa gì?"
