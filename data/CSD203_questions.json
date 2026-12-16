@@ -2192,7 +2192,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 12)\n\n📝 Dịch đề:\nKết quả xuất ra của đoạn mã sau là gì?\n\n```python\ndef fun(i, j):\n    if (i == 0):\n        return j\n    else:\n        return fun(i - 1, j + 1)\n\nprint(fun(4, 8))\n```\n\n📋 Dịch đáp án:\n- C: 12\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTruy vết đệ quy của hàm `fun(i, j)`:\n1. `fun(4, 8)`: `i != 0` -> gọi `fun(4 - 1, 8 + 1) = fun(3, 9)`.\n2. `fun(3, 9)`: `i != 0` -> gọi `fun(2, 10)`.\n3. `fun(2, 10)`: `i != 0` -> gọi `fun(1, 11)`.\n4. `fun(1, 11)`: `i != 0` -> gọi `fun(0, 12)`.\n5. `fun(0, 12)`: Thỏa mãn điều kiện dừng `i == 0` -> trả về `j = 12`.\n6. Kết quả in ra là `12` (Đáp án C).\n(Ghi chú: Trong đề thi, đây là bài toán cộng hai số nguyên dương bằng đệ quy: fun(i, j) = i + j = 4 + 8 = 12).\n\n💡 Mẹo nhớ: fun(i, j) giảm i đi 1 và tăng j lên 1 cho đến khi i=0 -> kết quả là i + j = 4 + 8 = 12.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của đoạn mã sau là gì?\n\n```python\ndef fun(i, j):\n    if (i == 0):\n        return j\n    else:\n        return fun(i - 1, j + 1)\n\nprint(fun(4, 8))\n```",
