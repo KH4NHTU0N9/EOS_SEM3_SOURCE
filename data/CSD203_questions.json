@@ -3237,7 +3237,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 1, 7)\n\n📝 Dịch đề:\nCho chuỗi S = \"ABCDEFABCD\" và mẫu P = \"BC\". Thuật toán đối sánh mẫu Brute-force trả về kết quả gì? (chuỗi đánh chỉ số từ 0)\n\nA. 0\nB. 1\nC. 7\nD. 1, 7\n\n📋 Dịch đáp án:\n- D: 1, 7\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích tìm kiếm chuỗi con bằng Brute-Force:\n1. `S = \"ABCDEFABCD\"`, `P = \"BC\"`.\n2. Duyệt qua từng ký tự, mẫu `\"BC\"` xuất hiện ở chỉ số `1` và `7`.\n3. Do đó thuật toán trả về các chỉ số tìm thấy là `1, 7` (Đáp án D).\n\n💡 Mẹo nhớ: Mẫu 'BC' xuất hiện tại vị trí index 1 và index 7 -> 1, 7.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0009–L0016)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Cho chuỗi S = \"ABCDEFABCD\" và mẫu P = \"BC\". Thuật toán đối sánh mẫu Brute-force trả về kết quả gì? (chuỗi đánh chỉ số từ 0)\n\nA. 0\nB. 1\nC. 7\nD. 1, 7",
