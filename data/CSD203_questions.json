@@ -4162,7 +4162,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: The base case)\n\n📝 Dịch đề:\nCho đoạn code đệ quy dưới đây:\n\n```python\ndef f(n):\n    if (n == 1):\n        return 1\n    return n * f(n - 1)\n```\n\nQuá trình đệ quy kết thúc khi giá trị giảm về 1. Thành phần này được gọi là gì?\n\n📋 Dịch đáp án:\n- B: The base case\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTrong một hàm đệ quy, điều kiện dừng giúp kết thúc quá trình gọi đệ quy (ở đây là `if (n == 1): return 1`) được gọi là Trường hợp cơ sở (The base case) (Đáp án B).\n\n💡 Mẹo nhớ: Trong một hàm đệ quy, điều kiện dừng giúp kết thúc quá trình gọi đệ quy (ở đây là `if (n == 1): return 1`) được gọi là Trường hợp cơ sở (The base case) (Đáp án B). → Chốt đáp án B (The base case).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0345–L0352)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Cho đoạn code đệ quy dưới đây:\n\n```python\ndef f(n):\n    if (n == 1):\n        return 1\n    return n * f(n - 1)\n```\n\nQuá trình đệ quy kết thúc khi giá trị giảm về 1. Thành phần này được gọi là gì?",
