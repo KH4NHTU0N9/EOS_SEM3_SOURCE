@@ -486,7 +486,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: True)\n\n📝 Dịch đề:\nKết quả xuất ra của chương trình sau là gì?\n\n```python\ntxt = \"1546a\"\nx = txt.isascii()\nprint(x)\n```\n\n📋 Dịch đáp án:\n- C: True\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích phương thức chuỗi `isascii()` trong Python:\n1. Phương thức `str.isascii()` kiểm tra xem tất cả các ký tự trong chuỗi có thuộc bảng mã ASCII chuẩn (từ mã 0 đến 127) hay không.\n2. Chuỗi `txt = \"1546a\"` chỉ bao gồm các chữ số `'1', '5', '4', '6'` và chữ cái Latinh `'a'`.\n3. Tất cả các ký tự này đều nằm trong phạm vi mã ASCII chuẩn (từ 0 đến 127).\n4. Do đó, `txt.isascii()` trả về giá trị boolean `True`. Lệnh `print(x)` in ra `True` (Đáp án C).\n\n💡 Mẹo nhớ: Các ký tự số và chữ cái tiếng Anh thông thường đều thuộc ASCII -> isascii() trả về True.",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của chương trình sau là gì?\n\n```python\ntxt = \"1546a\"\nx = txt.isascii()\nprint(x)\n```",
