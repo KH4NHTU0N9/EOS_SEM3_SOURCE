@@ -2303,7 +2303,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: dict_keys([1, 2, 3]))\n\n📝 Dịch đề:\nKết quả xuất ra của đoạn mã sau là gì?\n\n```python\nstudent = {\n    1: \"Tuan\",\n    2: \"Hoa\",\n    3: \"Nam\"\n```\n}\n```python\nx = student.keys()\nprint(x)\n```\n\n📋 Dịch đáp án:\n- B: dict_keys([1, 2, 3])\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích phương thức `keys()` của kiểu `dict` trong Python:\n1. Từ điển `student` có 3 khóa là `1, 2, 3`.\n2. Phương thức `student.keys()` trả về một đối tượng view chứa tất cả các khóa: `dict_keys([1, 2, 3])`.\n3. Lệnh `print(x)` in ra biểu diễn chuỗi chuẩn của đối tượng này: `dict_keys([1, 2, 3])` (Đáp án B).\n\n💡 Mẹo nhớ: dict.keys() trả về dict_keys([...]) chứa danh sách các key.",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả xuất ra của đoạn mã sau là gì?\n\n```python\nstudent = {\n    1: \"Tuan\",\n    2: \"Hoa\",\n    3: \"Nam\"\n```\n}\n```python\nx = student.keys()\nprint(x)\n```",
