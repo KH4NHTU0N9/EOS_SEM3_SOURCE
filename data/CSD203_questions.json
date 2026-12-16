@@ -11629,7 +11629,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: (n+1)/2)\n\n📝 Dịch đề:\nSố phép so sánh khóa trung bình được thực hiện trong một tìm kiếm tuyến tính (Linear Search) thành công trên một mảng có độ dài n là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: n\n- B: n/2\n- C: n*n\n- D: (n+1)/2\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích xác suất tìm kiếm tuyến tính thành công:\n1. Giả sử phần tử cần tìm có xác suất xuất hiện đồng đều tại mỗi vị trí từ chỉ số 1 đến $n$ với xác suất $P = \\frac{1}{n}$.\n2. Nếu phần tử nằm ở vị trí thứ $i$, số phép so sánh cần thực hiện đúng bằng $i$.\n3. Kỳ vọng số phép so sánh trung bình là:\n   $$E = \\sum_{i=1}^{n} i \\times \\frac{1}{n} = \\frac{1}{n} \\sum_{i=1}^{n} i = \\frac{1}{n} \\times \\frac{n(n+1)}{2} = \\frac{n+1}{2}$$\nDo đó, số phép so sánh trung bình trong tìm kiếm thành công là $\\frac{n+1}{2}$ (Đáp án D).\n\n💡 Mẹo nhớ: Tìm kiếm tuyến tính thành công: Trung bình cần (n + 1)/2 phép so sánh.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0081–L0088)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Số lượng so sánh khóa trung bình được thực hiện trong một tìm kiếm tuyến tính thành công trong một mảng có độ dài n là"
