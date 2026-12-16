@@ -7220,7 +7220,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: O(n^2))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian trường hợp xấu nhất (worst-case time complexity) của QuickSort là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(n^2)\n- B: O(n log n)\n- C: O(n)\n- D: O(2^n)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích trường hợp xấu nhất của **QuickSort** (CLRS §7.2):\n1. Khi phần tử chốt (`pivot`) luôn chia mảng kích thước $n$ thành hai phần cực kỳ mất cân đối ($n - 1$ phần tử và $0$ phần tử), chiều cao cây đệ quy tăng lên thành $n$.\n2. Tại mỗi mức đệ quy $k$, bước phân hoạch (`partition`) thực hiện $\\Theta(k)$ phép so sánh, dẫn đến tổng thời gian:\n   $$T(n) = \\sum_{k=1}^{n} \\Theta(k) = O(n^2)$$\nDo đó, độ phức tạp thời gian xấu nhất của QuickSort là $O(n^2)$ (Đáp án A).\n\n💡 Mẹo nhớ: QuickSort xấu nhất khi pivot rơi vào cực trị (mảng chia lệch 0 và n-1) → O(n^2).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0080–L0087)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Độ phức tạp về thời gian trong trường hợp xấu nhất của QuickSort là gì?"
