@@ -7328,7 +7328,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: e)\n\n📝 Dịch đề:\nKết quả của đoạn mã sau là gì?\n\n```python\na = \"Hello, World!\"\nprint(a[1])\n```\n\n📋 Dịch đáp án:\n- A: H\n- B: e\n- C: Hello\n- D: World\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Chuỗi trong Python được đánh chỉ số từ 0:\n   - `a[0] = 'H'`\n   - `a[1] = 'e'`\n   - `a[2] = 'l'`\n   - `a[3] = 'l'`\n   - `a[4] = 'o'`\n2. Biểu thức `a[1]` truy xuất ký tự tại chỉ số 1, tức là chữ `'e'`.\n3. Lệnh `print(a[1])` in ra `e` (Đáp án B).\n\n💡 Mẹo nhớ: Python đếm chỉ số từ 0 (a[0] là H, a[1] là e).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — LinkList (L0374–L0381)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Kết quả của đoạn mã sau là gì?\n\n```python\na = \"Hello, World!\"\nprint(a[1])\n```"
