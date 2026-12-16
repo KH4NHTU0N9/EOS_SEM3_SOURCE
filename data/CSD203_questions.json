@@ -2007,7 +2007,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: 12)\n\n📝 Dịch đề:\nKết quả in ra của đoạn code dưới đây là gì?\n\n```python\ndef fun(i, j):\n    if (i == 0):\n        return j\n    else:\n        return fun(i - 1, j + 1)\n\nprint(fun(4, 8))\n```\n\n📋 Dịch đáp án:\n- C: 12\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nMỗi bước đệ quy giảm `i` đi 1 và tăng `j` thêm 1 (tổng `i + j` luôn bất biến):\n- `fun(4, 8)` → `fun(3, 9)` → `fun(2, 10)` → `fun(1, 11)` → `fun(0, 12)`.\n- Khi `i == 0`, hàm trả về `j = 12` (Đáp án C).\n\n💡 Mẹo nhớ: Khi `i == 0`, hàm trả về `j = 12` (Đáp án C). → Chốt đáp án C (12).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0355–L0362)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Kết quả in ra của đoạn code dưới đây là gì?\n\n```python\ndef fun(i, j):\n    if (i == 0):\n        return j\n    else:\n        return fun(i - 1, j + 1)\n\nprint(fun(4, 8))\n```",
