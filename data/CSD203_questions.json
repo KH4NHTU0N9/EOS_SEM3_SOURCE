@@ -14358,7 +14358,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: The direct neighbors of each vertex.)\n\n📝 Dịch đề:\nDanh sách kề (Adjacency list) biểu diễn thông tin gì trong cấu trúc dữ liệu đồ thị?\n\n📋 Dịch đáp án:\n- A: The direct neighbors of each vertex. (Các đỉnh lân cận trực tiếp của mỗi đỉnh (The direct neighbors of each vertex))\n- B: The weights of the edges in the graph. (Trọng số của các cạnh trong đồ thị)\n- C: The number of vertices in the graph. (Số lượng đỉnh trong đồ thị)\n- D: The total number of edges in the graph. (Tổng số cạnh trong đồ thị)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa **Danh sách kề (Adjacency List)** (CLRS §22.1):\n1. Ứng với mỗi đỉnh $u$ trong đồ thị, danh sách kề `Adj[u]` chứa tham chiếu đến tất cả các đỉnh $v$ có cạnh nối trực tiếp từ $u$ đến $v$.\n2. Nói cách khác, danh sách kề biểu diễn **các đỉnh lân cận trực tiếp của từng đỉnh (`the direct neighbors of each vertex`)** (Đáp án A).\n\n💡 Mẹo nhớ: Adjacency List lưu danh sách các đỉnh hàng xóm trực tiếp (direct neighbors) của mỗi đỉnh.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — LinkList (L0365–L0372)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Danh sách kề thể hiện điều gì trong cấu trúc dữ liệu đồ thị?"
