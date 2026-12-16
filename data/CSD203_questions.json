@@ -7509,7 +7509,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: O(nlogn))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian trường hợp tốt nhất (best case) của thuật toán Merge Sort là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(n*n)\n- B: O(n)\n- C: O(nlogn)\n- D: O(logn)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích độ phức tạp của **Merge Sort** (CLRS §2.3):\n1. Merge Sort luôn thực hiện chia đôi mảng đệ quy cho đến khi còn 1 phần tử (tạo ra $\\log_2 n$ mức) và trộn (`merge`) các mảng con lại với chi phí $\\Theta(n)$ ở mỗi mức.\n2. Quá trình chia và trộn không phụ thuộc vào thứ tự ban đầu của dữ liệu, do đó độ phức tạp ở cả trường hợp tốt nhất, trung bình và xấu nhất đều là $O(n \\log n)$ (Đáp án C).\n\n💡 Mẹo nhớ: Merge Sort luôn chạy trong thời gian O(n log n) cho mọi trường hợp (Best = Average = Worst).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0085–L0092)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Trường hợp tốt nhất để sắp xếp trong Sắp xếp Hợp nhất là gì?"
