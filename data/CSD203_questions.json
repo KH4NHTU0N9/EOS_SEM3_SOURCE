@@ -8341,7 +8341,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: The best case)\n\n📝 Dịch đề:\nTrường hợp nào xảy ra khi tìm kiếm trên mảng bằng Tìm kiếm tuyến tính (Linear search) mà giá trị cần tìm bằng đúng phần tử đầu tiên của mảng?\n\n📋 Dịch đáp án:\n- A: The best case (Trường hợp tốt nhất (The best case))\n- B: The amortized case (Trường hợp khấu hao (The amortized case))\n- C: The average case (Trường hợp trung bình (The average case))\n- D: The worst case (Trường hợp xấu nhất (The worst case))\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích hiệu năng của **Linear Search**:\n1. Thuật toán bắt đầu kiểm tra từ phần tử đầu tiên của mảng (`index 0`).\n2. Nếu giá trị cần tìm nằm ngay ở phần tử đầu tiên, thuật toán tìm thấy đích ngay ở phép so sánh thứ nhất và dừng lại với chi phí tối thiểu $O(1)$.\n3. Đây chính là **Trường hợp tốt nhất (The best case)** của tìm kiếm tuyến tính (Đáp án A).\n\n💡 Mẹo nhớ: Linear Search gặp phần tử cần tìm ngay ở vị trí đầu tiên (index 0) → Best case với đúng 1 phép so sánh O(1).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0083–L0090)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Trường hợp nào sau đây xảy ra khi tìm kiếm một mảng bằng tìm kiếm tuyến tính, giá trị cần tìm là\nbằng phần tử đầu tiên của mảng?"
