@@ -9029,7 +9029,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: A connected graph)\n\n📝 Dịch đề:\nTrong toán rời rạc và lý thuyết đồ thị, đồ thị nào có đường đi nối giữa mọi cặp đỉnh bất kỳ trong đồ thị?\n\n📋 Dịch đáp án:\n- A: A bipartite graph (Đồ thị hai phía (A bipartite graph))\n- B: A connected graph (Đồ thị liên thông (A connected graph))\n- C: A disconnected graph (Đồ thị không liên thông (A disconnected graph))\n- D: A directed graph (Đồ thị có hướng (A directed graph))\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo định nghĩa chuẩn của Lý thuyết Đồ thị (Goodrich & Tamassia §14.1):\n1. **Đồ thị liên thông (Connected graph — Đáp án B):** Là đồ thị mà với hai đỉnh bất kỳ $u$ và $v$ luôn tồn tại ít nhất một đường đi (*path*) nối từ $u$ đến $v$.\n2. Nếu tồn tại ít nhất một cặp đỉnh không có đường đi nối với nhau thì đồ thị được gọi là **đồ thị không liên thông (Disconnected graph)**.\n\n💡 Mẹo nhớ: Đồ thị có đường đi giữa mọi cặp đỉnh bất kỳ = Đồ thị liên thông (Connected graph).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Kruskal’s Minimum Spanning Tree (MST) Algorithm (L0197–L0204)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Đồ thị nào trong toán học rời rạc có đường dẫn các cạnh giữa mọi cặp đỉnh trong đồ thị?"
