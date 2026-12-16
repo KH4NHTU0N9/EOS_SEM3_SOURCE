@@ -11264,7 +11264,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: 4)\n\n📝 Dịch đề:\nNếu chèn tuần tự dãy số `{10, 8, 3, 20, 25, 15, 1, 0}` vào một cây nhị phân tìm kiếm (BST) ban đầu rỗng, chiều cao (height) của cây sẽ là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: 4\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích từng bước chèn dãy `{10, 8, 3, 20, 25, 15, 1, 0}` vào BST:\n1. Mức 0 (Root): `10`.\n2. Nhánh phải của `10`: `20` (mức 1) có con trái `15` (mức 2) và con phải `25` (mức 2).\n3. Nhánh trái của `10`: các số `8, 3, 1, 0` giảm dần nên liên tiếp đi về bên trái:\n   - `10` (mức 0, cạnh 0) → `8` (cạnh 1) → `3` (cạnh 2) → `1` (cạnh 3) → `0` (cạnh 4).\n4. Đường đi dài nhất từ gốc `10` xuống lá `0` đi qua 4 cạnh (`10 → 8 → 3 → 1 → 0`), nên chiều cao của cây là 4 (Đáp án A).\n\n💡 Mẹo nhớ: Đường đi dài nhất từ gốc `10` xuống lá `0` đi qua 4 cạnh (`10 → 8 → 3 → 1 → 0`), nên chiều cao của cây là 4 (Đáp án A). → Chốt đáp án A (4).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0086–L0093)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Nếu chèn tuần tự dãy số `{10, 8, 3, 20, 25, 15, 1, 0}` vào một cây nhị phân tìm kiếm (BST) ban đầu rỗng, chiều cao (height) của cây sẽ là bao nhiêu?",
