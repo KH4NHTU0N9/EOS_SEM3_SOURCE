@@ -4421,7 +4421,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: A.extend(['d', 'e']))\n\n📝 Dịch đề:\nDanh sách A được định nghĩa là `A = ['a', 'b', 'c']`. Câu lệnh nào dưới đây thêm `'d'` và `'e'` vào cuối A để A trở thành `['a', 'b', 'c', 'd', 'e']`?\n\n📋 Dịch đáp án:\n- A: A.extend(['d', 'e'])\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n- `A.extend(['d', 'e'])`: Nối từng phần tử của danh sách `['d', 'e']` vào cuối danh sách `A` → `['a', 'b', 'c', 'd', 'e']`.\n- `A.append(['d', 'e'])` sẽ thêm cả list con vào cuối: `['a', 'b', 'c', ['d', 'e']]`.\n- `A[-1:] = ['d', 'e']` sẽ ghi đè lên `'c'`: `['a', 'b', 'd', 'e']`.\n- `A.append('d', 'e')` báo lỗi `TypeError` vì `append()` chỉ nhận 1 đối số.\nVậy đáp án đúng là A.\n\n💡 Mẹo nhớ: Vậy đáp án đúng là A. → Chốt đáp án A (A.extend(['d', 'e'])).",
-    "theory_citation": "[1] Python 3 Official Documentation — Built-in Types (list, tuple, str, dict, sorted)",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0012–L0019)",
     "theory_excerpt": "Python lists and tuples store contiguous element references with O(1) indexing and slicing a[i:j]. Methods like list.extend(), list.pop(), list.index(), del a[i], str.find(), and sorted(..., key=...) follow standard sequence/string semantics.",
     "slide_comment": "",
     "question_translation": "Danh sách A được định nghĩa là `A = ['a', 'b', 'c']`. Câu lệnh nào dưới đây thêm `'d'` và `'e'` vào cuối A để A trở thành `['a', 'b', 'c', 'd', 'e']`?",
