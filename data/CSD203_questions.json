@@ -11809,7 +11809,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Queue)\n\n📝 Dịch đề:\nCấu trúc dữ liệu nào là cần thiết để thực hiện phép duyệt theo chiều rộng (Breadth First Traversal - BFS) trên đồ thị?\n\n📋 Dịch đáp án:\n- A: Stack (Ngăn xếp (Stack))\n- B: Linked list (Danh sách liên kết (Linked list))\n- C: Array (Mảng (Array))\n- D: Queue (Hàng đợi (Queue))\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nSo sánh cấu trúc dữ liệu điều phối thứ tự duyệt đồ thị (CLRS §22.2):\n1. **Breadth-First Traversal (BFS):** Thăm các đỉnh theo từng lớp khoảng cách tăng dần tính từ đỉnh nguồn. Đỉnh nào được phát hiện trước phải được mở rộng trước theo nguyên lý **FIFO (First In, First Out)**, vì vậy bắt buộc sử dụng **Hàng đợi (`Queue`)** (Đáp án D).\n2. Ngược lại, **Depth-First Traversal (DFS)** sử dụng **Ngăn xếp (`Stack`)** theo nguyên lý LIFO.\n\n💡 Mẹo nhớ: BFS (duyệt theo chiều rộng) dùng Queue (FIFO); DFS (duyệt theo chiều sâu) dùng Stack (LIFO).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Queue (FIFO) - Data Structure (L0014–L0021)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cấu trúc dữ liệu cần thiết cho Traversal đầu tiên theo chiều rộng trên biểu đồ là?"
