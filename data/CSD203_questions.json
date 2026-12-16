@@ -9353,7 +9353,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Selection Sort)\n\n📝 Dịch đề:\nThuật toán sắp xếp nào hoạt động bằng cách lặp đi lặp lại việc tìm phần tử nhỏ nhất (hoặc lớn nhất) từ phần chưa sắp xếp và đưa nó về đầu phần đó?\n\n📋 Dịch đáp án:\n- A: Insertion Sort\n- B: Bubble Sort\n- C: Selection Sort\n- D: Merge Sort\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích cơ chế hoạt động của **Selection Sort (Sắp xếp chọn)**:\n1. Mảng được chia thành hai phần: phần đã sắp xếp ở bên trái và phần chưa sắp xếp ở bên phải.\n2. Ở mỗi bước, thuật toán quét toàn bộ phần chưa sắp xếp để **chọn ra phần tử nhỏ nhất (minimum)** rồi hoán đổi nó về vị trí đầu tiên của phần chưa sắp xếp.\n3. Quá trình lặp lại cho đến khi toàn bộ mảng được sắp xếp (Đáp án C).\n\n💡 Mẹo nhớ: Lặp lại việc chọn (select) phần tử nhỏ nhất trong phần chưa sắp xếp đưa về đầu = Selection Sort.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0084–L0091)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Thuật toán sắp xếp nào hoạt động bằng cách liên tục chọn mức tối thiểu (hoặc tối đa, tùy thuộc vào thứ tự sắp xếp)\nphần tử từ phần chưa được sắp xếp của danh sách và di chuyển nó về đầu?"
