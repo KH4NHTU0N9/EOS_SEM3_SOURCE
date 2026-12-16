@@ -8083,7 +8083,7 @@
     "section": "Câu Hỏi Đơn (Single Choice)",
     "image": "images/DBI202/slide_237.png",
     "missing_image": false,
-    "question_text": "Một phụ thuộc hàm X → Y có nghĩa là:",
+    "question_text": "A functional dependency X → Y means:",
     "type": "single",
     "options": [
       {
