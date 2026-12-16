@@ -4014,7 +4014,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: 1, 7)\n\n📝 Dịch đề:\nCho chuỗi S = \"ABCDEFABCD\" và mẫu P = \"BC\". Giá trị trả về khi áp dụng thuật toán KMP là gì? (chuỗi đánh chỉ số từ 0)\n\nA. 2, 8\nB. 0\nC. 1\nD. 1, 7\n\n📋 Dịch đáp án:\n- D: 1, 7\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTìm kiếm mẫu bằng thuật toán Knuth-Morris-Pratt (KMP):\n1. Chuỗi `S = \"ABCDEFABCD\"` có hai lần xuất hiện chuỗi con `\"BC\"`:\n   - Lần 1: Bắt đầu từ chỉ số `1` (`S[1] = 'B', S[2] = 'C'`).\n   - Lần 2: Bắt đầu từ chỉ số `7` (`S[7] = 'B', S[8] = 'C'`).\n2. Thuật toán KMP trả về các vị trí khớp: `1, 7` (Đáp án D).\n\n💡 Mẹo nhớ: 'BC' xuất hiện tại index 1 và 7 -> KMP trả về 1, 7.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0152–L0159)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Cho chuỗi S = \"ABCDEFABCD\" và mẫu P = \"BC\". Giá trị trả về khi áp dụng thuật toán KMP là gì? (chuỗi đánh chỉ số từ 0)\n\nA. 2, 8\nB. 0\nC. 1\nD. 1, 7",
