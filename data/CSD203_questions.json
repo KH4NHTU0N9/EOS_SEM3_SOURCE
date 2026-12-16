@@ -8377,7 +8377,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: \"A\")\n\n📝 Dịch đề:\nTiền tố thực sự (Proper Prefix) dài nhất đồng thời cũng là hậu tố (Suffix) của chuỗi \"ABCA\" là gì?\n\n📋 Dịch đáp án:\n- A: \"ABCA\"\n- B: \"ABC\"\n- C: \"AB\"\n- D: \"A\"\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nXét chuỗi $S = \\text{\"ABCA\"}$ có độ dài $n = 4$:\n1. **Proper Prefix (Tiền tố thực sự):** Là các tiền tố có độ dài $< n$, gồm:\n   - Độ dài 1: `\"A\"`\n   - Độ dài 2: `\"AB\"`\n   - Độ dài 3: `\"ABC\"`\n   (Lưu ý: `\"ABCA\"` là toàn bộ chuỗi nên không phải proper prefix).\n2. **Suffix (Hậu tố):** Các hậu tố có độ dài $< n$ gồm:\n   - Độ dài 1: `\"A\"`\n   - Độ dài 2: `\"CA\"`\n   - Độ dài 3: `\"BCA\"`\n3. Tìm phần tử giao nhau dài nhất giữa hai tập hợp:\n   - Chuỗi vừa là tiền tố thực sự vừa là hậu tố chỉ có duy nhất `\"A\"` (độ dài 1).\nDo đó, đáp án đúng là D: \"A\".\n\n💡 Mẹo nhớ: \"ABCA\" bắt đầu bằng \"A\" và kết thúc bằng \"A\", proper prefix = suffix dài nhất là \"A\".",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0152–L0159)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Tiền tố nào sau đây là tiền tố thích hợp dài nhất và cũng là hậu tố của \"ABCA\"?"
