@@ -6824,7 +6824,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Hashing)\n\n📝 Dịch đề:\nKỹ thuật tính toán cốt lõi được sử dụng trong thuật toán Rabin-Karp để đối sánh mẫu chuỗi (pattern matching) là gì?\n\n📋 Dịch đáp án:\n- A: Hashing\n- B: Binary search\n- C: Dynamic programming\n- D: Depth-first search\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích nguyên lý hoạt động của thuật toán **Rabin-Karp** (CLRS §32.2):\n1. Thuật toán Rabin-Karp sử dụng kỹ thuật **Băm (Hashing)** — cụ thể là hàm băm cuốn (*Rolling Hash*) — để tính giá trị băm cho chuỗi mẫu `P` (độ dài $m$) và cho từng cửa sổ con độ dài $m$ của văn bản `T`.\n2. Nhờ công thức băm cuốn, giá trị băm của cửa sổ kế tiếp được cập nhật trong thời gian $O(1)$ từ giá trị băm của cửa sổ trước đó.\n3. Thuật toán chỉ tiến hành so sánh từng ký tự khi hai giá trị băm bằng nhau, giúp đạt thời gian trung bình $O(n + m)$ (Đáp án A).\n\n💡 Mẹo nhớ: Rabin-Karp = Rolling Hash (Kỹ thuật Băm - Hashing) để so khớp chuỗi nhanh.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, §13.2 (Pattern Matching: Brute-Force & KMP) & CLRS §15.4 (LCS), Ch. 32 (Rabin-Karp)",
+    "theory_citation": "CSD203 Theory — Hash Table Data Structure (L0163–L0170)",
     "theory_excerpt": "Brute-Force pattern matching takes O(nm) worst-case time. Knuth-Morris-Pratt (KMP) precomputes the failure/prefix (LPS) table in O(m) to match in O(n+m). Rabin-Karp uses rolling hashes; LCS DP compares sequences such as DNA.",
     "slide_comment": "",
     "question_translation": "Kỹ thuật tính toán chính được sử dụng trong thuật toán Rabin-Karp để khớp mẫu là gì?"
