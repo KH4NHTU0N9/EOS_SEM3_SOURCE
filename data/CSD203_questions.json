@@ -11377,7 +11377,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: Stack)\n\n📝 Dịch đề:\nCác lời gọi đệ quy (Recursion calls) được lưu trữ trong bộ nhớ bằng cấu trúc dữ liệu nào?\n\n📋 Dịch đáp án:\n- A: Heap (Đống (Heap))\n- B: Tree (Cây (Tree))\n- C: Stack (Ngăn xếp (Stack))\n- D: Queue (Hàng đợi (Queue))\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích cơ chế quản lý lời gọi hàm đệ quy của hệ thống (Goodrich & Tamassia §4.1 / §6.1):\n1. Mỗi khi một hàm đệ quy được gọi, hệ thống tạo ra một bản ghi kích hoạt (*activation record / stack frame*) chứa các biến cục bộ, tham số và địa chỉ trả về rồi đẩy (`push`) vào **Ngăn xếp lời gọi hệ thống (`Call Stack`)**.\n2. Khi lời gọi đệ quy con kết thúc (gặp *base case*), khung nhớ của nó ở đỉnh ngăn xếp được lấy ra (`pop`) theo đúng nguyên lý **LIFO** để quay lui về lời gọi cha trước đó (Đáp án C).\n\n💡 Mẹo nhớ: Các lời gọi hàm đệ quy được quản lý trên Call Stack (Ngăn xếp) theo nguyên lý LIFO.",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — DSAP, Ch. 4 (Recursion: §4.1.2 English Ruler, §4.2–4.4) & Python 3 Docs (RecursionError)",
+    "theory_citation": "CSD203 Theory — LinkList (L0366–L0373)",
     "theory_excerpt": "Every recursive algorithm relies on at least one base case to terminate and recursive steps moving toward it. Call frames are pushed onto the Call Stack (Python raises RecursionError when exceeding sys.getrecursionlimit()). Tail recursion can be eliminated via iteration.",
     "slide_comment": "",
     "question_translation": "Lệnh gọi đệ quy được lưu trữ trên bộ nhớ ở cấu trúc dữ liệu nào?"
