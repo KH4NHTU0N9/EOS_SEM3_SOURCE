@@ -13775,7 +13775,7 @@
       "A"
     ],
     "explanation": "🎯 Đáp án đúng: A (A: Divide-and-conquer)\n\n📝 Dịch đề:\nThuật toán sắp xếp trộn (Merge sort) dựa trên kỹ thuật thiết kế giải thuật nào?\n\n📋 Dịch đáp án:\n- A: Divide-and-conquer (Chia để trị (Divide-and-conquer))\n- B: Greedy (Tham lam (Greedy))\n- C: Back tracking (Quay lui (Backtracking))\n- D: Dynamic programming (Quy hoạch động (Dynamic programming))\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo phân loại thiết kế giải thuật (CLRS §2.3.1 / Goodrich §12.2):\n1. **Merge Sort** là ví dụ điển hình nhất của mô hình **Chia để trị (`Divide-and-conquer`)**, gồm 3 bước:\n   - **Divide:** Chia mảng $n$ phần tử thành 2 mảng con mỗi mảng $n/2$ phần tử.\n   - **Conquer:** Sắp xếp đệ quy từng mảng con.\n   - **Combine:** Trộn (`merge`) hai mảng con đã sắp xếp thành mảng kết quả hoàn chỉnh (Đáp án A).\n\n💡 Mẹo nhớ: Merge Sort và Quick Sort được thiết kế dựa trên kỹ thuật Chia để trị (Divide-and-conquer).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0084–L0091)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Thuật toán sắp xếp hợp nhất dựa trên kỹ thuật nào?"
