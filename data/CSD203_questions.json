@@ -11665,7 +11665,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: O(n))\n\n📝 Dịch đề:\nĐộ phức tạp thời gian của thuật toán Tìm kiếm tuyến tính (Linear search) là bao nhiêu?\n\n📋 Dịch đáp án:\n- A: O(log n)\n- B: O(n log n)\n- C: O(n2)\n- D: O(n)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích độ phức tạp của **Linear Search**:\n1. Thuật toán duyệt tuần tự từng phần tử một từ đầu đến cuối danh sách kích thước $n$.\n2. Số phép so sánh tối đa là $n$, vì vậy độ phức tạp thời gian của thuật toán là $O(n)$ (Đáp án D).\n\n💡 Mẹo nhớ: Linear Search duyệt tuần tự từng phần tử → Độ phức tạp thời gian là O(n).",
-    "theory_citation": "[1] Goodrich, Tamassia & Goldwasser — Data Structures and Algorithms in Python (DSAP), §4.1.3 & Knuth TAOCP Vol. 3 §6.2.1",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0081–L0088)",
     "theory_excerpt": "Linear Search runs in O(n) worst-case time (average (n+1)/2 comparisons on successful search) on unsorted or sorted sequences. Binary Search requires sorted data and halves the search interval per step in O(log n) time (up to floor(log2 n) + 1 comparisons with mid = (low + high)//2).",
     "slide_comment": "",
     "question_translation": "Độ phức tạp của thuật toán tìm kiếm tuyến tính là"
