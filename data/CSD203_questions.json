@@ -5161,7 +5161,7 @@
       "C"
     ],
     "explanation": "🎯 Đáp án đúng: C (C: a, b, d)\n\n📝 Dịch đề:\nDựa vào đồ thị trong hình, các cạnh liên thuộc (incident edges) với đỉnh V là những cạnh nào?\n\n📋 Dịch đáp án:\n- C: a, b, d\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nPhân tích các cạnh liên thuộc (incident edges) với đỉnh `V` trên hình vẽ:\n1. Cạnh liên thuộc với một đỉnh là cạnh nối trực tiếp vào đỉnh đó.\n2. Quan sát đỉnh `V` (ở phía trên cùng đồ thị), có 3 cạnh nối trực tiếp với `V`:\n   - Cạnh `a` nối `V` với `U`\n   - Cạnh `d` nối `V` với `W`\n   - Cạnh `b` nối `V` với `X`\n3. Vậy tập các cạnh liên thuộc với đỉnh `V` là `a, b, d` (Đáp án C).\n\n💡 Mẹo nhớ: Vậy tập các cạnh liên thuộc với đỉnh `V` là `a, b, d` (Đáp án C). → Chốt đáp án C (a, b, d).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Introduction to Graph Coloring (L0351–L0358)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Dựa vào đồ thị trong hình, các cạnh liên thuộc (incident edges) với đỉnh V là những cạnh nào?",
