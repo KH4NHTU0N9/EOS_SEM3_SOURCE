@@ -10232,7 +10232,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Connected graph)\n\n📝 Dịch đề:\nMột đồ thị trong đó luôn tồn tại đường đi giữa bất kỳ hai nút nào được gọi là:\n\nA. Digraph (Đồ thị có hướng)\nB. In-directed graph\nC. Complete graph (Đồ thị đầy đủ)\nD. Connected graph (Đồ thị liên thông)\n\n📋 Dịch đáp án:\n- D: Connected graph\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nĐịnh nghĩa Đồ thị liên thông (Connected Graph):\n1. Một đồ thị vô hướng được gọi là **Đồ thị liên thông (Connected graph)** nếu và chỉ nếu giữa mỗi cặp đỉnh bất kỳ trong đồ thị luôn luôn tồn tại ít nhất một đường đi (path).\n2. (Lưu ý: Đồ thị đầy đủ - Complete graph yêu cầu phải có cạnh nối trực tiếp giữa mọi cặp đỉnh, còn Connected graph chỉ cần có đường đi qua một hoặc nhiều cạnh).\nDo đó đáp án chính xác là **D** (`Connected graph`).\n\n💡 Mẹo nhớ: Tồn tại đường đi giữa mọi cặp đỉnh = Đồ thị liên thông (Connected graph).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Tree Traversal Techniques (L0285–L0292)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Một đồ thị trong đó luôn tồn tại đường đi giữa bất kỳ hai nút nào được gọi là:\n\nA. Digraph (Đồ thị có hướng)\nB. In-directed graph\nC. Complete graph (Đồ thị đầy đủ)\nD. Connected graph (Đồ thị liên thông)",
