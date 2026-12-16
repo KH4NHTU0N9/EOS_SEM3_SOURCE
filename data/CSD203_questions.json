@@ -4310,7 +4310,7 @@
       "B"
     ],
     "explanation": "🎯 Đáp án đúng: B (B: 2E)\n\n📝 Dịch đề:\nCho đồ thị vô hướng G có V đỉnh và E cạnh. Tổng bậc (sum of degrees) của tất cả các đỉnh trong đồ thị là bao nhiêu?\n\n📋 Dịch đáp án:\n- B: 2E\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo Bổ đề bắt tay (Handshaking Lemma) trong Lý thuyết Đồ thị:\n- Trong mọi đồ thị vô hướng G = (V, E), mỗi cạnh nối đúng 2 đỉnh nên đóng góp 2 vào tổng bậc của tất cả các đỉnh.\n- Do đó, tổng bậc của tất cả các đỉnh bằng hai lần số cạnh:\n  $\\sum_{v \\in V} \\deg(v) = 2E$\n- Đáp án đúng là B (`2E`).\n\n💡 Mẹo nhớ: Đáp án đúng là B (`2E`). → Chốt đáp án B (2E).",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 22 (§22.1 Graph Representations, §22.2 BFS, §22.3 DFS) & Goodrich DSAP Ch. 14",
+    "theory_citation": "CSD203 Theory — Kruskal’s Minimum Spanning Tree (MST) Algorithm (L0197–L0204)",
     "theory_excerpt": "Adjacency Matrix uses V x V entries (M[i][j] = weight or 1 for edge i -> j; undirected matrices are symmetric, Handshaking Lemma sum(deg) = 2E). BFS uses a Queue in O(V+E) for level-order discovery; DFS uses recursion/Stack in O(V+E).",
     "slide_comment": "",
     "question_translation": "Cho đồ thị vô hướng G có V đỉnh và E cạnh. Tổng bậc (sum of degrees) của tất cả các đỉnh trong đồ thị là bao nhiêu?",
