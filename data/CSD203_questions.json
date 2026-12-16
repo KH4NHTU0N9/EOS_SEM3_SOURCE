@@ -9389,7 +9389,7 @@
       "D"
     ],
     "explanation": "🎯 Đáp án đúng: D (D: Quick Sort)\n\n📝 Dịch đề:\nTrong thuật toán sắp xếp nào, các phần tử trong mảng được đem so sánh với một giá trị chốt (pivot value)?\n\n📋 Dịch đáp án:\n- A: Bubble Sort\n- B: Selection Sort\n- C: Merge Sort\n- D: Quick Sort\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\nTheo cơ chế phân hoạch (*Partitioning*) của **Quick Sort** (CLRS §7.1):\n1. Quick Sort chọn một phần tử trong mảng làm **phần tử chốt (`pivot`)**.\n2. Tiếp theo, tất cả các phần tử còn lại trong mảng được đem **so sánh với `pivot`** để phân chia thành hai nhóm: nhóm các phần tử $\\le \\text{pivot}$ nằm bên trái và nhóm các phần tử $> \\text{pivot}$ nằm bên phải chốt (Đáp án D).\n\n💡 Mẹo nhớ: Nhắc đến từ khóa 'pivot' (phần tử chốt) trong sắp xếp → chắc chắn là Quick Sort.",
-    "theory_citation": "[1] Cormen et al. (CLRS) — Introduction to Algorithms, Ch. 2, Ch. 7 (§7.1 Quicksort), Ch. 8 (Linear-Time Sorting) & Knuth TAOCP Vol. 3 §5.2",
+    "theory_citation": "CSD203 Theory — Binary Search Tree (L0085–L0092)",
     "theory_excerpt": "Comparison sorting algorithms: Selection Sort (min-to-front Θ(n²)), Insertion Sort (best O(n) on already-sorted arrays), Bubble Sort (adjacent swaps), Merge Sort (stable O(n log n) divide-and-conquer), Quick Sort (pivot partitioning — worst-case O(n²)), and non-comparison linear sorts like Counting Sort Θ(n+k) & Radix Sort Θ(d(n+k)).",
     "slide_comment": "",
     "question_translation": "Trong cách sắp xếp nào, các phần tử trong mảng được so sánh với một giá trị trục?"
