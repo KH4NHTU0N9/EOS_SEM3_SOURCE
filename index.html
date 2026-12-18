@@ -117,6 +117,9 @@
           <button onclick="openTheoryModal()" class="eos-btn px-2.5 py-1 rounded-sm text-xs text-emerald-800">
             📖 Kho Lý Thuyết
           </button>
+          <button onclick="openCramModal()" class="eos-btn px-2.5 py-1 rounded-sm text-xs font-bold text-amber-950 bg-amber-100 hover:bg-amber-200 border-amber-500 shadow-xs" title="Ôn cấp tốc bộ câu ★ Bookmark: Flashcard lặp câu quên + Bắn trắc nghiệm tốc độ + Phao đọc lướt &amp; In PDF">
+            ⚡ Ôn Nhanh ★ (<span id="headerCramCount">0</span>)
+          </button>
           <a href="/docs/NWC303_Exam_Summary_Guide.pdf" target="_blank" rel="noopener noreferrer" class="eos-btn px-2.5 py-1 rounded-sm text-xs text-red-800 inline-flex items-center gap-1 no-underline" title="Mở / Tải PDF Tổng Hợp &amp; Giải Thích Lý Thuyết NWC303 (16 Modules)">
             📄 PDF Lý thuyết NWC303
           </a>
@@ -431,6 +434,12 @@
         <button onclick="setFilterMode('purple')" id="tabModePurple" class="eos-btn py-1 rounded-sm text-center text-purple-900 font-bold" title="Lọc các câu màu tím (có Đáp án thứ 2 / Lưu ý)">🟣 Tím (ĐÁ 2)</button>
       </div>
 
+      <!-- Fast Memorize Bookmarks CTA -->
+      <button onclick="openCramModal()" class="w-full eos-btn py-1.5 px-2 text-xs font-bold text-amber-950 bg-amber-100 hover:bg-amber-200 border-amber-500 flex items-center justify-center gap-1.5 shadow-sm rounded-sm" title="Chia nhỏ từng chặng 20 câu: Flashcard lặp câu quên + Bắn trắc nghiệm tốc độ + Phao đọc lướt &amp; In PDF">
+        <span>⚡</span>
+        <span>Ôn Cấp Tốc ★ Bookmark (<span id="sideCramCount">0</span>)</span>
+      </button>
+
       <!-- Search & Section Filter -->
       <div class="flex flex-col gap-1.5 text-xs">
         <input type="text" id="searchInput" oninput="onSearchChange()" placeholder="🔍 Tìm chữ / số Slide..." class="bg-white border border-gray-400 px-2 py-1 rounded-sm text-xs focus:outline-none focus:border-blue-700" />
@@ -538,6 +547,7 @@
           <button onclick="skipAllQuestionsConfirm(); toggleMobileBoardModal();" class="eos-btn px-2 py-1 font-bold text-orange-950 bg-orange-100 border-orange-400">⏭⏭ Skip All</button>
         </div>
         <div class="flex items-center gap-1">
+          <button onclick="toggleMobileBoardModal(); openCramModal();" class="eos-btn px-2 py-1 font-bold text-amber-950 bg-amber-100 border-amber-500">⚡ Ôn ★</button>
           <button onclick="exportProgressJSON()" class="eos-btn px-2 py-1">⬇ Lưu</button>
           <button onclick="resetSubjectProgressConfirm()" class="eos-btn px-2 py-1 text-red-700">Xóa</button>
         </div>
@@ -618,6 +628,61 @@
         <button onclick="closeExamResultModal()" class="eos-btn px-4 py-1.5 text-xs font-bold text-[#0000CC] bg-blue-50 hover:bg-blue-100 border-blue-500">
           🔍 Xem lại bài &amp; Giải thích chi tiết
         </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. FAST MEMORIZE / CRAM STUDIO MODAL (FLASHCARD + SPEED DRILL + CRAM SHEET PDF) -->
+  <div id="cramModal" class="fixed inset-0 z-50 hidden flex items-center justify-center bg-black/70 p-1.5 sm:p-4">
+    <div class="eos-panel w-full max-w-5xl h-[93vh] flex flex-col overflow-hidden shadow-2xl border-2 border-[#003399] rounded-sm">
+      <!-- Top Header -->
+      <div class="bg-[#003399] text-white px-3 py-2 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="font-bold text-sm">⚡ ÔN CẤP TỐC — <span id="cramTitleSubj">CEA201</span></span>
+          <span class="text-[11px] bg-amber-400 text-slate-950 font-bold px-2 py-0.5 rounded" id="cramHeaderBadge">0 câu</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 text-xs text-slate-900">
+          <select id="cramSourceSelect" onchange="onCramFilterChange()" class="bg-white border border-blue-300 rounded px-2 py-0.5 text-xs font-semibold">
+            <option value="bookmarked">★ Câu đã Bookmark</option>
+            <option value="wrong">✗ Câu làm sai</option>
+            <option value="purple">🟣 Câu Cờ Tím</option>
+            <option value="all">📚 Toàn bộ môn</option>
+          </select>
+          <select id="cramChunkSelect" onchange="onCramChunkChange()" class="bg-white border border-blue-300 rounded px-2 py-0.5 text-xs font-semibold">
+            <option value="0">Chặng 1 (1–20)</option>
+          </select>
+          <button onclick="closeCramModal()" class="bg-white/15 hover:bg-white/25 text-white border border-white/40 px-2.5 py-0.5 rounded text-xs font-bold">✕ Đóng (Esc)</button>
+        </div>
+      </div>
+
+      <!-- Mode Tabs + Options -->
+      <div class="bg-[#ece9d8] border-b border-gray-400 px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap items-center gap-1">
+          <button onclick="switchCramMode('flashcard')" id="cramTabFlashcard" class="eos-btn px-2.5 py-1 font-bold">🃏 1. Flashcard Lặp Câu Quên</button>
+          <button onclick="switchCramMode('drill')" id="cramTabDrill" class="eos-btn px-2.5 py-1 font-bold">🎯 2. Bắn Trắc Nghiệm Tốc Độ</button>
+          <button onclick="switchCramMode('sheet')" id="cramTabSheet" class="eos-btn px-2.5 py-1 font-bold">📋 3. Phao Đọc Lướt &amp; In PDF</button>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <label class="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-800 cursor-pointer select-none" title="Bật tùy chọn này để mỗi khi bạn bấm 'Đã nhớ' hoặc trả lời đúng trong Bắn Tốc Độ, hệ thống tự gỡ ★ Bookmark giúp giảm dần từ 154 câu về 0!">
+            <input type="checkbox" id="cramAutoUnbookmark" class="cursor-pointer" />
+            <span>Tự gỡ ★ khi thuộc</span>
+          </label>
+          <button onclick="shuffleCramQueue()" class="eos-btn px-2 py-0.5 text-[11px] font-semibold text-blue-900">🔀 Trộn ngẫu nhiên</button>
+          <button onclick="printCramSheetPDF()" class="eos-btn px-2.5 py-0.5 text-[11px] font-bold text-emerald-900 bg-emerald-50 hover:bg-emerald-100 border-emerald-500">🖨️ In / Lưu PDF bộ này</button>
+        </div>
+      </div>
+
+      <!-- Live Progress Bar -->
+      <div class="bg-white border-b border-gray-300 px-3 py-1.5 flex items-center justify-between gap-3 text-[11px]">
+        <div id="cramProgressText" class="font-semibold text-slate-700">Sẵn sàng ôn tập...</div>
+        <div class="w-40 sm:w-56 h-2 bg-slate-200 rounded-full overflow-hidden shrink-0">
+          <div id="cramProgressBar" class="h-full bg-emerald-600 transition-all duration-300" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Main Workspace -->
+      <div id="cramBody" class="eos-inset flex-grow overflow-y-auto p-3 sm:p-5 bg-slate-50">
+        <!-- Populated dynamically by Cram Studio JS -->
       </div>
     </div>
   </div>
@@ -1176,6 +1241,10 @@
       document.getElementById('statWrongCount').textContent = wrong;
       const elStatBm = document.getElementById('statBookmarkCount');
       if (elStatBm) elStatBm.textContent = bookmarked;
+      const elHdrCram = document.getElementById('headerCramCount');
+      if (elHdrCram) elHdrCram.textContent = bookmarked;
+      const elSideCram = document.getElementById('sideCramCount');
+      if (elSideCram) elSideCram.textContent = bookmarked;
       const elStatPurple = document.getElementById('statPurpleCount');
       if (elStatPurple) elStatPurple.textContent = purpleCount;
 
@@ -2232,12 +2301,16 @@
         activeEl?.isContentEditable ||
         (activeTag === 'INPUT' && !['checkbox', 'radio', 'button', 'submit', 'reset'].includes(activeType));
       if (isTextEntry) return;
-      if (!document.getElementById('theoryModal').classList.contains('hidden')) {
-        if (e.key === 'Escape') closeTheoryModal();
-        return;
-      }
       if (!document.getElementById('imageModal').classList.contains('hidden')) {
         if (e.key === 'Escape') closeImageModal();
+        return;
+      }
+      if (!document.getElementById('cramModal').classList.contains('hidden')) {
+        handleCramKeydown(e);
+        return;
+      }
+      if (!document.getElementById('theoryModal').classList.contains('hidden')) {
+        if (e.key === 'Escape') closeTheoryModal();
         return;
       }
       if (!document.getElementById('examResultModal').classList.contains('hidden')) {
@@ -2296,6 +2369,746 @@
         }
       }
     });
+
+    // ==================== FAST MEMORIZE / CRAM STUDIO (BOOKMARK SPRINT) ====================
+    const CRAM_CHUNK_SIZE = 20;
+    const cramState = {
+      source: 'bookmarked',
+      mode: 'flashcard', // 'flashcard' | 'drill' | 'sheet'
+      chunkIndex: 0,     // 0..K-1 or -1 for ALL
+      fullPool: [],
+      chunkItems: [],
+      queue: [],
+      masteredIds: {},
+      completedChunks: {},
+      forgotCount: 0,
+      flipped: false,
+      showSlideImg: false,
+      sheetHideAnswers: false,
+      drillSelected: [],
+      drillChecked: false,
+      drillWasCorrect: false,
+      drillAutoTimer: null
+    };
+
+    function cramParseOptTrans(q) {
+      const map = {};
+      if (q && q.explanation) {
+        const mDa = q.explanation.match(/📋\s*Dịch đáp án:\s*\n([\s\S]*?)(?=\n\n|\n💬|\n📌|$)/);
+        if (mDa) {
+          mDa[1].split('\n').forEach(l => {
+            const m = l.match(/^\s*-\s*([A-F]):\s*(.*)$/);
+            if (m) map[m[1].toUpperCase()] = m[2].trim();
+          });
+        }
+      }
+      return map;
+    }
+
+    function cramGetViQuestion(q) {
+      if (q.question_translation && q.question_translation.trim().length > 4) return q.question_translation.trim();
+      if (q.explanation) {
+        const m = q.explanation.match(/📝\s*Dịch đề:\s*\n([\s\S]*?)(?=\n\n|\n📋|$)/);
+        if (m) return m[1].trim();
+      }
+      return '';
+    }
+
+    function cramGetShortExplanation(q) {
+      if (!q || !q.explanation) return '';
+      const m = q.explanation.match(/📌\s*Giải thích[^\n]*:\s*\n([\s\S]*?)(?=\n\n📚|\n📚|$)/);
+      if (m) return m[1].trim();
+      return q.explanation.replace(/^🎯[^\n]*\n?/, '').trim();
+    }
+
+    function cramNeedsImageAuto(q) {
+      if (!q || !q.image) return false;
+      const t = (q.question_text || '').toLowerCase();
+      if (t.length < 35) return true;
+      return /\b(figure|fig\.|diagram|map|karnaugh|k-map|circuit|gate|table|below|above|following|shown|chart|code|output|python|sql)\b/.test(t);
+    }
+
+    function cramGetCorrectAnswerSummary(q) {
+      const optTrans = cramParseOptTrans(q);
+      return (q.answers || []).map(k => {
+        const key = String(k).toUpperCase();
+        const opt = (q.options || []).find(o => o.key.toUpperCase() === key);
+        const en = opt ? opt.text : key;
+        const vi = optTrans[key] || '';
+        return { key, en, vi };
+      });
+    }
+
+    function openCramImageZoom(imgPath) {
+      if (!imgPath) return;
+      const modalImg = document.getElementById('modalFullImage');
+      modalImg.dataset.retried = '';
+      modalImg.src = resolveImagePath(imgPath);
+      document.getElementById('imageModal').classList.remove('hidden');
+    }
+
+    function openCramModal(preferredSource) {
+      const subj = appState.currentSubject;
+      const subjState = appState.subjects[subj];
+      const all = getSubjectQuestions(subj);
+      const bmCount = all.filter(q => subjState.bookmarks && subjState.bookmarks[q.id]).length;
+      const wrongCount = all.filter(q => subjState.answered[q.id] && subjState.answered[q.id].isCorrect === false).length;
+
+      if (preferredSource) {
+        cramState.source = preferredSource;
+      } else if (bmCount > 0) {
+        cramState.source = 'bookmarked';
+      } else if (wrongCount > 0) {
+        cramState.source = 'wrong';
+      } else {
+        cramState.source = 'all';
+      }
+
+      document.getElementById('cramTitleSubj').textContent = subj;
+      const selSrc = document.getElementById('cramSourceSelect');
+      const purpleCount = all.filter(q => isPurpleQuestion(q)).length;
+      selSrc.options[0].textContent = `★ Câu đã Bookmark (${bmCount})`;
+      selSrc.options[1].textContent = `✗ Câu làm sai (${wrongCount})`;
+      selSrc.options[2].textContent = `🟣 Câu Cờ Tím (${purpleCount})`;
+      selSrc.options[3].textContent = `📚 Toàn bộ môn (${all.length})`;
+      selSrc.value = cramState.source;
+
+      cramState.chunkIndex = 0;
+      cramState.completedChunks = {};
+      rebuildCramPoolAndChunks();
+      document.getElementById('cramModal').classList.remove('hidden');
+      updateCramModeTabs();
+      renderCramView();
+    }
+
+    function closeCramModal() {
+      if (cramState.drillAutoTimer) {
+        clearTimeout(cramState.drillAutoTimer);
+        cramState.drillAutoTimer = null;
+      }
+      document.getElementById('cramModal').classList.add('hidden');
+      renderAll();
+    }
+
+    function rebuildCramPoolAndChunks() {
+      const subj = appState.currentSubject;
+      const subjState = appState.subjects[subj];
+      const all = getSubjectQuestions(subj);
+
+      if (cramState.source === 'bookmarked') {
+        cramState.fullPool = all.filter(q => subjState.bookmarks && subjState.bookmarks[q.id]);
+      } else if (cramState.source === 'wrong') {
+        cramState.fullPool = all.filter(q => subjState.answered[q.id] && subjState.answered[q.id].isCorrect === false);
+      } else if (cramState.source === 'purple') {
+        cramState.fullPool = all.filter(q => isPurpleQuestion(q));
+      } else {
+        cramState.fullPool = [...all];
+      }
+
+      const total = cramState.fullPool.length;
+      document.getElementById('cramHeaderBadge').textContent = `${total} câu`;
+
+      const chunkSel = document.getElementById('cramChunkSelect');
+      chunkSel.innerHTML = '';
+      if (total === 0) {
+        const opt = document.createElement('option');
+        opt.value = '-1';
+        opt.textContent = 'Trống (0 câu)';
+        chunkSel.appendChild(opt);
+        cramState.chunkIndex = -1;
+      } else {
+        const numChunks = Math.ceil(total / CRAM_CHUNK_SIZE);
+        for (let c = 0; c < numChunks; c++) {
+          const s = c * CRAM_CHUNK_SIZE + 1;
+          const e = Math.min((c + 1) * CRAM_CHUNK_SIZE, total);
+          const opt = document.createElement('option');
+          opt.value = String(c);
+          const doneTag = cramState.completedChunks[c] ? ' ✅' : '';
+          opt.textContent = `Chặng ${c + 1}/${numChunks} (Câu ${s}–${e})${doneTag}`;
+          chunkSel.appendChild(opt);
+        }
+        if (numChunks > 1) {
+          const optAll = document.createElement('option');
+          optAll.value = '-1';
+          optAll.textContent = `⚡ Tất cả (${total} câu)`;
+          chunkSel.appendChild(optAll);
+        }
+        if (cramState.chunkIndex >= numChunks) cramState.chunkIndex = 0;
+        chunkSel.value = String(cramState.chunkIndex);
+      }
+
+      loadCramChunkQueue(false);
+    }
+
+    function loadCramChunkQueue(doShuffle) {
+      if (cramState.drillAutoTimer) {
+        clearTimeout(cramState.drillAutoTimer);
+        cramState.drillAutoTimer = null;
+      }
+      const total = cramState.fullPool.length;
+      if (total === 0) {
+        cramState.chunkItems = [];
+        cramState.queue = [];
+      } else if (cramState.chunkIndex === -1) {
+        cramState.chunkItems = [...cramState.fullPool];
+      } else {
+        const s = cramState.chunkIndex * CRAM_CHUNK_SIZE;
+        cramState.chunkItems = cramState.fullPool.slice(s, s + CRAM_CHUNK_SIZE);
+      }
+      cramState.queue = [...cramState.chunkItems];
+      if (doShuffle) {
+        for (let i = cramState.queue.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [cramState.queue[i], cramState.queue[j]] = [cramState.queue[j], cramState.queue[i]];
+        }
+      }
+      cramState.masteredIds = {};
+      cramState.forgotCount = 0;
+      cramState.flipped = false;
+      cramState.drillSelected = [];
+      cramState.drillChecked = false;
+      cramState.drillWasCorrect = false;
+      if (cramState.queue.length > 0) {
+        cramState.showSlideImg = cramNeedsImageAuto(cramState.queue[0]);
+      }
+    }
+
+    function onCramFilterChange() {
+      cramState.source = document.getElementById('cramSourceSelect').value;
+      cramState.chunkIndex = 0;
+      cramState.completedChunks = {};
+      rebuildCramPoolAndChunks();
+      renderCramView();
+    }
+
+    function onCramChunkChange() {
+      cramState.chunkIndex = parseInt(document.getElementById('cramChunkSelect').value, 10);
+      loadCramChunkQueue(cramState.mode === 'drill');
+      renderCramView();
+    }
+
+    function switchCramMode(mode) {
+      cramState.mode = mode;
+      if (cramState.drillAutoTimer) {
+        clearTimeout(cramState.drillAutoTimer);
+        cramState.drillAutoTimer = null;
+      }
+      if (mode === 'drill' && cramState.queue.length === 0 && cramState.chunkItems.length > 0) {
+        loadCramChunkQueue(true);
+      }
+      cramState.flipped = false;
+      cramState.drillSelected = [];
+      cramState.drillChecked = false;
+      updateCramModeTabs();
+      renderCramView();
+    }
+
+    function shuffleCramQueue() {
+      if (cramState.mode === 'sheet') {
+        for (let i = cramState.chunkItems.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [cramState.chunkItems[i], cramState.chunkItems[j]] = [cramState.chunkItems[j], cramState.chunkItems[i]];
+        }
+      } else {
+        for (let i = cramState.queue.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [cramState.queue[i], cramState.queue[j]] = [cramState.queue[j], cramState.queue[i]];
+        }
+        cramState.flipped = false;
+        cramState.drillSelected = [];
+        cramState.drillChecked = false;
+        if (cramState.queue.length > 0) cramState.showSlideImg = cramNeedsImageAuto(cramState.queue[0]);
+      }
+      renderCramView();
+    }
+
+    function updateCramModeTabs() {
+      const map = { flashcard: 'cramTabFlashcard', drill: 'cramTabDrill', sheet: 'cramTabSheet' };
+      Object.entries(map).forEach(([m, id]) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (m === cramState.mode) {
+          el.className = 'px-2.5 py-1 font-bold rounded-sm bg-[#003399] text-white border border-[#001a66] shadow-xs';
+        } else {
+          el.className = 'eos-btn px-2.5 py-1 font-bold text-slate-800';
+        }
+      });
+    }
+
+    function updateCramProgressBar() {
+      const total = cramState.chunkItems.length;
+      const mastered = Object.keys(cramState.masteredIds).length;
+      const pct = total > 0 ? Math.round((mastered / total) * 100) : 0;
+      const bar = document.getElementById('cramProgressBar');
+      const txt = document.getElementById('cramProgressText');
+      if (bar) bar.style.width = `${pct}%`;
+      if (!txt) return;
+      if (total === 0) {
+        txt.textContent = 'Không có câu hỏi nào trong bộ lọc này.';
+      } else if (cramState.mode === 'sheet') {
+        txt.innerHTML = `📋 Đang xem Phao Đọc Lướt: <strong>${total} câu</strong> (Tổng bộ lọc: ${cramState.fullPool.length} câu) — Mẹo: bấm <strong>Che đáp án</strong> để tự nhẩm cực nhanh!`;
+      } else {
+        txt.innerHTML = `Đã thuộc chặng này: <strong class="text-emerald-700">${mastered}/${total}</strong> (${pct}%) &nbsp;|&nbsp; Còn lại: <strong>${cramState.queue.length}</strong> &nbsp;|&nbsp; Hỏi lại (quên): <strong class="text-rose-700">${cramState.forgotCount}</strong>`;
+      }
+    }
+
+    function renderCramView() {
+      updateCramProgressBar();
+      const body = document.getElementById('cramBody');
+      if (cramState.fullPool.length === 0) {
+        body.innerHTML = `
+          <div class="max-w-lg mx-auto mt-10 bg-white border-2 border-amber-300 rounded-lg p-6 text-center shadow-sm">
+            <div class="text-3xl mb-2">★</div>
+            <div class="font-bold text-base text-slate-900 mb-2">Chưa có câu nào trong danh sách này!</div>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">Bạn có thể đổi bộ lọc phía trên sang <strong>📚 Toàn bộ môn</strong> hoặc bấm phím <strong>F</strong> khi làm bài để gắn dấu ★ cho các câu hay quên.</p>
+            <button onclick="document.getElementById('cramSourceSelect').value='all'; onCramFilterChange();" class="eos-btn px-4 py-1.5 text-xs font-bold text-[#003399]">📚 Ôn thử Toàn bộ môn</button>
+          </div>`;
+        return;
+      }
+      if (cramState.mode === 'flashcard') renderCramFlashcard();
+      else if (cramState.mode === 'drill') renderCramDrill();
+      else renderCramSheet();
+    }
+
+    function maybeAutoUnbookmark(q) {
+      const chk = document.getElementById('cramAutoUnbookmark');
+      if (!chk || !chk.checked) return;
+      const subj = appState.currentSubject;
+      const subjState = appState.subjects[subj];
+      if (subjState.bookmarks && subjState.bookmarks[q.id]) {
+        delete subjState.bookmarks[q.id];
+        saveState();
+        updateStatusBoardCounts();
+      }
+    }
+
+    function renderCramSprintDone() {
+      const body = document.getElementById('cramBody');
+      if (cramState.chunkIndex >= 0) cramState.completedChunks[cramState.chunkIndex] = true;
+      const totalChunks = Math.ceil(cramState.fullPool.length / CRAM_CHUNK_SIZE);
+      const hasNext = cramState.chunkIndex >= 0 && cramState.chunkIndex + 1 < totalChunks;
+      const label = cramState.chunkIndex === -1 ? `toàn bộ ${cramState.chunkItems.length} câu` : `Chặng ${cramState.chunkIndex + 1}/${totalChunks} (${cramState.chunkItems.length} câu)`;
+
+      body.innerHTML = `
+        <div class="max-w-xl mx-auto mt-6 bg-white border-2 border-emerald-500 rounded-xl p-6 text-center shadow-md">
+          <div class="text-4xl mb-2">🎉</div>
+          <h3 class="text-lg font-extrabold text-emerald-900 mb-1">XONG SẠCH ${escapeHtml(label.toUpperCase())}!</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mb-4">Bạn đã vượt qua 100% câu hỏi trong chặng này (số lần quên phải hỏi lại: <strong class="text-rose-700">${cramState.forgotCount}</strong>).</p>
+          <div class="flex flex-wrap justify-center gap-2.5">
+            ${cramState.mode === 'flashcard'
+              ? `<button onclick="loadCramChunkQueue(true); switchCramMode('drill');" class="px-4 py-2 rounded font-bold text-xs sm:text-sm bg-blue-700 hover:bg-blue-800 text-white shadow">🎯 Bắn Trắc Nghiệm Kiểm Tra Chặng Này</button>`
+              : `<button onclick="loadCramChunkQueue(true); renderCramView();" class="px-4 py-2 rounded font-bold text-xs sm:text-sm bg-blue-700 hover:bg-blue-800 text-white shadow">🔁 Bắn Lại Chặng Này</button>`}
+            ${hasNext
+              ? `<button onclick="cramGoNextChunk()" class="px-4 py-2 rounded font-bold text-xs sm:text-sm bg-emerald-600 hover:bg-emerald-700 text-white shadow">➡️ Sang Chặng ${cramState.chunkIndex + 2}/${totalChunks}</button>`
+              : `<button onclick="cramState.chunkIndex=0; rebuildCramPoolAndChunks(); renderCramView();" class="px-4 py-2 rounded font-bold text-xs sm:text-sm bg-amber-500 hover:bg-amber-600 text-white shadow">↺ Ôn lại từ Chặng 1</button>`}
+          </div>
+        </div>`;
+    }
+
+    function cramGoNextChunk() {
+      cramState.chunkIndex++;
+      document.getElementById('cramChunkSelect').value = String(cramState.chunkIndex);
+      loadCramChunkQueue(cramState.mode === 'drill');
+      renderCramView();
+    }
+
+    function renderCramFlashcard() {
+      const body = document.getElementById('cramBody');
+      if (cramState.queue.length === 0) {
+        renderCramSprintDone();
+        return;
+      }
+      const q = cramState.queue[0];
+      const qVi = cramGetViQuestion(q);
+      const ansList = cramGetCorrectAnswerSummary(q);
+      const shortExp = cramGetShortExplanation(q);
+      const isMulti = q.type === 'multi' || (q.answers || []).length > 1;
+      const imgUrl = q.image ? resolveImagePath(q.image) : '';
+
+      const ansHtml = ansList.map(a => `
+        <div class="bg-white border-2 border-emerald-500 rounded-md px-3 py-2 shadow-xs">
+          <div class="font-extrabold text-emerald-950 text-sm sm:text-base"><span class="inline-block bg-emerald-600 text-white px-2 py-0.5 rounded mr-1.5 font-mono text-xs">${escapeHtml(a.key)}</span>${escapeHtml(a.en)}</div>
+          ${a.vi && a.vi.toLowerCase() !== a.en.toLowerCase() ? `<div class="text-xs sm:text-sm text-emerald-800 mt-1 pl-1 font-medium">↳ ${escapeHtml(a.vi)}</div>` : ''}
+        </div>`).join('');
+
+      body.innerHTML = `
+        <div class="max-w-3xl mx-auto flex flex-col gap-3">
+          <div class="bg-white border-2 ${cramState.flipped ? 'border-emerald-500' : 'border-blue-400'} rounded-xl shadow-md overflow-hidden">
+            <div class="px-4 py-2 bg-slate-100 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="font-mono font-bold text-[#003399]">Slide #${escapeHtml(String(q.slide_num))}</span>
+                <span class="text-slate-500">• ${escapeHtml(q.section || '')}</span>
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${isMulti ? 'bg-amber-200 text-amber-950' : 'bg-blue-100 text-blue-900'}">${isMulti ? `Chọn ${q.answers.length} ĐÁ` : 'Chọn 1 ĐÁ'}</span>
+                ${isPurpleQuestion(q) ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-purple-100 text-purple-900 border border-purple-400">🟣 Có ĐÁ 2</span>' : ''}
+              </div>
+              ${imgUrl ? `<button onclick="cramToggleSlideImg()" class="eos-btn px-2 py-0.5 text-[11px] font-semibold text-blue-900">${cramState.showSlideImg ? '🙈 Ẩn ảnh slide' : '🖼️ Xem ảnh slide'}</button>` : ''}
+            </div>
+
+            <div class="p-4 sm:p-5 flex flex-col gap-3">
+              ${cramState.showSlideImg && imgUrl ? `
+                <div class="border border-slate-200 rounded-lg p-1.5 bg-white flex flex-col items-center">
+                  <img src="${escapeHtml(imgUrl)}" onclick="openCramImageZoom('${escapeHtml(q.image)}')" class="max-h-[260px] object-contain cursor-zoom-in" alt="Slide" />
+                  <span class="text-[10px] text-slate-400 mt-1">Bấm vào ảnh để phóng to</span>
+                </div>` : ''}
+
+              <div class="text-sm sm:text-base font-bold text-slate-900 leading-relaxed whitespace-pre-wrap">${escapeHtml(q.question_text || '')}</div>
+
+              ${qVi ? `
+                <div class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-xs sm:text-sm text-blue-950 leading-relaxed font-medium">
+                  <span class="inline-block bg-blue-600 text-white text-[10px] font-mono font-bold px-1.5 py-0.5 rounded mr-1.5">DỊCH</span>${escapeHtml(qVi)}
+                </div>` : ''}
+
+              ${!cramState.flipped ? `
+                <div class="pt-2 text-center">
+                  <button onclick="flipCramCard()" class="w-full py-3 rounded-lg bg-[#003399] hover:bg-blue-800 text-white font-bold text-sm shadow transition">
+                    👁️ Lật xem Đáp Án &amp; Mẹo Nhớ (Phím Space)
+                  </button>
+                </div>` : `
+                <div class="border-t-2 border-dashed border-emerald-300 pt-3 flex flex-col gap-2.5">
+                  <div class="text-xs font-extrabold text-emerald-800 tracking-wide">✅ ĐÁP ÁN ĐÚNG:</div>
+                  ${ansHtml}
+                  ${q.suspect_answer ? `<div class="p-2.5 rounded bg-purple-50 border border-purple-400 text-xs text-purple-950 font-semibold">🟣 Lưu ý Cờ Tím: ${escapeHtml(q.suspect_answer)}</div>` : ''}
+                  ${shortExp ? `
+                    <div class="bg-amber-50 border border-amber-300 rounded-lg p-3 text-xs sm:text-[13px] text-amber-950 leading-relaxed whitespace-pre-wrap max-h-48 overflow-y-auto">
+                      <div class="font-bold text-amber-900 mb-1">💡 Mẹo nhớ &amp; Bản chất:</div>${escapeHtml(shortExp)}
+                    </div>` : ''}
+                </div>`}
+            </div>
+          </div>
+
+          ${cramState.flipped ? `
+            <div class="grid grid-cols-2 gap-3">
+              <button onclick="gradeCramCard(false)" class="py-3 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition">
+                😵 Chưa nhớ — Hỏi lại sau 3 câu (Phím 1)
+              </button>
+              <button onclick="gradeCramCard(true)" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-md transition">
+                ✅ Đã thuộc — Qua câu tiếp (Phím 2)
+              </button>
+            </div>` : `
+            <div class="text-center text-[11px] text-slate-500">
+              💡 <strong>Mẹo nhớ nhanh:</strong> Tự nhẩm đáp án trong đầu 3 giây trước khi bấm <code>Space</code> lật thẻ — Active Recall giúp nhớ nhanh gấp 3 lần đọc chay!
+            </div>`}
+        </div>`;
+    }
+
+    function cramToggleSlideImg() {
+      cramState.showSlideImg = !cramState.showSlideImg;
+      renderCramView();
+    }
+
+    function flipCramCard() {
+      if (cramState.mode !== 'flashcard' || cramState.queue.length === 0) return;
+      cramState.flipped = true;
+      renderCramFlashcard();
+    }
+
+    function gradeCramCard(remembered) {
+      if (cramState.mode !== 'flashcard' || cramState.queue.length === 0) return;
+      const q = cramState.queue.shift();
+      if (remembered) {
+        cramState.masteredIds[q.id] = true;
+        maybeAutoUnbookmark(q);
+      } else {
+        cramState.forgotCount++;
+        const pos = Math.min(3, cramState.queue.length);
+        cramState.queue.splice(pos, 0, q);
+      }
+      cramState.flipped = false;
+      if (cramState.queue.length > 0) cramState.showSlideImg = cramNeedsImageAuto(cramState.queue[0]);
+      renderCramView();
+    }
+
+    function renderCramDrill() {
+      const body = document.getElementById('cramBody');
+      if (cramState.queue.length === 0) {
+        renderCramSprintDone();
+        return;
+      }
+      const q = cramState.queue[0];
+      const qVi = cramGetViQuestion(q);
+      const optTrans = cramParseOptTrans(q);
+      const shortExp = cramGetShortExplanation(q);
+      const isMulti = q.type === 'multi' || (q.answers || []).length > 1;
+      const imgUrl = q.image ? resolveImagePath(q.image) : '';
+
+      const optsHtml = (q.options || []).map(opt => {
+        const key = opt.key.toUpperCase();
+        const isSel = cramState.drillSelected.includes(key);
+        const isRight = (q.answers || []).includes(key) || (q.alt_answers || []).includes(key);
+        let cls = 'w-full text-left px-3 py-2.5 rounded-lg border-2 transition flex items-start gap-2.5 ';
+        if (cramState.drillChecked) {
+          if (isRight) cls += 'bg-emerald-50 border-emerald-500 text-emerald-950 font-bold';
+          else if (isSel) cls += 'bg-rose-50 border-rose-500 text-rose-950';
+          else cls += 'bg-white border-slate-200 text-slate-500 opacity-70';
+        } else if (isSel) {
+          cls += 'bg-blue-50 border-blue-600 text-blue-950 font-bold';
+        } else {
+          cls += 'bg-white border-slate-300 hover:border-blue-500 hover:bg-blue-50/40 text-slate-900';
+        }
+        const vi = optTrans[key] || '';
+        return `
+          <button type="button" onclick="onCramDrillClick('${key}')" ${cramState.drillChecked ? 'disabled' : ''} class="${cls}">
+            <span class="shrink-0 font-mono font-extrabold px-2 py-0.5 rounded text-xs ${cramState.drillChecked && isRight ? 'bg-emerald-600 text-white' : (isSel ? 'bg-blue-700 text-white' : 'bg-slate-200 text-slate-800')}">${key}</span>
+            <span class="flex-grow text-xs sm:text-sm leading-snug">
+              <span class="block">${escapeHtml(opt.text)}</span>
+              ${vi && vi.toLowerCase() !== opt.text.toLowerCase() ? `<span class="block text-[11px] text-slate-600 mt-0.5">↳ ${escapeHtml(vi)}</span>` : ''}
+            </span>
+          </button>`;
+      }).join('');
+
+      body.innerHTML = `
+        <div class="max-w-3xl mx-auto flex flex-col gap-3">
+          <div class="bg-white border-2 border-slate-300 rounded-xl shadow-sm overflow-hidden">
+            <div class="px-4 py-2 bg-slate-100 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div>
+                <span class="font-mono font-bold text-[#003399]">Slide #${escapeHtml(String(q.slide_num))}</span>
+                <span class="ml-1.5 px-1.5 py-0.5 rounded text-[10px] font-bold ${isMulti ? 'bg-amber-200 text-amber-950' : 'bg-blue-100 text-blue-900'}">${isMulti ? `Chọn ${q.answers.length} đáp án` : 'Chọn 1 đáp án (phím A–F)'}</span>
+              </div>
+              ${imgUrl ? `<button onclick="cramToggleSlideImg()" class="eos-btn px-2 py-0.5 text-[11px] font-semibold text-blue-900">${cramState.showSlideImg ? '🙈 Ẩn ảnh' : '🖼️ Xem ảnh'}</button>` : ''}
+            </div>
+            <div class="p-4 flex flex-col gap-2.5">
+              ${cramState.showSlideImg && imgUrl ? `<div class="border rounded p-1 bg-white flex justify-center"><img src="${escapeHtml(imgUrl)}" onclick="openCramImageZoom('${escapeHtml(q.image)}')" class="max-h-[240px] object-contain cursor-zoom-in" alt="Slide"/></div>` : ''}
+              <div class="text-sm sm:text-base font-bold text-slate-900 whitespace-pre-wrap leading-relaxed">${escapeHtml(q.question_text || '')}</div>
+              ${qVi ? `<div class="bg-blue-50 border border-blue-200 rounded p-2.5 text-xs sm:text-sm text-blue-950 font-medium"><strong>DỊCH:</strong> ${escapeHtml(qVi)}</div>` : ''}
+              <div class="flex flex-col gap-1.5 pt-1">${optsHtml}</div>
+
+              ${isMulti && !cramState.drillChecked ? `
+                <button onclick="submitCramDrillMulti()" ${cramState.drillSelected.length === 0 ? 'disabled' : ''} class="mt-2 py-2 rounded-lg bg-[#003399] hover:bg-blue-800 disabled:opacity-40 text-white font-bold text-xs sm:text-sm">✓ Chốt đáp án (Enter)</button>` : ''}
+
+              ${cramState.drillChecked ? `
+                <div class="mt-2 p-3 rounded-lg border-2 ${cramState.drillWasCorrect ? 'bg-emerald-50 border-emerald-500 text-emerald-950' : 'bg-rose-50 border-rose-500 text-rose-950'}">
+                  <div class="flex flex-wrap items-center justify-between gap-2 font-extrabold text-xs sm:text-sm">
+                    <span>${cramState.drillWasCorrect ? '✅ CHÍNH XÁC! Tự chuyển câu tiếp...' : '❌ CHƯA ĐÚNG — Đã tự động nhét lại sau 3 câu để bạn nhớ chắc!'}</span>
+                    <button onclick="cramDrillNextNow()" class="px-3 py-1 rounded bg-slate-900 text-white text-xs font-bold">Tiếp tục (Space) →</button>
+                  </div>
+                  ${!cramState.drillWasCorrect && shortExp ? `<div class="mt-2 pt-2 border-t border-rose-200 text-xs text-slate-800 whitespace-pre-wrap max-h-40 overflow-y-auto">${escapeHtml(shortExp)}</div>` : ''}
+                </div>` : ''}
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function onCramDrillClick(key) {
+      if (cramState.drillChecked || cramState.queue.length === 0) return;
+      const q = cramState.queue[0];
+      const isMulti = q.type === 'multi' || (q.answers || []).length > 1;
+      if (isMulti) {
+        const idx = cramState.drillSelected.indexOf(key);
+        if (idx >= 0) cramState.drillSelected.splice(idx, 1);
+        else cramState.drillSelected.push(key);
+        if (cramState.drillSelected.length === q.answers.length) {
+          submitCramDrillMulti();
+        } else {
+          renderCramDrill();
+        }
+      } else {
+        cramState.drillSelected = [key];
+        submitCramDrillMulti();
+      }
+    }
+
+    function submitCramDrillMulti() {
+      if (cramState.drillChecked || cramState.queue.length === 0 || cramState.drillSelected.length === 0) return;
+      const q = cramState.queue[0];
+      const ok = isAnswerAccepted(cramState.drillSelected, q);
+      cramState.drillChecked = true;
+      cramState.drillWasCorrect = ok;
+      if (ok) {
+        cramState.masteredIds[q.id] = true;
+        maybeAutoUnbookmark(q);
+        renderCramDrill();
+        cramState.drillAutoTimer = setTimeout(() => cramDrillNextNow(), 600);
+      } else {
+        cramState.forgotCount++;
+        renderCramDrill();
+      }
+    }
+
+    function cramDrillNextNow() {
+      if (cramState.drillAutoTimer) {
+        clearTimeout(cramState.drillAutoTimer);
+        cramState.drillAutoTimer = null;
+      }
+      if (cramState.queue.length === 0) return;
+      const q = cramState.queue.shift();
+      if (!cramState.drillWasCorrect) {
+        const pos = Math.min(3, cramState.queue.length);
+        cramState.queue.splice(pos, 0, q);
+      }
+      cramState.drillSelected = [];
+      cramState.drillChecked = false;
+      cramState.drillWasCorrect = false;
+      if (cramState.queue.length > 0) cramState.showSlideImg = cramNeedsImageAuto(cramState.queue[0]);
+      renderCramView();
+    }
+
+    function renderCramSheet() {
+      const body = document.getElementById('cramBody');
+      const items = cramState.chunkItems;
+      const groups = new Map();
+      items.forEach(q => {
+        const sec = q.section || 'Chung';
+        if (!groups.has(sec)) groups.set(sec, []);
+        groups.get(sec).push(q);
+      });
+
+      let rowsHtml = '';
+      let idxCounter = 0;
+      groups.forEach((qs, sec) => {
+        rowsHtml += `<tr class="bg-blue-900 text-white"><td colspan="3" class="px-3 py-1.5 font-bold text-xs">📂 ${escapeHtml(sec)} (${qs.length} câu)</td></tr>`;
+        qs.forEach(q => {
+          idxCounter++;
+          const qVi = cramGetViQuestion(q);
+          const ansList = cramGetCorrectAnswerSummary(q);
+          const shortExp = cramGetShortExplanation(q).split('\n').slice(0, 2).join(' ').slice(0, 220);
+          const ansBlock = ansList.map(a => `
+            <div class="mb-1">
+              <span class="inline-block bg-emerald-600 text-white font-mono font-bold text-[10px] px-1.5 py-0.2 rounded mr-1">${escapeHtml(a.key)}</span>
+              <strong class="text-emerald-950">${escapeHtml(a.en)}</strong>
+              ${a.vi && a.vi.toLowerCase() !== a.en.toLowerCase() ? `<div class="text-[11px] text-emerald-800 pl-4">↳ ${escapeHtml(a.vi)}</div>` : ''}
+            </div>`).join('');
+          const blurCls = cramState.sheetHideAnswers ? 'blur-sm hover:blur-none cursor-pointer select-none transition' : '';
+          rowsHtml += `
+            <tr class="border-b border-slate-200 hover:bg-amber-50/40 align-top">
+              <td class="px-2 py-2 text-center font-mono text-[11px] text-slate-500 whitespace-nowrap w-14">
+                <strong>#${idxCounter}</strong><br/><span class="text-[10px]">S#${escapeHtml(String(q.slide_num))}</span>
+                ${q.image ? `<br/><button onclick="openCramImageZoom('${escapeHtml(q.image)}')" class="text-[10px] text-blue-700 hover:underline mt-0.5">🖼️ Ảnh</button>` : ''}
+              </td>
+              <td class="px-2.5 py-2 text-xs leading-snug w-1/2">
+                <div class="font-semibold text-slate-900">${escapeHtml(q.question_text || '')}</div>
+                ${qVi ? `<div class="text-[11px] text-blue-900 mt-1 italic">↳ ${escapeHtml(qVi)}</div>` : ''}
+              </td>
+              <td class="px-2.5 py-2 text-xs leading-snug w-1/2" onclick="this.querySelector('.cram-ans-wrap')?.classList.remove('blur-sm')">
+                <div class="cram-ans-wrap ${blurCls}">
+                  ${ansBlock}
+                  ${shortExp ? `<div class="text-[11px] text-slate-600 mt-1 border-t border-slate-100 pt-1">💡 ${escapeHtml(shortExp)}${shortExp.length >= 220 ? '…' : ''}</div>` : ''}
+                </div>
+              </td>
+            </tr>`;
+        });
+      });
+
+      body.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button onclick="cramState.sheetHideAnswers=!cramState.sheetHideAnswers; renderCramSheet();" class="eos-btn px-2.5 py-1 text-xs font-bold ${cramState.sheetHideAnswers ? 'bg-amber-200 border-amber-600 text-amber-950' : 'text-slate-800'}">
+              ${cramState.sheetHideAnswers ? '👁️ Đang CHE đáp án (Bấm dòng để mở / Bấm lại để hiện hết)' : '🙈 Che đáp án (Tự nhẩm đọc lướt)'}
+            </button>
+            <button onclick="cramState.chunkIndex=-1; document.getElementById('cramChunkSelect').value='-1'; loadCramChunkQueue(false); renderCramView();" class="eos-btn px-2.5 py-1 text-xs font-semibold text-blue-900">
+              📄 Hiện TẤT CẢ (${cramState.fullPool.length} câu)
+            </button>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button onclick="exportProgressJSON()" class="eos-btn px-2.5 py-1 text-xs text-slate-700" title="Xuất file tiến độ JSON để lưu máy hoặc gửi AI phân tích riêng">⬇ Xuất JSON</button>
+            <button onclick="printCramSheetPDF()" class="eos-btn px-3 py-1 text-xs font-bold text-emerald-900 bg-emerald-100 hover:bg-emerald-200 border-emerald-500">🖨️ In / Lưu PDF (${cramState.fullPool.length} câu)</button>
+          </div>
+        </div>
+        <div class="bg-white border border-slate-300 rounded-lg overflow-hidden shadow-xs">
+          <table class="w-full border-collapse">
+            <thead>
+              <tr class="bg-slate-200 text-slate-800 text-[11px] font-bold text-left">
+                <th class="px-2 py-1.5 text-center">Câu</th>
+                <th class="px-2.5 py-1.5">Đề câu hỏi (Anh + Dịch Việt)</th>
+                <th class="px-2.5 py-1.5">Đáp án đúng &amp; Mẹo nhớ cốt lõi</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>`;
+    }
+
+    function printCramSheetPDF() {
+      const items = cramState.fullPool;
+      if (!items.length) return;
+      const subj = appState.currentSubject;
+      const win = window.open('', '_blank');
+      if (!win) {
+        alert('Trình duyệt đang chặn cửa sổ bật lên (Popup). Bạn hãy cho phép Popup rồi bấm lại nút In / Lưu PDF nhé!');
+        return;
+      }
+      const groups = new Map();
+      items.forEach(q => {
+        const sec = q.section || 'Chung';
+        if (!groups.has(sec)) groups.set(sec, []);
+        groups.get(sec).push(q);
+      });
+      let idx = 0;
+      let bodyRows = '';
+      groups.forEach((qs, sec) => {
+        bodyRows += `<tr class="sec"><td colspan="3">📂 ${escapeHtml(sec)} (${qs.length} câu)</td></tr>`;
+        qs.forEach(q => {
+          idx++;
+          const qVi = cramGetViQuestion(q);
+          const ansList = cramGetCorrectAnswerSummary(q);
+          const shortExp = cramGetShortExplanation(q).split('\n').slice(0, 2).join(' ').slice(0, 200);
+          const ansHtml = ansList.map(a =>
+            `<div><span class="k">${escapeHtml(a.key)}</span> <strong>${escapeHtml(a.en)}</strong>${a.vi && a.vi.toLowerCase() !== a.en.toLowerCase() ? `<div class="vi">↳ ${escapeHtml(a.vi)}</div>` : ''}</div>`
+          ).join('');
+          bodyRows += `<tr>
+            <td class="num"><strong>#${idx}</strong><br/>S#${escapeHtml(String(q.slide_num))}</td>
+            <td class="q"><div class="en">${escapeHtml(q.question_text || '')}</div>${qVi ? `<div class="qvi">↳ ${escapeHtml(qVi)}</div>` : ''}</td>
+            <td class="a">${ansHtml}${shortExp ? `<div class="exp">💡 ${escapeHtml(shortExp)}${shortExp.length >= 200 ? '…' : ''}</div>` : ''}</td>
+          </tr>`;
+        });
+      });
+      win.document.write(`<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"/><title>Phao Ôn Cấp Tốc ${subj} (${items.length} câu ★)</title>
+        <style>
+          @page { size: A4 portrait; margin: 9mm; }
+          body { font-family: -apple-system, Arial, sans-serif; font-size: 8.5pt; color: #1e293b; margin: 0; }
+          .hd { background: #1e3a8a; color: #fff; padding: 10px 14px; border-radius: 7px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+          .hd h1 { margin: 0; font-size: 13pt; }
+          table { width: 100%; border-collapse: collapse; }
+          th { background: #e2e8f0; text-align: left; padding: 4px 6px; border: 1px solid #cbd5e1; font-size: 8pt; }
+          td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; line-height: 1.35; }
+          tr { page-break-inside: avoid; }
+          tr.sec td { background: #eff6ff; color: #1e3a8a; font-weight: 800; font-size: 8.8pt; }
+          td.num { width: 42px; text-align: center; font-family: monospace; font-size: 7.5pt; color: #475569; }
+          td.q { width: 48%; }
+          td.a { width: 46%; }
+          .en { font-weight: 600; color: #0f172a; }
+          .qvi { color: #1e40af; font-style: italic; font-size: 8pt; margin-top: 2px; }
+          .k { display: inline-block; background: #059669; color: #fff; font-family: monospace; font-weight: 800; padding: 0 4px; border-radius: 3px; font-size: 7.5pt; }
+          .vi { color: #065f46; font-size: 7.9pt; padding-left: 12px; }
+          .exp { color: #475569; font-size: 7.6pt; margin-top: 3px; border-top: 1px dashed #e2e8f0; padding-top: 2px; }
+        </style></head><body>
+        <div class="hd"><h1>⚡ PHAO ÔN CẤP TỐC ${escapeHtml(subj)} — ${items.length} CÂU CHỌN LỌC</h1><span>Semester 3 Quiz Hub</span></div>
+        <table><thead><tr><th>#</th><th>Đề câu hỏi (Anh + Việt)</th><th>Đáp án đúng &amp; Mẹo nhớ</th></tr></thead><tbody>${bodyRows}</tbody></table>
+        <script>window.onload = () => { setTimeout(() => window.print(), 250); };<\/script>
+        </body></html>`);
+      win.document.close();
+    }
+
+    function handleCramKeydown(e) {
+      const k = e.key.toUpperCase();
+      if (e.key === 'Escape') { e.preventDefault(); closeCramModal(); return; }
+      if (cramState.mode === 'flashcard') {
+        if (e.code === 'Space' || e.key === 'Enter') {
+          e.preventDefault();
+          if (!cramState.flipped) flipCramCard();
+        } else if (cramState.flipped && (k === '1' || e.key === 'ArrowLeft')) {
+          e.preventDefault(); gradeCramCard(false);
+        } else if (cramState.flipped && (k === '2' || e.key === 'ArrowRight')) {
+          e.preventDefault(); gradeCramCard(true);
+        }
+      } else if (cramState.mode === 'drill') {
+        if (cramState.drillChecked) {
+          if (e.code === 'Space' || e.key === 'Enter' || e.key === 'ArrowRight') {
+            e.preventDefault(); cramDrillNextNow();
+          }
+          return;
+        }
+        if (e.key === 'Enter') { e.preventDefault(); submitCramDrillMulti(); return; }
+        const q = cramState.queue[0];
+        if (!q) return;
+        let pick = null;
+        if (['A', 'B', 'C', 'D', 'E', 'F'].includes(k)) pick = k;
+        else if (['1', '2', '3', '4', '5', '6'].includes(k)) pick = ['A', 'B', 'C', 'D', 'E', 'F'][parseInt(k, 10) - 1];
+        if (pick && (q.options || []).some(o => o.key.toUpperCase() === pick)) {
+          e.preventDefault();
+          onCramDrillClick(pick);
+        }
+      }
+    }
 
     function applyDefaultBookmarks() {
       let changed = false;
