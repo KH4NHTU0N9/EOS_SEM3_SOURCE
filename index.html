@@ -311,6 +311,18 @@
           </div>
         </div>
 
+        <!-- 1.2. EOS-Style Text Card (For text-only questions like Exercise 4 Ch.12-18 or slides without image) -->
+        <div id="textOnlySlideCard" class="hidden bg-white border-2 border-slate-300 rounded-md shadow-sm overflow-hidden">
+          <div id="textOnlyCardHeader" class="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 bg-slate-100 border-b border-slate-300 text-[11px]">
+            <span class="inline-flex items-center gap-1.5 font-bold text-slate-800">
+              <span class="px-1.5 py-0.5 bg-indigo-700 text-white rounded text-[10px] font-mono tracking-wide">ĐỀ GỐC</span>
+              <span id="textOnlyCardTitle">Câu hỏi dạng văn bản</span>
+            </span>
+            <span id="textOnlyCardSource" class="text-slate-600 font-medium"></span>
+          </div>
+          <div id="textOnlyCardBody" class="p-4 sm:p-5 text-sm sm:text-[15.5px] font-semibold leading-relaxed text-slate-900 whitespace-pre-wrap"></div>
+        </div>
+
         <!-- 1.5. BẢN DỊCH CÂU HỎI TIẾNG VIỆT (Luôn hiển thị nổi bật cho sinh viên đọc đề) -->
         <div id="viTranslationBox" class="p-3 bg-blue-50/90 border border-blue-200 rounded text-blue-950 flex flex-col gap-1 shadow-sm">
           <div class="flex items-center justify-between text-xs font-bold text-blue-800 border-b border-blue-200 pb-1 mb-1">
@@ -628,7 +640,7 @@
     function resolveImagePath(imgPath) {
       if (!imgPath) return '';
       if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
-        return imgPath;
+        return imgPath.startsWith('/') ? imgPath : '/' + imgPath;
       }
       if (window.location.pathname.indexOf('/semester3-quiz-hub/') === -1) {
         return 'semester3-quiz-hub/' + imgPath;
@@ -1235,6 +1247,8 @@
         document.getElementById('eosLeftProgress').textContent = '0/0';
         document.getElementById('navMobileCount').textContent = '0/0';
         document.getElementById('slideImageWrapper').classList.add('hidden');
+        const _tcEmpty = document.getElementById('textOnlySlideCard');
+        if (_tcEmpty) _tcEmpty.classList.add('hidden');
         const qBox = document.getElementById('questionTextBox');
         qBox.classList.remove('hidden');
         if (appState.filterMode === 'bookmarked') {
@@ -1312,12 +1326,19 @@
       // Slide Image vs Question Text
       const imgWrap = document.getElementById('slideImageWrapper');
       const imgEl = document.getElementById('slideImage');
+      const textCard = document.getElementById('textOnlySlideCard');
+      const textCardHeader = document.getElementById('textOnlyCardHeader');
+      const textCardTitle = document.getElementById('textOnlyCardTitle');
+      const textCardSource = document.getElementById('textOnlyCardSource');
+      const textCardBody = document.getElementById('textOnlyCardBody');
       const qBox = document.getElementById('questionTextBox');
       const toggleBtn = document.getElementById('btnToggleExtraText');
       const viBox = document.getElementById('viTranslationBox');
       const viText = document.getElementById('viTranslationText');
 
-      setRichText(qBox, q.question_text || `Câu hỏi trên Slide #${q.slide_num}`);
+      const rawQText = q.question_text || `Câu hỏi trên Slide #${q.slide_num}`;
+      setRichText(qBox, rawQText);
+      if (textCardBody) setRichText(textCardBody, rawQText);
 
       // Always populate Vietnamese translation banner if available
       let qVi = q.question_translation || '';
@@ -1332,7 +1353,32 @@
         viBox.classList.add('hidden');
       }
 
+      const showTextCard = (isFallback = false) => {
+        imgWrap.classList.add('hidden');
+        qBox.classList.add('hidden');
+        if (textCard) {
+          textCard.classList.remove('hidden');
+          const isEx4 = String(q.slide_num || '').startsWith('Ex4');
+          if (isFallback) {
+            textCardHeader.className = 'flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 bg-amber-50 border-b border-amber-300 text-[11px]';
+            textCardTitle.textContent = '⚠️ Không tải được ảnh slide — đã tự động hiện đề văn bản';
+            textCardSource.textContent = `Slide #${q.slide_num}`;
+          } else if (isEx4) {
+            textCardHeader.className = 'flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 bg-indigo-50 border-b border-indigo-200 text-[11px]';
+            textCardTitle.textContent = 'Câu hỏi dạng văn bản (không phải lỗi thiếu ảnh)';
+            textCardSource.textContent = '📄 Nguồn: Exercise 4 — File Word Ch.12–18 (gốc thuần chữ)';
+          } else {
+            textCardHeader.className = 'flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 bg-slate-100 border-b border-slate-300 text-[11px]';
+            textCardTitle.textContent = 'Câu hỏi dạng văn bản';
+            textCardSource.textContent = `📄 Slide #${q.slide_num} gốc không có ảnh — đã khôi phục đủ đề & đáp án`;
+          }
+        } else {
+          qBox.classList.remove('hidden');
+        }
+      };
+
       if (q.image) {
+        if (textCard) textCard.classList.add('hidden');
         imgWrap.classList.remove('hidden');
         imgEl.dataset.retried = '';
         imgEl.onerror = function() {
@@ -1343,6 +1389,8 @@
             } else {
               this.src = 'semester3-quiz-hub/' + q.image;
             }
+          } else {
+            showTextCard(true);
           }
         };
         imgEl.src = resolveImagePath(q.image);
@@ -1354,8 +1402,7 @@
           toggleBtn.textContent = 'Hiện văn bản câu hỏi (OCR)';
         }
       } else {
-        imgWrap.classList.add('hidden');
-        qBox.classList.remove('hidden');
+        showTextCard(false);
       }
 
       // Determine current selection & reveal status
