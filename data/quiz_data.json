@@ -53357,43 +53357,6 @@
       "slide_comment": ""
     },
     {
-      "id": 47,
-      "subject": "CEA201",
-      "slide_num": 60,
-      "section": "Số & Tính Toán (Calculation)",
-      "image": "images/CEA201/slide_060.png",
-      "missing_image": false,
-      "question_text": "Using Hamming Code with one error correction to store a 12-bit word in memory, the stored word\n111001001101 consists of 8 bits data and 4 bits parity check. What are the parity bits?",
-      "question_translation": "Sử dụng mã Hamming sửa 1 lỗi đơn để lưu một từ 12-bit trong bộ nhớ, từ đã lưu 111001001101 gồm 8 bit dữ liệu và 4 bit kiểm tra chẵn lẻ (parity). Các bit parity là gì?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "0110"
-        },
-        {
-          "key": "B",
-          "text": "0111"
-        },
-        {
-          "key": "C",
-          "text": "1110"
-        },
-        {
-          "key": "D",
-          "text": "0101"
-        }
-      ],
-      "answers": [
-        "D"
-      ],
-      "explanation": "🎯 Đáp án đúng: D (D: 0101)\n\n📝 Dịch đề:\nSử dụng mã Hamming sửa 1 lỗi đơn để lưu một từ 12-bit trong bộ nhớ, từ đã lưu 111001001101 gồm 8 bit dữ liệu và 4 bit kiểm tra chẵn lẻ (parity). Các bit parity là gì?\n\n📋 Dịch đáp án:\n- A: 0110\n- B: 0111\n- C: 1110\n- D: 0101\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đánh chỉ số bit của từ 12-bit 111001001101 từ trái sang phải từ vị trí 12 xuống 1:\n   Pos 12=1, 11=1, 10=1, 9=0, 8=0, 7=1, 6=0, 5=0, 4=1, 3=1, 2=0, 1=1.\n2. Các bit parity đặt tại các vị trí lũy thừa của 2 là 8, 4, 2, 1:\n   - P8 (vị trí 8) = 0\n   - P4 (vị trí 4) = 1\n   - P2 (vị trí 2) = 0\n   - P1 (vị trí 1) = 1\n3. Ghép theo thứ tự P8 P4 P2 P1 ta được 0101. (Kiểm tra thêm syndrome: C1=0, C2=0, C4=1, C8=1 → lỗi ở vị trí 12 là bit data D8, nên 4 bit parity vẫn hoàn toàn đúng).\n4. Vậy chọn D (0101). Các phương án A, B, C đọc sai vị trí bit.\n\n💡 Mẹo nhớ:\nĐọc parity từ từ Hamming 12-bit: chỉ cần đánh số 12→1 từ trái sang phải rồi nhặt đúng các bit tại vị trí 8, 4, 2, 1.",
-      "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0599–L0606)",
-      "theory_excerpt": "- With ECC, data word length increases (data bits + check bits). (Với ECC, độ dài từ dữ liệu tăng lên (bit dữ liệu + bit kiểm tra)).",
-      "slide_comment": ""
-    },
-    {
       "id": 48,
       "subject": "CEA201",
       "slide_num": 61,
@@ -53889,82 +53852,6 @@
       "slide_comment": ""
     },
     {
-      "id": 61,
-      "subject": "CEA201",
-      "slide_num": 75,
-      "section": "Chọn Nhiều Đáp Án (2–3 Đáp Án)",
-      "image": "images/CEA201/slide_075.png",
-      "missing_image": false,
-      "question_text": "What is the primary role of the I/O module? (choose two correct answers)",
-      "question_translation": "Vai trò chính của mô-đun I/O là gì? (chọn hai đáp án đúng)",
-      "type": "multi",
-      "is_multi": true,
-      "options": [
-        {
-          "key": "A",
-          "text": "Its role is data transfer, it will transfer data to and from peripheral devices."
-        },
-        {
-          "key": "B",
-          "text": "Its role is device communication control, it manages and controls the flow of data between the CPU and peripherals"
-        },
-        {
-          "key": "C",
-          "text": "Its role is data formatting and converting analog signals into digital audio data for CPU"
-        },
-        {
-          "key": "D",
-          "text": "Its role is protecting data from user, ensuring that sensitive information is not lost or intercepted."
-        }
-      ],
-      "answers": [
-        "A",
-        "B"
-      ],
-      "explanation": "🎯 Đáp án đúng: A, B (A: Its role is data transfer, it will transfer data to and from peripheral devices.; B: Its role is device communication control, it manages and controls the flow of data betw...)\n\n📝 Dịch đề:\nVai trò chính của mô-đun I/O là gì? (chọn hai đáp án đúng)\n\n📋 Dịch đáp án:\n- A: Vai trò là truyền dữ liệu: truyền dữ liệu tới và từ các thiết bị ngoại vi.\n- B: Vai trò là điều khiển giao tiếp thiết bị: quản lý và điều khiển luồng dữ liệu giữa CPU và các thiết bị ngoại vi.\n- C: Vai trò là định dạng dữ liệu và chuyển tín hiệu tương tự (analog) thành dữ liệu âm thanh số cho CPU.\n- D: Vai trò là bảo vệ dữ liệu khỏi người dùng, đảm bảo thông tin nhạy cảm không bị mất hoặc đánh cắp.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Mô-đun I/O là thành phần trung gian nối CPU/bộ nhớ với thiết bị ngoại vi.\n2. Hai vai trò chính của nó gồm:\n   - Truyền dữ liệu (data transfer) qua lại với thiết bị ngoại vi → A đúng.\n   - Điều khiển giao tiếp thiết bị (device communication control) để quản lý luồng dữ liệu giữa CPU và ngoại vi → B đúng.\n3. Loại C (chuyển đổi analog sang audio số chỉ là tác vụ của thiết bị âm thanh chuyên biệt) và loại D (không phải chức năng của I/O module).\n\n💡 Mẹo nhớ:\nI/O module luôn gắn với 2 chức năng: truyền dữ liệu (data transfer) và điều khiển giao tiếp (communication control).",
-      "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1014–L1021)",
-      "theory_excerpt": "- Read instruction: Transfers data from I/O device to CPU. (Lệnh đọc: Chuyển dữ liệu từ thiết bị I/O vào CPU).",
-      "slide_comment": "Vai trò chính của mô-đun I/O là gì? (hãy chọn hai câu trả lời đúng)\nVai trò của nó là truyền dữ liệu và quản lý điều khiển giao tiếp thiết bị giữa CPU và các thiết bị ngoại vi.\nMô-đun I/O chịu trách nhiệm vận chuyển và kiểm soát luồng dữ liệu giữa CPU và thiết bị ngoại vi."
-    },
-    {
-      "id": 62,
-      "subject": "CEA201",
-      "slide_num": 76,
-      "section": "Chọn Nhiều Đáp Án (2–3 Đáp Án)",
-      "image": "images/CEA201/slide_076.png",
-      "missing_image": false,
-      "question_text": "What is the primary role of the I/O module? (choose two correct answers)",
-      "question_translation": "Vai trò chính của mô-đun I/O là gì? (chọn hai đáp án đúng)",
-      "type": "multi",
-      "is_multi": true,
-      "options": [
-        {
-          "key": "A",
-          "text": "Its role is data transfer, it will transfer data to and from peripheral devices."
-        },
-        {
-          "key": "B",
-          "text": "Its role is device communication control, it manages and controls the flow of data between the CPU and peripherals."
-        },
-        {
-          "key": "C",
-          "text": "Its role is data formatting and converting analog signals into digital audio data for CPU"
-        },
-        {
-          "key": "D",
-          "text": "Its role is protecting data from user, ensuring that sensitive information is not lost or intercepted."
-        }
-      ],
-      "answers": [
-        "A",
-        "B"
-      ],
-      "explanation": "🎯 Đáp án đúng: A, B (A: Its role is data transfer, it will transfer data to and from peripheral devices.; B: Its role is device communication control, it manages and controls the flow of data betw...)\n\n📝 Dịch đề:\nVai trò chính của mô-đun I/O là gì? (chọn hai đáp án đúng)\n\n📋 Dịch đáp án:\n- A: Vai trò là truyền dữ liệu: truyền dữ liệu tới và từ các thiết bị ngoại vi.\n- B: Vai trò là điều khiển giao tiếp thiết bị: quản lý và điều khiển luồng dữ liệu giữa CPU và các thiết bị ngoại vi.\n- C: Vai trò là định dạng dữ liệu và chuyển tín hiệu tương tự (analog) thành dữ liệu âm thanh số cho CPU.\n- D: Vai trò là bảo vệ dữ liệu khỏi người dùng, đảm bảo thông tin nhạy cảm không bị mất hoặc đánh cắp.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Mô-đun I/O đóng vai trò cầu nối giao tiếp giữa hệ thống (CPU, RAM) và ngoại vi.\n2. Hai nhiệm vụ cốt lõi gồm: truyền dữ liệu (A) và điều khiển luồng giao tiếp thiết bị giữa CPU và ngoại vi (B).\n3. Loại C (chỉ mô tả ADC âm thanh, không đại diện cho vai trò I/O module) và loại D (không liên quan đến chức năng I/O module).\n\n💡 Mẹo nhớ:\nGặp câu hỏi vai trò chính của I/O module: chọn ngay cặp 'data transfer' và 'device communication control'.",
-      "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1014–L1021)",
-      "theory_excerpt": "- Read instruction: Transfers data from I/O device to CPU. (Lệnh đọc: Chuyển dữ liệu từ thiết bị I/O vào CPU).",
-      "slide_comment": "Vai trò chính của mô-đun I/O là gì? (hãy chọn hai câu trả lời đúng)\nVai trò của nó là truyền dữ liệu và quản lý điều khiển giao tiếp thiết bị giữa CPU và các thiết bị ngoại vi.\nMô-đun I/O chịu trách nhiệm vận chuyển và kiểm soát luồng dữ liệu giữa CPU và thiết bị ngoại vi."
-    },
-    {
       "id": 63,
       "subject": "CEA201",
       "slide_num": 77,
@@ -54096,52 +53983,6 @@
         "E"
       ],
       "explanation": "🎯 Đáp án đúng: C, E (C: Interface between the computer and peripherals; E: The memory technology used)\n\n📝 Dịch đề:\nNhững thuộc tính nào sau đây KHÔNG thuộc về kiến trúc máy tính (computer architecture)?\n\n📋 Dịch đáp án:\n- A: Số bit dùng để biểu diễn các kiểu dữ liệu\n- B: Tập lệnh (The instruction set)\n- C: Giao diện giữa máy tính và các thiết bị ngoại vi\n- D: Các kỹ thuật định địa chỉ bộ nhớ\n- E: Công nghệ bộ nhớ được sử dụng\n- F: Các cơ chế nhập/xuất (I/O mechanisms)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Câu hỏi tìm các thuộc tính KHÔNG thuộc Computer Architecture (tức là thuộc Computer Organization).\n2. A (số bit kiểu dữ liệu), B (tập lệnh), D (kỹ thuật định địa chỉ) và F (cơ chế I/O) đều là các thuộc tính kiến trúc.\n3. C (giao diện phần cứng giữa máy tính và ngoại vi) và E (công nghệ bộ nhớ, ví dụ DRAM/SRAM) là các chi tiết phần cứng trong suốt với lập trình viên → thuộc Computer Organization → Chọn C, E.\n\n💡 Mẹo nhớ:\nBa ví dụ kinh điển của Computer Organization trong Stallings: Control signals, Interfaces between computer and peripherals, Memory technology.",
-      "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0007–L0014)",
-      "theory_excerpt": "2.2. Computer Organization: The operational units and interconnections that implement the architecture — control signals, interfaces, memory technology. How it is built. (Tổ chức máy tính: Các đơn vị vận hành và kết nối triển khai kiến trúc — tín hiệu điều khiển, giao diện, cô...",
-      "slide_comment": ""
-    },
-    {
-      "id": 66,
-      "subject": "CEA201",
-      "slide_num": 80,
-      "section": "Chọn Nhiều Đáp Án (2–3 Đáp Án)",
-      "image": "images/CEA201/slide_080.png",
-      "missing_image": false,
-      "question_text": "Which of the following attributes do not belong to computer architecture?",
-      "question_translation": "Những thuộc tính nào sau đây KHÔNG thuộc về kiến trúc máy tính (computer architecture)?",
-      "type": "multi",
-      "is_multi": true,
-      "options": [
-        {
-          "key": "A",
-          "text": "Number of bits used to represent data types"
-        },
-        {
-          "key": "B",
-          "text": "The instruction set"
-        },
-        {
-          "key": "C",
-          "text": "Interface between the computer and peripherals"
-        },
-        {
-          "key": "D",
-          "text": "Techniques for addressing memory"
-        },
-        {
-          "key": "E",
-          "text": "The memory technology used"
-        },
-        {
-          "key": "F",
-          "text": "I/O mechanisms"
-        }
-      ],
-      "answers": [
-        "C",
-        "E"
-      ],
-      "explanation": "🎯 Đáp án đúng: C, E (C: Interface between the computer and peripherals; E: The memory technology used)\n\n📝 Dịch đề:\nNhững thuộc tính nào sau đây KHÔNG thuộc về kiến trúc máy tính (computer architecture)?\n\n📋 Dịch đáp án:\n- A: Số bit dùng để biểu diễn các kiểu dữ liệu\n- B: Tập lệnh (The instruction set)\n- C: Giao diện giữa máy tính và các thiết bị ngoại vi\n- D: Các kỹ thuật định địa chỉ bộ nhớ\n- E: Công nghệ bộ nhớ được sử dụng\n- F: Các cơ chế nhập/xuất (I/O mechanisms)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Cần chọn các thuộc tính KHÔNG thuộc kiến trúc máy tính (tức thuộc tổ chức máy tính - Computer Organization).\n2. Các thuộc tính A, B, D, F đều nằm trong nhóm Computer Architecture vì lập trình viên tương tác trực tiếp qua tập lệnh/chương trình.\n3. C (giao diện giữa máy tính và ngoại vi) và E (công nghệ bộ nhớ sử dụng) thuộc Computer Organization → Chọn C, E.\n\n💡 Mẹo nhớ:\nThấy 'I/O mechanisms' thì là Architecture, còn 'Interface between computer and peripherals' thì là Organization — đừng nhầm hai cụm này!",
       "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0007–L0014)",
       "theory_excerpt": "2.2. Computer Organization: The operational units and interconnections that implement the architecture — control signals, interfaces, memory technology. How it is built. (Tổ chức máy tính: Các đơn vị vận hành và kết nối triển khai kiến trúc — tín hiệu điều khiển, giao diện, cô...",
       "slide_comment": ""
@@ -57345,43 +57186,6 @@
       "slide_comment": ""
     },
     {
-      "id": 152,
-      "subject": "CEA201",
-      "slide_num": 170,
-      "section": "Câu Hỏi Ngắn (Single Choice)",
-      "image": "images/CEA201/slide_170.png",
-      "missing_image": false,
-      "question_text": "Which portion of a computer consists of an ALU, a control unit, and registers, uses for fetching and executing instructions?",
-      "question_translation": "Bộ phận nào của máy tính bao gồm ALU, khối điều khiển và các thanh ghi, được dùng để nạp và thực thi lệnh?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "Main memory"
-        },
-        {
-          "key": "B",
-          "text": "CPU"
-        },
-        {
-          "key": "C",
-          "text": "I/O"
-        },
-        {
-          "key": "D",
-          "text": "System interconnection"
-        }
-      ],
-      "answers": [
-        "B"
-      ],
-      "explanation": "🎯 Đáp án đúng: B (B: CPU)\n\n📝 Dịch đề:\nBộ phận nào của máy tính bao gồm ALU, khối điều khiển và các thanh ghi, được dùng để nạp và thực thi lệnh?\n\n📋 Dịch đáp án:\n- A: Bộ nhớ chính (Main memory)\n- B: Bộ xử lý trung tâm (CPU)\n- C: Nhập/Xuất (I/O)\n- D: Kết nối hệ thống (System interconnection)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. **CPU** bao gồm **ALU** (tính toán), **Control Unit** (điều khiển) và **Registers** (lưu trữ nội bộ), đảm nhiệm chu kỳ nạp lệnh (fetch) và thực thi lệnh (execute).\n2. A là nơi lưu chương trình/dữ liệu; C là khối vào/ra ngoại vi; D là đường kết nối giữa các khối.\n\n💡 Mẹo nhớ:\nBộ ba **ALU + Control Unit + Registers** luôn chỉ về **CPU**.",
-      "theory_citation": "CEA201 Theory — Chapter 1. Introduction (L0057–L0064)",
-      "theory_excerpt": "- Control Unit (CU): Directs CPU operations and overall computer activity. (Đơn vị điều khiển (CU): Chỉ đạo hoạt động của CPU và toàn bộ máy tính.)",
-      "slide_comment": "Bộ phận nào của máy tính bao gồm một ALU, một Control Unit (đơn vị điều khiển), và các Registers (thanh ghi), được sử dụng để nạp và thực thi các lệnh?\nCPU (Bộ xử lý trung tâm) là bộ não của máy tính và được cấu tạo bởi ba thành phần chính chịu trách nhiệm cho việc thực thi lệnh:"
-    },
-    {
       "id": 153,
       "subject": "CEA201",
       "slide_num": 171,
@@ -57454,43 +57258,6 @@
       "theory_citation": "CEA201 Theory — Chapter 6. External Memory (L0687–L0694)",
       "theory_excerpt": "- Access time = Seek time + Rotational delay. (Thời gian truy cập = Thời gian tìm kiếm + Độ trễ quay).",
       "slide_comment": ""
-    },
-    {
-      "id": 155,
-      "subject": "CEA201",
-      "slide_num": 173,
-      "section": "Câu Hỏi Ngắn (Single Choice)",
-      "image": "images/CEA201/slide_173.png",
-      "missing_image": false,
-      "question_text": "Which type of interrupt is exemplified by \"division by zero, attempt to execute an illegal machine instruction\"?",
-      "question_translation": "Loại ngắt nào được minh họa bởi \"chia cho 0, cố gắng thực thi một lệnh máy không hợp lệ\"?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "Program"
-        },
-        {
-          "key": "B",
-          "text": "Timer"
-        },
-        {
-          "key": "C",
-          "text": "I/O"
-        },
-        {
-          "key": "D",
-          "text": "Hardware failure"
-        }
-      ],
-      "answers": [
-        "A"
-      ],
-      "explanation": "🎯 Đáp án đúng: A (A: Program)\n\n📝 Dịch đề:\nLoại ngắt nào được minh họa bởi \"chia cho 0, cố gắng thực thi một lệnh máy không hợp lệ\"?\n\n📋 Dịch đáp án:\n- A: Ngắt chương trình (Program)\n- B: Ngắt định thời (Timer)\n- C: Ngắt vào/ra (I/O)\n- D: Ngắt lỗi phần cứng (Hardware failure)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Các lỗi như **chia cho 0**, tràn số học, hoặc **thực thi lệnh máy không hợp lệ** xảy ra do chính câu lệnh của chương trình đang chạy → thuộc nhóm **Program interrupt**.\n2. B (Timer) do đồng hồ hệ thống; C (I/O) do mô-đun ngoại vi; D (Hardware failure) do sự cố phần cứng như mất điện hoặc lỗi RAM.\n\n💡 Mẹo nhớ:\nLỗi sinh ra ngay trong quá trình thực thi code (chia 0, sai lệnh) = **Program interrupt**.",
-      "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0283–L0290)",
-      "theory_excerpt": "- Short I/O wait: Interrupt service quickly, then return to program. (Chờ I/O ngắn: Xử lý ngắt nhanh rồi quay lại chương trình.)",
-      "slide_comment": "Loại ngắt nào được minh họa bởi “chia cho 0, thực thi lệnh máy không hợp lệ”?\nNgắt chương trình (Program interrupt)\nNgắt xảy ra do lỗi trong chương trình hoặc lệnh bất hợp lệ."
     },
     {
       "id": 156,
@@ -58147,47 +57914,6 @@
       "slide_comment": ""
     },
     {
-      "id": 174,
-      "subject": "CEA201",
-      "slide_num": 193,
-      "section": "Câu Hỏi Ngắn (Single Choice)",
-      "image": "images/CEA201/slide_193.png",
-      "missing_image": false,
-      "question_text": "For reads to and writes from main memory, ___ translates each virtual address into a physical address in main memory.",
-      "question_translation": "Đối với các thao tác đọc và ghi tới bộ nhớ chính, ___ dịch mỗi địa chỉ ảo (virtual address) thành địa chỉ vật lý (physical address) trong bộ nhớ chính.",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "MAR"
-        },
-        {
-          "key": "B",
-          "text": "MMU"
-        },
-        {
-          "key": "C",
-          "text": "Overlays"
-        },
-        {
-          "key": "D",
-          "text": "TLB"
-        },
-        {
-          "key": "E",
-          "text": "Accumulator"
-        }
-      ],
-      "answers": [
-        "B"
-      ],
-      "explanation": "🎯 Đáp án đúng: B (B: MMU)\n\n📝 Dịch đề:\nĐối với các thao tác đọc và ghi tới bộ nhớ chính, ___ dịch mỗi địa chỉ ảo (virtual address) thành địa chỉ vật lý (physical address) trong bộ nhớ chính.\n\n📋 Dịch đáp án:\n- A: MAR (Thanh ghi địa chỉ bộ nhớ)\n- B: MMU (Đơn vị quản lý bộ nhớ)\n- C: Overlays (Kỹ thuật phủ)\n- D: TLB (Bộ đệm dịch địa chỉ)\n- E: Accumulator (Thanh ghi tích lũy)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. MMU (Memory Management Unit) là khối phần cứng chịu trách nhiệm ánh xạ/dịch địa chỉ ảo (virtual address) do CPU tạo ra thành địa chỉ vật lý (physical address) trong RAM → Chọn B.\n2. Các phương án khác: TLB (D) chỉ là bộ nhớ đệm (cache) bên trong MMU lưu các bảng dịch hay dùng để tăng tốc chứ không phải toàn bộ khối thực hiện dịch mọi địa chỉ; MAR (A) giữ địa chỉ vật lý chuẩn bị đưa ra bus; Overlays (C) là kỹ thuật phần mềm nạp đè; Accumulator (E) là thanh ghi tính toán.\n\n💡 Mẹo nhớ:\nDịch virtual address → physical address là nhiệm vụ chính của MMU (TLB chỉ là cache hỗ trợ bên trong MMU).",
-      "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1290–L1297)",
-      "theory_excerpt": "The Memory Management Unit (MMU) translates virtual addresses generated by the processor into physical addresses in main memory, often accelerated by a TLB. (Đơn vị quản lý bộ nhớ MMU dịch địa chỉ ảo thành địa chỉ vật lý trong RAM, thường được tăng tốc bằng TLB.)",
-      "slide_comment": "Khi đọc/ghi bộ nhớ chính, thành phần nào dịch địa chỉ ảo thành địa chỉ vật lý?\nĐơn vị quản lý bộ nhớ (MMU)\nMMU thực hiện ánh xạ virtual → physical."
-    },
-    {
       "id": 175,
       "subject": "CEA201",
       "slide_num": 194,
@@ -58408,43 +58134,6 @@
       "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0462–L0469)",
       "theory_excerpt": "- Direct Mapping: Each main memory block maps to one cache line (fast, simple, but more conflicts). (Ánh xạ trực tiếp: mỗi khối bộ nhớ chính ánh xạ đến một dòng cache (nhanh, đơn giản, nhưng dễ xung đột)).",
       "slide_comment": "Nếu địa chỉ cache gồm Tag, Line, Word thì hệ thống đang dùng kiểu ánh xạ nào?\nÁnh xạ trực tiếp (Direct mapping)\nDirect mapping chia địa chỉ thành 3 phần Tag–Line–Word."
-    },
-    {
-      "id": 181,
-      "subject": "CEA201",
-      "slide_num": 200,
-      "section": "Câu Hỏi Ngắn (Single Choice)",
-      "image": "images/CEA201/slide_200.png",
-      "missing_image": false,
-      "question_text": "In which I/O technique does an I/O channel or processor manage transfer of data, thus freeing the CPU?",
-      "question_translation": "Trong kỹ thuật I/O nào, một kênh I/O (I/O channel) hoặc bộ xử lý I/O quản lý việc truyền dữ liệu, nhờ đó giải phóng CPU?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "Programmed I/O"
-        },
-        {
-          "key": "B",
-          "text": "Interrupt-driven I/O"
-        },
-        {
-          "key": "C",
-          "text": "Channel I/O"
-        },
-        {
-          "key": "D",
-          "text": "Memory-mapped I/O"
-        }
-      ],
-      "answers": [
-        "C"
-      ],
-      "explanation": "🎯 Đáp án đúng: C (C: Channel I/O)\n\n📝 Dịch đề:\nTrong kỹ thuật I/O nào, một kênh I/O (I/O channel) hoặc bộ xử lý I/O quản lý việc truyền dữ liệu, nhờ đó giải phóng CPU?\n\n📋 Dịch đáp án:\n- A: I/O theo chương trình (Programmed I/O)\n- B: I/O điều khiển bằng ngắt (Interrupt-driven I/O)\n- C: I/O qua kênh (Channel I/O)\n- D: I/O ánh xạ bộ nhớ (Memory-mapped I/O)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Trong kỹ thuật Channel I/O, một kênh hoặc bộ xử lý I/O chuyên dụng (I/O Channel / I/O Processor) đứng ra điều khiển trực tiếp các thao tác truyền dữ liệu giữa bộ nhớ và ngoại vi, giúp giải phóng CPU cho các tác vụ tính toán khác → Chọn C.\n2. Các phương án khác: Programmed I/O (A) làm CPU bị bận chờ; Interrupt-driven I/O (B) vẫn bắt CPU tham gia truyền từng đơn vị dữ liệu khi xảy ra ngắt; Memory-mapped I/O (D) chỉ là phương thức gán không gian địa chỉ cho thanh ghi I/O.\n\n💡 Mẹo nhớ:\nCâu hỏi có thể lặp trong ngân hàng đề: 'I/O channel/processor' → chọn Channel I/O.",
-      "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1016–L1023)",
-      "theory_excerpt": "- Write instruction: Transfers data from CPU to I/O device. (Lệnh ghi: Chuyển dữ liệu từ CPU sang thiết bị I/O).",
-      "slide_comment": "Trong kỹ thuật I/O nào, một kênh I/O (I/O channel) hoặc bộ xử lý I/O quản lý việc truyền dữ liệu, nhờ đó giải phóng CPU?\nĐây là kỹ thuật tiên tiến nhất. Nó sử dụng một bộ xử lý I/O chuyên dụng (gọi là I/O Channel hoặc DMA controller)."
     },
     {
       "id": 182,
@@ -58856,35 +58545,6 @@
       "theory_citation": "CEA201 Theory — Chapter 13. Instruction Sets: Addressing Modes and Formats (L1711–L1718)",
       "theory_excerpt": "- Operand on stack top, pointer stored in register. (Toán hạng ở đỉnh stack, con trỏ được lưu trong thanh ghi).",
       "slide_comment": "Địa chỉ hiệu dụng của ______ là EA = đỉnh của stack.\nNgầm định (Implicit)\nTrong addressing implicit, thao tác sử dụng stack nên EA = top of stack."
-    },
-    {
-      "id": 193,
-      "subject": "CEA201",
-      "slide_num": 212,
-      "section": "Câu Hỏi Ngắn (Single Choice)",
-      "image": "images/CEA201/slide_212.png",
-      "missing_image": false,
-      "question_text": "The stored-program concept means a computer could get its instructions by reading them from memory, and a program could be set or altered by setting the values of a portion of memory.",
-      "question_translation": "Khái niệm chương trình được lưu trữ (stored-program concept) có nghĩa là máy tính có thể lấy các lệnh bằng cách đọc chúng từ bộ nhớ, và một chương trình có thể được thiết lập hoặc thay đổi bằng cách cài đặt giá trị cho một phần của bộ nhớ.",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "True"
-        },
-        {
-          "key": "B",
-          "text": "False"
-        }
-      ],
-      "answers": [
-        "A"
-      ],
-      "explanation": "🎯 Đáp án đúng: A (A: True)\n\n📝 Dịch đề:\nKhái niệm chương trình được lưu trữ (stored-program concept) có nghĩa là máy tính có thể lấy các lệnh bằng cách đọc chúng từ bộ nhớ, và một chương trình có thể được thiết lập hoặc thay đổi bằng cách cài đặt giá trị cho một phần của bộ nhớ.\n\n📋 Dịch đáp án:\n- A: Đúng (True)\n- B: Sai (False)\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Khái niệm Stored-program (đề xuất bởi John von Neumann năm 1945) là nền tảng của máy tính hiện đại: cả dữ liệu và mã lệnh (instructions) đều được mã hóa thành nhị phân và lưu chung trong bộ nhớ chính.\n2. Nhờ vậy, CPU đọc lệnh từ bộ nhớ để chạy, và muốn đổi chương trình chỉ cần nạp giá trị mới vào bộ nhớ chứ không cần nối lại dây phần cứng (hardwired) như ENIAC ban đầu → Phát biểu hoàn toàn đúng, Chọn A (True).\n\n💡 Mẹo nhớ:\nStored-program (Von Neumann) = lưu cả lệnh và dữ liệu trong bộ nhớ, thay vì nối dây cứng.",
-      "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0068–L0075)",
-      "theory_excerpt": "+ IAS Computer (1952, John von Neumann): Introduced the stored program concept (program + data stored in memory). (Máy tính IAS (1952, John von Neumann): Giới thiệu khái niệm chương trình lưu trữ (chương trình + dữ liệu được lưu trong bộ nhớ).)",
-      "slide_comment": "Khái niệm lưu chương trình (stored-program) nghĩa là máy tính có thể lấy lệnh bằng cách đọc từ bộ nhớ, và chương trình có thể được thiết lập hoặc thay đổi bằng cách thay đổi giá trị trong một phần bộ nhớ.\nĐúng\nStored-program là nền tảng của kiến trúc Von Neumann."
     },
     {
       "id": 194,
@@ -59333,43 +58993,6 @@
       "theory_citation": "CEA201 Theory — Chapter 5. Internal Memory (L0503–L0510)",
       "theory_excerpt": "- Basic element: Memory cell with three properties: (Phần tử cơ bản: Ô nhớ với ba đặc tính)",
       "slide_comment": "Phần tử cơ bản của bộ nhớ bán dẫn (semiconductor memory) là gì?\n\nA. The memory cell — Ô nhớ.\n\nMemory cell là đơn vị cơ bản dùng để lưu trữ một bit thông tin trong bộ nhớ bán dẫn."
-    },
-    {
-      "id": 206,
-      "subject": "CEA201",
-      "slide_num": 225,
-      "section": "Câu Hỏi Ngắn (Single Choice)",
-      "image": "images/CEA201/slide_225.png",
-      "missing_image": false,
-      "question_text": "Which of the following is NOT a typical requirement of an I/O module?",
-      "question_translation": "Điều nào sau đây KHÔNG phải là một yêu cầu điển hình của một mô-đun vào/ra (I/O module)?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "Device communication."
-        },
-        {
-          "key": "B",
-          "text": "Error detection."
-        },
-        {
-          "key": "C",
-          "text": "Processor communication."
-        },
-        {
-          "key": "D",
-          "text": "Memory management."
-        }
-      ],
-      "answers": [
-        "D"
-      ],
-      "explanation": "🎯 Đáp án đúng: D (D: Memory management.)\n\n📝 Dịch đề:\nĐiều nào sau đây KHÔNG phải là một yêu cầu điển hình của một mô-đun vào/ra (I/O module)?\n\n📋 Dịch đáp án:\n- A: Giao tiếp với thiết bị (Device communication).\n- B: Phát hiện lỗi (Error detection).\n- C: Giao tiếp với bộ xử lý (Processor communication).\n- D: Quản lý bộ nhớ (Memory management).\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Năm nhóm chức năng/yêu cầu chính của một I/O module theo giáo trình Stallings gồm:\n   - Control and timing (Điều khiển và định thời)\n   - Processor communication (Giao tiếp với CPU)\n   - Device communication (Giao tiếp với thiết bị ngoại vi)\n   - Data buffering (Đệm dữ liệu)\n   - Error detection (Phát hiện lỗi)\n2. **Memory management** (quản lý bộ nhớ: cấp phát trang, phân đoạn, bộ nhớ ảo) là nhiệm vụ của Hệ điều hành và MMU, không phải chức năng của I/O module.\n3. Các đáp án A, B, C đều nằm trong 5 yêu cầu chuẩn của I/O module nên bị loại.\n\n💡 Mẹo nhớ:\nNhớ 5 chức năng I/O module: Control & timing, CPU comm, Device comm, Buffering, Error detection — không có Memory management.",
-      "theory_citation": "CEA201 Theory — Chapter 7. Input/Output (L1101–L1108)",
-      "theory_excerpt": "- DMA → I/O module moves data directly to memory. (DMA → mô-đun I/O truyền dữ liệu trực tiếp vào bộ nhớ).",
-      "slide_comment": "Điều nào sau đây KHÔNG phải là yêu cầu điển hình của một I/O module?\n\nD. Memory management — Quản lý bộ nhớ.\n\nI/O module thường đảm nhiệm giao tiếp với thiết bị, giao tiếp với processor và phát hiện lỗi. Quản lý bộ nhớ chủ yếu thuộc trách nhiệm của hệ điều hành và hệ thống quản lý bộ nhớ."
     },
     {
       "id": 207,
@@ -62582,43 +62205,6 @@
       "slide_comment": "Khác biệt chính trong kiến trúc giữa bộ nhớ flash NOR và NAND là gì?\nCác ô nhớ NOR được nối song song còn các ô nhớ NAND được nối nối tiếp\nNOR cho phép truy cập ngẫu nhiên còn NAND tối ưu lưu trữ và tuần tự."
     },
     {
-      "id": 293,
-      "subject": "CEA201",
-      "slide_num": 314,
-      "section": "Câu Hỏi Dài (Single Choice)",
-      "image": "images/CEA201/slide_314.png",
-      "missing_image": false,
-      "question_text": "What does CISC stand for?",
-      "question_translation": "CISC là viết tắt của cụm từ nào?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "Complex Instruction Set Computer"
-        },
-        {
-          "key": "B",
-          "text": "Computer Instruction Set Complex"
-        },
-        {
-          "key": "C",
-          "text": "Complex Instruction Summarize Computer"
-        },
-        {
-          "key": "D",
-          "text": "Computer Instruction Summarize Complex"
-        }
-      ],
-      "answers": [
-        "A"
-      ],
-      "explanation": "🎯 Đáp án đúng: A (A: Complex Instruction Set Computer)\n\n📝 Dịch đề:\nCISC là viết tắt của cụm từ nào?\n\n📋 Dịch đáp án:\n- A: Complex Instruction Set Computer\n- B: Computer Instruction Set Complex\n- C: Complex Instruction Summarize Computer\n- D: Computer Instruction Summarize Complex\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. CISC là viết tắt chuẩn của Complex Instruction Set Computer (Máy tính có tập lệnh phức tạp), đối lập với RISC (Reduced Instruction Set Computer).\n2. Các đáp án B, C, D đều sắp xếp sai trật tự từ hoặc thay sai từ ('Summarize').\n\n💡 Mẹo nhớ:\nCISC = Complex Instruction Set Computer; RISC = Reduced Instruction Set Computer.",
-      "theory_citation": "CEA201 Theory — Chapter 2. Computer Evolution and Performance (L0151–L0158)",
-      "theory_excerpt": "4.1. CISC (Complex Instruction Set Computer): Large instruction set, complex operations. (CISC (Máy tính tập lệnh phức tạp): Tập lệnh lớn, thao tác phức tạp.)",
-      "slide_comment": "CISC là viết tắt của cụm từ nào?\nMáy tính có tập lệnh phức tạp (Complex Instruction Set Computer)\nCISC có nhiều lệnh, nhiều chế độ địa chỉ hơn RISC."
-    },
-    {
       "id": 294,
       "subject": "CEA201",
       "slide_num": 315,
@@ -63067,43 +62653,6 @@
       "slide_comment": "Điều nào sau đây thuộc nguyên lý Von Neumann?\nMáy tính sử dụng bộ đếm chương trình để chỉ vị trí của câu lệnh tiếp theo\nPC chỉ tới lệnh kế tiếp trừ khi bị thay đổi bởi nhánh."
     },
     {
-      "id": 306,
-      "subject": "CEA201",
-      "slide_num": 328,
-      "section": "Câu Hỏi Dài (Single Choice)",
-      "image": "images/CEA201/slide_328.png",
-      "missing_image": false,
-      "question_text": "Which of the following statements is incorrect about Translation Look-aside Buffer (TLB)?",
-      "question_translation": "Phát biểu nào sau đây KHÔNG đúng về bộ đệm tra cứu địa chỉ (Translation Look-aside Buffer - TLB)?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "The use of TLB eliminates the need for keeping a page table in memory"
-        },
-        {
-          "key": "B",
-          "text": "TLB only maintains a subset of the entries stored in the full memory-based page table"
-        },
-        {
-          "key": "C",
-          "text": "When there is a TLB miss the system needs to access the page table"
-        },
-        {
-          "key": "D",
-          "text": "A translation lookaside buffer (TLB) is a memory cache that stores the recent translations of virtual memory to physical memory"
-        }
-      ],
-      "answers": [
-        "A"
-      ],
-      "explanation": "🎯 Đáp án đúng: A (A: The use of TLB eliminates the need for keeping a page table in memory)\n\n📝 Dịch đề:\nPhát biểu nào sau đây KHÔNG đúng về bộ đệm tra cứu địa chỉ (Translation Look-aside Buffer - TLB)?\n\n📋 Dịch đáp án:\n- A: Việc sử dụng TLB loại bỏ nhu cầu lưu giữ bảng trang (page table) trong bộ nhớ.\n- B: TLB chỉ duy trì một tập con các mục ánh xạ được lưu trong bảng trang đầy đủ ở bộ nhớ.\n- C: Khi xảy ra TLB miss, hệ thống cần truy cập vào bảng trang.\n- D: TLB là một bộ nhớ đệm lưu các ánh xạ gần đây từ địa chỉ bộ nhớ ảo sang địa chỉ bộ nhớ vật lý.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. TLB chỉ đóng vai trò bộ đệm tốc độ cao (cache) lưu giữ một phần nhỏ các mục ánh xạ địa chỉ ảo -> vật lý hay dùng gần đây (đáp án B, D đúng).\n2. Khi không tìm thấy trong TLB (TLB miss), MMU/hệ thống phải tra cứu bảng trang đầy đủ (page table) nằm trong bộ nhớ chính (đáp án C đúng).\n3. Vì vậy, TLB không thể loại bỏ bảng trang trong bộ nhớ — phát biểu A là SAI.\n\n💡 Mẹo nhớ:\nTLB hit -> dịch ngay; TLB miss -> vẫn phải tra Page Table trong RAM -> không thể bỏ Page Table.",
-      "theory_citation": "CEA201 Theory — Chapter 8. Operating System Support (L1304–L1311)",
-      "theory_excerpt": "- TLB miss → must access page table in memory. (TLB miss → phải truy cập bảng trang trong bộ nhớ chính).",
-      "slide_comment": "Điều nào sau đây là không đúng về TLB?\nViệc sử dụng TLB loại bỏ nhu cầu giữ bảng trang trong bộ nhớ\nTLB tăng tốc nhưng không thay thế page table."
-    },
-    {
       "id": 307,
       "subject": "CEA201",
       "slide_num": 329,
@@ -63474,43 +63023,6 @@
       "slide_comment": ""
     },
     {
-      "id": 317,
-      "subject": "CEA201",
-      "slide_num": 340,
-      "section": "Câu Hỏi Dài (Single Choice)",
-      "image": "images/CEA201/slide_340.png",
-      "missing_image": false,
-      "question_text": "How does multithreading improve the performance of a processor?",
-      "question_translation": "Đa luồng (multithreading) cải thiện hiệu năng của bộ xử lý bằng cách nào?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "It increases the instruction-level parallelism by issuing multiple instructions from different threads in the same cycle"
-        },
-        {
-          "key": "B",
-          "text": "It increases the thread-level parallelism by executing multiple threads on different cores or processors"
-        },
-        {
-          "key": "C",
-          "text": "It increases the utilization of the processor resources by hiding the latency of long-latency events such as cache misses or branch mispredictions"
-        },
-        {
-          "key": "D",
-          "text": "All of the mentioned"
-        }
-      ],
-      "answers": [
-        "D"
-      ],
-      "explanation": "🎯 Đáp án đúng: D (D: All of the mentioned)\n\n📝 Dịch đề:\nĐa luồng (multithreading) cải thiện hiệu năng của bộ xử lý bằng cách nào?\n\n📋 Dịch đáp án:\n- A: Nó tăng song song mức lệnh (ILP) bằng cách phát hành nhiều lệnh từ các luồng khác nhau trong cùng một chu kỳ.\n- B: Nó tăng song song mức luồng (TLP) bằng cách thực thi nhiều luồng trên các lõi hoặc bộ xử lý khác nhau.\n- C: Nó tăng hiệu suất sử dụng tài nguyên bộ xử lý bằng cách che giấu độ trễ của các sự kiện có độ trễ cao như cache miss hoặc dự đoán sai nhánh.\n- D: Tất cả các phương án nêu trên.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Đa luồng giúp bộ xử lý tận dụng tối đa tài nguyên nhàn rỗi:\n   - Phát hành lệnh từ nhiều luồng trong cùng chu kỳ ở kiến trúc SMT (A).\n   - Thực thi đồng thời nhiều luồng trên hệ thống đa lõi/đa bộ xử lý để tăng TLP (B).\n   - Chuyển đổi tức thời sang luồng sẵn sàng khác khi luồng hiện tại bị kẹt vì cache miss hoặc branch misprediction (C).\n2. Cả 3 ý A, B, C đều đúng nên chọn D.\n\n💡 Mẹo nhớ:\nGặp câu 'How does multithreading improve performance?' với 3 ý ILP, TLP, latency hiding -> chọn 'All of the mentioned'.",
-      "theory_citation": "CEA201 Theory — Chapter 17. Parallel Processing (L2372–L2379)",
-      "theory_excerpt": "Multithreading improves processor performance by increasing ILP via simultaneous multithreading, supporting TLP across cores, and hiding stalls from cache misses or mispredictions. (Đa luồng cải thiện hiệu năng bộ xử lý bằng cách tăng ILP qua SMT, hỗ trợ TLP trên nhiều lõi và che giấu thời gian chờ do cache miss hoặc đoán sai nhánh.)",
-      "slide_comment": ""
-    },
-    {
       "id": 318,
       "subject": "CEA201",
       "slide_num": 341,
@@ -63776,43 +63288,6 @@
       "theory_citation": "CEA201 Theory — Chapter 12. Instruction Sets: Characteristics and Functions (L1520–L1527)",
       "theory_excerpt": "- Registers: how many, how they’re used. (Thanh ghi: số lượng và cách sử dụng).",
       "slide_comment": "Phát biểu nào không đúng về ngôn ngữ lập trình bậc cao?\nHLL hỗ trợ chỉ thị truy cập thanh ghi CPU\nTruy cập thanh ghi thuộc assembly, HLL không yêu cầu."
-    },
-    {
-      "id": 325,
-      "subject": "CEA201",
-      "slide_num": 349,
-      "section": "Câu Hỏi Dài (Single Choice)",
-      "image": "images/CEA201/slide_349.png",
-      "missing_image": false,
-      "question_text": "Control and status registers are used by which entities to control the operation of the processor?",
-      "question_translation": "Các thanh ghi điều khiển và trạng thái (control and status registers) được sử dụng bởi thực thể nào để điều khiển hoạt động của bộ xử lý?",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "Privileged, operating system programs"
-        },
-        {
-          "key": "B",
-          "text": "Machine or assembly language programmers"
-        },
-        {
-          "key": "C",
-          "text": "External I/O devices"
-        },
-        {
-          "key": "D",
-          "text": "Main memory modules"
-        }
-      ],
-      "answers": [
-        "A"
-      ],
-      "explanation": "🎯 Đáp án đúng: A (A: Các chương trình hệ điều hành có đặc quyền)\n\n📝 Dịch đề:\nCác thanh ghi điều khiển và trạng thái (control and status registers) được sử dụng bởi thực thể nào để điều khiển hoạt động của bộ xử lý?\n\n📋 Dịch đáp án:\n- A: Các chương trình hệ điều hành có đặc quyền (privileged).\n- B: Các lập trình viên ngôn ngữ máy hoặc hợp ngữ.\n- C: Các thiết bị I/O bên ngoài.\n- D: Các mô-đun bộ nhớ chính.\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Thanh ghi trong CPU gồm 2 nhóm chính: thanh ghi nhìn thấy được bởi người dùng (user-visible) và thanh ghi điều khiển/trạng thái (control and status registers như PC, IR, MAR, MBR, PSW).\n2. Phần lớn các thanh ghi điều khiển và trạng thái không cho phép chương trình người dùng thông thường tự ý thay đổi trực tiếp mà do bộ xử lý và các chương trình hệ điều hành ở chế độ đặc quyền (privileged/kernel mode) sử dụng để điều phối tiến trình, ngắt và bảo vệ bộ nhớ.\n3. Các phương án B, C, D sai vì lập trình viên ứng dụng thông thường, thiết bị I/O hay module RAM không trực tiếp dùng các thanh ghi đặc quyền này để điều khiển CPU.\n\n💡 Mẹo nhớ:\nControl & status registers = dành cho CPU và OS ở chế độ privileged, tách biệt với user-visible registers.",
-      "theory_citation": "CEA201 Theory — Chapter 14. Processor Structure and Function (L1841–L1848)",
-      "theory_excerpt": "- Used by OS (privileged programs) to control execution. (Được Hệ điều hành (các chương trình đặc quyền) dùng để điều khiển quá trình thực thi).",
-      "slide_comment": "Các thanh ghi điều khiển và trạng thái được dùng bởi thực thể nào để điều khiển hoạt động của bộ xử lý?\nChương trình hệ điều hành ở mức đặc quyền\nOS dùng để điều khiển CPU và trạng thái hoạt động."
     },
     {
       "id": 326,
@@ -64631,43 +64106,6 @@
       "theory_citation": "CEA201 Theory — Chapter 3. A Top-Level View of Computer Function and Interconnection (L0239–L0246)",
       "theory_excerpt": "- At the start of each cycle, the processor fetches an instruction from memory. (Đầu mỗi chu kỳ, bộ xử lý lấy một chỉ thị từ bộ nhớ.)",
       "slide_comment": "Xét các bước thực thi lệnh máy, phát biểu nào mô tả đúng vai trò của bước nạp lệnh (fetch instruction)?\nBộ xử lý đọc một lệnh từ bộ nhớ (cache, bộ nhớ chính)\nFetch lấy mã lệnh từ bộ nhớ vào CPU để chuẩn bị giải mã."
-    },
-    {
-      "id": 348,
-      "subject": "CEA201",
-      "slide_num": 372,
-      "section": "Câu Hỏi Dài (Single Choice)",
-      "image": "images/CEA201/slide_372.png",
-      "missing_image": false,
-      "question_text": "Sort the following memory types in ascending order by access speed:",
-      "question_translation": "Sắp xếp các loại bộ nhớ sau theo thứ tự TĂNG DẦN về tốc độ truy cập:",
-      "type": "single",
-      "is_multi": false,
-      "options": [
-        {
-          "key": "A",
-          "text": "HDD - Main Memory - L2 cache - L1 cache"
-        },
-        {
-          "key": "B",
-          "text": "HDD - Main Memory - L1 cache - L2 cache"
-        },
-        {
-          "key": "C",
-          "text": "HDD - L2 cache - L1 cache - Main Memory"
-        },
-        {
-          "key": "D",
-          "text": "Main Memory - L2 cache - L1 cache - HDD"
-        }
-      ],
-      "answers": [
-        "A"
-      ],
-      "explanation": "🎯 Đáp án đúng: A (A: HDD - Bộ nhớ chính - Cache L2 - Cache L1)\n\n📝 Dịch đề:\nSắp xếp các loại bộ nhớ sau theo thứ tự TĂNG DẦN về tốc độ truy cập:\n\n📋 Dịch đáp án:\n- A: HDD - Bộ nhớ chính - Cache L2 - Cache L1\n- B: HDD - Bộ nhớ chính - Cache L1 - Cache L2\n- C: HDD - Cache L2 - Cache L1 - Bộ nhớ chính\n- D: Bộ nhớ chính - Cache L2 - Cache L1 - HDD\n\n📌 Giải thích chi tiết từng bước (Vì sao chọn):\n1. Theo tháp phân cấp bộ nhớ (Memory Hierarchy), càng gần nhân CPU thì dung lượng càng nhỏ nhưng tốc độ truy cập càng NHANH:\n   - Chậm nhất: Ổ đĩa cứng (HDD, cỡ mili-giây).\n   - Nhanh hơn: Bộ nhớ chính / RAM (cỡ vài chục nano-giây).\n   - Nhanh hơn nữa: Cache L2 (vài nano-giây).\n   - Nhanh nhất trong danh sách: Cache L1 (vài chu kỳ xung nhịp, dưới 1–2 ns).\n2. Thứ tự TĂNG DẦN tốc độ (từ chậm nhất đến nhanh nhất) là: HDD → Main Memory → L2 cache → L1 cache (đáp án A).\n3. B sai vì xếp L1 chậm hơn L2; C và D xếp bộ nhớ chính nhanh hơn cache/HDD là sai hoàn toàn.\n\n💡 Mẹo nhớ:\nĐọc kỹ 'ascending' (tăng dần = chậm → nhanh) hay 'descending' (giảm dần = nhanh → chậm). Tốc độ: HDD < RAM < L3 < L2 < L1 < Register.",
-      "theory_citation": "CEA201 Theory — Chapter 4. Cache Memory (L0418–L0425)",
-      "theory_excerpt": "- Levels: L0 (inside CPU), L1, L2, L3. (Các cấp độ: L0 (bên trong CPU), L1, L2, L3).",
-      "slide_comment": "Sắp xếp các loại bộ nhớ sau theo thứ tự tăng dần theo tốc độ truy cập:\nHDD – Bộ nhớ chính – Cache L2 – Cache L1\nHDD chậm nhất, L1 nhanh nhất vì nằm sát CPU."
     },
     {
       "id": 349,
